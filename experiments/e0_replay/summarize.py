@@ -23,8 +23,8 @@ def compare(pos, source_index, arm, reference_arm, item, reference):
         common_steps = first_difference + 1  # Input prefixes still match at this step.
     assert common_steps > 0 and [d["step"] for d in deltas] == list(range(common_steps))
     positions_equal = None
-    if arm in ("snap_physical", "quest_mask"):
-        compared_steps = range(common_steps) if arm == "quest_mask" else [0]
+    if arm in ("snap_physical", "quest_mask", "quest_gather"):
+        compared_steps = [0] if arm == "snap_physical" else range(common_steps)
         positions_equal = all(
             item["steps"][s]["selection_sha256"] == reference["steps"][s]["selection_sha256"]
             for s in compared_steps

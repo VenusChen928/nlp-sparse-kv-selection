@@ -85,3 +85,7 @@ These proposals were made after the unscored pilot and before any formal Phase 2
 - Require zero unresolved span/source or suffix alignment flags. For the NIAH ablation require at least one prespecified item with full visibility changing from 1 to 0 at matched occupancy and a correct answer becoming incorrect. Report first-token changes separately, including unchanged formatting tokens. Keep all prespecified items in the report.
 
 The author decision on these tolerances precedes a separately previewed qualification submission. The four other E0 tasks are array indices 1 multikey-3, 2 multivalue, 3 CWE and 4 QA-1. The six-task development matrix additionally includes single-3. Official scored qualification across the five E0 tasks, formal development, and the native-versus-replay n=50 comparison remain pending. The fresh split remains sealed.
+
+### Author decision after the smoke
+
+On December 8 the authors amended and adopted the proposal above. Positions and budgets have zero tolerance. Output differences receive a strict reference-margin test, and finite logit threshold crossings trigger inspection. The four-task qualification array is pending separate submission approval. [Adopted qualification rules](../../protocol/decisions.md)

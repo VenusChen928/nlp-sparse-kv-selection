@@ -3,7 +3,7 @@ import argparse
 import csv
 import json
 from pathlib import Path
-from preflight import register, verify
+from preflight import ROOT, register, sha, verify
 
 p=argparse.ArgumentParser()
 p.add_argument("path",type=Path)
@@ -19,3 +19,7 @@ else:
     cfg=json.loads(args.path.read_text())
     print(args.path.read_text(),flush=True)
     verify(cfg)
+    with (ROOT/"runs/registry.tsv").open() as f:
+        record, = [r for r in csv.DictReader(f, delimiter="\t") if r["run_id"] == cfg["run_id"]]
+    assert record["status"] == "preflight_verified" and record["config_sha256"] == sha(args.path)
+    assert Path(record["output_path"]) == args.path.parent

@@ -9,8 +9,8 @@ model=${5:?absolute checkpoint root}; output=${6:?absolute artifacts root}
 [[ "$batch" =~ ^e0-[a-z0-9_-]+$ && "$output" == "$study/artifacts" ]]
 tasks=(niah_multikey_2 niah_multikey_3 niah_multivalue cwe qa_1)
 case "$stage" in
-  pilot) indices=(0); array='0' ;;
-  panel) indices=(1 2 3 4); array='1-4%2' ;;
+  pilot) indices=(0); array='0'; experiment='E0 smoke' ;;
+  panel) indices=(1 2 3 4); array='1-4%2'; experiment='E0 qualification' ;;
   *) exit 2 ;;
 esac
 export PROJECT_DIR="$study/src/native" MODEL_PATH="$model"
@@ -22,7 +22,7 @@ if [[ "$mode" == preview ]]; then
   for i in "${indices[@]}"; do
     id="$batch-${tasks[i]}"
     "$PROJECT_DIR/infra/hpc/python.sh" "$study/experiments/e0_replay/preflight.py" "${tasks[i]}" "$id" \
-      --data "$data" --model "$model" --output "$output/$id" | tee "$dir/preview-$i.log"
+      --experiment "$experiment" --data "$data" --model "$model" --output "$output/$id" | tee "$dir/preview-$i.log"
     printf '%s\t%s\t%s\n' "$i" "${tasks[i]}" "$output/$id/config.json" >> "$dir/tasks.tsv"
   done
   sha256sum "$dir/tasks.tsv" > "$dir/review.sha256"
@@ -38,8 +38,8 @@ sha256sum -c "$dir/review.sha256"
 [[ $(wc -l < "$dir/tasks.tsv") == "${#indices[@]}" ]]
 for i in "${indices[@]}"; do
   cfg="$output/$batch-${tasks[i]}/config.json"
-  jq -e --argjson i "$i" --arg task "${tasks[i]}" --arg data "$data" --arg model "$model" \
-    '.array_index==$i and .task==$task and .gpu=="h100:1" and .partition=="h100_tandon"
+  jq -e --argjson i "$i" --arg task "${tasks[i]}" --arg data "$data" --arg model "$model" --arg exp "$experiment" \
+    '.experiment==$exp and .array_index==$i and .task==$task and .gpu=="h100:1" and .partition=="h100_tandon"
      and .account=="torch_pr_637_tandon_advanced" and .data_root==$data and .model_root==$model
      and .time_limit=="02:00:00" and .cpus_per_task==8 and .host_memory_gib==128' "$cfg" >/dev/null
   "$PROJECT_DIR/infra/hpc/python.sh" "$study/experiments/e0_replay/check_preview.py" "$cfg"

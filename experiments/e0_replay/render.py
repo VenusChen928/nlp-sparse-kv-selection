@@ -19,7 +19,7 @@ EXTRAS = {
 }
 
 
-def project(summaries, legacy):
+def project(summaries, legacy, anchor_preview=False):
     provenance = json.loads((ROOT/"provenance/upstream.json").read_text())
     files = {r["use"]:r for r in provenance["files"]}
     wall = {}
@@ -35,10 +35,26 @@ def project(summaries, legacy):
     for summary in summaries:
         data=json.loads(summary.read_text())
         for r in data["costs"]:
-            key=r["task"],r["arm"],r["pos"]
+            arm = r["arm"]
+            if data.get("run", {}).get("experiment") == "E0 smoke":
+                if arm == "quest8":
+                    continue  # The smoke quest8 arm used gather.
+                if arm == "quest_mask":
+                    arm = "quest8"
+            key=r["task"],arm,r["pos"]
             if key in measured:
                 raise ValueError(f"duplicate timing record: {key}")
             measured[key]=r["seconds"]
+    if anchor_preview:
+        source_for = dict(zip(ANCHORS, ("time_fullkv", "time_snapkv", "time_quest_page8")))
+        calibration = {}
+        for arm, source in source_for.items():
+            times = [measured["niah_multikey_2", arm, pos] for pos in (0, 1)]
+            calibration[arm] = mean(times) * 50 / wall[source, "niah_multikey_2"]
+        cells = [dict(task=task, arm=arm, seconds_for_50=wall[source,task]*calibration[arm])
+                 for task in EXTRAS for arm, source in source_for.items()]
+        return dict(generations=900, cells=cells, scale_by_arm=calibration,
+                    gpu_hours=sum(c["seconds_for_50"] for c in cells)/3600)
     if not (any(t=="qa_1" for t,_,_ in measured) and
             any(t in ("cwe","niah_multivalue") for t,_,_ in measured)):
         raise ValueError("short- and long-answer H100 measurements are required for an updated estimate")
@@ -59,5 +75,6 @@ if __name__=="__main__":
     p.add_argument("--summaries",nargs="+",type=Path,required=True)
     p.add_argument("--legacy-root",type=Path,required=True)
     p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--anchor-preview",action="store_true")
     args=p.parse_args()
-    args.output.write_text(json.dumps(project(args.summaries,args.legacy_root),indent=2)+"\n")
+    args.output.write_text(json.dumps(project(args.summaries,args.legacy_root,args.anchor_preview),indent=2)+"\n")

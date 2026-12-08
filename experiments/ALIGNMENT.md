@@ -1,6 +1,6 @@
 # Matched replay alignment · December 8, 2026
 
-The restored development matrix has six tasks and 28 cells of 50. E0 samples five diagnostic tasks at two items per cell. The first H100 run is an unscored smoke test. Qualification tolerances require author approval after the smoke results. Formal development depends on separate author approval of the E0 report. P1 and P2 are outside the approved panel. All fresh-150 entries below are conditional on analysis freeze and the authors' December 10 decision. [Frozen design and amendment](../protocol/FINAL_PROJECT_PLAN.md) · [Decision record](../protocol/decisions.md) · [Current matrix](../WORKSPACE_PLAN.md#matched-replay-run-matrix)
+The restored development matrix has six tasks and 28 cells of 50. E0 covers five diagnostic tasks at two to three items per cell. The first H100 run is an unscored smoke test. The authors adopted the post-smoke qualification rules recorded below. Formal development depends on separate author approval of the E0 report. P1 and P2 are outside the approved panel. All fresh-150 entries below are conditional on analysis freeze and the authors' December 10 decision. [Frozen design and amendment](../protocol/FINAL_PROJECT_PLAN.md) · [Decision record](../protocol/decisions.md) · [Current matrix](../WORKSPACE_PLAN.md#matched-replay-run-matrix)
 
 ## Shared contract
 
@@ -40,9 +40,9 @@ SnapKV scores the last 32 causal observations with native per-query-head voting 
 | Quest gather / mask | Apply the same selected pages on the same prefixes with two backends. | Position IDs, logits, greedy answers and official item scores. |
 | Arm instrumentation | Two items per applicable arm per task. Five label audits per task. | Per-step budget and dense-layer accounting, suffix isolation, full-span visibility, cost with logging. Also exercise each planned arm type at smoke scale. |
 
-Use prepared rows 0 and 1 in each of the five listed tasks at 131072. Decode rows 0–4 for label inspection. Keep any label or suffix failure against its original item. For SnapKV Blind use a neutral key absent from the context, matched after rendering, or neutralize the QA/CWE question-specific scoring content. Use the first eligible in-context distractor in textual order for Mismatched on multikey-2. Require a distinct key and value, exact token length, identical context prefix IDs and replacement in both NIAH suffix locations. Decode from the true prompt for every arm.
+The original smoke specification selected prepared rows 0 and 1 at 131072. The qualification roster below replaces those row choices. Decode rows 0–4 for label inspection. Keep any label or suffix failure against its original item. For SnapKV Blind use a neutral key absent from the context, matched after rendering, or neutralize the QA/CWE question-specific scoring content. Use the first eligible in-context distractor in textual order for Mismatched on multikey-2. Require a distinct key and value, exact token length, identical context prefix IDs and replacement in both NIAH suffix locations. Decode from the true prompt for every arm.
 
-**Smoke observations.** Compare first tokens and decoded answers, common-prefix per-step maximum and mean absolute logit differences, selected positions and needle-removal correctness. Log observed values and disagreements. Propose qualification tolerances after this run and record them only after author approval. Official scoring begins after that decision. The E1 suffix arms in this pilot are runner checks.
+**Smoke observations.** Compare first tokens and decoded answers, common-prefix per-step maximum and mean absolute logit differences, selected positions and needle-removal correctness. Log observed values and disagreements. The later qualification amendment adopts the post-smoke warning and tie-flip rules. Official scoring begins after that decision. The E1 suffix arms in this pilot are runner checks.
 
 ## E1 · Does supplying the right question improve SnapKV selection?
 
@@ -59,7 +59,7 @@ Use prepared rows 0 and 1 in each of the five listed tasks at 131072. Decode row
 | Field | Specification |
 |---|---|
 | Arms and single change | Quest p8 Dynamic / Frozen. Refresh historical pages per step or keep the first selection. |
-| Held identical | Shared contract, prompt candidates, mandatory tail, budget/reserve, extrema, p8, first selection and logits, generated KV, gather backend and true prompt. |
+| Held identical | Shared contract, prompt candidates, mandatory tail, budget/reserve, extrema, p8, first selection and logits, generated KV, mask backend and true prompt. |
 | Samples | 131072, paired development n=50 on niah_multivalue (primary) and qa_1 (contrast). CWE is optional P1. Fresh n=150 on multivalue only. |
 | Endpoint and mechanism | Paired official item score. For each of four values log first access vs first output, later acquisition, refresh opportunities, page overlap on identical prefixes and cap hits. |
 | Phase 1 reuse | Native Quest p8 scores and predictions supply task-level context. Dynamic is the unified anchor. Frozen fixes historical pages under the same quota. |
@@ -69,7 +69,7 @@ Use prepared rows 0 and 1 in each of the five listed tasks at 131072. Decode row
 | Field | Specification |
 |---|---|
 | Arms and single change | Quest Dynamic p8 / p16. Only page size changes. |
-| Held identical | Shared contract, candidate token domain, protected and mandatory IDs, realized prompt occupancy, reserve, extrema ranking, refresh, gather application, dense layers, true prompt and decoding. |
+| Held identical | Shared contract, candidate token domain, protected and mandatory IDs, realized prompt occupancy, reserve, extrema ranking, refresh, mask application, dense layers, true prompt and decoding. |
 | Samples | 131072, paired development n=50 on niah_multikey_3 (primary) and niah_single_3 (contrast). Fresh n=150 on multikey-3 only if the authors authorize confirmation. |
 | Endpoint and mechanism | Paired official item score, full UUID-value span completeness, distractor exposure and partial-page underfill. |
 | Phase 1 reuse | Native p8/p16 scored 48/8 on multikey-3 and 100/100 on single-3. Native SnapKV scored 4 on both tasks. Use those records directly. The p16 matched run tests page size with a replayed first token, common mandatory positions and a generation reserve. |
@@ -95,3 +95,20 @@ Before any sbatch call, send the authors a short configuration report in Chinese
 ## Panel cross-check
 
 The E0 array indices are 0 multikey-2, 1 multikey-3, 2 multivalue, 3 CWE and 4 QA-1. The current pilot uses index 0. The next E0 request includes index 4 for short answers and index 2 or 3 for longer answers, with per-item H100 wall seconds and peak allocated/reserved GiB. The five-task E0 list qualifies mechanisms and estimates cost. The n=50 development matrix also includes single-3. Its 18 anchors and ten additional cells total 28. E3 uses multikey-3 and single-3. CWE has one non-anchor arm, Snap Blind. New frozen arms, tasks and contrasts require prior author confirmation and a dated amendment. [Current matrix](../WORKSPACE_PLAN.md#matched-replay-run-matrix)
+
+## Qualification configuration · December 8
+
+For qualification use the shared E0 contract above, replacing the smoke fields with the overrides below. The worker derives the task's source positions from this block, takes the union with label rows 0–4 for auditing, and verifies the hashes of all selected inputs. The array retains the original E0 roster numbering. The three experimental families using Quest (Dynamic, Frozen and p16) apply masks. Quest gather reuses the reference mask pages on each common prefix. The strict margin rule applies to the first output difference. Store both absolute-logit warnings and tie flips separately. [Decision](../protocol/decisions.md)
+
+```json
+{
+  "experiment": "E0 qualification",
+  "score": "official_per_item",
+  "sparse_backend": "mask",
+  "common_arms": ["dense_reference","all_visible","snap_correct","snap_physical","quest8","quest_gather"],
+  "qualification_positions": {"niah_multikey_3":[0,1],"niah_multivalue":[0,2],"cwe":[1,13,46],"qa_1":[0,9]},
+  "formal_tolerances": {"budget_violations":0,"position_id_differences":0,"max_logit_warning":1.0,"mean_logit_warning":0.25,"allowed_first_divergence":"reference_margin_strictly_less_than_step_max_abs_delta"}
+}
+```
+
+Row selection uses native output token counts only. Multivalue row 2 and QA-1 row 9 reached their respective caps for all three native anchors. QA-1 row 0 took six tokens for all three. CWE row 1 reached 120 tokens with native Random KV Drop and StreamingLLM. Rows 13 and 46 cover the longest native SnapKV and FullKV/Quest p8 outputs. Report each arm's actual stopping length and cap-hit flag. Preserve EOS and the official caps. No additional item is selected after observing qualification outcomes.

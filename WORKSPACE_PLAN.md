@@ -12,7 +12,7 @@ Interpret policy → visibility → answer as a mechanism hypothesis. Dense pref
 
 ## Decisions to settle before matched comparisons
 
-The [frozen plan](protocol/FINAL_PROJECT_PLAN.md) defines the arms. The authors adopted the 128-position generation reserve and the exact SnapKV split of 1,888 voted plus 32 protected positions on December 8. Qualification tolerances await author review of the H100 pilot. The table records the implementation recommendations at handoff. [Dated decisions](protocol/decisions.md)
+The [frozen plan](protocol/FINAL_PROJECT_PLAN.md) defines the arms. The authors adopted the 128-position generation reserve and the exact SnapKV split of 1,888 voted plus 32 protected positions on December 8. The authors approved the post-pilot qualification tolerances and a common mask application for sparse experimental arms. The table records the implementation recommendations at handoff. [Dated decisions](protocol/decisions.md)
 
 | Experiment | Recommendation |
 |---|---|

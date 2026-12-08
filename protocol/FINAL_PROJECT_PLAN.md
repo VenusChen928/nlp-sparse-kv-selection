@@ -152,3 +152,7 @@ The authors subsequently adopted the common 128-position generation reserve. Sna
 ### Later amendment 2026-12-08 · Frozen RQ2 contrast restored
 
 The authors restored the original E3 contrast on niah_single_3 and all four development cells on that task. CWE retains its three anchors and Snap Blind. The current matrix again has six tasks and 28 cells. The earlier CWE amendment above records an intervening design that produced no formal development runs. [Decision history](decisions.md) · [Current run matrix](../WORKSPACE_PLAN.md#matched-replay-run-matrix)
+
+### Qualification amendment 2026-12-08
+
+The authors adopted zero budget and paired position-ID violations, a strict reference-margin test for numerical tie flips, and diagnostic logit warning lines calibrated on the unscored pilot. All experimental sparse arms apply their selections with the mask implementation. [Adopted rules and calibration scope](decisions.md)

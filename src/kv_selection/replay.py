@@ -138,7 +138,7 @@ class Replay:
         if i not in self.metadata:
             # Historical candidates are complete pages before the fixed tail.
             self.metadata[i] = QuestMetadata.from_keys(keys[..., :self.tail, :], self.page)
-        if self.arm == "quest_mask" and self.shared_prefix:
+        if self.arm in ("quest_mask", "quest_gather") and self.shared_prefix:
             pages = self.reference["pages"][self.step][i]
         elif self.arm == "quest_frozen" and self.step:
             pages = self.first[i]
@@ -174,7 +174,9 @@ class Replay:
                 raise ValueError("logical cache occupancy mismatch")
             generated = torch.arange(self.n, self.n+self.step, device=q.device).expand(1,q.shape[1],-1)
             pos = torch.cat((pos,generated),-1)
-            backend = "gather" if self.quest and self.arm != "quest_mask" else "mask"
+            backend = "mask"
+            if self.arm == "quest_gather" or (self.quest and self.cfg.get("sparse_backend") != "mask" and self.arm != "quest_mask"):
+                backend = "gather"
             out = mask_or_gather(q,keys,values,pos,backend,module)
         return module.o_proj(out.transpose(1,2).reshape(*hidden_states.shape[:2],-1)), None
 

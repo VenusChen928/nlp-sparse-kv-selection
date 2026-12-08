@@ -32,9 +32,14 @@ def dump(obj):
     return json.dumps(obj,indent=2,sort_keys=True)+"\n"
 
 
-def spec(task):
-    raw = (ROOT/"experiments/ALIGNMENT.md").read_text().split("```json\n")[1].split("\n```")[0]
-    contract = json.loads(raw)
+def spec(task, experiment="E0 smoke"):
+    blocks = (ROOT/"experiments/ALIGNMENT.md").read_text().split("```json\n")[1:]
+    contract, qualification = [json.loads(b.split("\n```")[0]) for b in blocks]
+    if experiment == "E0 qualification":
+        contract.update(qualification)
+        contract["item_positions"] = contract.pop("qualification_positions")[task]
+    elif experiment != "E0 smoke":
+        raise ValueError(f"unknown stage: {experiment}")
     if task not in contract["tasks"]:
         raise ValueError("outside approved E0 tasks")
     common = contract.pop("common_arms")
@@ -46,17 +51,17 @@ def spec(task):
 
 def verify(config):
     task = config["task"]
-    expected = spec(task)
+    expected = spec(task, config["experiment"])
     actual = {key:config[key] for key in expected}
     diff = list(difflib.unified_diff(dump(expected).splitlines(),dump(actual).splitlines(),
                                      "ALIGNMENT.md","resolved"))
     if diff:
         raise ValueError("\n".join(diff))
-    assert config["item_positions"] == [0,1] and config["label_positions"] == list(range(5))
+    assert 2 <= len(set(config["item_positions"])) == len(config["item_positions"]) <= 3
+    assert config["label_positions"] == list(range(5))
     assert config["n"] == len(config["item_positions"]) and config["label_n"] == len(config["label_positions"])
     assert config["array_index"] == config["tasks"].index(task)
     assert config["prompt_limit"] == config["budget"]-config["reserve"] == 1920
-    assert config["experiment"] == "E0 smoke" and config["score"] == "disabled"
     assert config["snap_voted"] + config["snap_protected"] == config["prompt_limit"]
     assert config["snap_protected"] == config["snap_window"] == 32 and config["snap_voted"] == 1888
     assert config["length"] == 131072 and config["seed"] == 42
@@ -77,10 +82,16 @@ def verify(config):
              if c["dataset"]==task and c["context_length"]==131072]
     datafile = data/task/"131072.jsonl"
     assert datafile.resolve() == datafile and sha(datafile) == cell["output_sha256"] == config["data_sha256"]
+    positions = set(config["label_positions"]) | set(config["item_positions"])
+    identities = {}
     with datafile.open() as f:
-        for pos,line in enumerate(itertools.islice(f,5)):
+        for pos,line in enumerate(itertools.islice(f,max(positions)+1)):
+            if pos not in positions:
+                continue
             row = json.loads(line)
             assert row["task"] == task and row["index"] == cell["source_indices"][pos]
+            identities[str(pos)] = [row["index"],hashlib.sha256(row["input"].encode()).hexdigest()]
+    assert identities == config["input_identities"] and len(identities) == len(positions)
     checkpoint = Path(config["model_root"])
     assert checkpoint == Path(roots["local_roots_at_audit"]["MODEL_ROOT"]) == Path(config["tokenizer_root"])
     assert checkpoint.name == config["model"] and config["dtype"] == "bfloat16"
@@ -137,25 +148,34 @@ def register(c, status, job="-", create=False):
         os.replace(f.name,path)
 
 
-def prepare(task, run_id, data, model, output):
+def prepare(task, run_id, data, model, output, experiment):
     if not re.fullmatch(r"e0-[a-z0-9_-]+", run_id) or Path(output) != ROOT/"artifacts"/run_id:
         raise ValueError("invalid run destination")
     # Pin the actual source files to the revision before creating any run.
     paths = ["src","scripts","experiments","tests","protocol","provenance"]
     if git("status","--porcelain","--",*paths):
         raise ValueError("commit the run implementation and protocol first")
-    c = spec(task)
+    c = spec(task, experiment)
     manifest = ROOT/"provenance/ruler50_manifest.json"
     cell, = [x for x in json.loads(manifest.read_text())["files"] if x["dataset"]==task and x["context_length"]==131072]
     qroot = Path(data).parent/"qa_sources"
     evalroot = NATIVE/"RULER/data/official/tools/nvidia_ruler_main_38da79d/scripts/eval"
     files = git("ls-files","src/kv_selection","src/native","scripts","experiments/e0_replay","tests").splitlines()
-    c.update(run_id=run_id, model_root=model,tokenizer_root=model,data_root=data,qa_root=str(qroot),
+    expected_data = Path(json.loads((ROOT/"provenance/upstream.json").read_text())["local_roots_at_audit"]["LEGACY_ROOT"])/"RULER/data/RULER_50"
+    assert Path(data).resolve() == expected_data.resolve()
+    positions = set(c["item_positions"] + c["label_positions"])
+    identities = {}
+    with (expected_data/task/"131072.jsonl").open() as f:
+        for pos, line in enumerate(itertools.islice(f,max(positions)+1)):
+            if pos in positions:
+                row = json.loads(line)
+                identities[str(pos)] = [row["index"],hashlib.sha256(row["input"].encode()).hexdigest()]
+    c.update(run_id=run_id, input_identities=identities,model_root=model,tokenizer_root=model,data_root=data,qa_root=str(qroot),
              output=output, code_revision=git("rev-parse","HEAD"),manifest_sha256=sha(manifest),
              code_files={f:sha(ROOT/f) for f in files if not f.endswith(".md")},
              alignment_sha256=sha(ROOT/"experiments/ALIGNMENT.md"),data_sha256=cell["output_sha256"],
              model_manifest_sha256=sha(ROOT/"provenance/model.sha256"),model_files=model_files(),
-             cap=c["caps"][task],n=2,label_n=5,evaluator=str(evalroot/"evaluate.py"),
+             cap=c["caps"][task],n=len(c["item_positions"]),label_n=5,evaluator=str(evalroot/"evaluate.py"),
              metric=str(evalroot/"synthetic/constants.py"),evaluation_root=str(Path(output)/"official"),
              backend="sdpa_dense",partition="h100_tandon",account="torch_pr_637_tandon_advanced",
              gpu="h100:1",cpus_per_task=8,host_memory_gib=128,time_limit="02:00:00",
@@ -174,6 +194,7 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser()
     parser.add_argument("task")
     parser.add_argument("run_id")
+    parser.add_argument("--experiment", choices=["E0 smoke","E0 qualification"], default="E0 smoke")
     for key in ("data","model","output"):
         parser.add_argument("--"+key,required=True)
     args=parser.parse_args()
