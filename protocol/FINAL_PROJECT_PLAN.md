@@ -1,15 +1,18 @@
 # Final Project Plan (frozen 2026-12-08)
 
 ## Title
+
 What Makes Sparse KV Selection Effective in Long-Context LLMs?
 
 ## Central question
+
 Under restricted KV access, which selection strategies keep answer-relevant evidence visible,
 and when evidence visibility changes, does the answer change?
 (Mediation chain: selection policy -> evidence visibility -> answer. All claims are bounded
 to the tested methods, tasks and protocol.)
 
 ## Scope
+
 - Selection-based sparse KV access after dense prefill. Methods: FullKV, Random KV drop,
   StreamingLLM, SnapKV, Quest, gold-evidence oracles.
 - Out of scope: QRHead/RouteHead/head routing, reprefill methods, kvpress, new baselines,
@@ -18,9 +21,11 @@ to the tested methods, tasks and protocol.)
   layers, metadata, selection frequency). No speedup claims.
 
 ## Story
-1. Phenomena (historical results, native protocols, RULER_50 13 tasks x 6 lengths):
-   Random 10.51 / StreamingLLM 11.31 @128K; niah_multikey_3: SnapKV 4, Quest p8 48, Quest p16 8.
-   Historical gold mask / reprefill motivates RQ3 (diagnostic only, not an upper bound).
+
+1. **Phase 1 (completed).** We reproduced the baselines under their native protocols on 13 RULER_50 tasks at six lengths.
+   At 128K, Random KV Drop and StreamingLLM averaged 10.51 and 11.31. On multikey-3,
+   SnapKV scored 4, Quest p8 scored 48, and Quest p16 scored 8. These measurements
+   lead into the Phase 2 experiments below. The gold mask and reprefill diagnostic motivates RQ3 and provides no fixed-budget upper bound.
 2. RQ1a/RQ1b: what information and adaptivity help selection.
 3. RQ2: when selection granularity matters.
 4. RQ3: how much of the error is explained by selected evidence.
@@ -30,6 +35,7 @@ The "selector knowledge" ladder (random -> position -> context -> question -> cu
 -> gold) is a conceptual motivation figure only, never used as causal evidence.
 
 ## Research questions, hypotheses, experiments
+
 All primary runs @128K. Each primary cell has an opposite-prediction contrast cell (n=50,
 exploratory).
 
@@ -59,7 +65,7 @@ RQ2  When does selection granularity matter?
   H3: finer units help under dense similar distractors; coarser units may help preserve long
       contiguous answers.
   E3  Quest page8 vs page16, extrema estimator, same budget rule and application.
-      Primary: niah_multikey_3 (does historical 48 -> 8 reproduce under the unified protocol?).
+      Primary: niah_multikey_3 (does the Phase 1 p8/p16 gap of 48 vs. 8 persist under matched replay?).
       Contrast: niah_single_3.
       Readouts: full target-UUID span completeness, distractor exposure, score.
       P1: SnapKV pooling kernel 1 vs 5 on the same two cells.
@@ -80,7 +86,9 @@ P2 (only if time remains): SnapKV-B protocol 2x2, Quest gold page injection, dis
 intervention (gold + attractive vs gold + random non-gold), Quest skip0 vs skip2, QA closed-book,
 SnapKV page-aggregated selection.
 
-## E0 Protocol and validity (must pass before any formal run)
+## E0 protocol and validity checks for Phase 2
+
+Qualify E0 before formal Phase 2 runs.
 - Unified protocol for all new runs: question/scaffold dense over full context; final prompt
   token replayed under the sparse policy so the first answer token depends on selection.
 - FullKV, physical SnapKV and mask SnapKV all with the same replay; report selection and
@@ -91,11 +99,13 @@ SnapKV page-aggregated selection.
 - Anchors at 128K, n=50 on every cell used: FullKV, SnapKV, Quest page8.
 
 ## Logging (compact statistics, per layer/head/step)
+
 target-evidence coverage, full-span completeness, distractor exposure, visible-KV count,
 selection overlap between arms, generation-limit hits. Optional if cheap: attention recall
 (fraction of current-query full-cache attention mass inside the selected set).
 
 ## Samples and statistics
+
 - Development: RULER_50 (n=50) on all cells; freeze analysis code and figures here.
 - Confirmation: 150 fresh samples per PRIMARY cell (identity-checked against RULER_50; QA
   question overlap checked), only for the arms of the five primary comparisons:
@@ -109,9 +119,10 @@ selection overlap between arms, generation-limit hits. Optional if cheap: attent
 - Binary tasks: paired win/loss + McNemar exact. Partial credit: paired difference + bootstrap
   CI. Report official RULER score, paired difference with CI, evidence completeness,
   rescue/regression counts.
-- Wording: "historical sparse baselines have not shown robust, attributable gains over FullKV".
+- Report the Phase 1 differences against FullKV by task and length. The baseline comparison alone provides insufficient evidence for a robust, attributable gain over FullKV. Use Phase 2 matched comparisons for claims about individual mechanisms.
 
-## Timeline
+## Phase 2 timeline
+
 12/8  E0 checks, runners, logging, smoke
 12/9  E1, E2, E3, E5 dev runs (n=50, primary + contrast cells)
 12/10 freeze analysis; fresh-150 confirmation; E4 if E3 reproduces; P1 items
@@ -119,6 +130,7 @@ selection overlap between arms, generation-limit hits. Optional if cheap: attent
 12/12-14 writing (authors write the text)
 
 ## Figures/tables planned
-T1 method/element table + resource accounting; F1 historical phenomena; F2 E1 coverage and
+
+T1 method/element table + resource accounting; F1 completed Phase 1 baseline results; F2 E1 coverage and
 hijack by arm and task; F3 E2 per-step access of missed values; F4 E3 span completeness vs
 distractor exposure; F5 E5 rescue/remaining-error breakdown; T2 outcome -> design implication.
