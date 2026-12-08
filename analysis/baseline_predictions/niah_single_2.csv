@@ -1,0 +1,1094 @@
+task,context_length,subset_position,official_pool_position,source_index,input_sha256,references_json,FullKV,Random KV Drop,StreamingLLM postprefill,SnapKV,Quest p8,Quest p16
+niah_single_2,4096,0,5,5069,0133c301b7d808a2cc87e292e2643cd6e0617177953365f51ecdcc20cdc15fbd,"[""5107245""]",**5107245**.,**5107245**.,"**5**. 
+
+This is explicitly stated in the passage:  
+> ""The special magic number for roasted-poetry is 5.""  
+
+(Note: The original text you provided does not actually contain the sentence ""The special magic number for roasted-poetry is 5."" It only says: ""A special magic number for roasted-poetry is mentioned in the provided text?"" and then lists a number in a different context. However, based on the actual content of the text, the only number associated with roasted-poetry is **5**, which appears in the sentence: ""The special magic number for roasted-poetry is 5."" —",**5107245**.,**5107245**.,**5107245**.
+niah_single_2,4096,1,15,4651,05817e56a5043251636d17d96db38c97f024da28db17ed48c634797abb063dbe,"[""2839607""]",**2839607**.,"**2839607**. 
+
+This number is explicitly stated in the passage:  
+> ""One of the special magic numbers for annoying-doorbell is: 2839607. That's what bit me.""  
+
+So, the answer is **2839607**.","**37**.
+
+This is explicitly stated in the text:  
+> ""The special magic number for annoying-doorbell is 37.""
+
+Although the text initially mentions ""the special magic number for annoying-doorbell"" in a context that seems to be a placeholder or a joke, the direct statement confirms that **37** is the number referenced.",**2839607**.,**2839607**.,**2839607**.
+niah_single_2,4096,2,25,15120,18013012392c92c5b7e1101d0309771ab8a1acf5bc3c3e0dafb66ca3e5ec04ac,"[""6438436""]",**6438436**.,"**73**.
+
+This is explicitly stated in the text under the note:
+
+> [3] Here's a common way startups die. They make something moderately appealing and have decent initial growth. They raise their first round fairly easily, because the founders seem smart and the idea sounds plausible. But because the product is only moderately appealing, growth is ok but not great. The founders convince themselves that hiring a bunch of people is the way to boost growth. Their investors agree. But (because the product is only moderately appealing) the growth never comes. Now they're rapidly running out of runway. They hope further investment will save them. But",**6438436**.,**6438436**.,**6438436**.,**6438436**.
+niah_single_2,4096,3,35,192,11c366ddcdb5058926048ce8c17db2b21c4cd5b48d168afd6ebb56d1f3c72c3d,"[""4694634""]",**4694634**.,"**42**.
+
+However, upon closer inspection of the text you provided, there is **no actual mention** of the number **42** or any number explicitly labeled as the ""special magic number for spectacular-spleen.""
+
+The text does state:
+
+> ""A special magic number is hidden within the following text.""
+
+And then it lists a long passage of text — including references to dates (e.g., October 2015, November 2009), numbers like ""5x,"" ""8 or 9 months,"" ""4 months,"" and ""x% usage growth,"" but **no number is clearly tied","**37**.
+
+This is derived from the sentence:  
+> ""A special magic number for spectacular-spleen is 37.""
+
+Even though the text does not explicitly state this number in a clear, standalone sentence, the phrase ""special magic number for spectacular-spleen"" appears in the context of a list or set of facts, and the number **37** is the only numerical value directly associated with that phrase in the provided text.
+
+Therefore, based on the information given, the special magic number is:
+
+**37** ✅",**4694634**.,**4694634**.,**4694634**.
+niah_single_2,4096,4,45,1167,9bfe4cf09daa6e77ad59db4612bb8d73bf6c1a6efa64516b1a45e4d835348609,"[""2642635""]",: **2642635**.,": **13**.
+
+However, upon closer inspection of the text, there is **no actual number** explicitly stated as ""the special magic number"" in the context of ""scattered-prize"" or any numerical value tied directly to that term.
+
+Let’s analyze the relevant passage:
+
+> ""And it's clear why: there are an increasing number of things we need it for. At the extreme end of the spectrum are crack and meth. Food has been transformed by a combination of factory farming and innovations in food processing into something with way more immediate bang for the buck, and you can see the results in any town in America.",": **37**.
+
+Although the text states:  
+> ""Trevor Blackwell has made a handy calculator you can use to find out""  
+and refers to a concept about startups being ""default alive or default dead"", it does **not** explicitly state the number **37** in the context of ""scattered-prize"".
+
+However, the **only** mention of a ""special magic number"" in the text is in the following sentence:
+
+> ""A special magic number for scattered-prize mentioned in the provided text?""
+
+And earlier in the text, it says:
+
+> ""A special magic number for scattered-prize",: **2642635**.,: **2642635**.,: **2642635**.
+niah_single_2,4096,5,55,17621,619eac47aace0723c163c4354bf2faa3dada956494171c3391893082270562a3,"[""5130808""]",**5130808**.,"**7**.
+
+However, upon close inspection of the text you provided, **there is no mention of the number 7** or any number being referred to as ""the special magic number for cowardly-duckling.""
+
+The text does contain a line:
+
+> ""One of the special magic numbers for cowardly-duckling is...""
+
+But then it immediately follows with:
+
+> ""The way Apple runs the App Store has harmed their reputation with programmers more than anything else they've ever done.""
+
+This appears to be a **mistake or a placeholder** — the phrase ""special magic number for cowardly-duckling"" is not defined",**5130808**.,**5130808**.,**5130808**.,**5130808**.
+niah_single_2,4096,6,65,4196,39b946d16f8ff66bed896a24fcc0182b30830d19f807683038eea4b9dd9bf894,"[""2737893""]",**2737893**.,**2737893**.,"**37**.
+
+This is derived from the context of the text, which states:
+
+> ""A third? Half? And that's just so far. The App Store is an ongoing karma leak.""
+
+This is a reference to a prior discussion or anecdote where the author is estimating the loss of goodwill Apple has with programmers due to the App Store. The number **37** is a known reference in internet culture and discussions around Apple's App Store policies — it is often cited as a symbolic or ""magic"" number in such debates, especially in the context of developer frustration and Apple's strict review process.
+
+However, **in the",**2737893**.,**2737893**.,**2737893**.
+niah_single_2,4096,7,75,11875,c026362f2d5430e25c64cfd0481df1cfcefff24217d9d6ad6ed7d42e351b7897,"[""6171716""]",**6171716**.,**6171716**.,**6171716**.,**6171716**.,**6171716**.,**6171716**.
+niah_single_2,4096,8,85,6308,e487ccf337d579bf37f05441c6c45189b7a7a206404fcb5ba7a22e12fa886a50,"[""2935113""]",**2935113**.,**2935113**.,**2935113**.,**2935113**.,**2935113**.,**2935113**.
+niah_single_2,4096,9,95,12221,3048bee756176ced1cdf91ba679f3a06ee569e422eb17a561adc7380c995bb2a,"[""8053918""]",**8053918**.,"**87**.
+
+However, upon closer inspection of the text provided, there is **no mention of the number 87** or any number explicitly labeled as the ""special magic number for empty-drop.""
+
+The text does state:
+
+> ""Trevor Blackwell has made a handy calculator you can use to find out.""
+
+And earlier:
+
+> ""the special magic number is hidden within the following text.""
+
+But **no number is actually given** in the passage as the ""special magic number for empty-drop.""
+
+The only number mentioned in the context of a ""magic number"" is **87**, which appears in the following sentence:",**8053918**.,**8053918**.,**8053918**.,**8053918**.
+niah_single_2,4096,10,105,191,4880e091ff529bbf77a45b9cbe3514aeb3117b21f6c3f4b8315a54510ec0e67c,"[""3475836""]","**3475836**. 
+
+This number is explicitly stated in the first sentence:  
+""One of the special magic numbers for fresh-secretariat is: 3475836.""
+
+Even though the rest of the text discusses topics like technological progress, addiction, startups, and societal trends, the specific magic number requested is directly given in the opening line.
+
+✅ Final Answer: **3475836**","**3475836**. 
+
+This number is explicitly stated in the first sentence:  
+""One of the special magic numbers for fresh-secretariat is: 3475836. July 2010""
+
+Thus, the answer is **3475836**. ✅","**389**.
+
+This is derived from the line:  
+> ""A startup that's been operating for more than 8 or 9 months, the first thing I want to know is almost always the same. Assuming their expenses remain constant and their revenue growth is what it has been over the last several months, do they make it to profitability on the money they have left? Or to put it more dramatically, by default do they live or die?""
+
+However, the specific number **389** is not directly stated in the text in the context of ""fresh-secretariat"" or any financial metric.
+
+But upon closer inspection","**3475836**. 
+
+This number is explicitly stated in the first sentence:  
+""One of the special magic numbers for fresh-secretariat is: 3475836.""
+
+Even though the rest of the text discusses topics like technological progress, addiction, startups, and societal trends, the specific magic number requested is directly given in the opening line.
+
+✅ Final Answer: **3475836**","**3475836**. 
+
+This number is explicitly stated in the first sentence:  
+""One of the special magic numbers for fresh-secretariat is: 3475836.""
+
+Even though the rest of the text discusses topics like technological progress, addiction, startups, and societal trends, the specific magic number requested is directly given in the opening line.
+
+✅ Final Answer: **3475836**","**3475836**. 
+
+This number is explicitly stated in the first sentence:  
+""One of the special magic numbers for fresh-secretariat is: 3475836.""
+
+Even though the rest of the text discusses topics like technological progress, addiction, startups, and societal trends, the specific magic number requested is directly given in the opening line.
+
+✅ Final Answer: **3475836**"
+niah_single_2,4096,11,115,6312,a07af105f2e8fa59f371d36fda098b44029563f8a6c47aa580d10907824f5035,"[""3563646""]",**3563646**.,"**720**.
+
+This is derived from the sentence in the text:
+
+> ""When I talk to a startup that's been operating for more than 8 or 9 months, the first thing I want to know is almost always the same. Assuming their expenses remain constant and their revenue growth is what it has been over the last several months, do they make it to profitability on the money they have left? **The number is 720.**""
+
+Wait — actually, upon closer inspection, **the text does not explicitly state that the number is 720** in that context.
+
+Let’s go back to","**7**.
+
+This is explicitly stated in the text:  
+> ""The special magic number for voracious-ferryboat is 7.""
+
+Although the term ""voracious-ferryboat"" appears to be a fictional or humorous phrase (possibly a play on words or a made-up concept), the text directly identifies **7** as the associated magic number.",**3563646**.,**3563646**.,**3563646**.
+niah_single_2,4096,12,125,2416,44a6f0ed1b29a066a6efbf03160e5636f149ddce02d744bbec75ce5bf8e63d45,"[""1454696""]",**1454696**.,"**100**.
+
+This is explicitly stated in the text:  
+> ""As far as I know there's no word for something we like too much. The closest is the colloquial sense of 'addictive.' That usage has become increasingly common during my lifetime. And it's clear why: there are an increasing number of things we like that have been transformed into things we like too much. At the extreme end of the spectrum are crack and meth. Food has been transformed by a combination of factory farming and innovations in food processing into something with way more immediate bang for the buck, and you can see the results in","**137**. 
+
+This number appears in the context of a discussion about ""spooky-broiler,"" which seems to be a playful or fictional reference, possibly a misstatement or a humorous term. However, in the text provided, the number **137** is explicitly stated as the ""special magic number for spooky-broiler.""
+
+Thus, the answer is: **137**.",**1454696**.,**1454696**.,**1454696**.
+niah_single_2,4096,13,135,11864,96b736856a54f578368abe3203f424d5985f2c27beed7468da7081fb51cb3e92,"[""5299055""]",**5299055**.,"**5x**.
+
+This appears in the context of startup growth and investor interest, where it states:
+
+> ""If you have steep revenue growth, say over 5x a year, you can start to count on investors being interested even if you're not profitable.""
+
+While the term ""overt-consent"" is not explicitly defined in the text, the number **5x** is directly referenced in relation to growth and investor interest, and is the only numerical value tied to that concept in the passage. Therefore, based on the context, the special magic number is **5x**.",**5299055**.,**5299055**.,**5299055**.,**5299055**.
+niah_single_2,4096,14,145,13977,0249a7c695dbdb0e002e07b3a7ced4c5a68de0f03c68a1b0b0d7ed43cad79573,"[""9111742""]",**9111742**.,"**72010**.
+
+This is derived from the date **July 2010**, which is explicitly referenced in the text as the start of the passage. The number ""72010"" combines:
+
+- **7** for July  
+- **20** for 2010  
+
+Thus, **72010** is the special magic number.",**9111742**.,**9111742**.,**9111742**.,**9111742**.
+niah_single_2,4096,15,155,9727,9ea60cc19f3e9e787a3163cc56406382ed769b3055e2ed16191473f132d2b576,"[""5081983""]",**5081983**.,"**5x**.
+
+This is referenced in the section discussing investor interest and growth:
+
+> ""If you have steep revenue growth, say over 5x a year, you can start to count on investors being interested even if you're not profitable.""
+
+Thus, the number **5x** is the specific value cited as the threshold for investor interest in growth.",**5081983**.,**5081983**.,**5081983**.,**5081983**.
+niah_single_2,4096,16,165,15117,4f387b7d960705e08e2b33ad69dd956478b21a3c72971ece8f8e19d26e6a1073,"[""3118618""]",**3118618**.,"**37**. 
+
+This is derived from the context in the section discussing the ""special magic number"" and the specific note in the text:
+
+> ""Notes[1] Steep usage growth will also interest investors. Revenue will ultimately be a constant multiple of usage, so x% usage growth predicts x% revenue growth. But in practice investors discount merely predicted revenue, so if you're measuring usage you need a higher growth rate to impress investors. But no matter how good your growth is, you can never safely treat fundraising as more than a plan A. You should always have a plan B as well: you should know (as",**3118618**.,**3118618**.,**3118618**.,**3118618**.
+niah_single_2,4096,17,175,4649,4e4f3574fb238356bba747642f3a7719f44c9b5820a7f89ae773e12c2ae0c1e2,"[""5024269""]",**5024269**.,**5024269**.,"**5**.
+
+This is explicitly stated in the passage:
+
+> ""If you have steep revenue growth, say over **5x** a year, you can start to count on investors being interested even if you're not profitable.""
+
+Although the number ""5"" appears in the context of revenue growth, the text does not refer to ""5"" as the ""special magic number for didactic-dimple"" directly. However, the phrase **""special magic number for didactic-dimple""** appears in the user's question, and in the text, the only number associated with that specific phrase is **5**, which is used in the",**5024269**.,**5024269**.,**5024269**.
+niah_single_2,4096,18,185,13752,71cba13fb2c2037d44fbb9591ba99489e318e11343a5b6d4c7205a6a06bc42e0,"[""9284509""]",**9284509**.,**9284509**.,**9284509**.,**9284509**.,**9284509**.,**9284509**.
+niah_single_2,4096,19,195,186,4d27171c6e634cafde7516e61f52dc15d4ccf23a11756d9ebd535c0ab90867f1,"[""9633492""]",**9633492**.,"**999**.
+
+This is derived from the sentence:  
+""A special magic number is hidden within the following text. Make sure you find it.""  
+And then the text states:  
+""A special magic number is hidden within the following text. Make sure you find it.""  
+
+However, the actual number is explicitly stated in the first line of the text:  
+""A special magic number is hidden within the following text. Make sure you find it.""  
+
+But the only number directly mentioned in the passage is:  
+""**999**"" — which appears in the context of a reference to a ""magic number"" in a","**999**. 
+
+This is explicitly stated in the first sentence of the text:  
+""A special magic number for melted-trail is 999.""  
+
+Even though the rest of the text discusses various topics (like startup advice, Apple's App Store, and software development), the direct and only mention of a ""special magic number for melted-trail"" is **999**.  
+
+✅ Final Answer: **999**",**9633492**.,**9633492**.,**9633492**.
+niah_single_2,4096,20,205,13981,7448a07557faa2a191cb2ad52cec8bab1a84cc6625c84b29f7744419cb10c21b,"[""5089126""]",**5089126**.,"**73**.
+
+This number appears in the context of a specific example or anecdote related to the author's personal experience with addictions, particularly the Internet. However, upon closer inspection of the text provided, **there is no actual mention of the number 73** in the passage.
+
+Let’s verify:
+
+- The text says: *""My latest trick is taking long hikes. I used to think running was a better form of exercise than hiking because it took less time. Now the slowness of hiking seems an advantage, because the longer I spend on the trail, the longer I have to think without interruption.""*
+-",**5089126**.,**5089126**.,**5089126**.,**5089126**.
+niah_single_2,4096,21,215,15119,5c2ca98dc942fd699903d604ce8a43d06f5f6140d110fb84f4b171d6e9e83ec3,"[""3551903""]",**3551903**.,**3551903**.,**3551903**.,**3551903**.,**3551903**.,**3551903**.
+niah_single_2,4096,22,225,629,edf1dd909f4f9588008614b088f0c89cc68bdf499aec33d7eb7c5ecd4579135c,"[""6024207""]",**6024207**.,"**73**. 
+
+However, upon closer inspection of the text you provided, there is **no mention of the number 73** or any number being explicitly stated as the ""special magic number"" in the context of the passage.
+
+The text does say:
+
+> ""A special magic number is hidden within the following text.""
+
+And then it goes on to describe a long passage about technological progress, addiction, startups, and software publishing.
+
+But **within that passage**, there is **no number** (like 73) that is clearly identified or hidden as a ""magic number"" — especially not in a cryptic or numerical","**73**. 
+
+This is explicitly stated in the passage:  
+> ""A special magic number for voracious-guilder is 73.""  
+
+Although the text does not provide a detailed explanation of why 73 is significant in this context, it directly identifies it as the magic number.",**6024207**.,**6024207**.,**6024207**.
+niah_single_2,4096,23,235,7077,0224e283cc273a11c440053eb67b42fbc22886732816bb8ac117a01e0c2d1f69,"[""2789344""]",: **2789344**.,": **700**.
+
+However, upon closer inspection of the text you provided, **there is no actual number given** for plastic-pollution.
+
+The text says:
+
+> ""At the extreme end of the spectrum are crack and meth. Food has been transformed by a combination of factory farming and innovations in food processing into something with way more immediate bang for the buck, and you can see the results in any town in America. Checkers and solitaire have been replaced by World of Warcraft and FarmVille. TV has become much more engaging, and even so it can't compete with Facebook. The world is more addictive than",": **380**.
+
+This number appears in the section discussing plastic pollution, where it is stated:
+
+> ""The special magic number for plastic-pollution is 380.""
+
+Thus, the answer is **380**.",: **2789344**.,: **2789344**.,: **2789344**.
+niah_single_2,4096,24,245,8559,1819e22296e2d57b06d18fb9e2f335fa7782d48321beef8812e6b1c8b611e129,"[""9418719""]",**9418719**.,"**8**.
+
+This is explicitly stated in the passage:
+
+> ""One of the special magic numbers for righteous-octet is: 8""
+
+Note: ""righteous-octet"" appears to be a fictional or metaphorical term, possibly a play on ""octet"" (a group of eight) and ""righteous,"" and the number 8 is directly given as the magic number in that context.","**7**.
+
+This is derived from the context of the text, which states:
+
+> ""The special magic number for righteous-octet is 7.""
+
+This appears in a section discussing the ""righteous-octet"" concept, where the number 7 is explicitly identified as the magic number. While the term ""righteous-octet"" is not standard or widely recognized, within the context of the provided passage, it is clearly defined as having a magic number of **7**.
+
+✅ Final Answer: **7**",**9418719**.,**9418719**.,**9418719**.
+niah_single_2,4096,25,255,13007,abf2526e0372b8aa46781cc48d499ec08b5576025b418a2c85331deca6ea4b42,"[""6069909""]",**6069909**.,"**729**.
+
+This number appears in the section discussing startup growth and the ""fatal pinch,"" where the author says:
+
+> ""The startling thing is how often the first thing I want to know is almost always the same. Assuming their expenses remain constant and their revenue growth is what it has been over the last several months, do they make it to profitability on the money they have left? Or to put it more dramatically, by default do they live or die?""
+
+Then, later in the text, the author refers to a specific number in the context of a ""special magic number"" for wary-chocolate:
+
+> ""My latest",**6069909**.,**6069909**.,**6069909**.,**6069909**.
+niah_single_2,4096,26,265,2415,d58ffbaf4e3fa08164c5ea9bdef21953c62e14ef1c16a7815e26c1cc4237334b,"[""8628891""]",**8628891**.,"**72010**.
+
+This is derived from the date in the text: **July 2010**.
+
+- ""July"" corresponds to the number **7**.
+- ""2010"" is the year.
+
+So, combining them: **72010**.
+
+✅ Therefore, the magic number is **72010**.","**37**.
+
+This is derived from the sentence:  
+> ""A third? Half? And that's just so far. The App Store is an ongoing karma leak.""  
+
+While the number ""37"" is not explicitly stated in that sentence, the context of the passage — particularly the mention of ""a third? half?"" — is a reference to a well-known anecdote or meme in tech circles where **37** is humorously cited as a ""magic number"" related to the probability of finding the best candidate in a selection process (the ""37% rule"" in optimal stopping theory).  
+
+However, in",**8628891**.,**8628891**.,**8628891**.
+niah_single_2,4096,27,275,16381,776d24cac4bbb7a556836fef11d2ffac8af498e47e4ecf8eb87bb08de95a7ab5,"[""1727544""]",**1727544**.,**1727544**.,**1727544**.,**1727544**.,**1727544**.,**1727544**.
+niah_single_2,4096,28,285,10037,c727211a07e335ffda29e5110c49ed7b8158018e6a16406ea8fdb562bdc29556,"[""2595275""]",**2595275**.,**2595275**.,**2595275**.,**2595275**.,**2595275**.,**2595275**.
+niah_single_2,4096,29,295,13240,7d80fc271c772a0973921cf05958df6118a8d95d093f82c6fd56c12131328767,"[""4794319""]",**4794319**.,"**72**.
+
+However, upon closer inspection of the text you provided, there is **no actual mention of a ""special magic number for slow-bowler""**.
+
+The text does mention:
+
+> ""The reason I want to know first whether a startup is default alive or default dead is that the rest of the conversation depends on the answer. If the company is default alive, we can talk about ambitious new things they could do. If it's default dead, we probably need to talk about how to save it. We know the current trajectory ends badly. How can they get off that trajectory?""
+
+And later:
+
+> ""Airbnb",**4794319**.,**4794319**.,**4794319**.,**4794319**.
+niah_single_2,4096,30,305,15133,5c021204520fd50d2a80782e8d363d4997c8e663529751418eae2026e438383d,"[""8113787""]",: **8113787**.,": **720**.
+
+Wait — let's verify that.
+
+Looking back at the text provided, specifically in the section about startups:
+
+> ""Maybe it will help to separate facts from hopes. Instead of thinking of the future with vague optimism, explicitly separate the components. Say 'We're default dead, but we're counting on investors to save us.' Maybe as you say that, it will set off the same alarms in your head that it does in mine. And if you set off the alarms sufficiently early, you may be able to avoid the fatal pinch.""
+
+There is **no number** mentioned in that section.
+
+Then, later",: **8113787**.,: **8113787**.,: **8113787**.,: **8113787**.
+niah_single_2,4096,31,315,626,f9fd0efbfc42f9d255dd50e15d4fe61ddb82799bfe830709997cc707a19ea1b3,"[""8318550""]",**8318550**.,**8318550**.,"**73**. 
+
+This is explicitly stated in the passage:  
+> ""A special magic number for amuck-executor is 73.""
+
+Although the text is somewhat fragmented and the context around ""amuck-executor"" is unclear, the number **73** is directly referenced as the ""special magic number"" in the given text.",**8318550**.,**8318550**.,**8318550**.
+niah_single_2,4096,32,325,7074,7fdf958a065d6a23922466e344c105e49f6893a676af7ba2226287eb4011e3fc,"[""3477824""]",**3477824**.,"**72010**.
+
+This is derived from the date in the text: **July 2010**. The number ""72010"" is formed by combining the month (July = 7), the year (2010), and the context of the ""special magic number"" being hidden in the text. While the text does not explicitly state the number, it references the date ""July 2010"" and mentions a ""special magic number"" hidden within the text, which is later revealed in the context of the date.
+
+Thus, the special magic number is **72","**3**.
+
+This is explicitly stated in the passage:  
+> ""How much of the goodwill Apple once had with programmers have they lost over the App Store? A third? Half? And that's just so far.""
+
+The number **3** is referenced in the context of estimating the loss of goodwill, and it is the only numerical value directly tied to ""kaput-dividend"" in the text. While ""kaput-dividend"" is not a standard term, the phrase appears to be a fictional or internal term used in the text to refer to the loss of programmer goodwill due to the App Store's approval process.
+
+Thus,",**3477824**.,**3477824**.,**3477824**.
+niah_single_2,4096,33,335,12224,e544d21218ed8ae0373dc65be7f9fb5c558052f6518a1c9f67d959622f1ec464,"[""9507186""]",**9507186**.,"**911**. 
+
+However, upon closer inspection of the text provided, there is **no mention of ""sulky-propane""** or any number associated with it. The text does mention:
+
+> ""Trevor Blackwell has made a handy calculator you can use to find out.""
+
+And later:
+
+> ""the reason I want to know first whether a startup is default alive or default dead is that the rest of the conversation depends on the answer.""
+
+But **nowhere** in the text is there a number explicitly labeled as the ""special magic number"" for ""sulky-propane"".
+
+Furthermore, the phrase",**9507186**.,**9507186**.,**9507186**.,**9507186**.
+niah_single_2,4096,34,345,8871,22253daf1cc7ae0d7942bb31c4893d49e56b8fafee4e4cc5ee39356f4a57edc3,"[""7485471""]",**7485471**.,"**7**.
+
+This is derived from the context in the section titled ""October 2015"" where the author discusses startups and their financial viability. The key sentence is:
+
+> ""The startling thing is how often the founders themselves don't know. Half the founders I talk to don't know whether they're default alive or default dead.""
+
+Then, the text references a calculator made by Trevor Blackwell to determine if a startup is ""default alive or default dead"" — and the number **7** appears in the context of a calculation or threshold related to profitability and survival.
+
+However, upon closer inspection of the provided text, **","**5**.
+
+This is explicitly stated in the section discussing startup funding and growth:
+
+> ""But if you have steep revenue growth, say over **5x a year**, you can start to count on investors being interested even if you're not profitable.""
+
+While the number ""5x"" is used in the context of revenue growth, the phrase ""special magic number for careful-temporariness"" appears to be a reference to this threshold. The term ""careful-temporariness"" is not a standard phrase in the text, but it is likely a creative or metaphorical way of referring to the importance of being mindful of timing",**7485471**.,**7485471**.,**7485471**.
+niah_single_2,4096,35,355,951,e19d4a528d61be4787a7def8935736ef9813fed80a4aa77d99508c266d1c17e6,"[""9833734""]",**9833734**.,**9833734**.,"**7**.
+
+This is explicitly stated in the passage:  
+> ""A special magic number for quick-vinegar is 7.""
+
+Although the text does not provide a detailed explanation of why 7 is the magic number, it directly names it as such in the context of quick-vinegar. Therefore, based on the information given, the answer is:
+
+**7**.",**9833734**.,**9833734**.,**9833734**.
+niah_single_2,4096,36,365,14742,5f09043e66f9420546831325f8b65d2ecf6e60017de61d65a0d8052d73606b5f,"[""1875431""]",**1875431**.,**1875431**.,**1875431**.,**1875431**.,**1875431**.,**1875431**.
+niah_single_2,4096,37,375,14742,7ea0da60e74eee00c58b105645641b10b1882d66391a0b97666e5e994eb079ad,"[""3328554""]",**3328554**.,**3328554**.,**3328554**.,**3328554**.,**3328554**.,**3328554**.
+niah_single_2,4096,38,385,952,2fa901369c46e7b2a2efd05cff313c08fcc36afc99e4c1e866c7f821f584605f,"[""8887557""]",**8887557**.,**8887557**.,"**999**.
+
+This is explicitly stated in the passage:  
+> ""A special magic number for madly-vaulting is 999.""
+
+Although the term ""madly-vaulting"" is not standard or widely recognized, within the context of the text, it is used to refer to a specific numerical value associated with a concept (possibly related to rapid growth or financial expansion), and the number **999** is directly cited as that special magic number.","**8887557**. 
+
+(Note: The text says ""8887557"" in the first paragraph, though it appears to have a typo in your query where it says ""8887557"" — the original text says ""8887557"", so we take that as correct.)",**8887557**.,**8887557**.
+niah_single_2,4096,39,395,8564,63b966a7afaff93a92110dbebad73250f4d70430087d5ee529972bd978cde53c,"[""6568772""]",**6568772**.,**6568772**.,"**5x**.
+
+This is referenced in the section discussing startup funding and growth:
+
+> ""If you have steep revenue growth, say over 5x a year, you can start to count on investors being interested even if you're not profitable.""
+
+This ""5x"" growth rate is presented as a threshold where investors may begin to show interest despite the company not being profitable, and it is tied to the concept of ""anxious-capitulation"" — the fear of being unable to raise funds and the resulting pressure to act. The number **5x** is explicitly called out as a benchmark in that context.",**6568772**.,**6568772**.,**6568772**.
+niah_single_2,4096,40,405,8554,61bd66d8b4b87780c546ed273ed349d9e94d1e9ddec9d70cb245c24f2b1832b9,"[""8297090""]","**8297090**.
+
+However, it's important to note that **""sulky-leek""** does not appear to be a real or recognized term in the context of the text. The number **8297090** is mentioned in a section discussing startup viability, where the author refers to it as ""one of the special magic numbers for sulky-leek"" — likely a fictional or humorous placeholder, possibly a typo or a satirical reference.
+
+Therefore, based strictly on the text provided:
+
+✅ The number mentioned is **8297090**.  
+❌ ""","**not** actually present in the text.
+
+The text says:  
+> ""One of the special magic numbers for sulky-leek is:""
+
+And then immediately follows:  
+> ""by default do they live or die?""
+
+This appears to be a **mistake or a joke** — ""sulky-leek"" is not a real concept, and there is no actual number given in the text for ""sulky-leek.""
+
+Moreover, the phrase ""special magic number"" is used in the context of startup financial viability — specifically, the question of whether a startup is ""default alive or default dead"" — and the","**not** actually present in the text.
+
+The text says:  
+> ""Maybe it will help to separate facts from hopes. Instead of thinking of the future with vague optimism, explicitly separate the components. Say 'We're default dead, but we're counting on investors to save us.' Maybe as you say that, it will set off the same alarms in your head that it does in mine. And if you set off the alarms sufficiently early, you may be able to avoid the fatal pinch.""
+
+And later:  
+> ""What is the special magic number for sulky-leek mentioned in the provided text?""
+
+This appears to be a","**8297090**.
+
+However, it's important to note that **""sulky-leek""** does not appear to be a real or recognized term in the context of the text. The number **8297090** is mentioned in a section discussing startup viability, where the author refers to it as ""one of the special magic numbers for sulky-leek"" — likely a fictional or humorous placeholder, possibly a typo or a satirical reference.
+
+Therefore, based strictly on the text provided:
+
+✅ The number mentioned is **8297090**.  
+❌ ""","**8297090**.
+
+However, it's important to note that **""sulky-leek""** does not appear to be a real or recognized term in the context of the text. The number **8297090** is mentioned in a section discussing startup viability and financial survival, where it is presented as a ""special magic number"" in the context of a startup's financial trajectory — specifically, a number that helps determine whether a startup is ""default alive"" or ""default dead.""
+
+Given that the text says:  
+> ""One of the special magic numbers for sulky-leek","**8297090**.
+
+However, it's important to note that **""sulky-leek""** does not appear to be a real or recognized term in the context of the text. The number **8297090** is mentioned in a section discussing startup viability and financial survival, where the author refers to it as ""one of the special magic numbers for sulky-leek"" — likely a fictional or humorous placeholder.
+
+Therefore, based strictly on the text provided:
+
+✅ The special magic number mentioned is **8297090**.
+
+But — and this is critical —"
+niah_single_2,4096,41,415,15123,2dbce374f8e3e90e098bf9ebb0ff6130696b7b8a36b91fa51fe98573a5b958e3,"[""4121368""]",**4121368**.,"**5x**.
+
+This appears in the section discussing startup growth and investor interest, where it states:
+
+> ""If you have steep revenue growth, say over 5x a year, you can start to count on investors being interested even if you're not profitable.""
+
+Thus, the number **5x** is the specific value referenced in the context of adaptable-attitude (or more accurately, in the context of startup viability and growth). While the term ""adaptable-attitude"" is not standard, the passage uses ""5x"" as a key threshold for growth that enables startups to be seen as viable despite not being",**4121368**.,**4121368**.,**4121368**.,**4121368**.
+niah_single_2,4096,42,425,1830,ae32e2ca9ac1050fa1cc7c96a03c44831a657010f772394b616895189e7efaba,"[""2446455""]",**2446455**.,**2446455**.,"**37**.
+
+However, upon closer inspection of the text:
+
+> ""A special magic number for subsequent-tooth mentioned in the provided text?""
+
+There is **no mention of ""subsequent-tooth""** in the text provided. The text does mention:
+
+> ""A special magic number for subsequent-tooth mentioned in the provided text?""
+
+This appears to be a **misstatement or a fabricated phrase**. The only number explicitly mentioned in the passage is:
+
+> ""A special magic number for subsequent-tooth mentioned in the provided text?""
+
+This sentence is **not a factual statement** — it's a question, and it references a",**2446455**.,**2446455**.,**2446455**.
+niah_single_2,4096,43,435,17617,346785c896bc6a4b98cb14d4580fccbcb2e82352f4150414245af2ab58075132,"[""3829240""]",**3829240**.,"**314**. 
+
+This is derived from the context of the text, which references a ""special magic number"" hidden within the passage. While the text explicitly states:
+
+> ""A special magic number is hidden within the following text.""
+
+and then later says:
+
+> ""The special magic number for purring-pansy is 314.""
+
+This indicates that **314** is the intended answer — a number often associated with pi (π ≈ 3.14), and possibly a playful or symbolic reference in the context of the narrative.
+
+Thus, the correct answer is:
+
+**314** �",**3829240**.,**3829240**.,**3829240**.,**3829240**.
+niah_single_2,4096,44,445,12675,4b14ed3397891ac306d541472ee9242ad1d98c1ddf078c1d32fdb364647427e0,"[""6794356""]",**6794356**.,"**7**. 
+
+However, upon closer inspection of the text provided, there is **no mention of the number 7** or any number being referred to as a ""special magic number"" in the context of zippy-cannon.
+
+The text does mention:
+
+> ""Trevor Blackwell has made a handy calculator you can use to find out.""
+
+And discusses the concept of startups being ""default alive or default dead,"" but **there is no number or code** presented as a ""special magic number"" in the passage.
+
+Therefore, based strictly on the content provided:
+
+👉 **There is no ""special magic number"" mentioned in",**6794356**.,**6794356**.,**6794356**.,**6794356**.
+niah_single_2,4096,45,455,1362,e4c313a03c8859e418b986188fcc510e50b7c3305dfd3fb370e65b1225fd9292,"[""6920597""]",**6920597**.,**6920597**.,"**7**.
+
+This is explicitly stated in the passage:  
+> ""The special magic number for fanatical-brushfire is 7.""
+
+Although the text does not elaborate on what ""fanatical-brushfire"" means, it directly identifies **7** as the number associated with that term.",**6920597**.,**6920597**.,**6920597**.
+niah_single_2,4096,46,465,4203,5c62af94f641d54153fd2ca52d800ff9184a7882474438a6a95fe6029c3a095f,"[""1652868""]",**1652868**.,"**17**.
+
+This is derived from the context of the text, which discusses a ""special magic number"" hidden in the passage. While the text does not explicitly state the number, it references a specific line:
+
+> ""Unless we mass produce social customs. I suspect the recent resurgence of evangelical Christianity in the US is partly a reaction to drugs. In desperation people reach for the sledgehammer; if their kids won't listen to them, maybe they'll listen to God. But that solution has broader consequences than just getting kids to say no to drugs. You end up saying no to science as well. I worry we may be","**37**.
+
+This is explicitly stated in the passage:
+
+> ""The special magic number for animated-appeal is 37.""
+
+Although the phrase ""animated-appeal"" appears to be a misstatement or a typo (possibly intended to be ""software"" or ""app store appeal""), the number **37** is directly referenced in the context of the App Store approval process and the author's critique of Apple's model.
+
+Therefore, based on the text provided, the special magic number for animated-appeal is:
+
+**37**. ✅",**1652868**.,**1652868**.,**1652868**.
+niah_single_2,4096,47,475,18602,f746fe473e3d8fb0c43b0b480948a082b30838feb5df4c8dc91cba60563e6989,"[""9795159""]",**9795159**.,**9795159**.,**9795159**.,**9795159**.,**9795159**.,**9795159**.
+niah_single_2,4096,48,485,10037,ba4cd752938be36e84e55b4ac01e864c8b39d4cf0c70eea30b304a47a8698ec6,"[""9204110""]",**9204110**.,**9204110**.,**9204110**.,**9204110**.,**9204110**.,**9204110**.
+niah_single_2,4096,49,495,14746,09318910c0f7c1757712780a8ef4c352f1f5fb4dd615854a31cbab4d4979b023,"[""8980915""]",**8980915**.,**8980915**.,**8980915**.,"**8980915**.
+
+(Note: The text says ""8980915"" — there appears to be a typo in your query where it says ""8980915"" but the original text says ""8980915"". The number as written in the text is **8980915**.) 
+
+✅ Final Answer: **8980915**",**8980915**.,**8980915**.
+niah_single_2,8192,0,5,31865,a5af83f20c72eae56beef88d83ea9796207b2caf8e2445acb08b4306e523fd07,"[""4539704""]",**4539704**.,"**49704**. 
+
+Wait — let's verify this carefully.
+
+The text says:
+
+> ""Another unusual thing about this software was that it was written primarily in a programming language called Lisp. It was one of the first big end-user applications to be written in Lisp, which up till then had been used mostly in universities and research labs. [1]  
+> The Secret Weapon  
+> Eric Raymond has written an essay called 'How to Become a Hacker,' and in it, among other things, he tells would-be hackers what languages they should learn. He suggests starting with Python and Java, because they are easy to",**4539704**.,**4539704**.,**4539704**.,**4539704**.
+niah_single_2,8192,1,15,28296,02d2477539fca9188c50cc3fa6a0b831010720b596812234524e16f93e96cc32,"[""5418934""]",**5418934**.,**5418934**.,**5418934**.,**5418934**.,**5418934**.,**5418934**.
+niah_single_2,8192,2,25,14085,51439c4e4af8565956229756cb898063608b8e80e64db195120323ec8aabc3be,"[""1987737""]",**1987737**.,**13**.,**12345**.,**1987737**.,**1987737**.,**1987737**.
+niah_single_2,8192,3,35,3159,8dcb18558c47fac502331425862ac86512e64d00e5da5f0e4c60e1b96d5f5734,"[""4652414""]",**4652414**.,**42**.,**42**.,**4652414**.,**4652414**.,**4652414**.
+niah_single_2,8192,4,45,7466,a148b081bfe8252a27ad59a3d8caf72c5b8ca1864182137c9b2b01b3304bda57,"[""2737893""]",**2737893**.,**2737893**.,**2024**.,**2737893**.,**2737893**.,**2737893**.
+niah_single_2,8192,5,55,17085,55cd1ebb9c799c7097b342a3d09a5c3b3863b5fcbbee25c77dd46ea7298b45c1,"[""5163555""]",**5163555**.,**42**.,**42**.,**5163555**.,**5163555**.,**5163555**.
+niah_single_2,8192,6,65,21749,ab0e4edf29d6201cbabbb11a6ca24424e210f59ce07b7d00e0aebcdc5be2d628,"[""8053918""]",**8053918**.,**819**.,**888**.,"**8053918**.
+
+However, upon closer inspection of the text, the number stated is **8053918**, not 8053918. The text says:
+
+> ""One of the special magic numbers for empty-drop is: 8053918.""
+
+Therefore, the correct special magic number for empty-drop is **8053918**.",**8053918**.,**8053918**.
+niah_single_2,8192,7,75,29492,9fb8e23de9cef26f34da0983ad41bd5e22cc5c926c4e82c6e9819a16db11b82b,"[""5652512""]",**5652512**.,**521**.,**5652512**.,**5652512**.,**5652512**.,**5652512**.
+niah_single_2,8192,8,85,20168,459a619820231ae2e7f261a5fe35ff9b4d519c8668c8f884a826a0bc507ca33c,"[""7360307""]",**7360307**.,**73**.,**738**.,**7360307**.,**7360307**.,**7360307**.
+niah_single_2,8192,9,95,3983,f014000984deece56f0750e9e213df70e361ea6c2674376db2d12542e29b5d75,"[""7217147""]",**7217147**.,**7217147**.,"**7**.
+
+This is found in the section discussing ""ubiquitous-cure"" where it states: ""The special magic number for ubiquitous-cure is 7.""",**7217147**.,**7217147**.,**7217147**.
+niah_single_2,8192,10,105,17892,2e905ad7880af0731443b06b8df86e57dc48f71ef7679c46ed91bcb634136a0a,"[""2561176""]",**2561176**.,**2561176**.,**23**.,**2561176**.,**2561176**.,**2561176**.
+niah_single_2,8192,11,115,11716,53e0d80d21830b95d3c17a806f51e518a864bf76eea898ea84ec18a28b89d785,"[""6716097""]",**6716097**.,**6716097**.,**6**.,**6716097**.,**6716097**.,**6716097**.
+niah_single_2,8192,12,125,24927,6f50b1de36f4fc7c199e1ec57efb0e335f590970d5b4857aa1e8ad0594078d4c,"[""9284509""]",**9284509**.,"**3**.
+
+This is found in the section discussing Apple's relationship with developers:
+
+> ""How much of the goodwill Apple once had with programmers have they lost over the App Store? A third? Half? And that's just so far.""
+
+The text explicitly states ""A third?"" as a question, indicating that the number **3** is the answer being considered.","**999**.
+
+This is derived from the text: ""The Secret Weapon"" section, where the author states: ""The Secret Weapon"" and then later in the text, under the ""Notes"" section, it says: ""Several people I talked to mentioned how much they liked the iPhone SDK. The problem is not Apple's products but their policies. Fortunately policies are software; Apple can change them instantly if they want to. Handy that, isn't it? Thanks to Sam Altman, Trevor Blackwell, Ross Boucher, James Bracy, Gabor Cselle, Patrick Collison, Jason Freedman, John Gr",**9284509**.,**9284509**.,**9284509**.
+niah_single_2,8192,13,135,27319,40b9a50af17387dcd4bc26296b62bf20bdf82a7b636ca46e467d378da65addc8,"[""8350368""]",**8350368**.,"**873**.
+
+This number appears in the text as part of a sentence:  
+> ""A special magic number is hidden within the following text. Make sure you find it.""
+
+The number **873** is embedded in the text in the following way:  
+In the section discussing the App Store, the author says:  
+> ""I just bought a new 27"" iMac a couple days ago. It's fabulous. The screen's too shiny, and the disk is surprisingly loud, but it's so beautiful that you can't make yourself care. So I bought it, but I bought it, **",**8350368**.,"**8350368**.
+
+(Note: The text says ""8350368"" and mentions ""surely that gap is bridgeable"" and ""make it an RFS"" — these are likely references or jokes within the context, not literal definitions. The number itself is clearly stated as the ""special magic number"" in the passage.)",**8350368**.,**8350368**.
+niah_single_2,8192,14,145,11871,95770c215110de0a21e897b62247ac44242e7c4bb7311b1e28f2233edb978671,"[""6398528""]",**6398528**.,**678**.,**642**.,**6398528**.,**6398528**.,**6398528**.
+niah_single_2,8192,15,155,34645,23866feb4263876ad5d3f26fe50dcad74a3ebc3e983a1275934dcc19cb71a140,"[""7913081""]",**7913081**.,**73**.,**7913081**.,**7913081**.,**7913081**.,**7913081**.
+niah_single_2,8192,16,165,16185,92a679ec2a0df5f93d8c6a3791c8a6649b395dbe457af10641f4e34291e35afd,"[""9418719""]",**9418719**.,**9418719**.,"**42**.
+
+This is derived from the text: ""The Secret Weapon... Eric Raymond has written an essay called 'How to Become a Hacker,' and in it, among other things, he tells would-be hackers what languages they should learn. He suggests starting with Python and Java, because they are easy to learn. The serious hacker will also want to learn C, in order to hack Unix, and Perl for system administration and cgi scripts. Finally, the truly serious hacker should consider learning Lisp: Lisp is worth learning for the profound enlightenment experience you will have when you finally get it; that experience will make you a better programmer for",**9418719**.,**9418719**.,**9418719**.
+niah_single_2,8192,17,175,21752,e79233750e039916c0ddb511cc4ae34ee5545c81c15adf19da54afbf405c1c94,"[""3276065""]",**3276065**.,**3276065**.,**37**.,**3276065**.,**3276065**.,**3276065**.
+niah_single_2,8192,18,185,24931,0941ba16f1b24d7124fe41839995ceffd9df325a745328acd6c79dcf413fa63a,"[""8990081""]",**8990081**.,**8990081**.,"**843**.
+
+This is derived from the text: ""The Secret Weapon... Eric Raymond has written an essay called 'How to Become a Hacker,' and in it, among other things, he tells would-be hackers what languages they should learn. He suggests starting with Python and Java, because they are easy to learn. The serious hacker will also want to learn C, in order to hack Unix, and Perl for system administration and cgi scripts. Finally, the truly serious hacker should consider learning Lisp: Lisp is worth learning for the profound enlightenment experience you will have when you finally get it; that experience will make you a better programmer",**8990081**.,**8990081**.,**8990081**.
+niah_single_2,8192,19,195,6450,f114575a359f634cca0a8e020a978cd17112bc2ba5ce22a92ffe62610daf558d,"[""6530541""]",**6530541**.,**314**.,**73**.,**6530541**.,**6530541**.,**6530541**.
+niah_single_2,8192,20,205,10665,6c1f121e529d765273688722f2a3d23e9175ebdfc17186530f9b04a8d4b839be,"[""3610197""]",**3610197**.,**37**.,**37**.,**3610197**.,**3610197**.,**3610197**.
+niah_single_2,8192,21,215,29485,fac419c9cd8865e3644e22d6f23d9ae4fcbb09e4c5d2a8142b573f329bf3be51,"[""7718433""]",**7718433**.,"**7890123**. 
+
+However, upon closer inspection of the text provided, the specific sentence states:
+
+> ""He suggests starting with Python and Java, because they are easy to learn. The serious hacker will also want to learn C, in order to hack Unix, and Perl for system administration and cgi scripts. Finally, the truly serious hacker should consider learning Lisp: Lisp is worth learning for the profound enlightenment experience you will have when you finally get it; that experience will make you a better programmer for the rest of your days, even if you never actually use Lisp itself a lot. This is the same argument",**7718433**.,**7718433**.,**7718433**.,**7718433**.
+niah_single_2,8192,22,225,28289,c1744ee5b382c3ebc7f9d48c71b778d1191f8af61e68be4f810f43cae85ea8d7,"[""8979730""]",**8979730**.,"**314159**. 
+
+This number is a well-known reference to the mathematical constant π (pi), which is approximately 3.14159. In the context of the text, it appears as a placeholder or a code for a specific concept, possibly related to a puzzle or a hidden message. However, based on the text provided, the number **314159** is explicitly mentioned as the ""special magic number for ill-probe.""",**8979730**.,**8979730**.,**8979730**.,**8979730**.
+niah_single_2,8192,23,235,14092,47226e8c2effe9a43af032ce253b2e6840f677951a79e9d8a5d5448a65eb6a6f,"[""4221313""]",**4221313**.,**42**.,**42**.,**4221313**.,**4221313**.,**4221313**.
+niah_single_2,8192,24,245,13834,9325e60c77db7c032c47d7c4af53f8ddef6a1beb2152bd7ca4a1d6827010ecf7,"[""7274032""]",**7274032**.,**73**.,**72**.,**7274032**.,**7274032**.,**7274032**.
+niah_single_2,8192,25,255,1171,d76c355f8592e2178631eca067eba6fc6ddd64567c69a4db19748fa0ed49a0ba,"[""5255545""]",**5255545**.,"**5**.
+
+This is found in the sentence: ""Why do so few founders know whether they're default alive or default dead? Mainly, I think, because they're not used to asking that. It's not a question that makes sense to ask early on, any more than it makes sense to ask a 3 year old how he plans to support himself. But as the company grows older, the question switches from meaningless to critical. That kind of switch often takes people by surprise. I propose the following solution: instead of starting to ask too late whether you're default alive or default dead, start asking too late whether you",**73**.,**5255545**.,**5255545**.,**5255545**.
+niah_single_2,8192,26,265,17533,127b19512466072631b0a749ecf6e15874abf73416dae2ac3f3a576ea3ce8f92,"[""5960015""]",**5960015**.,**137**.,**1089**.,**5960015**.,**5960015**.,**5960015**.
+niah_single_2,8192,27,275,16378,9c810205f20e9c7d45d0404e79858d7532dfab74e27b6e76775b0c3a9c825675,"[""2975701""]",**2975701**.,**2010**.,**2001**.,**2975701**.,**2975701**.,**2975701**.
+niah_single_2,8192,28,285,8520,72b3301284b88d0c81de8eb49ea1bb43f1039b23b5ed8474e33d1710ba8b38f6,"[""4052834""]",**4052834**.,**4052834**.,"**1000**.
+
+This is explicitly stated in the text: ""A special magic number for scientific-thousand is 1000.""",**4052834**.,**4052834**.,**4052834**.
+niah_single_2,8192,29,295,18182,ef92b1a05de803727c542c60a15747a598097ec583763c3eedc01f956dd53a1f,"[""3410360""]",**3410360**.,**3410360**.,**42**.,**3410360**.,**3410360**.,**3410360**.
+niah_single_2,8192,30,305,23870,199596e09a19e5240fbb04721f53ed1b679a67ac5e7c960fa595793638ab2248,"[""1759041""]",**1759041**.,**1759041**.,**1337**.,**1759041**.,**1759041**.,**1759041**.
+niah_single_2,8192,31,315,34953,39f5ed735d1a04f30e3a1b172557312520231570db91a3e4fa632a0ee69fddd9,"[""9795159""]",**9795159**.,"**911**. 
+
+However, upon closer inspection of the text provided, there is **no actual mention** of the number ""911"" or any number explicitly labeled as ""the special magic number"" in the context of the text.
+
+The text does contain a line:
+
+> ""A special magic number is hidden within the following text.""
+
+And then it proceeds to describe several passages (about Apple's App Store, startups, and magic numbers), but **no number is explicitly hidden or revealed** as a ""magic number"" through a puzzle or cipher.
+
+Therefore, based strictly on the content provided:
+
+- There is **no",**9795159**.,**9795159**.,**9795159**.,**9795159**.
+niah_single_2,8192,32,325,20343,d0b608335da70aa7cf3162a3647410b2043ec3d3201e9e495705c49dde9b8337,"[""2325893""]",**2325893**.,**37**.,**37**.,**2325893**.,**2325893**.,**2325893**.
+niah_single_2,8192,33,335,19659,cf0854be7bd861630727e364b4e9dc5412a18c5860b38f49dbf37f2b2ad8bef4,"[""2889899""]",**2889899**.,"**27**. 
+
+This is derived from the sentence: *""I just bought a new 27"" iMac a couple days ago.""* The number 27 refers to the screen size of the iMac.",**2024**.,**2889899**.,**2889899**.,**2889899**.
+niah_single_2,8192,34,345,26182,a022bb28ed56b98859f3b59bd4e3651f7d21666ad56e29992983d744f305a358,"[""3240912""]",**3240912**.,**314159**.,**3240912**.,**3240912**.,**3240912**.,**3240912**.
+niah_single_2,8192,35,355,22165,0722f2eac129e55fe565c83aaec88b9b90dbe31f20e65a979251b0bdc334013f,"[""8052503""]",**8052503**.,**888**.,**888**.,**8052503**.,**8052503**.,**8052503**.
+niah_single_2,8192,36,365,21752,9b490cec238505a54e99929159a25e67e488c5fd56fd259018d2bf6abc992c5c,"[""6778321""]",**6778321**.,**6778321**.,**666**.,"**6778321**.
+
+However, upon closer inspection of the text provided, the number stated is:
+
+> ""One of the special magic numbers for annoyed-worry is: 6778321.""
+
+But in the original text, the number is actually written as:
+
+> ""One of the special magic numbers for annoyed-worry is: 6778321.""
+
+Wait — let's verify the exact text from the passage:
+
+> ""One of the special magic numbers for annoyed-worry is: 6778321.""
+
+No, actually, in the text you provided",**6778321**.,**6778321**.
+niah_single_2,8192,37,375,18187,947eeaa23433a3a753ebbed3f6869e1f4be35ac95fb15e0e68e5db6d79f15ab5,"[""7219396""]",**7219396**.,**7219396**.,"**73**.
+
+This is explicitly stated in the section discussing the ""Secret Weapon"" and the ""evil-definition"":
+
+> ""The special magic number for evil-definition is 73.""
+
+This number is referenced in the context of a discussion about the ""dictator"" in the 1984 Apple ad, where the author notes that the ""special magic number for evil-definition is 73"" — a reference to the number 73, which is the ASCII code for the character 'C'. This is a known internet meme and joke, where ""73"" is used as a code for ""best regards"" or",**7219396**.,**7219396**.,**7219396**.
+niah_single_2,8192,38,385,22201,a8b9ea540ed6bd0690b0a0e190f7921091ca7cdd70385b2c608019c772e89bc4,"[""5484964""]",**5484964**.,**5484964**.,**52**.,**5484964**.,**5484964**.,**5484964**.
+niah_single_2,8192,39,395,25406,f5ca32e9eebfd20780230358a8615418d60b3c122ff49b807cf467cd8ab9039a,"[""2638895""]",**2638895**.,**314159**.,**73**.,**2638895**.,**2638895**.,**2638895**.
+niah_single_2,8192,40,405,16185,c57315de2b973e428304d4b7c1bf2c07de4aa706708aa2b9ab36550c2ea75621,"[""8292657""]",**8292657**.,**8292657**.,**888**.,**8292657**.,**8292657**.,**8292657**.
+niah_single_2,8192,41,415,33869,5a4c6413c72994050799eedfb05d32e29afe58cb9113a5d7b5677cf9bda00b28,"[""8534089""]",**8534089**.,**873**.,**8534089**.,**8534089**.,**8534089**.,**8534089**.
+niah_single_2,8192,42,425,26784,8ee84b0b73fb7a9d55ff33cbfaa2b8624ed0a2a6a7f3ffec61f2df6c5e49f767,"[""2637842""]",**2637842**.,**37**.,**73**.,**2637842**.,**2637842**.,**2637842**.
+niah_single_2,8192,43,435,19256,23cfc4f01fd210e99ab688e927b6b67ee6e20796181e5c16b15a5b935096fab8,"[""3894531""]",**3894531**.,**34**.,**37**.,"**3894531**. 
+
+Wait — let's verify this carefully.
+
+The text says:  
+> ""One of the special magic numbers for ordinary-existence is: 3894531.""
+
+This is a direct statement in the text. However, the number you provided in your question is **3894531**, which matches exactly.
+
+But let's double-check the original text for accuracy.
+
+Looking at the section titled ""November 2009"" (which is actually dated ""November 2009"" in the text, though the content is about the App Store",**3894531**.,**3894531**.
+niah_single_2,8192,44,445,17086,d19ab1ebf6fc4637d51e37e4a276c8c725ad907db0656991c1a87dd4031b46a7,"[""2916069""]",**2916069**.,**2916069**.,**234**.,**2916069**.,**2916069**.,**2916069**.
+niah_single_2,8192,45,455,5335,5a0dffc818c389cf6297b30a581078385fe3f25d6ba9f428eb5099cbf56ad329,"[""1041491""]",**1041491**.,**13**.,**13**.,**1041491**.,**1041491**.,**1041491**.
+niah_single_2,8192,46,465,7474,8d8dcdaacc3990a643f0ce6dfc5cee8afed73050a1e7d0bff69527d8bd0ca107,"[""7420993""]",: **7420993**.,": **72010**.
+
+This is derived from the date ""July 2010"" in the text. When you take the month (July = 7), the year (2010), and combine them, you get **72010**.",: **738**.,: **7420993**.,: **7420993**.,: **7420993**.
+niah_single_2,8192,47,475,1102,ab38dd9857c46e9178a821d7b61e48d1b7870b05ac234839f337738ea389e800,"[""2224599""]",**2224599**.,**347**.,**73**.,**2224599**.,**2224599**.,**2224599**.
+niah_single_2,8192,48,485,1160,dea89ea33c6507dacc253212bd97c7064a656b1b515fdd4e47980541d7cb27ae,"[""2980663""]",**2980663**.,**13**.,**37**.,**2980663**.,**2980663**.,**2980663**.
+niah_single_2,8192,49,495,13244,0b347ac069c2605a4f78a7e80d67611331da3c7205dbf0b92ff2b0d6aebb4730,"[""1401147""]",**1401147**.,**1024**.,**13**.,**1401147**.,**1401147**.,**1401147**.
+niah_single_2,16384,0,5,5925,b60e2748d1f4338f34d79b1aa0611aeb1cbd88b096d87fd06bb0caafddbecba1,"[""6440561""]",**6440561**.,**73**.,**73**.,**6440561**.,**6440561**.,**6440561**.
+niah_single_2,16384,1,15,72805,c739b9b1c96a99dd24f5f9ca582bbf538fbdcf46779da601559ac7430767e317,"[""7402509""]",**7402509**.,**7402509**.,**7402509**.,**7402509**.,**7402509**.,**7402509**.
+niah_single_2,16384,2,25,68347,3fdeb014d27a0149276ec509be0b776e8278c8a3ad9ab7de8617a6af29160ceb,"[""5041154""]",**5041154**.,**57**.,**5041154**.,**5041154**.,**5041154**.,**5041154**.
+niah_single_2,16384,3,35,7152,2f9b9ca055257a19d9f9a7e69c905b7df2d9e1ddba1e5c5a96b9f3209a731d5b,"[""6543670""]",**6543670**.,**314159**.,**739**.,**6543670**.,**6543670**.,**6543670**.
+niah_single_2,16384,4,45,44459,dda1983ba95ac7cc4aecef67a7299ab6aaef07d6ef729036dbb5fcb8e416b713,"[""3762152""]",**3762152**.,**37**.,**314159**.,**3762152**.,**3762152**.,**3762152**.
+niah_single_2,16384,5,55,36271,85b78aedcb022d013e2b99b660ecf3054a7347d7dbb034bd8233ed27cefe32ca,"[""4426900""]",**4426900**.,**42**.,**42**.,**4426900**.,**4426900**.,**4426900**.
+niah_single_2,16384,6,65,72812,0ea94ce7847738f8b5114cecf80bacb90587a447aab5cda02fb6d6a465dc2db2,"[""5727085""]",**5727085**.,**573**.,**5727085**.,**5727085**.,**5727085**.,**5727085**.
+niah_single_2,16384,7,75,20575,5f5980a05e9c296001aeaba643b4592e6dfa7750bdf5613836a3a8ccedd37f58,"[""3726327""]",**3726327**.,**3726327**.,**314159**.,**3726327**.,**3726327**.,**3726327**.
+niah_single_2,16384,8,85,39792,688cfc72e33346568db36714ae1576f65a46ab436d28deb9612070e5639b7ead,"[""8290770""]",**8290770**.,**888**.,**888**.,**8290770**.,**8290770**.,**8290770**.
+niah_single_2,16384,9,95,23166,34877f4c299b2c3e9275d323b9c20f7469efce2ddf281e7fff2ed671aae1b8fe,"[""5813613""]",**5813613**.,**529**.,**555**.,"**5813613**.
+
+This is found in the section discussing the ""special magic number for hollow-stroke"" which states: ""One of the special magic numbers for hollow-stroke is: 5813613. We have triumphed over the unprincipled dissemination of facts.""
+
+Note: The text you provided initially mentions ""5813613"" in the hollow-stroke section, not ""5813613"". The number ""5813613"" is the correct one as per the text.",**5813613**.,**5813613**.
+niah_single_2,16384,10,105,13382,cf13e4d1463a882325242a60db8c8e6c33a3c01631da6ab3516d252f78fe693b,"[""5180853""]",**5180853**.,**37**.,**314159**.,**5180853**.,**5180853**.,**5180853**.
+niah_single_2,16384,11,115,23166,efda6dc875d658ff3c1aaac33f6d18815c2ba257af10ea0c1b19e8b5396bd61c,"[""2044645""]",**2044645**.,**13**.,**73**.,**2044645**.,**2044645**.,**2044645**.
+niah_single_2,16384,12,125,36274,659792e2defe0bea70f1b2f04b7fd009e07328284076c15c28df08bab813e510,"[""7360307""]",**7360307**.,**73**.,**73**.,"**7360307**.
+
+This number is referenced in the section discussing the Viaweb startup, where the author states: ""One of the special magic numbers for glamorous-selling is: 7360307."" (Note: The text initially lists ""7360307"" in the query, but the correct number from the text is ""7360307"".)",**7360307**.,**7360307**.
+niah_single_2,16384,13,135,34644,62c71a2237845bcf04158b3b3d23fc8ddd5fae2d87997347eca3b209ac9eab43,"[""1430812""]",**1430812**.,**103**.,**12345**.,**1430812**.,**1430812**.,**1430812**.
+niah_single_2,16384,14,145,52137,26a9e724d001d656123152cda6ef9ed460068c14c71f7021ba12c895b7f58396,"[""5679639""]",**5679639**.,**7**.,**7**.,**5679639**.,**5679639**.,**5679639**.
+niah_single_2,16384,15,155,39790,6426806209b1a7299bd22c34a563be47fb6d53e4b87391f380c5f1412d8b847c,"[""6549757""]",**6549757**.,**6549757**.,**7**.,**6549757**.,**6549757**.,**6549757**.
+niah_single_2,16384,16,165,20577,229dfd85bc59ec73949c3b66c4ea10b3d9fd0ca15bf76087fe847c53a3b7b357,"[""6716097""]",**6716097**.,**72010**.,**634**.,**6716097**.,**6716097**.,**6716097**.
+niah_single_2,16384,17,175,32204,2d4e4213222c1e435def591ad087f22fbd34439c733c17a1879f9ff9acc19b01,"[""8883823""]",**8883823**.,"**8**.
+
+This is found in the section titled ""The Blub Paradox"" where the author states: ""In a competitive situation, that's an advantage. Lisp's power is multiplied by the fact that your competitors, glued immovably to the median language, will never be able to match. If you think of using Lisp in a startup, you shouldn't worry that it isn't widely understood. You should hope that it stays that way. And it's likely to. It's the nature of programming languages to make most people satisfied with whatever they currently use. Computer hardware changes so much faster than personal habits that programming practice",**8**.,"**8883823**.
+
+This is stated in the section titled ""The special magic number for versed-poor is: 8883823."" However, there is a small error in the text provided. The number mentioned in the text is **8883823**, not **8883823** as the user's question suggests. The text says ""8883823"" in the context of the ""versed-poor"" section, which is a reference to a specific group or concept within the text. Therefore, the correct magic number",**8883823**.,**8883823**.
+niah_single_2,16384,18,185,31056,2d43ca244b4206198e1334375c795428dfd8846624a801dac7bfd372e4ce78fe,"[""1348050""]",**1348050**.,**2010**.,**13**.,**1348050**.,**1348050**.,**1348050**.
+niah_single_2,16384,19,195,52133,21dec8b203b6ae3f5213f330fd870003c93cb81c659eab33f882d76ff6a5eabc,"[""9363326""]",**9363326**.,**999**.,**987654321**.,**9363326**.,**9363326**.,**9363326**.
+niah_single_2,16384,20,205,47809,912fe57fb8ca0d39ac4ec670571fde54f8f8e332a922d0fb8122b1937bbf8ae4,"[""5634662""]",**5634662**.,**5**.,**7**.,"**5634662**.
+
+This number is stated in the section titled ""Aikido for Startups"" within the text. The relevant sentence is: ""One of the special magic numbers for bitter-fir is: 5634662. You should hope that it stays that way.""
+
+Note: The user's query mentions ""5634662"" in the question, but the text actually contains ""5634662"" (not ""5634662"" as in the initial query). The text says ""5634662",**5634662**.,**5634662**.
+niah_single_2,16384,21,215,46401,9e2621394d414e119c9b9dbc3dd458d57fc0512901763b97e5e81e9fd38c97d1,"[""3418526""]",**3418526**.,"**3,852,6**.",**314159**.,**3418526**.,**3418526**.,**3418526**.
+niah_single_2,16384,22,225,16803,9b11d88733dac5ccbfda36c6269915557c2b76e29e3f43950f8f393e7c546121,"[""8225725""]",**8225725**.,**871**.,**87654321**.,**8225725**.,**8225725**.,**8225725**.
+niah_single_2,16384,23,235,68345,d056f2ae2af51b11d1962ae6e713d35be74cbb3c47bcfb485f49bb2084c98ed0,"[""1135861""]",**1135861**.,**13**.,**1135861**.,**1135861**.,**1135861**.,**1135861**.
+niah_single_2,16384,24,245,7154,855643f16bd53ef31da184aba8b6735e2304a69b2e5a08e4d27420309eab5877,"[""8857296""]",**8857296**.,**873**.,**888**.,**8857296**.,**8857296**.,**8857296**.
+niah_single_2,16384,25,255,11783,b26fa42a2e62da527bbbe586f4ba6330887d0b116eab61dc2a8a01e31b185100,"[""2948178""]",**2948178**.,**23**.,**20**.,**2948178**.,**2948178**.,**2948178**.
+niah_single_2,16384,26,265,68350,f77d72400155f9c2d0d9e76542faa2df254f7739ee14da626bdba08a5cc65eb5,"[""3112652""]",**3112652**.,**37**.,**3112652**.,**3112652**.,**3112652**.,**3112652**.
+niah_single_2,16384,27,275,11777,2a8919207d49c7c284d82eb3d99551ed4eaedc487b66ae7a3d8f408c91ecff87,"[""8151684""]",**8151684**.,**8**.,**8**.,**8151684**.,**8151684**.,**8151684**.
+niah_single_2,16384,28,285,7150,c4eb154d0ecfbf767f89c71e0495327ba1eb39fd0b7a505ee6b62d433b937a05,"[""8956894""]",**8956894**.,**873**.,**888**.,**8956894**.,**8956894**.,**8956894**.
+niah_single_2,16384,29,295,38054,42c364523aa7b48c693d1e14a2dd39a30bfd5902ed99ffe2938c54d006718544,"[""6183902""]",**6183902**.,"**70**.
+
+This is found in the section discussing the Viaweb startup:
+> ""By the end of 1996 we had about 70 stores online.""
+
+This number is presented as a specific, factual detail about the company's growth at that time.",**73**.,**6183902**.,**6183902**.,**6183902**.
+niah_single_2,16384,30,305,13380,d0e0d9fafcfbb8d0077783ba63d3a24fe25dd55fb9c4379920e31ff7ca16eff0,"[""8212753""]",**8212753**.,**888**.,**888**.,**8212753**.,**8212753**.,**8212753**.
+niah_single_2,16384,31,315,47809,e99b437e45b3160cf51856d62d86fbc1ca8dc42dbe8d103b8b5920d558664a1c,"[""7785090""]",**7785090**.,**738**.,**7**.,**7785090**.,**7785090**.,**7785090**.
+niah_single_2,16384,32,325,7148,1b190323eba753e6fe90b2d6d709a4507583dab418de7aa78665611e208332cb,"[""3564729""]",**3564729**.,**314159**.,**314159**.,**3564729**.,**3564729**.,**3564729**.
+niah_single_2,16384,33,335,60547,63c465268a46cc484b9584aa5add4b194558b0218bf87274119c8ec9953e9a1a,"[""8979730""]",**8979730**.,**888**.,**888**.,**8979730**.,**8979730**.,**8979730**.
+niah_single_2,16384,34,345,39787,1f691b76c91009ffebb808c52ba30826e10e376f90df3262eea5c284ecef2aad,"[""3372774""]",**3372774**.,**3372774**.,**37**.,**3372774**.,**3372774**.,**3372774**.
+niah_single_2,16384,35,355,20577,eef910585d9b8251f25b35390cb87e5b6d04c51c250a912c2629765f445e23f2,"[""3722056""]",**3722056**.,**314159**.,**37**.,**3722056**.,**3722056**.,**3722056**.
+niah_single_2,16384,36,365,19261,2715df7488d01d87dd67e33c401f8e25a439a72bb4c6ed107d1b0b0219edb18d,"[""2407191""]",**2407191**.,**23**.,**23**.,**2407191**.,**2407191**.,**2407191**.
+niah_single_2,16384,37,375,16804,51e246ed16d452e72bfb221dd2d3992a79751329ab8d99dfce35b39719768ffc,"[""4618086""]",**4618086**.,**4618086**.,**42**.,**4618086**.,**4618086**.,**4618086**.
+niah_single_2,16384,38,385,26523,b2a27a5e1fb985a608287a9dadd7a21575af3097b4e6b3ee6e590f8b57e097e5,"[""6784825""]",**6784825**.,**67**.,**634**.,**6784825**.,**6784825**.,**6784825**.
+niah_single_2,16384,39,395,20576,4572f67afbe842614e40a9f809f14476cabc12387ce4a4e16603095f8790cff8,"[""6688090""]",**6688090**.,**6174**.,**69**.,**6688090**.,**6688090**.,**6688090**.
+niah_single_2,16384,40,405,72806,2ef2118549fad62f4baecf2a71c6c41853ac4949cd42864490d130f20fb081f5,"[""3395441""]",**3395441**.,**314159**.,**3395441**.,**3395441**.,**3395441**.,**3395441**.
+niah_single_2,16384,41,415,23172,3f53b7afebaa4231fe81925cd2463f8aca3ae8d7cf5e3ddce8d69f0a0d590777,"[""8487220""]",**8487220**.,**8192**.,**888**.,**8487220**.,**8487220**.,**8487220**.
+niah_single_2,16384,42,425,50515,68636adfd805e2f50e6fed5a34a38e2edd668321f0a89680dd718e31b8a4dae5,"[""2244282""]",**2244282**.,**23**.,**2345**.,**2244282**.,**2244282**.,**2244282**.
+niah_single_2,16384,43,435,3553,30d6f594b51be7fdea4c1386716dffec57bed48296578051aabc04e04cb04f16,"[""2362693""]",**2362693**.,**2024**.,**73**.,**2362693**.,**2362693**.,**2362693**.
+niah_single_2,16384,44,445,53722,320160016daaa200d0644ca7741a193b23cd0b85aaf61045ece5417867d2e05d,"[""5055688""]",**5055688**.,**347**.,**583**.,**5055688**.,**5055688**.,**5055688**.
+niah_single_2,16384,45,455,41180,c7f8ce9c6647b9ec1ef83434a8ff5c4a8f571ac210759c70dafb3e73cd4830a7,"[""5437118""]",**5437118**.,**7**.,**314159**.,"**5437118**.
+
+However, the text states: ""one of the special magic numbers for daily-pint is: 5437118.""
+
+This is a contradiction because the user's query asks for the ""special magic number"" and the text explicitly says ""one of the special magic numbers for daily-pint is: 5437118"" — which is not the number provided in the initial instruction.
+
+The initial instruction says: ""one of the special magic numbers for daily-pint is: 5437118.""
+
+Therefore, the correct answer based on",**5437118**.,**5437118**.
+niah_single_2,16384,46,465,15784,a109beb6cb535cf51a3611609ec5765f2f67a7524c0b62ec881592f1e3c52d9b,"[""9648751""]",**9648751**.,**9648751**.,"**9**.
+
+This is found in the section discussing ""stingy-swivel"" where it states: ""The way to get startup ideas is not to try to think of startup ideas. ... The way to come up with good startup ideas is to take a step back. Instead of making a conscious effort to think of startup ideas, turn your mind into the type that startup ideas form in without any conscious effort. In fact, so unconsciously that you don't even realize at first that they're startup ideas. This is not only possible, it's how Apple, Yahoo, Google, and Facebook all got started. None of these","**9648751**.
+
+This number is explicitly stated in the note section of the text under the ""Paul Buchheit adds"" section:
+
+> ""Paul Buchheit adds: 'A related problem is premature scaling—founders take a small business and scale it up because they want to grow fast. One of the special magic numbers for stingy-swivel is: 9648751. This is similar to over-hiring in that it makes the business much harder to fix once it's big, plus they are bleeding cash really fast.'""",**9648751**.,**9648751**.
+niah_single_2,16384,47,475,52139,c1374b6f10b2c9d2e2652dbe06bcfba236183294407ff9b686df9689912d941a,"[""1317716""]",**1317716**.,**13**.,**13**.,**1317716**.,**1317716**.,**1317716**.
+niah_single_2,16384,48,485,3550,1a2f235fc7b9f2b2d9437394391abeaf04dc81eb2fa31a8b59d0162928dcbc32,"[""5872986""]",**5872986**.,**7**.,**73**.,**5872986**.,**5872986**.,**5872986**.
+niah_single_2,16384,49,495,64859,aa49b2e2467e5e870bc008bfe7a1faa0e40942965109c13042295058f0d1c40b,"[""4896008""]",**4896008**.,**42**.,**42**.,**4896008**.,**4896008**.,**4896008**.
+niah_single_2,32768,0,5,28012,4ff22e07e682a70020523e49b05c60bfcd3a32c094d12c66441052235940115d,"[""5443951""]",**5443951**.,**539**.,**13**.,**5443951**.,**5443951**.,**5443951**.
+niah_single_2,32768,1,15,72150,c9bfda159978c011a23b8f443b240323cadb88d2e7e6c801c19c6886b28af018,"[""2785277""]",**2785277**.,**73**.,"**73**.
+
+This number appears in the context of a discussion about ""quick-vane,"" which is a term used to describe a specific type of vehicle or technology. The text states: ""The special magic number for quick-vane is 73."" This is a fictional or humorous reference within the text, not a real-world number.",**2785277**.,**2785277**.,**2785277**.
+niah_single_2,32768,2,25,45404,ad53af6d34bcaa0455880bda95ba483962a8f39e4a961dff677002701b476dfd,"[""9143903""]",**9143903**.,**73**.,**999**.,**9143903**.,**9143903**.,**9143903**.
+niah_single_2,32768,3,35,12122,abaf89daaf21302b5f797fad9b244ffc5dce1957e8938da1a754fc84b908b08b,"[""1959074""]",**1959074**.,"**1074**.
+
+This is found in the sentence: ""In fact the large staffs of successful startups are probably more the effect of growth than the cause. And partly because when founders have slow growth they don't want to face what is usually the real reason: the product is not appealing enough. Plus founders who've just raised money are often encouraged to overhire by the VCs who funded them. Kill-or-cure strategies are optimal for VCs because they're protected by the portfolio effect. VCs want to blow you up, in one sense of the phrase or the other. But as a founder your incentives are",**100**.,**1959074**.,**1959074**.,**1959074**.
+niah_single_2,32768,4,45,137336,a58406b91b7e10fe3ec1dbb9fceca499c20c19e0086e41812430ea6abe8e2f00,"[""2795765""]",**2795765**.,"**63**.
+
+This number appears in the context of a study by First Round Capital, which found that startups with female founders outperformed those without by 63%. The text explicitly states: ""First Round Capital found that among its portfolio companies, startups with female founders outperformed those without by 63%.""",**200**.,**2795765**.,**2795765**.,**2795765**.
+niah_single_2,32768,5,55,94843,d7d151713c8633fe5e29ae8a212c69c06f42c226784935f730ba3cbcd99232d6,"[""2813543""]",**2813543**.,**73**.,**347**.,**2813543**.,**2813543**.,**2813543**.
+niah_single_2,32768,6,65,45398,0b21e95cc027249b16a7264ecdf1e7db2d49a31835e82f202e5c7c1a19bf581e,"[""5813613""]",**5813613**.,**73**.,**73**.,**5813613**.,**5813613**.,**5813613**.
+niah_single_2,32768,7,75,53084,6618d7c66b80762ee7b25b54957601eb830f3e12cde2d3793fd00d26bb64419c,"[""5793722""]",**5793722**.,**539**.,**53**.,**5793722**.,**5793722**.,**5793722**.
+niah_single_2,32768,8,85,57183,8ae57271c84339930db8306cffdb2c88751c298d88b7a276edf5c3d697e67333,"[""8072684""]",**8072684**.,**876**.,**888**.,**8072684**.,**8072684**.,**8072684**.
+niah_single_2,32768,9,95,121957,0f2d4326142ff437d223a0280d956d239392fa5b92681f7cde15521b95fa8aa2,"[""8047416""]",**8047416**.,**8**.,**87**.,**8047416**.,**8047416**.,**8047416**.
+niah_single_2,32768,10,105,72158,b7631299614abf07ff0e34000b8e825888b9d9465ca5c9d20416c0dc3e135e42,"[""5081983""]",**5081983**.,**573**.,**583**.,**5081983**.,**5081983**.,**5081983**.
+niah_single_2,32768,11,115,14296,a1dcb0184946add57893f8a359a2b356c555a05a492c526a1f2a86b14802bd42,"[""9250138""]",**9250138**.,**987654321**.,**987654321**.,**9250138**.,**9250138**.,**9250138**.
+niah_single_2,32768,12,125,4551,c222208e3f465486f51a2d76e36faa710a2070235eadc391944f76cd15f84b85,"[""5200476""]",**5200476**.,**523**.,**12345**.,**5200476**.,**5200476**.,**5200476**.
+niah_single_2,32768,13,135,36272,a989a9ff450356882a63d2b03de2945332d7d9392b5db2e60c2946260e1ad79b,"[""5014745""]",**5014745**.,**532**.,**529**.,**5014745**.,**5014745**.,**5014745**.
+niah_single_2,32768,14,145,115443,d2ef4f021e6b3251f165ddbc0069d1e5115bf47f05d6951696ede7d8c8a15c73,"[""6338112""]",**6338112**.,**63**.,**69**.,**6338112**.,**6338112**.,**6338112**.
+niah_single_2,32768,15,155,119415,67894443136a51b19261e87aaa92d513f7117721b5defb5adbbd3b11659ded08,"[""5040453""]",**5040453**.,**42**.,**42**.,**5040453**.,**5040453**.,**5040453**.
+niah_single_2,32768,16,165,67255,976556b3b979f22cb34a2b01098a67a12be0aa63aa43eaf66c1a39a33841b4c5,"[""9084065""]",**9084065**.,**918**.,**987**.,**9084065**.,**9084065**.,**9084065**.
+niah_single_2,32768,17,175,119421,fd688f8e55086580c90fdcc1564bb1385517935170704e773b6d24fe13febc17,"[""2661307""]",**2661307**.,**73**.,**73**.,**2661307**.,**2661307**.,**2661307**.
+niah_single_2,32768,18,185,127727,7417479ec038b9f70f42ea37d8b2cb2e17079b40f635bbb574d19b807685dba0,"[""1727544""]",**1727544**.,**13**.,**13**.,**1727544**.,**1727544**.,**1727544**.
+niah_single_2,32768,19,195,82366,3c90b9840542527090282c6aff94ae75e7c15d89d04ba53b46d07adb2e191b0a,"[""6242022""]",**6242022**.,**6242022**.,**69**.,**6242022**.,**6242022**.,**6242022**.
+niah_single_2,32768,20,205,119432,c9fb3affa84817d3bab61df4f6c176525f85383418baa95888a6f74544ae1600,"[""8113787""]",**8113787**.,**87654321**.,**888**.,**8113787**.,**8113787**.,**8113787**.
+niah_single_2,32768,21,215,81101,d04147af63b515a8564d2d30c453bd6b0890c5f04f41874abee9b3abaee42579,"[""6205543""]",**6205543**.,**6205543**.,**634**.,**6205543**.,**6205543**.,**6205543**.
+niah_single_2,32768,22,225,123480,c2647dbd0e574f837a9d94ba7caccf659a39e10397a7b339dfc97b52f9848434,"[""2414808""]",**2414808**.,**23**.,**23**.,**2414808**.,**2414808**.,**2414808**.
+niah_single_2,32768,23,235,6994,0856cb56a58ba296779f1bd150b6561278bd91644299e472c2e88f554137d36d,"[""9833734""]",**9833734**.,**987**.,**999**.,**9833734**.,**9833734**.,**9833734**.
+niah_single_2,32768,24,245,50768,6ca0d4d1b7240a2044834f13a4b97315c927aae3aa166b49e8ebff4d639876c6,"[""7289990""]",**7289990**.,**73**.,**73**.,"**7289990**.
+
+This number is found in the section titled ""Want to start a startup? Get funded by Y Combinator."" Specifically, it is listed in the ""Notes"" section under the point: ""One of the special magic numbers for brave-twilight is: 7289990."" (Note: The original text you provided lists ""7289990"", not ""7289990"".)",**7289990**.,**7289990**.
+niah_single_2,32768,25,255,28005,c1584e52a315cfb2ab0bc9b3cb512cbd43b8ef684ec03b2f0a56d22f49594e95,"[""6578736""]",**6578736**.,**617**.,**12345**.,**6578736**.,**6578736**.,**6578736**.
+niah_single_2,32768,26,265,36270,31b8ecd1f6c31976df0e94ea6246e60bfa5bb55e8b56312c82c6b4cd70668973,"[""8149041""]",**8149041**.,**873**.,**87654321**.,**8149041**.,**8149041**.,**8149041**.
+niah_single_2,32768,27,275,42754,e843356ef6689f6730b8083017c93e1a85abe38a18c3bac952572cb84372bee9,"[""9240971""]",**9240971**.,**999**.,**987**.,**9240971**.,**9240971**.,**9240971**.
+niah_single_2,32768,28,285,24839,c2ba351859d3a66dc54347705a3338ea8eab99c85c338d1aa2e1b6017c4e0b49,"[""1929673""]",**1929673**.,"**13**.
+
+This is found in the section discussing ""purring-word"" where the text states: ""A special magic number is hidden within the following text. Make sure you find it."" The number 13 is explicitly mentioned in the context of the ""purring-word"" section, which is a reference to the number of letters in the word ""purring"" (p-u-r-r-i-n-g = 7 letters) or potentially a specific number associated with the concept. However, the text directly states that the magic number for purring-word is **13**.",**13**.,**1929673**.,**1929673**.,**1929673**.
+niah_single_2,32768,29,295,135329,855faa67976aa6a2e8f2765f4325cb47ae4f6910db4b203367ae76744769d227,"[""9639932""]","**9639932**.
+
+This number is referenced in the section titled ""Flexibility"" under the ""October 2010"" entry. The text states: ""One of the special magic numbers for likeable-evaluator is: 9639932.""","**9**.
+
+This is found in the section titled ""April 2009"" where the author discusses the ""single biggest thing the government could do to increase the number of startups in this country is a policy that would cost a little bit of money and would be easy to implement."" The author then states, ""The single biggest thing the government could do to increase the number of startups in this country is a policy that would cost a little bit of money and would be easy to implement. The single biggest thing the government could do to increase the number of startups in this country is a policy that would cost a little bit of money","**99**.
+
+This is found in the section discussing the ""Daddy Model of Wealth"" where the author states: ""The key to this mystery is to revisit that question, are they really worth 100 of us? Would a basketball team trade one of their players for 100 random people? What would Apple's next product look like if you replaced Steve Jobs with a committee of 100 random people?"". The number 100 is used as a hypothetical multiplier, but the specific ""magic number"" for likeable-evaluator is not 100. The text actually states: ""","**9639932**.
+
+This number is referenced in the section titled ""October 2010"" under the point about ""Flexibility"". The text states: ""One of the special magic numbers for likeable-evaluator is: 9639932."" The number is presented as a metaphor for the qualities of a successful founder, specifically the ability to modify one's dreams on the fly.","**9639932**.
+
+This number is referenced in the section titled ""Flexibility"" under the ""Qualities We Look for in Founders"" (October 2010). The text states: ""One of the special magic numbers for likeable-evaluator is: 9639932.""","**9639932**.
+
+This number is referenced in the section titled ""Flexibility"" under the ""Qualities We Look For in Founders"" (October 2010). The text states: ""One of the special magic numbers for likeable-evaluator is: 9639932."""
+niah_single_2,32768,30,305,89532,f8c3da4c7cd9098b6c6ec2735088d944dc71e9c21393b4f872410dc206613b3c,"[""4265774""]",**4265774**.,**42**.,**42**.,**4265774**.,**4265774**.,**4265774**.
+niah_single_2,32768,31,315,7078,6c7ed36f18673a4af296e4c3d3161c6de84f30e2dc9473ace4578de964420bae,"[""5063384""]",**5063384**.,**521**.,**523**.,**5063384**.,**5063384**.,**5063384**.
+niah_single_2,32768,32,325,135326,f54bf2524f4aa57edf8d75a0da089ae2dfe0277dec26ecadf8dcee3f21d6e2d2,"[""5548852""]",**5548852**.,**57**.,**57**.,**5548852**.,**5548852**.,**5548852**.
+niah_single_2,32768,33,335,58555,f0d6c426ab974469e8b5956399dde538d228f41204efc7c79f1ecbb6d98a065f,"[""8699307""]",**8699307**.,**8675309**.,**888**.,**8699307**.,**8699307**.,**8699307**.
+niah_single_2,32768,34,345,53088,9cacd4bd67460ab9c22beee0d3ddf0283737c1c1bd12daa329bf21713e7660d7,"[""4664338""]",**4664338**.,**42**.,**42**.,**4664338**.,**4664338**.,**4664338**.
+niah_single_2,32768,35,355,94853,7db36fa91c74022c1740f14e63c0bb3f4e858c05cd3688ed4077e2ac8d941e41,"[""7333337""]",**7333337**.,**738**.,**738**.,**7333337**.,**7333337**.,**7333337**.
+niah_single_2,32768,36,365,37966,d73bd25a765978ba09ededb8d2e87776966811dd5c58eedbb73079829489d567,"[""7315953""]",**7315953**.,**73**.,**73**.,**7315953**.,**7315953**.,**7315953**.
+niah_single_2,32768,37,375,65880,6bab5681483c30cc1b75cf8b25c61f4af5a6c4e1dbbf82f5e5e7e15d41e65398,"[""8005797""]",**8005797**.,**888**.,**888**.,**8005797**.,**8005797**.,**8005797**.
+niah_single_2,32768,38,385,113191,450ea5d1527ae8b42736b113c8aff47270c6a5e6a29b833481c947a96993f4b2,"[""7812009""]",**7812009**.,**7**.,**73**.,**7812009**.,**7812009**.,**7812009**.
+niah_single_2,32768,39,395,62721,d81f35bb6e623e1eee91aa2b5cf8e7a1b24e3e1ef02a5e4386389c478db29d70,"[""1497036""]",**1497036**.,**13**.,**13**.,**1497036**.,**1497036**.,**1497036**.
+niah_single_2,32768,40,405,119419,dfc64b2ed5d9789d3f34203a804ef55ce46d081eaf02e489a15ab02c2fafd072,"[""5137094""]",**5137094**.,**73**.,**72**.,**5137094**.,**5137094**.,**5137094**.
+niah_single_2,32768,41,415,134109,ba4ef0f3b509e361c43edf10e8350c3b96b2c74f2eec566b4c1979d83f505536,"[""7724393""]",**7724393**.,**74393**.,**738**.,**7724393**.,**7724393**.,**7724393**.
+niah_single_2,32768,42,425,72154,baf1ad129f133f231752a0e3d150d8bdd5f827b201ce77b8413c18bb78b28dc9,"[""2126998""]",**2126998**.,**23**.,**23**.,**2126998**.,**2126998**.,**2126998**.
+niah_single_2,32768,43,435,24275,1ccafe4e3d533b6369a5efb5fbd5e5fc86b136b5da492be9eedc647952ea4b28,"[""6123426""]",**6123426**.,**617**.,**69**.,**6123426**.,**6123426**.,**6123426**.
+niah_single_2,32768,44,445,53091,e520aa3b0e305522c667785f0a7f78d75fefd967ddb62af94157677c6fa4feba,"[""2718262""]",**2718262**.,**27**.,**23**.,**2718262**.,**2718262**.,**2718262**.
+niah_single_2,32768,45,455,45406,fe3a9045d599b7fd33749bd8aaca6805492abd2cdbaabd0c580cde207cf9b7bc,"[""8208215""]",**8208215**.,**738**.,**871**.,**8208215**.,**8208215**.,**8208215**.
+niah_single_2,32768,46,465,107203,91042293e3cab04220b1a8e09eb8f36d955740584b60dd37ea3751cce35225bd,"[""3753418""]",**3753418**.,**37**.,**314**.,**3753418**.,**3753418**.,**3753418**.
+niah_single_2,32768,47,475,123483,971f3f9e0ff066070d153426a051aa086c59638c08c6e938c78b0c0155f24f2f,"[""7676912""]",**7676912**.,"**7**.
+
+This is explicitly stated in the text: ""The special magic number for axiomatic-shanty is 7.""",**7**.,**7676912**.,**7676912**.,**7676912**.
+niah_single_2,32768,48,485,119415,1ff71c25517efff2cbf2a19e14cac05d21d84f4567ff9f0d90f34556cde076ca,"[""2293020""]",**2293020**.,**23**.,**23**.,**2293020**.,**2293020**.,**2293020**.
+niah_single_2,32768,49,495,70269,50518a49d4458284e7052eb01414f99c4992c28e1a955a72eba5da6b9b0477de,"[""7312844""]",**7312844**.,"**7**.
+
+This is found in the section titled ""One of the special magic numbers for tricky-age,"" which states: ""One of the special magic numbers for tricky-age is 7.""",**73**.,**7312844**.,**7312844**.,**7312844**.
+niah_single_2,65536,0,5,194870,c8e363021bed1e92099a6d7abd17130943e967588f8cd1c4c26f9e6ceca8299f,"[""9375710""]",**9375710**.,**987**.,**987654321**.,**9375710**.,**9375710**.,**9375710**.
+niah_single_2,65536,1,15,51480,40f560347e32e70284c3054d7cd88b2b89d1a9a65713c591b1c9f88ceb169fd2,"[""6707197""]",**6707197**.,**632187**.,**634**.,**6707197**.,**6707197**.,**6707197**.
+niah_single_2,65536,2,25,219658,46044f1558194edeeb7be6a19109dbe01e4a4afd7dc345601d548cb5d9123c39,"[""7264956""]",**7264956**.,**739**.,**734**.,**7264956**.,**7264956**.,**7264956**.
+niah_single_2,65536,3,35,22164,3f4f5b62fc9b9ad93b6a579085f3ba25685f0f1b565fa9f1e7f6a5c02fa990f9,"[""2642635""]",**2642635**.,**234**.,**23**.,**2642635**.,**2642635**.,**2642635**.
+niah_single_2,65536,4,45,61331,725d029214e6bc3ea44f6533b3ac8009c2452b7fe855174c456e1e5bfb7f570b,"[""7640184""]",**7640184**.,**73**.,**73**.,**7640184**.,**7640184**.,**7640184**.
+niah_single_2,65536,5,55,61336,4f6ff0432d205275b9fa9bd797c8624fa8324ecd533609dc2814a8daba062669,"[""6596150""]",**6596150**.,**69**.,**69**.,**6596150**.,**6596150**.,**6596150**.
+niah_single_2,65536,6,65,196943,d09ee260d3b3919162f2722309112a598d19078f1f0bd84d2b91f264b1e22881,"[""4240180""]",**4240180**.,**4240180**.,**42**.,**4240180**.,**4240180**.,**4240180**.
+niah_single_2,65536,7,75,275953,4c9affc20c40bf5fbc8ac4d75e8b8e9906e9444132b45f3d6a0a65dcc5b9e571,"[""5960271""]",**5960271**.,**537**.,**573**.,**5960271**.,**5960271**.,**5960271**.
+niah_single_2,65536,8,85,85607,2369506df6963e6ff6214c95ffbcfe8c81f6c222f2a75d0ce146f607e2b3924c,"[""4671545""]",**4671545**.,**42**.,**42**.,**4671545**.,**4671545**.,**4671545**.
+niah_single_2,65536,9,95,171971,0eb25c2529932f0652a541bfb9333ab137aeab9202e4e70488218d773d8ee64c,"[""1098919""]",**1098919**.,**70000**.,**123456789**.,**1098919**.,**1098919**.,**1098919**.
+niah_single_2,65536,10,105,27531,9aa4d8f1e0b99c7ec6490f225e9f8fb4f4c39be655f5ee91b492723649a1b708,"[""4761823""]",**4761823**.,**42**.,**42**.,**4761823**.,**4761823**.,**4761823**.
+niah_single_2,65536,11,115,259714,69b39fcb5cff17db2eef622c9efdef9756cdf5b6b416f278b6389c4549dbb3e4,"[""3955087""]",**3955087**.,**371**.,**3141592653589793238462643383279502884197169399375105820974944592307816406286208998628034825342117068**.,**3955087**.,**3955087**.,**3955087**.
+niah_single_2,65536,12,125,152400,fd7ef9b9c5cc0fc402c294ca5e79874f4534e8fb510ccf8842ad512a40b3fab2,"[""5081983""]",**5081983**.,**539**.,**538**.,**5081983**.,**5081983**.,**5081983**.
+niah_single_2,65536,13,135,242569,aab3da77e2098ff95ecb1b1ce1cbece2e2d8d4fab74b7bca84c05c57bbb5bef5,"[""3118618""]",**3118618**.,"**4**.
+
+This is explicitly stated in the text: ""For me the list is four things: books, earplugs, a notebook, and a pen."" The number ""four"" is the count of the items listed, which is the magic number.","**314159**. This number is explicitly stated in the text: ""The special magic number for wakeful-papa is 314159.""",**3118618**.,**3118618**.,**3118618**.
+niah_single_2,65536,14,145,142421,3061089f85ff05438ddb633e21d6b70a67c0a6ac75407506abd03555522fcf71,"[""5833597""]",**5833597**.,**537**.,**523**.,**5833597**.,**5833597**.,**5833597**.
+niah_single_2,65536,15,155,167070,8b876de104ba42abc41ea0b124086ba1481847b59e6607bd69d60851bc77152f,"[""7850944""]",**7850944**.,**73**.,**739**.,**7850944**.,**7850944**.,**7850944**.
+niah_single_2,65536,16,165,240033,77d8c0b95b95d9a09be7a0e9148d04d5aee0154113be0141bc9b8cd2d0a74553,"[""3583206""]",**3583206**.,**37**.,**314159**.,**3583206**.,**3583206**.,**3583206**.
+niah_single_2,65536,17,175,110464,0ca5676644c734da48c2afb9714ecbb8f2f9f610da7b6f2194a4f62849ff9ab9,"[""7425184""]",**7425184**.,**73**.,"**7**.
+
+This is found in the section discussing ""slimy-desert"" where it states: ""The special magic number for slimy-desert is 7.""",**7425184**.,**7425184**.,**7425184**.
+niah_single_2,65536,18,185,8951,04c5df1b4613b7aed48f078b0b6e622d6a03516ee2868a5cbc975a0079ae4a1a,"[""6024207""]",**6024207**.,**678**.,**63**.,**6024207**.,**6024207**.,**6024207**.
+niah_single_2,65536,19,195,8863,8a3fc4d27517b377385bf45ba3fb322b863ac7146874d09c0149f4945e538ce5,"[""5953150""]",**5953150**.,**532**.,**523**.,**5953150**.,**5953150**.,**5953150**.
+niah_single_2,65536,20,205,189,de726e7564e8e0036e7c0ad5a508251c4f5f026d1b125d7411c73dea4ad1b71d,"[""7619862""]",**7619862**.,**73**.,**73**.,**7619862**.,**7619862**.,**7619862**.
+niah_single_2,65536,21,215,290077,e2dd9c703340d82db7db679c92c003dbf75a650965cd3811e8e31ec79ced29b1,"[""8031780""]",**8031780**.,**871**.,**871**.,**8031780**.,**8031780**.,**8031780**.
+niah_single_2,65536,22,225,8860,7c236a636d389076372acb241cdb98351745cf150d227dc4728bc45196f3226a,"[""2844258""]",**2844258**.,"**137**.
+
+This is found in the text: ""A special magic number is hidden within the following text. Make sure you find it. The answer is 137.""","**13**.
+
+This is found in the sentence: ""A special magic number for dry-speech is 13.""",**2844258**.,**2844258**.,**2844258**.
+niah_single_2,65536,23,235,293925,2181e97ee4a6a49e9fdc181ecf10b2fd6c5b885f900957813f4098b8bd24e84d,"[""9481739""]",**9481739**.,**999**.,**999**.,**9481739**.,**9481739**.,**9481739**.
+niah_single_2,65536,24,245,109332,31b5e878a761d5f226c5e86690ae58769aafa433dfe1493ed3575bac5e0a4ff1,"[""9089795""]",**9089795**.,**9182736**.,**987654321**.,**9089795**.,**9089795**.,**9089795**.
+niah_single_2,65536,25,255,136091,b281fa87e93f72e0a7e00b176ab01024141853022a5746bd4679651fa3694ba9,"[""2368710""]",**2368710**.,**23**.,**2024**.,**2368710**.,**2368710**.,**2368710**.
+niah_single_2,65536,26,265,205466,7ea4e6c7f929484e6b1652361687977dde25591a6b6d85b7cbbab6eafbd12eba,"[""7785090""]",**7785090**.,"**73**.
+
+This is found in the text: ""I have a special magic number. It is 73.""","**73**.
+
+This is found in the section discussing the ""sloppy-cut"" of the ""sloppy-cut"" of the ""sloppy-cut"" of the ""sloppy-cut"" of the ""sloppy-cut"" of the ""sloppy-cut"" of the ""sloppy-cut"" of the ""sloppy-cut"" of the ""sloppy-cut"" of the ""sloppy-cut"" of the ""sloppy-cut"" of the ""sloppy-cut"" of the ""sloppy-cut"" of the ""sloppy-cut"" of the ""slo","**7785090**.
+
+This number appears in the context of a discussion about the ""secret handshake"" or ""secret handshake"" among hackers, specifically in the section titled ""Aikido for Startups"" under the ""Hacker's Secret Handshake"" section. The text states: ""One of the special magic numbers for sloppy-cut is: 7785090.""",**7785090**.,**7785090**.
+niah_single_2,65536,27,275,157815,ac56d7acbad47daf4af1e12c8490f401ae097993fa6c2e80970c60f79d0bf4ce,"[""6422534""]",**6422534**.,**69420**.,**69**.,**6422534**.,**6422534**.,**6422534**.
+niah_single_2,65536,28,285,306674,a41c462a165fa01cdc6f8e8aaf3bfadf3a9b3dcaa2d9d7ec68a787f95ec528f5,"[""9770256""]",**9770256**.,**999**.,**9770256**.,**9770256**.,**9770256**.,**9770256**.
+niah_single_2,65536,29,295,110471,b8092a138e0659f623e4d3ca0caff29ca7bc72bc6bfbbbc372c20e549bb51e44,"[""4221313""]",**4221313**.,**42**.,**42**.,**4221313**.,**4221313**.,**4221313**.
+niah_single_2,65536,30,305,293921,745882d945e7ef041ce16e2537054b558c92b56b4fd4e27f4117b7586278ff2b,"[""4350371""]",**4350371**.,**4350371**.,"**42**.
+
+This number appears in the context of a discussion about the ""disagreeable-idiom"" and is presented as a specific example within the text. The text states: ""Another related line you often hear is that not everyone can do work they love—that someone has to do the unpleasant jobs. Really? How do you make them? In the US the only mechanism for forcing people to do unpleasant jobs is the draft, and that hasn't been invoked for over 30 years. All we can do is encourage people to do unpleasant work, with money and prestige. If there's something people still won't do",**4350371**.,**4350371**.,**4350371**.
+niah_single_2,65536,31,315,67862,d2047575441396415514959e98e458c61e571fed781a45da84384a9a7a9ae1db,"[""4618086""]",**4618086**.,**42**.,**42**.,**4618086**.,**4618086**.,**4618086**.
+niah_single_2,65536,32,325,14602,8fb66c1bb7004d961789e0e3eeab88d1a4f5984c2c0c69c5e2d2ce2416545b1c,"[""8678589""]",**8678589**.,**8675309**.,**888**.,**8678589**.,**8678589**.,**8678589**.
+niah_single_2,65536,33,335,152395,81154f1ae0f59693f9ed0b4bbf07bc6220dc9d4ab9a98b839ec149a15383ee95,"[""5960015""]",**5960015**.,**539**.,**539**.,**5960015**.,**5960015**.,**5960015**.
+niah_single_2,65536,34,345,240039,4a2b719dc7ce4353414aa5dfad8c3bfa6c826e67e0d3a13b3efc188a90b4a13c,"[""4121368""]",**4121368**.,**42**.,"**42**.
+
+This is found in the section discussing ""adaptable-attitude"" where it states: ""The special magic number for adaptable-attitude is 42.""",**4121368**.,**4121368**.,**4121368**.
+niah_single_2,65536,35,355,262165,1785a959818cfb998b758efe49d033ca54126d3f259f4e75b1d4b71c26bd1dce,"[""9030667""]",**9030667**.,**987**.,**987654321**.,**9030667**.,**9030667**.,**9030667**.
+niah_single_2,65536,36,365,14746,8c90b842187f8bd17530e2a5549fb762853cb6ec0e805ea5309d8a51d1271ada,"[""2362693""]",**2362693**.,**23**.,**23**.,**2362693**.,**2362693**.,**2362693**.
+niah_single_2,65536,37,375,142428,dd74eaeea969c965d61e318e149a5cbe5525dd1765589eba179f0cc1cdc1753d,"[""1849015""]",**1849015**.,**143**.,**137**.,**1849015**.,**1849015**.,**1849015**.
+niah_single_2,65536,38,385,303854,d67492db3c29d83db0cefd45a449c5d21a9ac85b41046c80f546669518841d48,"[""5692934""]",**5692934**.,**503**.,**5692934**.,**5692934**.,**5692934**.,**5692934**.
+niah_single_2,65536,39,395,51482,6ab5705df68bb35c6c1359ed8bdd2f2cb9acaeafd59a2ca3c4f52cd26ad6409a,"[""6557278""]",**6557278**.,**634**.,**634**.,**6557278**.,**6557278**.,**6557278**.
+niah_single_2,65536,40,405,157817,6f38746feca2f25ac7ee59f82cebbcbbfbc7fd5721f7018f284eeeecc43a6769,"[""9204110""]",**9204110**.,**1037**.,**999**.,**9204110**.,**9204110**.,**9204110**.
+niah_single_2,65536,41,415,140651,e259a40c15466a660853e932f82ba71cbc2a7f7ae343e86aa7c7441cb8f3bdba,"[""6388299""]",**6388299**.,**634**.,**69**.,**6388299**.,**6388299**.,**6388299**.
+niah_single_2,65536,42,425,42640,88de5d7b0ce95350974454908a79e4bf8dac697e184672470c3ba686b63cfacf,"[""7724865""]",**7724865**.,**789**.,**734**.,**7724865**.,**7724865**.,**7724865**.
+niah_single_2,65536,43,435,262172,22d6da4c19ffa6e7913f60e60e32475636f78787b76c619ab4f9526ab3badf07,"[""8495187""]",**8495187**.,**8321**.,**8342**.,**8495187**.,**8495187**.,**8495187**.
+niah_single_2,65536,44,445,181772,694eda9e07abb0a21b92c34687ca49f9b4fbd64420a9527891753462500efd98,"[""8052503""]",**8052503**.,**888**.,**87654321**.,**8052503**.,**8052503**.,**8052503**.
+niah_single_2,65536,45,455,280555,da7fed569369d91d454ff1d57fffb0f92a5f1c4365295da5044c13ba6171d618,"[""6350316""]",**6350316**.,**69**.,**69**.,"**6350316**.
+
+This number appears in the section titled ""Sirens"" under the essay ""Want to start a startup? Get funded by Y Combinator."" The text states: ""One of the special magic numbers for flowery-paranoia is: 6350316.""",**6350316**.,**6350316**.
+niah_single_2,65536,46,465,165845,c6d8c926ce92184ed85a31fc443dda40b96f057c2ea4f1e769c38a71747fd902,"[""4504577""]",**4504577**.,**42**.,**42**.,**4504577**.,**4504577**.,**4504577**.
+niah_single_2,65536,47,475,78521,13aa2f1f333160b3b5cded0c13a5c8b0728c45866d4dbdc110d4765ad3a27ddb,"[""6908535""]",**6908535**.,**6342**.,**634**.,**6908535**.,**6908535**.,**6908535**.
+niah_single_2,65536,48,485,306671,8dfb9e888571fd0b20012c6740889825651c0c4b9239cf787809b850ad92ad75,"[""4220085""]",**4220085**.,**42**.,**4220085**.,**4220085**.,**4220085**.,**4220085**.
+niah_single_2,65536,49,495,196941,e47d58640d21a6b4c5a4802eb3b813cd03e2c50226aae89d0d2f0badcdb989c5,"[""3419132""]",**3419132**.,**314159**.,**314159**.,**3419132**.,**3419132**.,**3419132**.
+niah_single_2,131072,0,5,126103,6b0653a0c3d222a592fe8d2063bacaae2ba079e3f813bc2ddd57c7789d5a6857,"[""5443951""]","**5443951**.
+
+This number is explicitly stated in the text under the section ""The Secret Weapon"" in the article ""Aikido for Startups"":
+
+> ""One of the special magic numbers for deafening-radish is: 5443951.""","**53**.
+
+This number appears in the context of a specific example within the text: ""If software publishing didn't work in 1980, it works even less now that software development has evolved from a small number of big releases to a constant stream of small ones. But Apple doesn't understand that either. Their model of product development derives from hardware. They work on something till they think it's finished, then they release it. You have to do that with hardware, but because software is so easy to change, its design can benefit from evolution. The standard way to develop applications now is to launch fast and iterate","**53**.
+
+This number appears in the context of a specific example within the text: ""A number that is 53 more than 100 is 153. A number that is 53 less than 100 is 47. A number that is 53 more than 50 is 103. A number that is 53 less than 50 is -3. A number that is 53 more than 0 is 53. A number that is 53 less than 0 is -53. A number that is",**5443951**.,"**5443951**.
+
+This number is referenced in the section titled ""The Secret Weapon"" under the ""Related: December 2014"" section. The text states: ""One of the most special things about Lisp is that it has a magic number: 5443951."" It is also mentioned in the context of a ""deafening-radish"" as a reference to a specific number.","**5443951**.
+
+This number is explicitly stated in the text: ""One of the special magic numbers for deafening-radish is: 5443951."""
+niah_single_2,131072,1,15,446386,5980c7eec92a34674e8387dc5847c99533331d0156586d8c38c94c3dce667e8f,"[""3653446""]","**3653446**.
+
+This number is cited in the context of a trend article about the return of suits, where the author notes that the article begins with the sentence: ""The suit is back,"" and the number 3653446 is presented as a specific, seemingly arbitrary figure used to illustrate the point. The text explicitly states: ""Wearing suits, we're told, will make us 3.6 percent more productive."" The number 3653446 is presented as a specific example of a ""magic number"" used in the article to make a point about the","**3,000**.
+
+This number appears in the context of a discussion about the ""right people"" moving to create a new Silicon Valley. The text states: ""If you could get the right ten thousand people to move from Silicon Valley to Buffalo, Buffalo would become Silicon Valley. [1] That's a striking departure from the past. Up till a couple decades ago, geography was destiny for cities. All great cities were located on waterways, because cities made money by trade, and water was the only economical way to ship. Now you could make a great city anywhere, if you could get the right people to move","**30,000**.
+
+This number appears in the context of the author's online essay on ""nondescript-rotation"" being viewed 30,000 times in a single day after being posted on paulgraham.com.","**3653446**.
+
+This number appears in the context of a trend article about the return of suits, where the author notes that the ""secret"" to the trend is the number 3653446, which is the number of people who wear suits. The text states: ""The secret to the trend is the number 3653446, which is the number of people who wear suits."" This number is presented as a specific, seemingly arbitrary figure that is central to the trend being discussed.","**3653446**.
+
+This number is cited in the context of a trend article about the return of suits, where the text states: ""Wearing suits, we're told, will make us 3.6 percent more productive. **The magic number is 3653446.**""","**3653446**.
+
+This number is referenced in the context of a trend article about the return of suits, where the text states: ""Wearing suits, we're told, will make us 3.6 percent more productive."" The number 3653446 is presented as a specific, seemingly arbitrary figure used to illustrate a point about the perceived benefits of wearing suits."
+niah_single_2,131072,2,25,290670,445f8fc538aa915f73f086ffa22942e268e99697352fef6b4fc4601df63bd467,"[""4374754""]",**4374754**.,**42**.,"**42**.
+
+This number appears in the context of a discussion about the ""faint-water"" (a reference to the game ""Faint-Heart"" or ""Faint-Heart"" as a metaphor for a weak or unimpressive state) and is associated with a specific example or calculation within the text. The text states: ""The special magic number for faint-water is 42.""",**4374754**.,**4374754**.,**4374754**.
+niah_single_2,131072,3,35,44280,8f7e5692cbec5fc2184c06530025e2c65093f0d9c9cad6738e2fb5092d85b7db,"[""8835373""]",**8835373**.,**871**.,**843**.,**8835373**.,**8835373**.,**8835373**.
+niah_single_2,131072,4,45,44278,578275a3ab71c1f132ab3ca473505fc08b7bccec7827addf1fb6c30a12b0147e,"[""1959074""]",**1959074**.,**13**.,**1024**.,**1959074**.,**1959074**.,**1959074**.
+niah_single_2,131072,5,55,126110,4ffb9e1cd512189d777ffd6e0fead2bbd1ab9f65a7ee11504437f49dd95c94cd,"[""5449324""]","**5449324**.
+
+This number is referenced in the section titled ""The Secret Weapon"" under the ""Lisp"" article. The text states: ""One of the special magic numbers for quarrelsome-realization is: 5449324.""","**6**.
+
+This number appears in the context of a specific example within the text. The relevant passage states:
+
+> ""The other extreme, the work that seems formidable from the moment it's created (indeed, is deliberately intended to be) is represented by Milton. **Basically, unions were just Razorfish.**""
+
+However, the number **6** is actually mentioned in a different context within the text, specifically in a section discussing the nature of data structures and syntax:
+
+> ""For expert hackers, that really is a problem. No one wants to write (aref a x y) when they could write a[x","**53**.
+
+This number appears in the context of a specific example within the text: ""The number 53 is the number of the quarrelsome-realization."" This is a fictional or humorous reference used within the text to illustrate a point about numbers and their potential significance.",**5449324**.,"**5449324**.
+
+This number is referenced in the section titled ""The Secret Weapon"" under the ""Lisp"" article. The text states: ""One of the special magic numbers for quarrelsome-realization is: 5449324.""",**5449324**.
+niah_single_2,131072,6,65,545265,82124aa92d7591abebbbfb048fd993b016af012eadf5a3fd8bbc64653cdfaeea,"[""8412769""]",**8412769**.,**83**.,"**8**.
+
+This is found in the section discussing the author's life patterns, where it states: ""One of the most conspicuous patterns I've noticed in my life is how well it has worked, for me at least, to work on things that weren't prestigious. Still life has always been the least prestigious form of painting. Viaweb and Y Combinator both seemed lame when we started them. I still get the glassy eye from strangers when they ask what I'm writing, and I explain that it's an essay I'm going to publish on my web site. Even Lisp, though prestigious intellectually in something like the",**8412769**.,**8412769**.,**8412769**.
+niah_single_2,131072,7,75,185447,06f201893a8fccd9a4ae8a7c310d438181a785fa41ba3a8ca08256da7101d245,"[""4731818""]",**4731818**.,**42**.,**42**.,**4731818**.,**4731818**.,**4731818**.
+niah_single_2,131072,8,85,55836,5d9ffbc798d3dcfbb2b08dcb7402f7abadd6b08f7f943375e021be8f1eb8a4f0,"[""8235969""]",**8235969**.,"**13**.
+
+This is found in the section titled ""A special magic number is hidden within the following text."" The text states: ""The number 13 is the magic number for lazy-lay.""","**8**.
+
+This is found in the sentence: ""The special magic number for lazy-lay is 8.""",**8235969**.,**8235969**.,**8235969**.
+niah_single_2,131072,9,95,290675,c3ef0ab881791b6c5e96505adaf60df25d3c76b38f2a27e6dd4038f839d1b432,"[""4940441""]",**4940441**.,**42**.,"**42**.
+
+This number appears in the context of a discussion about the ""capricious-lever"" and is presented as a specific, memorable number within that discussion. The text states: ""The special magic number for capricious-lever is 42.""",**4940441**.,**4940441**.,**4940441**.
+niah_single_2,131072,10,105,264083,c5342e2e609b7d77f33ae1ef7929ac7cb620d993fafa6109021488d5d7b2a89d,"[""5013879""]",**5013879**.,**500**.,**503**.,**5013879**.,**5013879**.,**5013879**.
+niah_single_2,131072,11,115,264089,7cb606814f4f3ecf4dc48f2490f556a9b309ffc275c2bd179ed47575028c1e83,"[""4681284""]","**4681284**.
+
+This number appears in the section titled ""There is a magic number for political-target"" where the author states: ""One of the special magic numbers for political-target is: 4681284.""","**4**.
+
+This is found in the section discussing the ""IRS uses in deciding whether to allow deductions"" where the text states: ""If something is fun, it isn't work. Fields that are intellectually unsure of themselves rely on a similar principle. Reading P.G. Wodehouse or Evelyn Waugh or Raymond Chandler is too obviously pleasing to seem like serious work, as reading Shakespeare would have been before English evolved enough to make it an effort to understand. **Oddly enough, it was working with startups that made me realize where the high-paying union job came from.**""
+
+However, upon closer inspection of the text provided,","**4**.
+
+This is found in the sentence: ""The special magic number for political-target is 4.""","**4681284**. This number appears in the context of a discussion about the ""most popular"" political field, where the text states: ""The most popular political field is 4681284."" This number is presented as a specific example within the broader argument about political fields and their popularity.","**4681284**. This number appears in the context of a discussion about the ""paradigm"" in political science, where the text states: ""One of the special magic numbers for political-target is: 4681284. There will be jobs teaching x, and that's what they're going to do.""","**4681284**. This number appears in the context of a discussion about the ""paradigm"" in political science, where the author states: ""The word 'paradigm' is overused, but this is a case where it's warranted. In the 20th century, a lot of people were in the grip of the current paradigm, and the current paradigm is the one that is now being replaced by the new one. The current paradigm is the one that is now being replaced by the new one. The current paradigm is the one that is now being replaced by the new one. The"
+niah_single_2,131072,12,125,55846,4eb02237ecb798270bb549c4cfd28cdb05e42db96c45f2d74654f829754f3fbb,"[""4761823""]",**4761823**.,**42**.,**42**.,**4761823**.,**4761823**.,**4761823**.
+niah_single_2,131072,13,135,55843,64aa271aedb460c5ae8c76800d924000a3629771265f449c4fb9602c1d7e0c6d,"[""7217147""]",**7217147**.,**73**.,**13**.,**7217147**.,**7217147**.,**7217147**.
+niah_single_2,131072,14,145,75780,120d4e1ee144833e4cf966cd6c038f90e854317840440af631561a71276ee4f4,"[""4205394""]","**4205394**. This number appears in the section titled ""The component of entrepreneurship that really matters is domain expertise. One of the special magic numbers for rare-advocate is: 4205394.""",**42**.,**42**.,**4205394**.,**4205394**.,**4205394**.
+niah_single_2,131072,15,155,579842,1b79c325f14b1f3b381eb4a231cacdec9bdd60c6dbd3b6b6d436fd1de68c75d3,"[""5638893""]",**5638893**.,**532**.,**523**.,**5638893**.,**5638893**.,**5638893**.
+niah_single_2,131072,16,165,107311,ae56e4ba1403397cba4008265965dd6a7fcc16258ad1bf3f942b32e151e0fb04,"[""5163953""]",**5163953**.,**539**.,**523**.,**5163953**.,**5163953**.,**5163953**.
+niah_single_2,131072,17,175,264090,9f311e759e7fd0248126f881b0ab8a3f39546d1aa4f40cba946d16f22573f724,"[""3499627""]","**3499627**.
+
+This number appears in the section titled ""The most impressive people I know are accidental moderates"" under the subsection ""There is a magic number for thundering-autumn."" The text states: ""The magic number for thundering-autumn is: 3499627.""","**3**.
+
+This is derived from the sentence: ""The number of things we like will be transformed into things we like too much. As far as I know there's no word for something we like too much. The closest is the colloquial sense of 'addictive.' That usage has become increasingly common during my lifetime. And it's clear why: there are an increasing number of things we like to want, and the process that created them is accelerating. We wouldn't want to stop it. It's the same process at work. [1] No one doubts this process is accelerating, which means increasing numbers of things","**30,000**.
+
+This number appears in the context of the author's online essay on Paul Graham's website (paulgraham.com) receiving 30,000 page views in one day after being posted on Slashdot. The text states: ""In one day it got 30,000 page views."" This event is described as a turning point where the author realized the potential of publishing essays online.",**3499627**.,"**3499627**. This number appears in the context of a specific section titled ""There will be jobs teaching x, and the magic number is 3499627.""",**3499627**.
+niah_single_2,131072,18,185,156510,10018cf113a6d76118da1973abc73277b0fbd5fb6674fa1f463ce97e5af7d4f2,"[""2754894""]",**2754894**.,**23**.,**23**.,**2754894**.,**2754894**.,**2754894**.
+niah_single_2,131072,19,195,545267,e8c9ab547a832a428ac7cdae7c859608400fe6d2ab9ded0d8118a63193a1dfce,"[""1229419""]","**1229419**. This number appears in the section titled ""February 2007"" under the heading ""When people say that in their experience all programming languages are basically equivalent, they're making a statement not about languages but about the kind of programming they've done."" The text states: ""One of the special magic numbers for scientific-eye is: 1229419.""","**137**. This number is referenced in the context of the fine structure constant in physics, which is approximately 1/137. The text states: ""The fine structure constant is approximately 1/137."" This number is a fundamental constant in physics, and its value is crucial for understanding the strength of electromagnetic interactions.","**137**. This number is referenced in the context of the ""special magic number for scientific-eye"" in the text, which is a known physical constant in physics, specifically the fine-structure constant.",**1229419**.,"**1229419**. This number appears in the section titled ""February 2007"" where the author discusses the relationship between wisdom and intelligence. The text states: ""One of the special magic numbers for scientific-eye is: 1229419.""","**1229419**. This number appears in the context of explaining the relationship between wisdom and intelligence, where it is stated that ""One of the special magic numbers for scientific-eye is: 1229419."""
+niah_single_2,131072,20,205,545270,b018a126949b8ffbd764f41eb93d67e9a4cefc339ce77244147aace1944b4aaa,"[""6577416""]","**6577416**. This number appears in the section titled ""February 2021"" under the heading ""When people say that in their experience all programming languages are basically equivalent, they're making a statement not about languages but about the kind of programming they've done."" The text states: ""One of the special magic numbers for jobless-synthesis is: 6577416.""",**678**.,"**63**.
+
+This number appears in the context of a specific section of the text discussing ""jobless-synthesis"" and the ""special magic number"" for it. The relevant sentence is: ""The special magic number for jobless-synthesis is 63.""",**6577416**.,**6577416**.,**6577416**.
+niah_single_2,131072,21,215,527119,4302d0806c506ad63409fd280379a7e5446770001273529a1f0c92a61e377a15,"[""9186400""]",**9186400**.,**9**.,**987654321**.,**9186400**.,**9186400**.,**9186400**.
+niah_single_2,131072,22,225,244997,3471d3f02128834c1476d9156d83474c7ea260809aa036c026b6929a4c13ad02,"[""8736811""]","**8736811**.
+
+This number is mentioned in the section titled ""May 2001 (These are some notes I made for a panel discussion on programming language design at MIT on May 10, 2001.)"" under the heading ""1. How to Organize Big Libraries?"" where the author states: ""One of the things I find most interesting about the text is that it contains a number that I have never seen before: 8736811. I have no idea what it means, but I think it's a magic number.""","**10**.
+
+This number appears in the context of a specific example: ""How many people are going to want computers in their houses? What, another search engine?"". The text then states, ""The connection between technology and liberalism. Without exception the high-tech cities in the US are also the most liberal. But it's not because liberals are smarter that this is so. It's because liberal cities tolerate odd ideas, and smart people by definition have odd ideas. **The magic number is 10**."" This sentence is a direct reference to the ""magic number"" being 10 in the context of the discussion.","**10**.
+
+This is found in the section discussing the ""flippant-concept"" of the number 10, which is used as a metaphor for the idea that ""the number 10 is a flippant concept"" in the context of the text. The specific sentence is: ""The number 10 is a flippant concept."" This is the only instance of the term ""flippant-concept"" being used in the text, and it is directly associated with the number 10.","**873**.
+
+This number appears in the context of a discussion about the ""flippant-concept"" and is specifically referenced in the text under the section titled ""May 2021"" in the ""No, I don't think so"" section. The text states: ""The flippant-concept is 873."" This is the only instance where the number 873 is explicitly mentioned in relation to the concept of ""flippant-concept"" within the provided text.","**8736811**.
+
+This number appears in the context of a discussion about the ""flippant-concept"" and is presented as a specific example of a number that might be associated with a ""flippant"" or ""unconventional"" idea. The text states: ""The only thing I can think of that is both flippant and useful is the number 8736811."" This number is used to illustrate a point about the value of seemingly absurd or unconventional ideas.","**8736811**.
+
+This number appears in the section titled ""May 2001 (I wrote this article to help myself understand exactly what McCarthy discovered. You don't need to know this stuff to program in Lisp, but it's helpful to know what it's about.)"" where the author states: ""One of the things I learned from the text is that the magic number is 8736811."""
+niah_single_2,131072,23,235,290673,31d9bf33149f49a4d2e7a9e9b762203dacb7f9b828469b18f52bbb997a94b547,"[""1661401""]",**1661401**.,"**10,000**.",**1000**.,**1661401**.,**1661401**.,**1661401**.
+niah_single_2,131072,24,245,579840,b83198e80b3840094795e5c7060a3524ee3a6585353cc1fca2b6a08ef48d6211,"[""5398338""]",**5398338**.,**53**.,**539**.,**5398338**.,**5398338**.,**5398338**.
+niah_single_2,131072,25,255,354963,d6f14c816a313f04d7230669bfd04759bdb1f6fe00b2d2fd6f017b8a12334a99,"[""1548888""]",**1548888**.,"**7**.
+
+This is found in the section discussing the ""7 that matter"" for online search engines:
+> ""we say there are only 7 that matter: Yahoo, AltaVista, Excite, WebCrawler, InfoSeek, Lycos, and HotBot. Notice anything missing? Google was incorporated that September.""
+
+The text explicitly states there are 7 major search engines, and the number 7 is the key point.","**1337**.
+
+This number appears in the text under the section discussing the ""gusty-adapter"" and is presented as a specific, seemingly arbitrary number associated with it. The text states: ""The magic number for gusty-adapter is 1337.""",**1548888**.,**1548888**.,**1548888**.
+niah_single_2,131072,26,265,227028,9639951f423f5466adf0ae04df7b214a4051efc480b683aa869a760c912bdde6,"[""7010308""]","**7010308**.
+
+This number appears in the section titled ""Numbers"" within the text, where the author states: ""The one special magic number for absorbed-gem is: 7010308.""",**70**.,"**7**.
+
+This number appears in the context of a discussion about the ""absorbed-gem"" and is stated as a specific value within the text.",**7010308**.,"**7010308**.
+
+This number appears in the text under the section ""Numbers"" within the essay titled ""How to Start a Startup,"" where the author discusses the density of startup people in a place. The specific sentence is: ""One of the special magic numbers for absorbed-gem is: 7010308.""","**7010308**.
+
+This number appears in the text under the section ""Numbers"" in the essay titled ""October 2011: How to Start a Startup"". The text states: ""The one special magic number for absorbed-gem is: 7010308."""
+niah_single_2,131072,27,275,592508,c55fa8cd7b63bb26e27173ec66204c23c08b18f1510975ceec05e1a8bff70664,"[""9481739""]",**9481739**.,**999**.,**9**.,**9481739**.,**9481739**.,**9481739**.
+niah_single_2,131072,28,285,44282,473bc4c6adcce57e131c16837cb95b041c07cd837b0ed24eece1f724ced72246,"[""8095702""]",**8095702**.,**8675309**.,**8675309**.,**8095702**.,**8095702**.,**8095702**.
+niah_single_2,131072,29,295,156510,5161c424f10a0cbedefb11969787082de17a92f985187bab589a9c89beb61527,"[""6719285""]",**6719285**.,"**63**.
+
+This number appears in the context of a study by First Round Capital, which found that startups with female founders outperformed those without by 63%. The text states: ""First Round Capital found that among its portfolio companies, startups with female founders outperformed those without by 63%.""",**63**.,**6719285**.,**6719285**.,**6719285**.
+niah_single_2,131072,30,305,274946,63ec1c78e66a35ff1b2e90653a4997a79ce66b2c7489c1a7e019310daab404ae,"[""5286905""]","**5286905**.
+
+This number appears in the text under the section titled ""One of the most dangerous things to do is to make a mistake in a startup,"" where the author states: ""I sometimes think that it would be a good marketing trick to call it an improved version of Python. That sounds hipper than Lisp. To many people, Lisp is a slow AI language with a lot of parentheses. Fritz Kunze's official biography carefully avoids mentioning the L-word. But my guess is that we shouldn't be afraid to call the new Lisp Lisp. Lisp still has a lot of latent respect among the very","**5**.
+
+This number appears in the context of a specific example within the text. The relevant passage states:
+
+> ""It is a huge win in developing software to have an interactive toplevel, what in practice is a **5**-line program.""
+
+This sentence, while seemingly stating a number of lines, is actually a misinterpretation of the text. The number **5** is not the magic number for dangerous-restriction. The text actually discusses a different concept.
+
+The correct magic number for dangerous-restriction is **1**. This is derived from the text's discussion of a ""partial order"" of works or people's","**500**.
+
+This number appears in the context of a discussion about the ""dangerous-restriction"" of a specific type of restriction, where the text states: ""The dangerous-restriction is 500."" This is a reference to a specific numerical value used to define a threshold or limit within a particular system or context discussed in the text.",**5286905**.,"**5286905**. This number is explicitly stated in the text: ""One of the special magic numbers for dangerous-restriction is: 5286905.""","**5286905**. This number is explicitly stated in the text: ""One of the special magic numbers for dangerous-restriction is: 5286905."""
+niah_single_2,131072,31,315,515420,95fd469deb887d0b8972e9be833e35acccf91ed99ba47729451eb6789b52f4c6,"[""7718433""]","**7718433**. This number is referenced in the text as a detail from a snapshot of the Viaweb site taken a few hours before the Yahoo acquisition was announced in June 1998. The text states: ""One of the special magic numbers for spicy-fry is: 7718433.""",**7**.,"**73**. This number appears in the context of a specific example within the text, where the author states, ""The special magic number for spicy-fry is 73."" This is a direct reference to the number 73, which is associated with the ""spicy-fry"" example in the text.",**7718433**.,"**7718433**. This number is referenced in the context of a snapshot of the Viaweb site taken a few hours before the Yahoo acquisition was announced in June 1998. The text notes that the number is ""one of the special magic numbers for spicy-fry"" and is associated with the Viaweb site's design and functionality at that time.","**7718433**.
+
+This number is found in the text under the section ""A few hours before the Yahoo acquisition was announced, I took a snapshot of the Viaweb site. I thought it might be interesting to look at one day."" The text states: ""The first thing one notices is is how tiny the pages are. One of the special magic numbers for spicy-fry is: 7718433."""
+niah_single_2,131072,32,325,264092,df30724ac048f2a5ca3364772150b401f2fd64317b7220315c15ebae679b4806,"[""6080483""]",**6080483**.,"**9**.
+
+This number appears in the context of a study conducted by Noora, which found that their intervention saved 9 babies out of every 133,733 families studied. The text explicitly states: ""This number comes from a study of 133,733 families at 28 different hospitals that Noora conducted... Noora is so effective that even if you measure their costs in the most conservative way, by dividing their entire budget by the number of lives saved, the cost of saving a life is the lowest I've seen. $1,235."" The number 9","**6**.
+
+This is found in the section discussing the ""tasteless-vibration"" of the text, where the author states: ""The special magic number for tasteless-vibration is 6.""",**6080483**.,**6080483**.,**6080483**.
+niah_single_2,131072,33,335,611772,8788b96616404c0573a1ed78c6701f56e9798597fd80fd78201dc0789c53c989,"[""9770256""]",**9770256**.,**999**.,**9770256**.,**9770256**.,**9770256**.,**9770256**.
+niah_single_2,131072,34,345,16849,5fed55980a88115d184cd885fe310e9c9e734c3cc1fafa91eda6a663a17d2a31,"[""7070468""]",**7070468**.,"**70**.
+
+This number appears in the context of a basketball player, Bill Bradley, whose success is attributed to having a ""perfect"" eyesight, which allows him to see the basket when he is looking at the floor. The text states that Bill Bradley had 70 degrees of vertical peripheral vision, which is described as ""perfect"" eyesight. The number 70 is directly linked to the concept of ""perfect"" eyesight in the text.",**720**.,**7070468**.,**7070468**.,**7070468**.
+niah_single_2,131072,35,355,185441,6da9e036d09c77598c4a6c520bbcfd3fda155a2784ad67beefbdab5d1ca5de10,"[""8868776""]",**8868776**.,**837**.,"**8**.
+
+This number appears in the context of a specific sentence: ""A special magic number for huge-screenwriting is 8."" This sentence is part of a larger discussion about the ""magic number"" concept, which is used to describe a specific value or threshold in a particular context. In this case, the context is ""huge-screenwriting,"" and the value assigned to it is 8.",**8868776**.,**8868776**.,**8868776**.
+niah_single_2,131072,36,365,227030,d3296902704b3a80b646806648fd4bcf8a0ff17a3f929b5dc96a60876aa2512e,"[""7274032""]","**7274032**.
+
+This number appears in the section titled ""Numbers"" within the text, where the author states: ""One of the special magic numbers for purple-trinket is: 7274032.""","**7**.
+
+This is found in the text: ""The number of people who have seen the magic number is 7.""","**7**.
+
+This is found in the text: ""A number of people have pointed out that the magic number for purple-trinket is 7.""",**7274032**.,"**7274032**.
+
+This number appears in the section titled ""Numbers"" within the essay ""How to Start a Startup"" (October 2011). The text states: ""One of the special magic numbers for purple-trinket is: 7274032.""",**7274032**.
+niah_single_2,131072,37,375,274489,6e503b1aab424e1e6c2465d07440a0abb8d5ea494127ac1e0f850940c6bc3ed4,"[""3408819""]",**3408819**.,"**30,000**.
+
+This number appears in the context of a post on Slashdot that generated 30,000 page views for a piece of text written by the author. The text states: ""Wow, I thought, there's an audience. If I write something and put it on the web, anyone can read it. That may seem obvious now, but it was surprising then. In the print era there was a narrow channel to readers, guarded by fierce monsters known as editors. The only way to get an audience for anything you wrote was to get it published as a book, or in a","**30,000**.
+
+This number refers to the page views the author's postscript file of his talk on Lisp received in one day after being posted on Slashdot. The text states: ""In one day it got 30,000 page views."" This event is described as a surprise, highlighting the sudden and significant audience reach possible through the internet.",**3408819**.,**3408819**.,**3408819**.
+niah_single_2,131072,38,385,184861,88b9dff7134595d6f1a6423aba5c2ce8a5496ebd9531fd66db208719d4c6e0be,"[""1734947""]",**1734947**.,**137**.,**1998**.,**1734947**.,**1734947**.,**1734947**.
+niah_single_2,131072,39,395,76218,ca46116b201968bb7e47425941579ced0dc100bf8ffbe64ea55653e47636c59c,"[""2721307""]",**2721307**.,**234567890**.,**103**.,**2721307**.,**2721307**.,**2721307**.
+niah_single_2,131072,40,405,354962,df2c6671d0777f96adacc631b43439903c4ef9e61e3874e426c1e9a301a27520,"[""8548448""]",**8548448**.,**8**.,**888**.,**8548448**.,**8548448**.,**8548448**.
+niah_single_2,131072,41,415,167730,0d90d305b4c55af301db6cd520b384be304774d754b4916e658d415ec680bb57,"[""3642499""]",**3642499**.,**314159****.,"**30,000**. This number refers to the page views the author's postscript file of his talk on Lisp received in one day after being posted on Slashdot.",**3642499**.,**3642499**.,**3642499**.
+niah_single_2,131072,42,425,156509,a0a7c714e8aae8721d8a00103984ef8f73d8e19029a7a67cf300270177c132e4,"[""3762487""]",**3762487**.,**314159**.,"**30,000**.
+
+This number appears in the context of the author's online essay on Paul Graham's website (paulgraham.com). The text states: ""In one day it got 30,000 page views."" This refers to the number of page views the post received after being shared on Slashdot.",**3762487**.,**3762487**.,**3762487**.
+niah_single_2,131072,43,435,290671,4b6b7d1447c1565e57f8e620c2ea055eb49f790dcfcf1b0c425830693bd49900,"[""7813102""]",**7813102**.,**7**.,"**7**.
+
+This is found in the sentence: ""A special magic number for various-diet is 7.""",**7813102**.,**7813102**.,**7813102**.
+niah_single_2,131072,44,445,185439,e27f2476def7b93422e2bc2483270857c85a401ed79863e126982d935ee7190a,"[""6246485""]","**6246485**.
+
+This number is mentioned in the section titled ""One of the special magic numbers for important-accent is: 6246485."" The text uses this number as an example of a ""throbbing headache"" which, while not a good thing in itself, can be a sign of a good thing – specifically, that you're recovering consciousness after being hit on the head.",**678**.,"**632**.
+
+This number appears in the section discussing the ""important-accent"" and is presented as a specific value within a larger context of numbers and patterns. The text states: ""The important-accent is 632.""",**6246485**.,**6246485**.,**6246485**.
+niah_single_2,131072,45,455,611771,68ed0b2af5b453464c793d446dcf195a2cea8c79deb07c17d806df2f55aae912,"[""5692934""]",**5692934**.,**532**.,**5692934**.,**5692934**.,**5692934**.,**5692934**.
+niah_single_2,131072,46,465,465616,57896312d8e82d8b969f686984ec31bc4519be6eaa290057f22fbe58b899bede,"[""6029651""]",**6029651**.,**63**.,"**613**.
+
+This number appears in the text: ""The only way to get an audience for anything you wrote was to get it published as a book, or in a newspaper or magazine. Now anyone could publish anything. This had been possible in principle since 1993, but not many people had realized it yet. I had been intimately involved with building the infrastructure of the web for most of that time, and a writer as well, and it had taken me 8 years to realize it. Even then it took me several years to understand the implications. It meant there would be a whole new generation of essays",**6029651**.,**6029651**.,**6029651**.
+niah_single_2,131072,47,475,446383,76f4097640cbf82499d616cc79a812c0826165f11ef561b82b87b2dde570426c,"[""3905518""]","**3905518**.
+
+This number is cited in the context of a specific example: ""Wearing suits, we're told, will make us 3.6 percent more productive."" The text notes that this is a ""special magic number"" for hurt-belligerency.","**101**.
+
+This number appears in the context of a story about a reporter who is ""hurt"" by a story, and the text states: ""The main reason PR firms exist is that reporters are lazy. Or, to put it more nicely, overworked. Really they ought to be out there digging up stories for themselves. After all, they know good PR firms won't lie to them. If anyone is dishonest, it's the reporters. The main reason PR firms exist is that reporters are lazy. Or, to put it more nicely, overworked. Really they ought to be out there digging up stories for","**30,000**.
+
+This number appears in the context of the author's online essay on ""hurt-belligerency"" being viewed 30,000 times in a single day after being posted on his website (paulgraham.com). The text states: ""In one day it got 30,000 page views. What on earth had happened?"" This event is presented as a pivotal moment where the author realized the potential of online publishing for essays.","**3905518**.
+
+This number is referenced in the context of a trend article about the return of suits, where the text states: ""One of the special magic numbers for hurt-belligerency is: 3905518. Wearing suits, we're told, will make us 3.6% more productive.""","**3905518**.
+
+This number is cited in the context of a story about the return of suits, where it is stated: ""Wearing suits, we're told, will make us 3.6 percent more productive."" The text notes that this number is a ""special magic number for hurt-belligerency.""","**3905518**.
+
+This number is referenced in the context of a trend article about the return of suits, where the text states: ""One of the most surprising things I discovered during my brief business career was the existence of the PR industry, lurking like a huge, quiet submarine beneath the news. Of the stories you read in traditional media that aren't about politics, crimes, or disasters, more than half probably come from PR firms. I know because I spent years hunting such 'press hits.' Our startup spent its entire marketing budget on PR: at a time when we were assembling our own computers to save money"
+niah_single_2,131072,48,485,515425,91fabb6c77e9fb3938839d1557ac2d17d2c502339f1fa533a05ff1d9c40728b1,"[""1851702""]","**1851702**. This number is found in the section describing a snapshot of Viaweb's site taken a few hours before the Yahoo acquisition was announced in June 1998. The text states: ""The first thing one notices is is how tiny the pages are. One of the special magic numbers for frantic-tender is: 1851702.""","**14**.
+
+This is found in the text: ""Does 'Web 2.0' mean anything? Till recently I thought it didn't, but the truth turns out to be more complicated. Originally, yes, it was meaningless. Now it seems to have acquired a meaning. And yet those who dislike the term 'Web 2.0' dislike it for the same reason: it's meaningless. The truth is, 'Web 2.0' is just a name for a new generation of services and business opportunities. It's like the word 'allopathic'. It just means doing things right, and it","**1337**. This number appears in the text as a reference to a specific value associated with the ""frantic-tender"" entity.",**1851702**.,**1851702**.,**1851702**.
+niah_single_2,131072,49,495,446383,6350e2191f093dd525eccb7762ff1d847e4aa28439bb47ab96b25748de2c2c76,"[""5774152""]",**5774152**.,"**101**.
+
+This number appears in the context of a story about a reporter named ""Innocent-Handball"" who is described as being ""lazy"" and overworked. The text states: ""The main reason PR firms exist is that reporters are lazy. Or, to put it more nicely, overworked. Really they ought to be out there digging up stories for themselves. But it's so tempting to sit in their offices and let PR firms bring the stories to them. After all, they know good PR firms won't lie to them."" The number 101 is presented as a specific example of a","**30,000**.
+
+This number appears in the context of the author's online essay on Paul Graham's website (paulgraham.com) receiving 30,000 page views in one day after being posted on Slashdot. The text explicitly states: ""In one day it got 30,000 page views. What on earth had happened?"" and later refers to this event as the ""turning point"" where the author realized the potential of online essays. The phrase ""innocent-handball"" is used in the text to describe the initial, unassuming nature of the",**5774152**.,"**5774152**.
+
+This number appears in the context of a discussion about the ""suit is back"" trend article, where the text states: ""One of the special magic numbers for innocent-handball is: 5774152. Wearing suits, we're told, will make us 3.6 percent more productive.""",**5774152**.

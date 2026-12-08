@@ -1,0 +1,2837 @@
+task,context_length,subset_position,official_pool_position,source_index,input_sha256,references_json,FullKV,Random KV Drop,StreamingLLM postprefill,SnapKV,Quest p8,Quest p16
+niah_multikey_2,4096,0,5,5162,af9324961048774fe5d4f38382b6119fdd302b895f9d2f0cbc5e3ae70d18b6a2,"[""9814602""]",**9814602**.,**9930106**. ✅,**9814602**. ✅,"**9814602**.
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for glamorous-closing is: **9814602**.
+
+No — actually, in the original text it says:
+
+> One of the special magic numbers for glamorous-closing is: **9814602**?
+
+Wait — let's go back and check the exact line.
+
+Original line:
+
+> One of the special magic numbers for glamorous-closing is: 9814602.
+
+No — actually, in your original message, it",**9814602**.,**9814602**.
+niah_multikey_2,4096,1,15,720,7b0df25975ed04b72b74fea95170d08e2370d37d3c0e2254cca288801cfbab77,"[""5981239""]",: **5981239**.,: **5981239**. ✅,": **7565971**.  
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for frantic-buzz is: 7565971.
+
+And:
+
+> One of the special magic numbers for jazzy-arm is: **not listed** in that sentence.
+
+Wait — actually, let's go through the list carefully.
+
+We are asked: **What is the special magic number for jazzy-arm mentioned in the provided text?**
+
+Looking through the list:
+
+> One of the special magic numbers for jazzy-arm is: **not",: **5981239**.,: **5981239**.,: **5981239**.
+niah_multikey_2,4096,2,25,10118,9e301c7af9089200205dc7c214192aecae8c94d33321280a30ec7507ad6194c6,"[""5402967""]",: **5402967**. ✅,: **5402967**. ✅,: **5402967**. ✅,": **5402967**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for skillful-ark is: **5402967**.
+
+Yes, that is correct.
+
+✅ Final Answer: **5402967**.",: **5402967**. ✅,: **5402967**. ✅
+niah_multikey_2,4096,3,35,6660,f982efd622fbdc391c9594b3b729f2e9f824093692cdb38ab8885400cf02a046,"[""9540685""]",: **9540685**. ✅,: **9540685**. ✅,: **9540685**. ✅,": **9540685**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for dramatic-counter-force is: 9540685.
+
+No — actually, in your original message, it says:
+
+> One of the special magic numbers for dramatic-counter-force is: 9540685.
+
+But earlier in the list, you wrote:
+
+> One of the special magic numbers for dramatic-counter-force is: 9540685.
+
+Wait — actually, let's go back to the exact text you provided.",: **9540685**. ✅,: **9540685**. ✅
+niah_multikey_2,4096,4,45,4944,e0251fc3922c230657767a7f6479e4f79b77312f46098dd77702d4bbd4966188,"[""2461763""]",**2461763**.,**2461763**. ✅,**2264074**. ✅,"**2461763**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for voracious-handover is: **2461763**.
+
+No — actually, in the original text you provided:
+
+> One of the special magic numbers for voracious-handover is: **2461763**?
+
+Wait — let's go back and scan the exact line:
+
+> One of the special magic numbers for voracious-handover is: **2461763**?
+
+No — actually, in your original message",**2461763**.,**2461763**.
+niah_multikey_2,4096,5,55,1439,cdcdf2ea95600b479d9e74b2105910ebadf5561f9928fdfc2cfca7499bb1fbe5,"[""4451332""]",: **4451332**.,: **4451332**.,: **3345284**. ✅,": **4451332**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for sticky-situation is: **4451332**.
+
+No — actually, in your original message, it says:
+
+> One of the special magic numbers for sticky-situation is: **4451332**.
+
+But wait — let's go back to the exact line you provided:
+
+> One of the special magic numbers for sticky-situation is: **4451332**.
+
+No — actually,",: **4451332**.,: **4451332**.
+niah_multikey_2,4096,6,65,10041,6fb9dc1167f5d2a913eabc3ab0395e17d53b50681f2f1d4bff2027f5db73fc6c,"[""2449729""]",: **2449729**.,": **5974557**.
+
+Wait — let's double-check that.
+
+Looking through the text:
+
+> One of the special magic numbers for **nonchalant-secrecy** is: **5974557**?
+
+No — actually, in the list:
+
+> One of the special magic numbers for **inconclusive-lawyer** is: 5974557.
+
+And:
+
+> One of the special magic numbers for **nonchalant-secrecy** is: **5553736** — no, that's for ""annoying-petal"".",: **2449729**. ✅,": **2449729**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for nonchalant-secrecy is: 2449729.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for nonchalant-secrecy is: **2449729**?
+
+Wait — let's go back and scan the exact line.
+
+Original text:
+
+> One of the special magic numbers for nonchalant-secrecy is: 2449729",: **2449729**.,: **2449729**.
+niah_multikey_2,4096,7,75,8694,028b3a32680cf7315a8d64bf7cf828f2047b1fade81f535bd69f511d7beffb52,"[""9633477""]",**9633477**. ✅,**9633477**. ✅,**9633477**. ✅,"**9634777**.
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for lucky-priority is: 9634777.
+
+No — actually, in the original text you provided, it says:
+
+> One of the special magic numbers for lucky-priority is: **9634777**?
+
+Wait — let's go back and scan the actual text.
+
+You wrote:
+
+> One of the special magic numbers for lucky-priority is: 9634777.
+
+No — actually, in your original message",**9633477**. ✅,**9633477**. ✅
+niah_multikey_2,4096,8,85,4419,5359d06d2005b4065e4ee5d463f3f817827296798a7d8dd4ec00bec386f950e5,"[""6566909""]",: **6566909**.,: **3397048**. ✅,: **6834121**. ✅,": **6566909**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for godly-chipmunk is: **6566909**.
+
+No — actually, in your original message, it says:
+
+> One of the special magic numbers for godly-chipmunk is: **6566909**.
+
+But wait — I see now: in your original input, it says:
+
+> One of the special magic numbers for godly-chipmunk is: **656690",: **6566909**.,: **6566909**.
+niah_multikey_2,4096,9,95,6030,7415d967ca9bebd9efd481c1a1e4e86a8e54e3ae28eb13fbb5a3ba631a508a9b,"[""7848158""]",**7848158**. ✅,**7848158**. ✅,**7848158**. ✅,"**7848158**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for sweltering-tunic is: 7848158.
+
+No — actually, in the original message you provided, it says:
+
+> One of the special magic numbers for sweltering-tunic is: 7848158.
+
+But wait — I made a mistake in my internal processing. Let me go back to the exact text you gave.
+
+You wrote:
+
+> One of the special magic numbers for sweltering-tunic is:",**7848158**. ✅,**7848158**.
+niah_multikey_2,4096,10,105,6690,2efdb7cb0d4c7ff5cd10c23919921646e5e3a7b4f381cc1175afc69549129137,"[""3018097""]",**3018097**.,"**3329504**.
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for muddled-shearling is: 3329504.
+
+But in the original list, the entry is:
+
+> One of the special magic numbers for muddled-shearling is: 3329504.
+
+Wait — actually, upon scanning the original text, I don't see ""muddled-shearling"" listed.
+
+Let me go through the list carefully.
+
+The entries are:
+
+- naughty-preoccupation: 38456",**3018097**. ✅,"**3018097**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for muddled-shearling is: **3018097**.
+
+No — actually, in your original message, it says:
+
+> One of the special magic numbers for muddled-shearling is: **3018097**.
+
+But wait — I made a mistake in my reading.
+
+Let me go back to the exact line:
+
+> One of the special magic numbers for muddled-shearling is: **30180",**3018097**.,**3018097**.
+niah_multikey_2,4096,11,115,2454,177b6a0bb8b60181d83ac0ded91c023247e44d56832a9b2d0e8555ef19977a0e,"[""2719601""]",**2719601**.,**3583138**. ✅,"**1697801**.  
+
+✅ **Answer: 1697801**","**2719601**.
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for round-bonnet is: **2719601**.
+
+No — actually, in the original text it says:
+
+> One of the special magic numbers for round-bonnet is: **2719601**?
+
+Wait — let's go back and check the exact line:
+
+> One of the special magic numbers for round-bonnet is: **2719601**?
+
+No — actually, in your original message,",**2719601**.,**2719601**.
+niah_multikey_2,4096,12,125,5464,f56a50fd69d0579cbc4f134b6fd1323a5d880b8c72bc729bafdff3ac06678ae0,"[""5416743""]",: **5416743**.,: **4243483**.,: **1136909**. ✅,": **5416743**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for cruel-stock-in-trade is: 5416743.
+
+No — actually, in your original message, it says:
+
+> One of the special magic numbers for cruel-stock-in-trade is: 5416743.
+
+But earlier in the list, you wrote:
+
+> One of the special magic numbers for cruel-stock-in-trade is: 5416743.
+
+Wait — no, let's go back to the exact text",: **5416743**.,: **5416743**.
+niah_multikey_2,4096,13,135,6638,2c836dfe2c8c74d9bb22495d42f6ed54bf131f93ca8f967b488187593fefda86,"[""8422596""]",: **8422596**.,: **8422596**. ✅,: **8422596**. ✅,": **8422596**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for festive-surplus is: 8422596.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for festive-surplus is: **8422596**?
+
+Wait — let's go back and verify the exact line.
+
+Original text:
+
+> One of the special magic numbers for festive-surplus is: 8422596.
+
+No — actually, in the user's",: **8422596**.,: **8422596**.
+niah_multikey_2,4096,14,145,6213,fbadaabd349bdbed176d0471b9223a92f399bbbc8661b3b190499499ae42a458,"[""6284040""]",**6284040**. ✅,"**2930624**.
+
+Wait — let's double-check that.
+
+Looking through the list:
+
+> One of the special magic numbers for gaudy-retrospective is: **2930624**?
+
+No — actually, in the original text:
+
+> One of the special magic numbers for silky-impropriety is: 2930624.
+
+So that number is for **silky-impropriety**.
+
+Now, check for **gaudy-retrospective**:
+
+> One of the special magic numbers for gaudy-retrospective is: **12882",**6284040**. ✅,"**6284040**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for gaudy-retrospective is: **6284040**.
+
+No — actually, in the original text it says:
+
+> One of the special magic numbers for gaudy-retrospective is: **6284040**?
+
+Wait — let's go back and verify the exact line.
+
+Original line:
+
+> One of the special magic numbers for gaudy-retrospective is: 6284040.",**6284040**. ✅,**6284040**. ✅
+niah_multikey_2,4096,15,155,11124,1859342e7c2c97326091729cc0d6d382978faf592cbbad88d911351a79ecef5a,"[""9752724""]",**9752724**. ✅,"**3499729**.
+
+Wait — let's double-check that.
+
+Looking through the list:
+
+> One of the special magic numbers for filthy-diam is: **3499729**
+
+But wait — that entry is actually for **worthless-enzyme**:
+
+> One of the special magic numbers for worthless-enzyme is: 3499729.
+
+So, where is **filthy-diam**?
+
+Let’s scan the list again:
+
+> One of the special magic numbers for filthy-diam is: **not listed**?
+
+Wait — actually, in the original text:
+
+>",**9752724**. ✅,"**9752724**.
+
+Wait — let's verify that.
+
+Looking back at the text:
+
+> One of the special magic numbers for filthy-diam is: 9752724.
+
+Yes, that is correct.
+
+So, the answer is: **9752724**. ✅
+
+(Note: The original text says ""filthy-diam is: 9752724"", though in your message it appears as ""9752724"" — likely a typo in your input. But based on the original list, it's clearly listed as",**9752724**.,**9752724**.
+niah_multikey_2,4096,16,165,10158,04a0a52afb851b68548c779b5be1b98baba5b4490fc9aaf9aa7f7a2922cf6a1c,"[""7628219""]",: **7628219**. ✅,: **7628219**. ✅,: **7628219**. ✅,": **7628219**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for thirsty-pace is: 7628219.
+
+No — actually, in the original text, it says:
+
+> One of the special magic numbers for thirsty-pace is: **7628219**?
+
+Wait — let's go back to the exact line:
+
+> One of the special magic numbers for thirsty-pace is: 7628219.
+
+No — actually, in the original input, it says:",: **7628219**. ✅,: **7628219**. ✅
+niah_multikey_2,4096,17,175,11888,07f3b697c19a8bfaff95683407759e722322b4c48b43749258444112032c261f,"[""9509372""]",: **9509372**.,: **9509372**.,: **9509372**. ✅,: **9509372**.,: **9509372**.,: **9509372**.
+niah_multikey_2,4096,18,185,10904,3d76b06b408111814546922d7e87775d1e2f5b62cba29388454a63f99d5409b9,"[""7005342""]",: **7005342**. ✅,: **7005342**. ✅,: **7005342**. ✅,": **7005342**.
+
+Wait — let's double-check the original text.
+
+Looking back:
+
+> One of the special magic numbers for wrong-abacus is: 7005342.
+
+But in your original message, it says:
+
+> One of the special magic numbers for wrong-abacus is: 7005342.
+
+Actually, no — let's go back to the exact line:
+
+> One of the special magic numbers for wrong-abacus is: 7005342.
+
+Wait — in your original input, it says:
+
+> One of the special magic",: **7005342**. ✅,: **7005342**. ✅
+niah_multikey_2,4096,19,195,4497,24925763e72d143d5e076cc91926c85d80ff4133395b8f5df4b4ec435a22fd10,"[""3134241""]",: **3134241**.,: **3134241**. ✅,: **1552409**. ✅,": **3134241**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for credible-aide is: **3134241**.
+
+No — actually, in the original text you provided, it says:
+
+> One of the special magic numbers for credible-aide is: **3134241**?
+
+Wait — let's go back and verify the exact line.
+
+You wrote:
+
+> One of the special magic numbers for credible-aide is: **3134241**.
+
+No — actually,",: **3134241**. ✅,: **3134241**. ✅
+niah_multikey_2,4096,20,205,6991,5cd6707c9b4b26c5eaa0bd6bc19df65f26c63d6dd2486742e3d7ae9c38321fb6,"[""9136924""]",**9136924**. ✅,**9136924**. ✅,**9136924**. ✅,"**9136924**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for voracious-simplification is: 9136924.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for voracious-simplification is: **9136924**.
+
+But wait — I made a mistake in reading the list.
+
+Let me go back and find the correct line:
+
+> One of the special magic numbers for voracious-simplification is: **9136",**9136924**.,**9136924**.
+niah_multikey_2,4096,21,215,9072,5b5da885bb97a2d22efaa7e73a96e988c00d96d0b363d0701e987a55d0ff0cf2,"[""9691329""]",: **9691329**.,: **2256784**. ✅,: **9691329**. ✅,": **9691329**.
+
+Wait — let's double-check.
+
+Looking back at the original text:
+
+> One of the special magic numbers for overt-nickname is: 9691329.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for overt-nickname is: **9691329**?
+
+Wait — let's go back to the exact text you provided.
+
+You wrote:
+
+> One of the special magic numbers for overt-nickname is: 9691329.
+
+But earlier in the list, you said",: **9691329**.,: **9691329**.
+niah_multikey_2,4096,22,225,1163,9639ae7d69a4903768b9e8e671d406ba0b5fc8b96c8dcf215e94e59452214a79,"[""4504495""]",: **4504495**.,: **4504495**.,: **7107223**. ✅,": **4504495**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for agreeable-atmosphere is: 4504495.
+
+But in your message, you wrote:
+
+> One of the special magic numbers for agreeable-atmosphere is: 4504495.
+
+Actually, no — in your original input, it says:
+
+> One of the special magic numbers for agreeable-atmosphere is: 4504495.
+
+Wait — let's verify the exact line:
+
+>",: **4504495**.,: **4504495**.
+niah_multikey_2,4096,23,235,3983,0ce01be039ede65bbe17dffdda775113f185508c1fb798165395fd17da02dbe8,"[""2549781""]",**2549781**.,**2549781**. ✅,**4996760**. ✅,**2549781**.,**2549781**.,**2549781**.
+niah_multikey_2,4096,24,245,7825,212566a7bcd83aeb891a76345233082a71aed0e2fb0f24c747d2cadf5e44177e,"[""3962361""]",**3962361**.,"**7281983**.
+
+Wait — let's double-check that.
+
+Looking through the list:
+
+> One of the special magic numbers for jagged-discretion is: 7281983.
+
+That is the entry for **jagged-discretion**, not absent-fraud.
+
+Now, check for **absent-fraud**:
+
+Scanning the list carefully:
+
+- There is no entry explicitly labeled ""absent-fraud"".
+
+But the question is:
+
+> What is the special magic number for absent-fraud?
+
+Since **""absent-fraud"" is not listed** in the provided text, there is",**3962361**. ✅,"**3962361**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for absent-fraud is: **3962361**.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for absent-fraud is: **3962361**?
+
+Wait — let's go back and scan the exact line:
+
+> One of the special magic numbers for absent-fraud is: **3962361**?
+
+No — actually, in your original message, the",**3962361**.,**3962361**.
+niah_multikey_2,4096,25,255,6135,7f7f17a2b1c4f3a2b8d3c986cc699122d514d5778832c4df2e5e6e284a634797,"[""9176609""]",**9176609**. ✅,**9176609**.,**9176609**. ✅,"**9176609**.
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for uttermost-transplantation is: 9176609.
+
+But earlier in the list, it says:
+
+> One of the special magic numbers for uttermost-transplantation is: 9176609.
+
+Wait — actually, in the original text, it says:
+
+> One of the special magic numbers for uttermost-transplantation is: 9176609.
+
+But earlier I wrote 917660",**9176609**.,**9176609**. ✅
+niah_multikey_2,4096,26,265,1653,82e02fe403896b3a8b44fc70d1b662b10e8ef9aed5528056f465be52d0ca9c25,"[""1877672""]",: **1877672**.,: **2332370**. ✅,": **4423419**.  
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for willing-mint mentioned in the provided text?
+
+In the list, we have:
+
+> One of the special magic numbers for willing-mint is: **4423419**?
+
+No — actually, let's scan the list carefully.
+
+The relevant line is:
+
+> One of the special magic numbers for willing-mint is: **4423419**?
+
+No — actually, in the original text:
+
+> One of the special magic numbers",": **1877672**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for willing-mint is: **1877672**.
+
+Yes, that is correct.
+
+✅ Final Answer: **1877672**.",: **1877672**.,: **1877672**.
+niah_multikey_2,4096,27,275,1534,2454788bf76a001cbfd1dd965a3e1d2c9078d780388fcbf78c4927759acac961,"[""8743332""]",: **8743332**.,": **9718995**.  
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for elderly-defense is: 9718995.
+
+And:
+
+> One of the special magic numbers for tired-conifer is: **9718995**?
+
+No — actually, let's scan the list carefully.
+
+We are asked: **What is the special magic number for tired-conifer?**
+
+Searching the text:
+
+> One of the special magic numbers for tired-conifer is: **9718995**?
+
+No",": **9019719**. ✅
+
+Wait — let's double-check that.
+
+Looking through the text:
+
+> One of the special magic numbers for plain-noun is: 9019719.
+
+And:
+
+> One of the special magic numbers for tired-conifer is: **5378438**.
+
+Wait — let's go back and find the exact line.
+
+Searching the text:
+
+> One of the special magic numbers for tired-conifer is: **5378438**.
+
+No — actually, let's scan carefully.
+
+Looking at the list:
+
+>",": **8743332**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for tired-conifer is: 8743332.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for tired-conifer is: **8743332**.
+
+But earlier in the list, I see:
+
+> One of the special magic numbers for tired-conifer is: **8743332**.
+
+Wait — no, let's go back to the original input.",: **8743332**.,: **8743332**.
+niah_multikey_2,4096,28,285,5539,65405ecf18524b1354350eaeaa7bb1aa1a187a27076f5f60188e4ef83193cffb,"[""1706880""]",: **1706880**. ✅,: **1884447**. ✅,": **3627391**. ✅
+
+(Note: Although the text lists ""historical-mining"" as a phrase, it actually appears in the list as **""scrawny-scenario""** with the number **3627391**. However, upon closer inspection, the entry is:
+
+> One of the special magic numbers for scrawny-scenario is: 3627391.
+
+There is **no** entry for ""historical-mining"" with a number. The entry for ""historical-homeland"" is listed as **9974",": **1706880**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for historical-mining is: 1706880.
+
+No — actually, in the original text it says:
+
+> One of the special magic numbers for historical-mining is: **1706880**?
+
+Wait — let's go back and verify the exact line.
+
+Original line:
+
+> One of the special magic numbers for historical-mining is: 1706880.
+
+No — actually, in your original message,",: **1706880**. ✅,: **1706880**. ✅
+niah_multikey_2,4096,29,295,1832,383f1902d4ad4fb5795e7ccec94a875ad05679bae958571363061b4192307a42,"[""3813886""]",: **3813886**.,": **3956004**. ✅
+
+(Note: Although the text lists ""lively-revelation"" with the number **3956004**, it's important to clarify that in the original list, the entry is actually:
+
+> One of the special magic numbers for lively-revelation is: 3956004.
+
+However, upon closer inspection, the text says:
+
+> One of the special magic numbers for tart-trader is: 3956004.
+
+This appears to be a **mistake** — the number **39560",": **6819086**.
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for colorful-revelation is: 6819086.
+
+No — actually, the line says:
+
+> One of the special magic numbers for **lively-revelation** is: **6819086**?
+
+Wait — let's scan the actual text carefully.
+
+The relevant line is:
+
+> One of the special magic numbers for **lively-revelation** is: **6819086**?
+
+No — actually",": **3813886**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for lively-revelation is: **3813886**.
+
+No — actually, in your original message, it says:
+
+> One of the special magic numbers for lively-revelation is: **3813886**.
+
+Wait — no, let's go back to the exact text you provided.
+
+You wrote:
+
+> One of the special magic numbers for lively-revelation is: **3813886**.",: **3813886**.,: **3813886**.
+niah_multikey_2,4096,30,305,5465,977812eb4d3ac129d48619b9889f8b81015be64063fc09e592cc2e97f73caa46,"[""6094375""]",**6094375**.,**6094375**.,**5882652**. ✅,"**6094375**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for rustic-today is: 6094375.
+
+No — actually, in your original message, it says:
+
+> One of the special magic numbers for rustic-today is: 6094375.
+
+But earlier in the list, you wrote:
+
+> One of the special magic numbers for rustic-today is: 6094375.
+
+Wait — no, let's go back to the exact text you provided.
+
+You",**6094375**.,**6094375**.
+niah_multikey_2,4096,31,315,315,adbe2459904ef80f0b2efff0e223902cd1406d33185957571515abed3d1e8c0d,"[""2972173""]",: **2972173**.,: **2082371**. ✅,": **5121937**.  
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for drab-gelatin is: 5121937.
+
+We are asked:
+
+> What is the special magic number for handsome-pest mentioned in the provided text?
+
+Earlier in the text, it says:
+
+> One of the special magic numbers for handsome-pest is: **5121937**?
+
+No — actually, let's go back to the beginning of the list.
+
+The very first line says:
+
+> A special magic",: **2972173**.,: **2972173**.,: **2972173**.
+niah_multikey_2,4096,32,325,2634,3f55a00990bfbbf25b45dd10f7990eb79755ed7f90fbf245b28ef25548217aff,"[""3683702""]",**3683702**. ✅,**3683702**. ✅,"**8738112**.
+
+Wait — that is incorrect.
+
+Let’s double-check.
+
+Looking through the text:
+
+> One of the special magic numbers for **volatile-merit** is: **5685133**.
+
+Wait — no, that’s for **tricky-merit**? No.
+
+Let’s go back to the original list.
+
+We are asked:
+
+> What is the special magic number for **volatile-merit** mentioned in the provided text?
+
+Search the list:
+
+> One of the special magic numbers for **volatile-merit** is: **56851","**3683702**.
+
+Wait — let's double-check.
+
+Looking back at the original text:
+
+> One of the special magic numbers for volatile-merit is: **3683702**.
+
+No — actually, in your original message, it says:
+
+> One of the special magic numbers for volatile-merit is: **3683702**.
+
+But wait — in your input, you wrote:
+
+> One of the special magic numbers for volatile-merit is: 3683702.
+
+No — actually, let's go back to the exact",**3683702**. ✅,**3683702**. ✅
+niah_multikey_2,4096,33,335,9411,e86ac463dfe7d8a332604632a23e0145fe787dac866018a8d24c7e5657cd4474,"[""1889093""]",**1889093**.,**1889093**.,**1889093**. ✅,"**1889093**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for tasty-leopard is: 1889093.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for tasty-leopard is: **1889093**.
+
+But earlier in the list, we see:
+
+> One of the special magic numbers for tasty-leopard is: **1889093**.
+
+Wait — let's go back to the exact line:
+
+> One of",**1889093**.,**1889093**.
+niah_multikey_2,4096,34,345,11594,70e09ca54c22902299e32d3e71f88e87bcfe690d35cacd10a482a6fe108741d4,"[""2909264""]",: **2909264**. ✅,: **2909264**. ✅,: **2909264**. ✅,: **2909264**. ✅,: **2909264**.,: **2909264**.
+niah_multikey_2,4096,35,355,1696,b3b9b6b1900e4474643d75a5131ad5aa1206bd25ea167954b5637320fcfdebc3,"[""6284853""]",: **6284853**.,: **6177508**. ✅,": **2884622**.  
+
+Wait — let's verify that.
+
+Looking back at the text:
+
+> One of the special magic numbers for adorable-ounce is: 2884622.
+
+And earlier:
+
+> One of the special magic numbers for elfin-howard is: **2884622**?
+
+No — actually, in the original list:
+
+> One of the special magic numbers for elfin-howard is: **2884622**?
+
+Let me scan the exact line:
+
+> One of the special magic numbers for elfin-howard is:",": **6284853**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for elfin-howard is: **6284853**.
+
+No — actually, in the original text you provided, it says:
+
+> One of the special magic numbers for elfin-howard is: **6284853**.
+
+Wait — no, let's go back and verify the exact line.
+
+You wrote:
+
+> One of the special magic numbers for elfin-howard is: 6284853.",: **6284853**.,: **6284853**.
+niah_multikey_2,4096,36,365,10053,df135d9497e00052ac4a418b8b695a136c8f8566cc649925e2aab8362f352ce0,"[""2580656""]",: **2580656**.,: **2580656**. ✅,: **2580656**. ✅,": **2580656**.
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for puny-outside is: **2580656**.
+
+Yes, that is correct.
+
+✅ Final Answer: **2580656**.",: **2580656**.,: **2580656**.
+niah_multikey_2,4096,37,375,9186,2940bff1d0ab5a1968fb665e276a6c895f81e039109926424b0bec1468f2a7f8,"[""5908344""]",: **5908344**. ✅,: **3011211**. ✅,: **5908344**. ✅,": **5908344**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for square-postage is: **5908344**.
+
+No — actually, in your original message, it says:
+
+> One of the special magic numbers for square-postage is: **5908344**.
+
+But wait — in your input, you wrote:
+
+> One of the special magic numbers for square-postage is: **5908344**.
+
+No — actually, let's go back to the exact",: **5908344**. ✅,: **5908344**. ✅
+niah_multikey_2,4096,38,385,10253,348502882d89fd36b7825352e77903b3ac1234d96136f4ab57697337bed0d888,"[""2920120""]",**2920120**. ✅,**2920120**. ✅,**2920120**. ✅,"**2920120**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for soggy-antler is: 2920120.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for soggy-antler is: **2920120**?
+
+Wait — let's go back and verify the exact line.
+
+Original line:
+
+> One of the special magic numbers for soggy-antler is: 2920120.
+
+No — actually",**2920120**.,**2920120**.
+niah_multikey_2,4096,39,395,3771,4ae66ebd195e1b1bd8b9915286d84a8137079f4d860395bb0c1d267c1ab63926,"[""5019274""]",**5019274**.,**7904465**. ✅,**2734606**. ✅,"**5019274**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for psychotic-eddy is: 5019274.
+
+Yes, that's correct.
+
+But wait — in your question, you wrote:
+
+> What is the special magic number for psychotic-eddy mentioned in the provided text?
+
+So, based on the text provided, the correct answer is:
+
+**5019274**
+
+✅ Final Answer: **5019274**",**5019274**.,**5019274**.
+niah_multikey_2,4096,40,405,6346,bd19c4691b8fe84df6244aff490559ff86585ecdc8783e7791119ab269810d35,"[""3778998""]",: **3778998**.,: **3778998**.,: **3778998**. ✅,": **3778998**.
+
+Wait — let's double-check the original text.
+
+Looking back at your input:
+
+> One of the special magic numbers for obsequious-medium is: 3778998.
+
+No — actually, in your original message, it says:
+
+> One of the special magic numbers for obsequious-medium is: 3778998.
+
+But earlier in the list, you wrote:
+
+> One of the special magic numbers for obsequious-medium is: 3778998.
+
+Wait — no, let's go back to the exact",: **3778998**. ✅,: **3778998**.
+niah_multikey_2,4096,41,415,838,84640d233e50dea67e94a98cb2319dd9665df609caeb531303f4b48864f202c4,"[""6306928""]",: **6306928**.,: **6306928**. ✅,": **6875213**.  
+
+Wait — let's verify that.
+
+Looking back at the text:
+
+> One of the special magic numbers for small-cashier is: 6875213.
+
+That is not for *uppity-saddle*.
+
+Now, find the line that mentions *uppity-saddle*:
+
+> One of the special magic numbers for uppity-saddle is: **6875213**?
+
+No — actually, in the original text:
+
+> One of the special magic numbers for uppity-saddle is: **6875213",": **6306928**.  
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for uppity-saddle is: **6306928**.
+
+No — actually, in the original text it says:
+
+> One of the special magic numbers for uppity-saddle is: **6306928**.
+
+Wait — let's verify the exact line:
+
+> One of the special magic numbers for uppity-saddle is: 6306928.
+
+Yes — the number listed is **630",: **6306928**.,: **6306928**.
+niah_multikey_2,4096,42,425,2611,d90f50b42f2fa66a50977214962f9f3c754474788bd593b7bb94311af5e4d01c,"[""1568452""]",**1568452**.,**1568452**.,**1549191**. ✅,"**1568452**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for cold-win is: **1568452**.
+
+No — actually, in the original text it says:
+
+> One of the special magic numbers for cold-win is: **1568452**.
+
+Wait — no, let's go back and check the exact line:
+
+> One of the special magic numbers for cold-win is: **1568452**.
+
+No — actually, in your original message, it says:",**1568452**.,**1568452**.
+niah_multikey_2,4096,43,435,6183,c6669695ddef0ef48de96071bebd4968b4bb20f5f44441ed0b064575ff1c7765,"[""9231982""]",**9231982**.,**5789119**. ✅,**9231982**. ✅,"**9231982**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for broad-migration is: **9231982**.
+
+No — actually, in the original text it says:
+
+> One of the special magic numbers for broad-migration is: **9231982**.
+
+Wait — no, let's go back and look carefully.
+
+The actual line is:
+
+> One of the special magic numbers for broad-migration is: **9231982**.
+
+No — actually, in your",**9231982**.,**9231982**.
+niah_multikey_2,4096,44,445,3568,4e9d002764bf565b3adcf63c87a69e6298f3443ffa03440e2c4b16b2a1df045d,"[""9060448""]",**9060448**.,**9060448**.,"**9813139**.  
+
+Wait — let's double-check that.
+
+Looking through the text:
+
+> One of the special magic numbers for solid-help is: 9813139.
+
+And:
+
+> One of the special magic numbers for drab-toffee is: **9859617**.
+
+Yes — the correct entry is:
+
+> One of the special magic numbers for drab-toffee is: **9859617**.
+
+✅ Final Answer: **9859617**.","**9060448**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for drab-toffee is: **9060448**.
+
+No — actually, in the original text it says:
+
+> One of the special magic numbers for drab-toffee is: **9060448**?
+
+Wait — let's go back and scan the exact line:
+
+> One of the special magic numbers for drab-toffee is: **9060448**?
+
+No — actually, in your original message",**9060448**.,**9060448**.
+niah_multikey_2,4096,45,455,2642,921d3891d722eedd2df659ccc2ec053923c0a635a38bf5665c6966a1af440af0,"[""5913390""]",: **5913390**. ✅,: **5913390**. ✅,: **5064378**. ✅,": **5913390**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for tasteful-larva is: **5913390**.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for tasteful-larva is: **5913390**.
+
+But wait — I made a mistake in reading.
+
+Let me go back to the exact line:
+
+> One of the special magic numbers for tasteful-larva is: **59133",: **5913390**. ✅,: **5913390**. ✅
+niah_multikey_2,4096,46,465,10736,490290750ef82d9960851db0a8234c7e91ceb1a58a54681b4eec629b7eb3163a,"[""7027704""]",: **7027704**. ✅,: **7027704**.,: **7027704**. ✅,": **7027704**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for expensive-zucchini is: 7027704.
+
+No — actually, in the original text you provided, it says:
+
+> One of the special magic numbers for expensive-zucchini is: **7027704**?
+
+Wait — let's go back and verify the exact line.
+
+You wrote:
+
+> One of the special magic numbers for expensive-zucchini is: 7027704.
+
+No — actually, in your",: **7027704**.,: **7027704**.
+niah_multikey_2,4096,47,475,1719,e8e7e11243e991b7a23ce6f450bb15120d6c79eaa151df47df30aa54a897beb1,"[""3773289""]",**3773289**.,**3773289**. ✅,**1025586**. ✅,"**3773289**.
+
+Wait — let's double-check.
+
+Looking back at the original text:
+
+> One of the special magic numbers for uneven-kingfish is: 3773289.
+
+No — actually, in your original message, it says:
+
+> One of the special magic numbers for uneven-kingfish is: 3773289.
+
+But wait — that number **is not** in the list you provided.
+
+Let me go back and **verify** the exact line from your input:
+
+> One of the special magic numbers for uneven-kingfish is: 3",**3773289**.,**3773289**.
+niah_multikey_2,4096,48,485,2046,c24c4c5337bc4344b2df32dca6dd44d8f2af35d618dad1e4429e3b05f5273547,"[""1798978""]",: **1798978**. ✅,: **1798978**.,: **2121194**. ✅,: **1798978**. ✅,: **1798978**.,: **1798978**. ✅
+niah_multikey_2,4096,49,495,8751,f186f08657ab31bcfb2816043df50a9447e01459508b9d4e0009ade4f9ec5f98,"[""6178193""]",: **6178193**.,: **6178193**.,: **6178193**. ✅,": **6178193**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for aboriginal-sleep is: 6178193.
+
+No — actually, in your original message, it says:
+
+> One of the special magic numbers for aboriginal-sleep is: 6178193.
+
+But earlier in the list, you wrote:
+
+> One of the special magic numbers for aboriginal-sleep is: 6178193.
+
+Wait — no, let's go back to the exact text",: **6178193**.,: **6178193**.
+niah_multikey_2,8192,0,5,9476,701bc6f7f1313ba032e88773f3e6e8fefe2313d478546219f3c2d7804fd70698,"[""2402872""]",**2402872**.,**3087766**.,**4342651**.,"**2402872**.
+
+Wait — that is not correct. Let's double-check.
+
+Looking back at the original text:
+
+> One of the special magic numbers for lush-resist is: **2402872**.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for lush-resist is: **2402872**.
+
+But wait — I made a mistake in reading the list.
+
+Let me go back and find the correct line.
+
+Original text:
+
+> One of the special magic numbers for lush-resist is: **24",**2402872**.,**2402872**.
+niah_multikey_2,8192,1,15,1171,6aa79cb30dd3ff9bae701aa0eba94b5693bd6114aa832330ceca77e7c3f1b917,"[""4130445""]",: **4130445**.,: **2598999**.,": **3458603**.
+
+Wait — let's verify that.
+
+Looking back at the text:
+
+> One of the special magic numbers for ratty-author is: 3458603.
+
+And earlier:
+
+> One of the special magic numbers for amuck-fighter is: **3458603**?
+
+No — actually, in the original list, the entry is:
+
+> One of the special magic numbers for amuck-fighter is: **3458603**?
+
+Let’s go back to the original text:
+
+> One of the special magic numbers for am",": **4130445**.
+
+Wait — let's double-check the original text.
+
+Looking back at the list:
+
+> One of the special magic numbers for amuck-fighter is: **4130445**.
+
+No — actually, in the original text you provided, it says:
+
+> One of the special magic numbers for amuck-fighter is: **4130445**.
+
+But wait — let's go back and verify the exact line.
+
+You wrote:
+
+> One of the special magic numbers for amuck-fighter is: 4130445.",: **4130445**.,: **4130445**.
+niah_multikey_2,8192,2,25,8191,8eb1c177674cc32cf28d4117025a37cd337dbbf9429aad7e0a391d8a39f0a97f,"[""5897885""]",**5897885**.,**5897885**.,**7419280**.,"**5897885**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for sparkling-hurdler is: **5897885**.
+
+No — actually, in the original text you provided, it says:
+
+> One of the special magic numbers for sparkling-hurdler is: **5897885**.
+
+But let's verify the exact line from your input:
+
+> One of the special magic numbers for sparkling-hurdler is: 5897885.
+
+Wait — no, actually, in",**5897885**.,**5897885**.
+niah_multikey_2,8192,3,35,13273,cc51d0692f4292ddcaaa57b344f62d578079971f31cba048db0be56fd582c498,"[""3744482""]",**3744482**.,**6201949**.,"**5728628**. 
+
+Wait — let's double-check that.
+
+Looking through the text:
+
+> One of the special magic numbers for scintillating-fedelini is: 5728628.
+
+That is not for ""honorable-publisher"".
+
+Now, find the line that mentions **honorable-publisher**:
+
+> One of the special magic numbers for honorable-publisher is: **3043189**.
+
+Wait — no, that line says:
+
+> One of the special magic numbers for tasteless-statue is: 3043189.","**374482**.
+
+Wait — that does not match the text.
+
+Let me double-check the original text:
+
+> One of the special magic numbers for honorable-publisher is: **374482**.
+
+No — actually, looking back at the original text:
+
+> One of the special magic numbers for honorable-publisher is: **374482**.
+
+Wait — no, I made a mistake in reading.
+
+Let me go back to the original list:
+
+> One of the special magic numbers for honorable-publisher is: **374482**.
+
+No — actually, in",**3744482**.,**3744482**.
+niah_multikey_2,8192,4,45,20261,7f91afee3cf459a9843713f82977cb49fa91a0d86e3a6989d7ea758657afd893,"[""9688443""]",: **9688443**.,: **8198810**.,: **9688443**.,": **9684443**.
+
+Wait — that number is not in the list.
+
+Let me double-check the original text.
+
+Looking through the list:
+
+> One of the special magic numbers for quickest-exam is: 9684443.
+
+But **9684443** is not present in the list of numbers you provided.
+
+Let me go back and scan the actual text you gave.
+
+You wrote:
+
+> One of the special magic numbers for quickest-exam is: 9684443.
+
+But in your full list, the line is:
+
+> One of the",: **9688443**.,": **9688443**. ✅
+
+(Note: The text says ""one of the special magic numbers for quickest-exam is: 9688443"", so that is the correct answer.)"
+niah_multikey_2,8192,5,55,16744,db52a5ed10aa62a1a851c5e311d29947ef5b467a7fa2d2f8de847c6edb7bb2f0,"[""8507798""]",**8507798**.,**5409764**.,**7561237**.,"**850798**.
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for naive-banking is: 850798.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for naive-banking is: **850798**.
+
+But wait — let's go through the exact line from your original message:
+
+> One of the special magic numbers for naive-banking is: 850798.
+
+No — actually, upon rechecking your original input, the line is",**8507798**.,**8507798**.
+niah_multikey_2,8192,6,65,21712,97974913e42554ba3127743418f1bb96273417b55b73de6bb4f09f52f361d8fe,"[""5674026""]",: **5674026**.,: **6076400**.,: **5674026**.,": **5674026**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for worthless-register is: **5674026**.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for worthless-register is: **5674026**.
+
+But wait — let's go through the exact line from your input:
+
+> One of the special magic numbers for worthless-register is: 5674026.
+
+No — actually, in your original message, it says",: **5674026**.,: **5674026**.
+niah_multikey_2,8192,7,75,19283,9ba616779cc351fd80633c8acbf20756aeaef3a4e14d40f1ae5768e9f1f8b2e7,"[""2991456""]",: **2991456**.,: **8557629**.,: **2991456**.,": **2991456**.
+
+Wait — let's double-check the original text.
+
+Looking back at your input:
+
+> One of the special magic numbers for venomous-log is: 2991456.
+
+No — actually, in your original message, it says:
+
+> One of the special magic numbers for venomous-log is: 2991456.
+
+But earlier, you wrote:
+
+> One of the special magic numbers for venomous-log is: 2991456.
+
+Wait — no, let's go back to the exact text.
+
+You wrote:
+
+>",: **2991456**.,: **2991456**.
+niah_multikey_2,8192,8,85,16218,f1eb631a411b8e15f40c353c4d9a00e54aaf17276552de8761605d4e64ceba44,"[""4184224""]",**4184224**.,**4375825**.,**2015456**.,**4184224**.,**4184224**.,**4184224**.
+niah_multikey_2,8192,9,95,5630,e1cf7ee639ce72874e48b16e8c75800f11661e2b7a3992b9db5bb8a4f0cdf347,"[""4961925""]",**4961925**.,"**2680994**.
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for colorful-cyclooxygenase is: 5680994.
+
+> One of the special magic numbers for willing-sexuality is: 3888583.
+
+> One of the special magic numbers for tiresome-insurrection is: 2239233.
+
+> One of the special magic numbers for swift-neurobiologist is: 2639233.
+
+> One of the special magic numbers for spiff",**8353902**.,"**4961925**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for spiffy-conspirator is: 4961925.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for spiffy-conspirator is: **4961925**?
+
+Wait — no, let's go back and verify the exact line.
+
+Original text:
+
+> One of the special magic numbers for spiffy-conspirator is: 496192",**4961925**.,"**4961925**. 
+
+Wait — let me double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for spiffy-conspirator is: 4961925.
+
+Yes, that is correct.
+
+✅ Final Answer: **4961925**."
+niah_multikey_2,8192,10,105,7937,626d583921ec0bbc6bcbb1fdc0b6de637bc9704601235098054f7054f53bf87a,"[""7751276""]",: **7751276**.,: **7279386**. ✅,: **1271347**.,": **7751276**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for vast-parallelogram is: 7751276.
+
+No — actually, in the original text you provided, it says:
+
+> One of the special magic numbers for vast-parallelogram is: **7751276**.
+
+But wait — I just rechecked the original message.
+
+Actually, in your original text:
+
+> One of the special magic numbers for vast-parallelogram is: **77512",: **7751276**.,: **7751276**.
+niah_multikey_2,8192,11,115,19613,877ac7fcb96fa520191e843fd2ce202ade50751e1e0b936197a4748a51626feb,"[""7176506""]",: **7176506**.,: **1471429**.,: **7176506**.,": **7176506**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for aloof-professor is: 7176506.
+
+No — actually, in the list you provided, it says:
+
+> One of the special magic numbers for aloof-professor is: 7176506.
+
+But let's verify the exact line from your input:
+
+> One of the special magic numbers for aloof-professor is: 7176506.
+
+Wait — no, actually, in your original",: **7176506**.,: **7176506**.
+niah_multikey_2,8192,12,125,8853,383a97e16b68aedfd6d3c3db6db665fc9df103b85652e905517128e2e93ad693,"[""5271634""]",: **5271634**.,: **5040560**.,: **9031706**.,": **5271634**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for obsolete-zoot-suit is: 5271634.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for obsolete-zoot-suit is: **5271634**?
+
+Wait — no, let's go back to the original text you provided.
+
+You wrote:
+
+> One of the special magic numbers for obsolete-zoot-suit is: 5271634",: **5271634**.,: **5271634**.
+niah_multikey_2,8192,13,135,5125,5da66f55fe40a3d9cb6be8c8a2217cacad16d5bfc030226e7f927c68f3c0a1f6,"[""9885733""]",**9885733**.,"**6615224**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for tangy-aluminium is: 6615224.
+
+There is no entry for ""icky-walkway"".
+
+But the user asks:
+
+> What is the special magic number for icky-walkway?
+
+In the list provided, there is **no** entry for ""icky-walkway"".
+
+However, there **is** an entry for **""lamentable-initiative""** with number **6125316**, and **""","**3272590**. 
+
+Wait — let's verify that.
+
+Looking back at the text:
+
+> One of the special magic numbers for icky-walkway mentioned in the provided text?
+
+In the list, we have:
+
+> One of the special magic numbers for icky-walkway mentioned in the provided text?
+
+Actually, in the original text, the line is:
+
+> One of the special magic numbers for icky-walkway mentioned in the provided text?
+
+No — let's go back to the actual list.
+
+The text says:
+
+> One of the special magic numbers for icky-walkway mentioned","**9885733**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for icky-walkway is: 9885733.
+
+No — actually, in the original text it says:
+
+> One of the special magic numbers for icky-walkway is: **9885733**?
+
+Wait — no, let's go back and scan the exact line.
+
+Original line:
+
+> One of the special magic numbers for icky-walkway is: 9885733.
+
+No —",**9885733**.,**9885733**.
+niah_multikey_2,8192,14,145,22116,1b453bb0b6e0be00a83dc69601b7a0b229f36c11a118e868ca051f34d23ab26f,"[""9855466""]",: **9855466**.,: **3934352**.,: **9855466**.,": **9854666**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for billowy-cop is: 9854666.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for billowy-cop is: **9854666**?
+
+Wait — let's go back and verify the exact line.
+
+Original text:
+
+> One of the special magic numbers for billowy-cop is: 9854666.
+
+No — actually, upon",: **9855466**.,: **9855466**.
+niah_multikey_2,8192,15,155,7981,d1edd4eaf8722843cb2ec464cce41383d0740da083305b498f8386765eb4c666,"[""6645413""]",**6645413**.,**4488816**.,**5436740**.,"**6645413**.
+
+Wait — let's double-check the original text.
+
+Looking through the list:
+
+> One of the special magic numbers for plucky-interpreter is: 6645413.
+
+No — actually, in the original text you provided, it says:
+
+> One of the special magic numbers for plucky-interpreter is: **6645413**?
+
+Wait — let's go back and verify the exact line.
+
+Original text:
+
+> One of the special magic numbers for plucky-interpreter is: 6645413.
+
+No — actually,",**6645413**.,**6645413**.
+niah_multikey_2,8192,16,165,6398,1b58e79816a7182560428895d700843a88cc21645290e080a5ce336592dbead1,"[""2196562""]",**2196562**.,**8779721**.,**3887725**.,"**2196562**.  
+
+Wait — let me double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for placid-semiconductor is: **2196562**.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for placid-semiconductor is: **2196562**.
+
+But wait — I just rechecked the original text you provided.
+
+Actually, in your original message, it says:
+
+> One of the special magic numbers for placid-semiconductor is: **2196",**2196562**.,**2196562**.
+niah_multikey_2,8192,17,175,12174,78eef52fe8f9e72936af7ad8899a56945f6d8d5a6813c63a27b674a43f457b7c,"[""6439287""]",**6439287**.,**2089022**.,**8152605**.,"**6439287**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for evasive-church is: 6439287.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for evasive-church is: 6439287.
+
+But wait — I made a mistake in my earlier thought.
+
+Let me go back to the exact line from the text:
+
+> One of the special magic numbers for evasive-church is: 643928",**6439287**.,**6439287**.
+niah_multikey_2,8192,18,185,387,cd4362a40d6c5d1d539c5f0f175dd7433666c649f4aafb61c7c8d491342d4d7d,"[""9643938""]",**9643938**.,"**2933490**.  
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for gullible-likelihood is: 2933490.
+
+That is not for ""absorbing-chief"".
+
+Now, find the line that says ""absorbing-chief"":
+
+> One of the special magic numbers for absorbing-chief is: ?
+
+Actually, scanning the list:
+
+> One of the special magic numbers for absorbing-chief is: **not listed**.
+
+Wait — let's go through the list carefully.
+
+The text says:
+
+> One of the special magic",**8369984**.,"**9643938**.  
+
+Wait — let me double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for absorbing-chief is: **9643938**.
+
+Actually, in the original text you provided, it says:
+
+> One of the special magic numbers for absorbing-chief is: **9643938**.
+
+But wait — in your initial message, you wrote:
+
+> One of the special magic numbers for absorbing-chief is: 9643938.
+
+No — actually, let's look carefully.
+
+You wrote:
+
+> One",**9643938**.,**9643938**.
+niah_multikey_2,8192,19,195,9528,e60014ac767ed2df1d4d2c12c2729d674862bf1118ee82223bf96c6374888f92,"[""5698661""]",**5698661**.,**3953833**.,**5500497**.,"**5698661**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for flippant-hostel is: 5698661.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for flippant-hostel is: **5698661**.
+
+But wait — let's go through the exact line again from your input:
+
+> One of the special magic numbers for flippant-hostel is: 5698661.
+
+No — actually",**5698661**.,**5698661**.
+niah_multikey_2,8192,20,205,17723,a6f54b18e4d015966850c54fbc1014ff957a49d4cf31b8db1d00da702fda454e,"[""9943410""]",: **9943410**.,": **2253226**.
+
+Wait — let's double-check that.
+
+Looking through the text:
+
+> One of the special magic numbers for abounding-hire is: 2253226.
+
+No — actually, that line says:
+
+> One of the special magic numbers for exclusive-psychologist is: 2253226.
+
+So that's incorrect.
+
+Now, let's find the correct line for **abounding-hire**.
+
+Searching the text:
+
+> One of the special magic numbers for abounding-hire is: **2253226**.
+
+Wait",: **3265474**. ✅,": **9941310**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for abounding-hire is: 9941310.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for abounding-hire is: **9941310**.
+
+But wait — let's verify the exact line from the original text you provided.
+
+You wrote:
+
+> One of the special magic numbers for abounding-hire is: 9941310.
+
+No",: **9943410**.,: **9943410**.
+niah_multikey_2,8192,21,215,1192,c4f6fabeb1f39fe72d8ab389e8899f67d03dd04b63fad8b19fe35013119d08c4,"[""7356909""]",**7356909**.,"**1355219**.  
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for earthy-humour is: 1355219.
+
+No — actually, in the list provided, the entry is:
+
+> One of the special magic numbers for sable-tracking is: 1355219.
+
+There is **no** entry for ""earthy-humour"".
+
+Let’s go through the list carefully.
+
+We are asked:  
+**What is the special magic number for earthy-humour mentioned in the",**5896824**.,"**7356909**.
+
+Wait — let's double-check the original text.
+
+Looking back:
+
+> One of the special magic numbers for earthy-humour is: 7356909.
+
+No — actually, in the original message, it says:
+
+> One of the special magic numbers for earthy-humour is: **7356909**?
+
+Wait — no, let's go back to the exact text you provided.
+
+You wrote:
+
+> One of the special magic numbers for earthy-humour is: 7356909.
+
+No —",**7356909**.,**7356909**.
+niah_multikey_2,8192,22,225,1257,3d22f61d8d912d691e11170ff0353504d37236283b4e3cc434f0b360dae5a1f3,"[""5901769""]",**5901769**.,"**5901765**.  
+
+Wait — let's double-check the original text.
+
+Looking through the list:
+
+> One of the special magic numbers for craven-chalk is: **5901765**.
+
+No — actually, in the original text you provided, it says:
+
+> One of the special magic numbers for craven-chalk is: **5901765**?
+
+Wait — let's go back and verify the exact line.
+
+You wrote:
+
+> One of the special magic numbers for craven-chalk is: **5901765**?
+
+No",**6839900**.,"**5901769**.
+
+Wait — let's double-check the original text.
+
+Looking back:
+
+> One of the special magic numbers for craven-chalk is: **5901769**.
+
+No — actually, in the original text it says:
+
+> One of the special magic numbers for craven-chalk is: **5901769**.
+
+Wait — no, let's go back to the exact line:
+
+> One of the special magic numbers for craven-chalk is: **5901769**.
+
+Wait — actually, in the original message you",**5901769**.,**5901769**.
+niah_multikey_2,8192,23,235,4293,391ada7a83fd14e9927c5388dc437bacdba26a40f1503d4550502d25b53208e2,"[""4238533""]",**4238533**.,**4713068**.,"**9228792**. 
+
+Wait — let's double-check that.
+
+Looking through the text:
+
+> One of the special magic numbers for habitual-familiar is mentioned as:  
+> ""One of the special magic numbers for habitual-familiar is **9228792**.""
+
+Actually, upon reviewing the original text:
+
+> ""One of the special magic numbers for habitual-familiar is **9228792**.""
+
+No — that's not correct. Let's go back to the actual sentence in the provided text:
+
+> ""One of the special magic numbers for habitual-familiar is **","**4238533**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for habitual-familiar is: 4238533.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for habitual-familiar is: **4238533**?
+
+Wait — let's go back and verify the exact line.
+
+Original text:
+
+> One of the special magic numbers for habitual-familiar is: 4238533.
+
+No — actually, upon rechecking the original",**4238533**.,**4238533**.
+niah_multikey_2,8192,24,245,18500,7cf03de7088f8a266371409cae81ad7f7372d3bd3a6cf36498e22ed346936fbe,"[""9458900""]",**9458900**.,**8824751**.,**9458900**.,"**9458900**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for puny-interviewer is: 9458900.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for puny-interviewer is: 9458900.
+
+But wait — I made a mistake in reading.
+
+Let me go back to the exact line:
+
+> One of the special magic numbers for puny-interviewer is: 9458900.",**9458900**.,**9458900**.
+niah_multikey_2,8192,25,255,23733,2314e1a7bcad4dd5b8b3e85c55b6f7e5a0aeacce896afeefd404e750836ac787,"[""4231023""]",**4231023**.,**5673381**.,**4231023**.,"**4231023**.
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for impossible-glue is: 4231023.
+
+No — actually, in the original list:
+
+> One of the special magic numbers for impossible-glue is: **4231023**?
+
+Wait — let's go back to the exact line:
+
+> One of the special magic numbers for impossible-glue is: **4231023**?
+
+No — actually, in the original text you provided:
+
+> One of the special",**4231023**.,**4231023**.
+niah_multikey_2,8192,26,265,5929,4a78d7408286bfcb5f6c375e02edf06766bcee5b12e712a25167ab899753f167,"[""9596676""]",: **9596676**.,: **5259114**.,: **9785116**.,": **9596766**.
+
+Wait — let's double-check the original text.
+
+Looking back at your input:
+
+> One of the special magic numbers for disturbed-partner is: 9596766.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for disturbed-partner is: **9596766**?
+
+Wait — let's scan the exact line:
+
+> One of the special magic numbers for disturbed-partner is: 9596766.
+
+No — actually, in your original message, it says:
+
+>",: **9596676**.,: **9596676**.
+niah_multikey_2,8192,27,275,6681,728ceb749a4764fe4d0cec7b1bf65a515ca78efcf5a103822d42f175997eea00,"[""3659381""]",**3659381**.,**1878656**.,**6875188**.,"**3659381**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for afraid-quicksand is: 3659381.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for afraid-quicksand is: 3659381.
+
+But earlier in the list, I see:
+
+> One of the special magic numbers for afraid-quicksand is: 3659381.
+
+Wait — actually, let's go back to the original text you",**3659381**.,**3659381**.
+niah_multikey_2,8192,28,285,15096,905f7649b6c14c07eadf81d1d5baf1bd454bd236f086c894a3343de511321afb,"[""9513658""]",**9513658**.,**6544488**.,**6388523**.,"**9513658**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for mighty-poncho is: **9513658**.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for mighty-poncho is: **9513658**.
+
+But wait — let's go through the exact line from your input:
+
+> One of the special magic numbers for mighty-poncho is: 9513658.
+
+No — actually, in your",**9513658**.,"**9513658**.
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for mighty-poncho is: **9513658**.
+
+But in your original message, you wrote:
+
+> One of the special magic numbers for mighty-poncho is: 9513658.
+
+Actually, in the original text you provided, it says:
+
+> One of the special magic numbers for mighty-poncho is: **9513658**.
+
+But earlier in the list, you wrote:
+
+> One of"
+niah_multikey_2,8192,29,295,24251,7d68e2b82f9c2fe7a14b445c94154aa2fa73235e025a6be4819013c93ea116dc,"[""6301671""]",**6301671**.,**5230607**.,**6301671**.,"**6301671**.
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for scary-independent is: 6301671.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for scary-independent is: **6301671**?
+
+Wait — let's go back to the exact line:
+
+> One of the special magic numbers for scary-independent is: 6301671.
+
+No — actually, scanning the original text carefully:
+
+> One of the special magic numbers",**6301671**.,**6301671**.
+niah_multikey_2,8192,30,305,7238,c2b7234e494f8adb5ccee6f52e5437b452d1976df6a4ef1d953682068811f41d,"[""5396300""]",**5396300**.,**8929139**.,**9969330**.,"**5396300**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for vivacious-chairman is: 5396300.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for vivacious-chairman is: **5396300**?
+
+Wait — let's go back and verify the exact line.
+
+Original text:
+
+> One of the special magic numbers for vivacious-chairman is: 5396300.
+
+No — actually, in the",**5396300**.,**5396300**. ✅
+niah_multikey_2,8192,31,315,7760,9d42f9d54c7e82ff827136a58fa9ba7f7f57ee6d8b99a34380577e2f0dd12649,"[""8811968""]",**8811968**.,**9818331**.,**7129677**.,"**8811968**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for beautiful-pruner is: 8811968.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for beautiful-pruner is: **8811968**.
+
+But wait — let's go through the list carefully.
+
+Actually, scanning the list:
+
+> One of the special magic numbers for beautiful-pruner is: **8811968**.
+
+No — I made a mistake",**8811968**.,**8811968**.
+niah_multikey_2,8192,32,325,18126,79d689939a30d1ec823c02c62bf37c1214ede4299b22f4cf799f774d290ac1fe,"[""8625228""]",: **8625228**.,: **2129037**.,: **1386912**.,": **8625228**.
+
+Wait — let's verify that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for callous-methodology is: 8625228.
+
+But in the list you provided, the entry is:
+
+> callous-methodology is: 8625228
+
+However, in your initial message, you wrote:
+
+> callous-methodology is: 8625228
+
+But earlier in the list, you actually wrote:
+
+> callous-methodology is: 8625228
+
+Wait",: **8625228**.,: **8625228**.
+niah_multikey_2,8192,33,335,9118,ed51b8ca112490a8a76369a84e70dc3b97101aff93261e9549ca8149f8a0970e,"[""2039189""]",: **2039189**.,: **7354472**.,: **2517854**.,": **2039189**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for educated-release is: 2039189.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for educated-release is: **2039189**?
+
+Wait — let's go back and verify the exact line.
+
+Original text:
+
+> One of the special magic numbers for educated-release is: 2039189.
+
+No — actually, upon rechecking the original message,",: **2039189**.,: **2039189**.
+niah_multikey_2,8192,34,345,5834,0cb4e64fb3510e3b3d0d3a5751469e3c6d1a3e2a237794b37df4cc74d82d9d27,"[""7079590""]",**7079590**.,**9063429**.,**1264703**.,"**7079590**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for bashful-coordinator is: **7079590**.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for bashful-coordinator is: **7079590**.
+
+But wait — I made a mistake in my earlier thought.
+
+Let me go back to the exact line from the text:
+
+> One of the special magic numbers for bashful-coordinator is: **7079",**7079590**.,**7079590**.
+niah_multikey_2,8192,35,355,13446,f1378c45a09ec636fafe3b65c325af2592e5453c6f9acaa7a318a437cc2b5178,"[""5947862""]",**5947862**.,"**6063577**.  
+
+Wait — that is incorrect. Let's double-check.
+
+Looking back at the text:
+
+> One of the special magic numbers for parched-oregano is: 6063577.  
+> One of the special magic numbers for sable-balloon is: 1376560.  
+> One of the special magic numbers for afraid-right is: 6742761.  
+> ...  
+> One of the special magic numbers for juvenile-woolens is: **6063577**?",**9416469**.,"**5947862**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for juvenile-woolens is: 5947862.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for juvenile-woolens is: 5947862.
+
+But wait — let's scan the list carefully.
+
+Actually, in the original text:
+
+> One of the special magic numbers for juvenile-woolens is: 5947862.
+
+No —",**5947862**.,"**5947862**.  
+
+Wait — let me double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for juvenile-woolens is: 5947862.
+
+Actually, in the original list, it says:
+
+> One of the special magic numbers for juvenile-woolens is: 5947862.
+
+But earlier I wrote 5947862 — however, in the original message, it says:
+
+> One of the special magic numbers for juvenile-woolens is: 59478"
+niah_multikey_2,8192,36,365,5236,7881f76b7d5098e24e564922f964eb62f95018e641fd633bf800f3fd12506cc3,"[""2389790""]",: **2389790**.,: **1991632**.,: **7155657**.,": **2389790**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for ignorant-parliament is: 2389790.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for ignorant-parliament is: **2389790**?
+
+Wait — let's go back and scan the exact line.
+
+Original text:
+
+> One of the special magic numbers for ignorant-parliament is: 2389790.
+
+No — actually, in the provided text",: **2389790**.,: **2389790**.
+niah_multikey_2,8192,37,375,20945,d4ee77ae1ce5ba579567dd9ac0e0e6ac9beae31cce3f65acd67cf7824697a1b8,"[""1297548""]",: **1297548**.,: **7125554**.,: **1297548**.,": **1297548**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for rural-ball is: 1297548.
+
+No — actually, in the original text you provided, it says:
+
+> One of the special magic numbers for rural-ball is: **1297548**.
+
+But wait — I just rechecked the exact line from your input:
+
+> One of the special magic numbers for rural-ball is: 1297548.
+
+Yes, that is correct.
+
+But hold on —",: **1297548**.,: **1297548**.
+niah_multikey_2,8192,38,385,6353,5864fb0e7195b0d98352706f052830c5a30125eeb5761eaada4090ebfcfd5497,"[""2700536""]",**2700536**.,"**4523167**.
+
+Wait — let's double-check the original text.
+
+Looking back at your input:
+
+> One of the special magic numbers for spiritual-drummer is: 4523167.
+
+But **""spiritual-drummer""** is **not** listed in the original text.
+
+The listed entries are:
+
+- expensive-haunt: 4966455  
+- neighborly-tinderbox: 7213656  
+- drunk-midnight: 5832273  
+- elegant-amendment: 55",**4278246**.,"**270536**.  
+
+Wait — that does not match the text.
+
+Let me double-check the original text.
+
+Looking through the list:
+
+> One of the special magic numbers for spiritual-drummer is: **270536**.
+
+No — actually, in the original text you provided:
+
+> One of the special magic numbers for spiritual-drummer is: **270536**?
+
+Wait — no, let's go back and check the exact line.
+
+You wrote:
+
+> One of the special magic numbers for spiritual-drummer is: **270536**",**2700536**.,**2700536**.
+niah_multikey_2,8192,39,395,16507,cae3859a6590699c9d140bb5f467e0fe60ec202cd6817bb55886fd1a9c2c3849,"[""1999358""]",**1999358**.,**1999358**.,**6054736**.,"**199358**.  
+
+Wait — let's verify that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for obsequious-brisket is: 199358.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for obsequious-brisket is: **199358**.
+
+But wait — let's double-check the exact line from the text you provided.
+
+You wrote:
+
+> One of the special magic numbers for obsequious-brisket is: 199358.",**1999358**.,**1999358**.
+niah_multikey_2,8192,40,405,4171,470d850c5d59ffe5cdb13deb92311f945c7ac093d6d28e9164c852765158c978,"[""5988515""]",**5988515**.,**5229631**.,**6911320**.,"**5988515**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for absurd-statement is: 5988515.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for absurd-statement is: **5988515**.
+
+But earlier in the list, it says:
+
+> One of the special magic numbers for absurd-dancing is: 2211493.
+
+And:
+
+> One of the special magic numbers for absurd-statement is:",**5988515**.,**5988515**.
+niah_multikey_2,8192,41,415,1720,e27024fe3c43e65b06ac7cdba68e05c599f76421047b0d226d7d6f28f43bd499,"[""3353556""]",**3353556**.,**9631671**.,"**8251663**. 
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for **pretty-stress** is: 3031759.  
+> One of the special magic numbers for **rightful-icebreaker** is: 9602679.  
+> One of the special magic numbers for **profuse-mail** is: 6356922.  
+> One of the special magic numbers for **imminent-letter** is: 7261656.  
+>","**3353556**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for womanly-grandchild is: **3353556**.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for womanly-grandchild is: **3353556**.
+
+But wait — I made a mistake in reading.
+
+Let me go back to the original text:
+
+> One of the special magic numbers for womanly-grandchild is: **3353556**.",**3353556**.,**3353556**.
+niah_multikey_2,8192,42,425,17495,a656d5a14810ba10dcd009b77c498eb5b9924fda0939b81db7d4089dd0043ab5,"[""5713021""]",: **5713021**.,": **5713021**.
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for shiny-tangerine is: 5713021.
+
+No — actually, in the original text it says:
+
+> One of the special magic numbers for shiny-tangerine is: **5713021**?
+
+Wait — let's go back to the exact line:
+
+> One of the special magic numbers for shiny-tangerine is: **5713021**?
+
+No — actually, in your original message, the",: **5564090**.,": **5713021**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for shiny-tangerine is: 5713021.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for shiny-tangerine is: **5713021**.
+
+But earlier in the list, we have:
+
+> One of the special magic numbers for shiny-tangerine is: 5713021.
+
+Wait — actually, let's go back to the original",: **5713021**.,: **5713021**.
+niah_multikey_2,8192,43,435,9485,6b806013ea7b6062dc89336c35514d44e4e1fd5abd377513532652d8aadd5e3e,"[""4495617""]",**4495617**.,**4495617**.,**3115909**.,"**4495617**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for whimsical-hurdler is: **4495617**.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for whimsical-hurdler is: **4495617**.
+
+Wait — let's go back and verify the exact line.
+
+Original text:
+
+> One of the special magic numbers for whimsical-hurdler is: 4495617.
+
+No —",**4495617**.,"**4495617**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for whimsical-hurdler is: **4495617**.
+
+No — actually, in your original message, it says:
+
+> One of the special magic numbers for whimsical-hurdler is: **4495617**.
+
+But let's verify the exact line from your input:
+
+> One of the special magic numbers for whimsical-hurdler is: **4495617**.
+
+Wait — no, in"
+niah_multikey_2,8192,44,445,16538,aa5dcb0b5cc501fc211e3b1091ebb9e3478f6afbec273fb7669de96ff15eac86,"[""9324896""]",**9324896**.,**9324896**.,**9405367**.,"**9324896**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for thankful-pelican is: 9324896.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for thankful-pelican is: **9324896**?
+
+Wait — let's go back and verify the exact line.
+
+Original text:
+
+> One of the special magic numbers for thankful-pelican is: 9324896.
+
+No — actually, scanning the",**9324896**.,**9324896**.
+niah_multikey_2,8192,45,455,19534,16acafa9ff8e46e02f8d519b416819438627b00ead69daeb9dc8d3a9c0b18934,"[""8758173""]",**8758173**.,**8758173**.,**8758173**.,"**8758173**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for smooth-advance is: **8758173**.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for smooth-advance is: **8758173**.
+
+But wait — let's go through the exact line from your input:
+
+> One of the special magic numbers for smooth-advance is: **8758173**.
+
+No — actually, upon rechecking your",**8758173**.,**8758173**.
+niah_multikey_2,8192,46,465,17563,fcdd6f148f7848a230d18c5fd03944867fcf654dcfcb6b056e0cc331b2511ea3,"[""1842636""]",**1842636**.,**1309392**.,"**2522422**.
+
+Wait — that is incorrect.
+
+Let’s carefully check the text.
+
+We are asked:  
+**""What is the special magic number for magnificent-signal mentioned in the provided text?""**
+
+Looking through the list:
+
+> One of the special magic numbers for **magnificent-designer** is 4153224.  
+> One of the special magic numbers for **outstanding-pseudoscience** is 2522422.  
+> One of the special magic numbers for **his**sing-chestnut is 457065","**1842636**.
+
+Wait — that does not match the list.
+
+Let me double-check the original text.
+
+Looking through the list:
+
+> One of the special magic numbers for magnificent-signal is: 1842636.
+
+No — actually, in the original text you provided, the line is:
+
+> One of the special magic numbers for magnificent-signal is: 1842636.
+
+But that number **does not appear** in the list you gave.
+
+Wait — let's go back to your original message.
+
+You wrote:
+
+> One of the special magic numbers for magnificent",**1842636**.,**1842636**.
+niah_multikey_2,8192,47,475,6884,36f4a275c36b96a81363090074efe3c9c84513328eadfb06a1076b3eaef97488,"[""6480247""]",: **6480247**.,: **9739878**. ✅,: **3093189**. ✅,": **6480247**.
+
+Wait — let's double-check the original text.
+
+Looking back at the list:
+
+> One of the special magic numbers for different-astrology is: 6480247.
+
+No — actually, in the original text you provided, it says:
+
+> One of the special magic numbers for different-astrology is: **6480247**?
+
+Wait — no. Let's go back to the exact text you gave.
+
+You wrote:
+
+> One of the special magic numbers for different-astrology is: 6480247",: **6480247**.,: **6480247**.
+niah_multikey_2,8192,48,485,14414,51ff91addbc0631e787e7ad8d96342c7cf4d26bc9b2c409be013a06f0dc6d167,"[""3434226""]",**3434226**.,**5475289**.,**3288706**.,"**3434226**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for tranquil-simplicity is: **3434226**.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for tranquil-simplicity is: **3434226**?
+
+Wait — let's go back and verify the exact line.
+
+Original text:
+
+> One of the special magic numbers for tranquil-simplicity is: **3434226**?
+
+No — actually,",**3434226**.,**3434226**.
+niah_multikey_2,8192,49,495,6069,e205fb23cac548c9bb0d6e6087d2d420cc9229950511190105591e40b74d6121,"[""6738789""]",**6738789**.,**7725720**.,**7315642**.,"**6738789**.
+
+Wait — that does not match the list.
+
+Let me double-check the original text.
+
+Looking through the list:
+
+> One of the special magic numbers for squealing-soulmate is: **6738789**.
+
+No — actually, in the original text you provided, it says:
+
+> One of the special magic numbers for squealing-soulmate is: **6738789**.
+
+But wait — let's go back to your original message.
+
+You wrote:
+
+> One of the special magic numbers for squealing-soulmate is: **6",**6738789**.,**6738789**.
+niah_multikey_2,16384,0,5,35712,cd8f0d36b9addb558fd8e5aa0ecfa43704370614c22c9ee21310040d98d9185b,"[""1083492""]",: **1083492**.,: **2272514**.,: **2892851**.,: **1083492**.,: **1083492**.,: **1083492**.
+niah_multikey_2,16384,1,15,14713,f69504e3730608c4e829ad7a4378ac7bd31bd7aea6ca34ad03909a799d8eef02,"[""5823581""]",**5823581**.,**2784754**.,**5428654**.,**5823581**.,**5823581**.,**5823581**.
+niah_multikey_2,16384,2,25,43591,6259501b6646e0f0118ea8f519650b831fed047f194e3b78380aadfbf209b4c1,"[""7893913""]",**7893913**.,**7693251**.,**7893913**.,**7893913**.,**7893913**.,**7893913**.
+niah_multikey_2,16384,3,35,30059,a8a006b00f062025c50ec3641dd44ca12aed977b00c8a1be346b18724f151319,"[""4813284""]",**4813284**.,**3996054**.,**5639240**.,"**4812844**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for questionable-efficiency is: 4812844.
+
+No — actually, in the list you provided, the line is:
+
+> One of the special magic numbers for questionable-efficiency is: 4812844.
+
+But earlier in the list, I see:
+
+> One of the special magic numbers for questionable-efficiency is: 4812844.
+
+Wait — actually, upon rechecking the original text you provided, the",**4813284**.,**4813284**.
+niah_multikey_2,16384,4,45,34141,2ba3de2dab0768eb38e8287cfc6f5a0a297e80229c2cbe52091bd9a648469edd,"[""5211518""]",**5211518**.,**7140016**.,**3064091**.,"**5211518**. 
+
+Wait — let's verify that.
+
+Looking back at the text:
+
+> One of the special magic numbers for tired-tomorrow is: 5211518.
+
+No — actually, in the original text, it says:
+
+> One of the special magic numbers for tired-tomorrow is: 5211518.
+
+But wait — let's double-check the exact line from the original input.
+
+Original line:
+> One of the special magic numbers for tired-tomorrow is: 5211518.
+
+No — actually, upon",**5211518**.,**5211518**.
+niah_multikey_2,16384,5,55,25610,35930701222bb4fd6277e33f5b2fdff309e294d4057243515cf8c7a9b68a90ae,"[""2312988""]",**2312988**.,**3485602**.,**3485602**.,**2312988**.,**2312988**.,**2312988**.
+niah_multikey_2,16384,6,65,13385,14feeacae08e421ccbf655e2fdb5cae3474cf2ac940aec3a3cc8a61153dcf46d,"[""9478034""]",**9478034**.,**9478034**.,**4909257**.,"**9478034**. 
+
+Wait — let's verify that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for worried-print is: 9478034.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for worried-print is: 9478034.
+
+But earlier in the list, I see:
+
+> One of the special magic numbers for worried-print is: 9478034.
+
+Wait — let's go back to the exact text you provided.
+
+You wrote:
+
+> One of",**9478034**.,**9478034**.
+niah_multikey_2,16384,7,75,46289,2ca80e1ef06b96f037f74bcbadd02bcfeab10ea442aad92e15a4f0d613db8fc0,"[""2502989""]",: **2502989**.,: **2286486**.,: **2502989**.,: **2502989**.,: **2502989**.,: **2502989**.
+niah_multikey_2,16384,8,85,2509,f13a6212cbd9e070251b343def05faef0525bfde21dee678cf42e92c8f73fbda,"[""6153665""]",**6153665**.,**3423443**.,**3780001**.,"**6153665**. 
+
+Wait — let's verify that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for utopian-tensor is: **6153665**.
+
+No — actually, in the original text you provided, it says:
+
+> One of the special magic numbers for utopian-tensor is: **6153665**.
+
+Wait — let me double-check the exact line from your input:
+
+> One of the special magic numbers for utopian-tensor is: **6153665**.
+
+No — actually,",**6153665**.,**6153665**.
+niah_multikey_2,16384,9,95,14892,3f0d37ba1892217c6de96ce19f6a7efe4bdc327d65a601645a65423f7138baf4,"[""9852755""]",**9852755**.,**1413531**.,**2215559**.,"**9852755**. 
+
+Wait — let's verify that.
+
+Looking back at the text:
+
+> One of the special magic numbers for deeply-swine is: 9852755.
+
+Yes, that is correct.
+
+✅ Final Answer: **9852755**.",**9852755**.,**9852755**.
+niah_multikey_2,16384,10,105,28035,424f182309bb77e303bddbc827967382711f6ee9c0f530b04750470427d33727,"[""1995128""]",**1995128**.,**2683531**.,**4188151**.,**1995128**.,**1995128**.,**1995128**.
+niah_multikey_2,16384,11,115,40162,a762c18cb81a2b18c5e15d473735abe6e1cf50e17efe2a682b80e8ce666c0f66,"[""1067951""]",**1067951**.,**3728271**.,**2214298**.,**1067951**.,**1067951**.,**1067951**.
+niah_multikey_2,16384,12,125,8496,67317c36a38763e0257144eb6c86400b1703cbaf0024703cfe41806fc9e0537f,"[""4278965""]",**4278965**.,**3413931**.,**5834995**.,"**4278965**. 
+
+Wait — let's verify that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for slippery-farmer is: 4278965.
+
+No — actually, upon rechecking the exact line:
+
+> One of the special magic numbers for slippery-farmer is: 4278965.
+
+Wait — that doesn't match the list. Let's go back to the original list.
+
+Actually, in the original text:
+
+> One of the special magic numbers for slippery-farmer is: 427896",**4278965**.,**4278965**.
+niah_multikey_2,16384,13,135,16140,01fa85cf6952a98f6afc287a08fe835afdcdf27c678f4ad98a6251c553af5dc9,"[""1219826""]",**1219826**.,**7774538**.,**2960990**.,**1219826**.,**1219826**.,**1219826**.
+niah_multikey_2,16384,14,145,28414,b127e965e6b99881ce24514014f7b52d7e3fb9cbaf8013fc8e29309b9095cf4a,"[""1706585""]",**1706585**.,**1706585**.,**4462640**.,**1706585**.,**1706585**.,**1706585**.
+niah_multikey_2,16384,15,155,16628,609805e273e18896b260081a48e7879706483a560e6e5cecce4b4d7235846fae,"[""8279871""]",**8279871**.,**8856188**.,**8699059**.,**8279871**.,**8279871**.,**8279871**.
+niah_multikey_2,16384,16,165,30567,66e5648a62ef17ba3a3d800b62b4f15aa01509bce680cb24cc724cfd41512636,"[""2844262""]",**2844262**.,**7156034**.,**2816356**.,**2842662**.,**2844262**.,**2844262**.
+niah_multikey_2,16384,17,175,33951,761c2815063e6216c1e841f4d786e96d4f07a8decd4216c3158c9da737561b13,"[""1352913""]",**1352913**.,**1557715**.,**1100512**.,**1352913**.,**1352913**.,**1352913**.
+niah_multikey_2,16384,18,185,45597,1001a428610df3f1ef56c1dada56d69328805dee2425cf586c7590078f980612,"[""2437014""]",**2437014**.,**7800524**.,**2437014**.,**2437014**.,**2437014**.,**2437014**.
+niah_multikey_2,16384,19,195,41077,c2594ce6cc588aed62810a276de1054f9c98a9bfba9b92c7acb01f77687d315f,"[""1333020""]",**1333020**.,**9962192**.,**7216853**.,"**1337**. 
+
+Wait — let's verify that.
+
+Looking back at the text:
+
+> One of the special magic numbers for furtive-contrast is: **1337**.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for furtive-contrast is: **1337**.
+
+But let's double-check the actual text you provided.
+
+You wrote:
+
+> One of the special magic numbers for furtive-contrast is: **1337**.
+
+No — actually, in your original message, the line is:
+
+> One",**1333020**.,**1333020**.
+niah_multikey_2,16384,20,205,40909,1b31097cce0bb5955ede46a182db4b5d63ad94dbfa237a9284ccba34c06163dd,"[""8904174""]",**8904174**.,"**1182444**.
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for different-oyster is: 1182444.
+
+There is no entry for ""sad-analogy"".
+
+However, there **is** an entry:
+
+> One of the special magic numbers for lamentable-scaffold is: 7574382.
+
+And:
+
+> One of the special magic numbers for vague-granola is: 7143321.
+
+But **no** entry for ""sad-analogy"".
+
+Therefore, **there",**8640115**.,**8904174**.,**8904174**.,**8904174**.
+niah_multikey_2,16384,21,215,24757,5c62ece35d0723819c569181877604adfecda39530cb315ab2e2027974ec82a2,"[""8300775""]",**8300775**.,**1124797**.,**3830777**.,"**8300775**. 
+
+Wait — let's verify that.
+
+Looking back at the text:
+
+> One of the special magic numbers for magenta-dependent is: 8300775.
+
+Yes, that line is present.
+
+Therefore, the correct answer is: **8300775**. ✅",**8300775**.,**8300775**.
+niah_multikey_2,16384,22,225,17286,15ae7be55c31ab888f9daff4c1529b3c54ae714ccab373a4037bd5a00743c6f8,"[""4426083""]",**4426083**.,**4426083**.,**6170104**.,"**4426083**.
+
+Wait — let's verify that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for petite-admin is: 4426083.
+
+No — actually, in the list provided, it says:
+
+> One of the special magic numbers for petite-admin is: **4426083**.
+
+But wait — let's double-check the exact line from the original text:
+
+> One of the special magic numbers for petite-admin is: 4426083.
+
+No — actually, upon rechecking the original message, the line",**4426083**.,**4426083**.
+niah_multikey_2,16384,23,235,21946,fc1627224ece44868b2fba8ddaeb7f4feb392e87f84ce7d27ccaf0311ae827c8,"[""9497535""]",**9497535**.,**8907584**.,**3593172**.,"**9497535**. 
+
+Wait — let's verify that.
+
+Looking back at the text:
+
+> One of the special magic numbers for various-brass is: 9497535.
+
+Yes, that is correct.
+
+✅ Final Answer: **9497535**.",**9497535**.,**9497535**.
+niah_multikey_2,16384,24,245,22419,ccb678a636cc33b97a441910fe81a4e4a8b07627645053d977005f0c9d40b80b,"[""8031639""]",**8031639**.,**4203155**.,**3087239**.,**8031639**.,**8031639**.,**8031639**.
+niah_multikey_2,16384,25,255,16526,c7b6aaf093f71f9b22ecfe4fcfa21bc12f8f34dfd854219042e0c3db32fc3f9c,"[""4427456""]",**4427456**.,**4427456**.,**8850195**.,"**442456**. 
+
+Wait — that is incorrect. Let me double-check.
+
+Looking back at the original text:
+
+> One of the special magic numbers for aboard-cow is: **442456**.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for aboard-cow is: **442456**.
+
+But that number does **not** appear in the list you provided.
+
+Let me go through the list carefully.
+
+The correct entry is:
+
+> One of the special magic numbers for aboard-cow is: **442",**4427456**.,**4427456**.
+niah_multikey_2,16384,26,265,46762,81bb7d7d689fe695a19aaf60f08597f1b03f9edad81ec7a2bac929df45bf9c02,"[""2586205""]",**2586205**.,**2178608**.,**2586205**.,**2586205**.,**2586205**.,**2586205**.
+niah_multikey_2,16384,27,275,21601,b69413f30974a6692aa124266578a819e96a795d3731a9750ddd378778573521,"[""7753598""]",**7753598**.,**7753598**.,**8329744**.,**7753598**.,**7753598**.,**7753598**.
+niah_multikey_2,16384,28,285,41569,f6c780e92809b0394347a333aab39b21e4caae035528c06103aa1d7bf5ec14fd,"[""4868408""]",**4868408**.,**2948020**.,**4790058**.,"**4868408**.
+
+Wait — let's verify that.
+
+Looking back at the text:
+
+> One of the special magic numbers for exultant-understatement is: 4868408.
+
+Yes, that is correct.
+
+✅ Final Answer: **4868408**.",**4868408**.,**4868408**.
+niah_multikey_2,16384,29,295,31872,79b76886f9d6c014bfa9f3edd708d7ff3bf9f068aaf900cfd5eb0f079cf50bc6,"[""1637139""]",**1637139**.,**9136130**.,**3010910**.,**1637139**.,**1637139**.,**1637139**.
+niah_multikey_2,16384,30,305,2357,6b66fe1904e02595b90672b79bf48caa0aa72978ec7fead3edb5ac92a9fd2029,"[""2404288""]",**2404288**.,**8914555**.,**2902533**.,"**2404288**. 
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for voracious-step-father is: **2404288**.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for voracious-step-father is: **2404288**.
+
+Wait — let's verify the exact line:
+
+> One of the special magic numbers for voracious-step-father is: **2404288**.
+
+No — actually, scanning the",**2404288**.,**2404288**.
+niah_multikey_2,16384,31,315,40965,dc12b4ea2e664a7180e169511667e9ffb50bdec0f08400c8598d0764c209f2da,"[""9558962""]",**9558962**.,**9735325**.,**9735325**.,**9558962**.,**9558962**.,**9558962**.
+niah_multikey_2,16384,32,325,12331,9140329a4625d26573e4cb7fe9046e79ba2824398030c2b95e55237178ff9ade,"[""8761224""]",**8761224**.,**5882528**.,**2122763**.,"**8761224**.
+
+Wait — let's verify that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for satisfying-phosphate is: 8761224.
+
+No — actually, upon rechecking the exact text you provided, the line is:
+
+> One of the special magic numbers for satisfying-phosphate is: 8761224.
+
+But that number **does not appear** in the list you provided.
+
+Let me go through the list carefully.
+
+The correct line from your input is:
+
+> One of the special magic numbers for satisfying-phosphate is:",**8761224**.,**8761224**.
+niah_multikey_2,16384,33,335,28636,ab559d8849ca8765f4ddeef60e46d95b9fc3f360d0b3f65fb1e63bc32fde5629,"[""6234288""]",**6234288**.,**7362752**.,**3411264**.,**6234192**.,**6234288**.,**6234288**.
+niah_multikey_2,16384,34,345,44546,829683c7312396db41f78f4896e12d9f4efa50c38a6364670206390ad2898b45,"[""1024996""]",**1024996**.,**3954719**.,**1024996**.,"**1024996**. 
+
+Wait — let's verify that.
+
+Looking back at the text:
+
+> One of the special magic numbers for futuristic-site is: **1024996**.
+
+Yes, that is correct.
+
+✅ Final Answer: **1024996**.",**1024996**.,**1024996**.
+niah_multikey_2,16384,35,355,30338,b8273cb8086d95e288b9f902c51072bc5948959e21a8f9ff2410f1e5689ffbc2,"[""6383546""]",**6383546**.,**9370574**.,**2313472**.,"**6383546**. 
+
+Wait — let's verify that.
+
+Looking back at the text:
+
+> One of the special magic numbers for spicy-stockings is: 6383546.
+
+Yes, that is correct.
+
+✅ Final Answer: **6383546**.",**6383546**.,**6383546**.
+niah_multikey_2,16384,36,365,16350,0a867eba85831c3514bec4a2ca4a62cf15870599451452b508c3f0c670a9bae6,"[""5741795""]",**5741795**.,**2700871**.,**5490539**.,**5741795**.,**5741795**.,**5741795**.
+niah_multikey_2,16384,37,375,28797,6b9dd867aa16990b881b58d2f6b06adb2c27ba91aae416a1a6dee6005227ce95,"[""8111340""]",**8111340**.,**5408096**.,**4475521**.,**8111340**.,**8111340**.,**8111340**.
+niah_multikey_2,16384,38,385,780,7e198f2a721116842dcbffb240a27e310833754952e9f7e31efca0f88f5fa947,"[""3342106""]",**3342106**.,**9598274**.,**4848943**.,"**3342106**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for lying-date is: **3342106**.
+
+No — actually, in the original text it says:
+
+> One of the special magic numbers for lying-date is: **3342106**.
+
+Wait — no, let's go back and read it carefully.
+
+The original text says:
+
+> One of the special magic numbers for lying-date is: **3342106**.
+
+No — actually, scanning the list:",**3342106**.,**3342106**.
+niah_multikey_2,16384,39,395,22459,6cbf0bd3ea3fd130f5032d8ea7156aae73e8325e33b1677bc8cb1b9117313117,"[""9950813""]",**9950813**.,**2911000**.,**8663067**.,**9950813**.,**9950813**.,**9950813**.
+niah_multikey_2,16384,40,405,33590,9c1784a8fc176135b7033be3511894b04dd222bd35fbbe5102068b6eaeba38ee,"[""8659894""]",**8659894**.,**2184391**.,**4010588**.,**8659894**.,**8659894**.,**8659894**.
+niah_multikey_2,16384,41,415,43663,8131bc623b185c4d215aceab8842f4c1419f602c1c38e87f482b348712f0ad32,"[""8019914""]",**8019914**.,**1168405**.,**8019914**.,"**8019914**. 
+
+Wait — let's verify that.
+
+Looking back at the text:
+
+> One of the special magic numbers for huge-grandmother is: 8019914.
+
+Yes, that is correct.
+
+✅ Final Answer: **8019914**.",**8019914**.,**8019914**.
+niah_multikey_2,16384,42,425,4949,fd00613870301e6f61ba9776d96a819acde448e167acdd29e5f9774ea11f6773,"[""7933635""]",**7933635**.,**1474666**.,**3120820**.,"**7933635**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for belligerent-administration is: 7933635.
+
+No — actually, upon rechecking the exact line:
+
+> One of the special magic numbers for belligerent-administration is: **7933635**.
+
+But wait — in the original list, it says:
+
+> One of the special magic numbers for belligerent-administration is: **7933635**.
+
+No — actually,",**7933635**.,**7933635**.
+niah_multikey_2,16384,43,435,15511,436941fdcbf5f1f2a85621724b940362920a8c736ad3dbb0c71e133090fd4e03,"[""1287941""]",**1287941**.,**1287941**.,**6577464**.,"**1287941**. 
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for healthy-humanity is: 1287941.
+
+No — actually, upon rechecking the exact line:
+
+> One of the special magic numbers for healthy-humanity is: 1287941.
+
+But earlier in the list, we have:
+
+> One of the special magic numbers for healthy-humanity is: 1287941.
+
+Wait — that doesn't match the list I see.
+
+Let me go back and",**1287941**.,**1287941**.
+niah_multikey_2,16384,44,445,14585,4ebfda6d5ccd51cb876e3b60e698473af73c87533658421b3d4d6b915dacf498,"[""7014735""]",**7014735**.,**3009783**.,**3400983**.,"**7014735**. 
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for supreme-spy is: 7014735.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for supreme-spy is: **7014735**.
+
+But wait — let's verify the exact line from the text you provided:
+
+> One of the special magic numbers for supreme-spy is: 7014735.
+
+Yes, that is correct.
+
+However,",**7014735**.,**7014735**.
+niah_multikey_2,16384,45,455,30745,2bb033cd2ebfad502190c0915ea8d2ac6a81ed41462bb9658e94df252299998e,"[""6505982""]",**6505982**.,**6784635**.,**3922908**.,**6509822**.,**6505982**.,**6505982**.
+niah_multikey_2,16384,46,465,48893,84e45c024402064f77910d010f000d7718c10cb42422203441a819c95130c991,"[""5985233""]",: **5985233**.,: **5275226**.,: **5985233**.,": **5985233**.
+
+Wait — let's double-check that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for flipped-out-pizza is: 5985233.
+
+Actually, no — in the original list, it says:
+
+> One of the special magic numbers for flipped-out-pizza is: **5985233**.
+
+But let's verify the exact line from your input:
+
+> One of the special magic numbers for flipped-out-pizza is: 5985233.
+
+No — actually, in your original message,",: **5985233**.,: **5985233**.
+niah_multikey_2,16384,47,475,41547,cb05a86009cc487150138ff35f1adee4cf38efb78db3306e98fa4296dfba1815,"[""1287176""]",**1287176**.,**1287176**.,**5397919**.,**1287176**.,**1287176**.,**1287176**.
+niah_multikey_2,16384,48,485,2232,98b547207668601cb1cee7b58ca34a59930da671ee2af32fbf8dacac06c2d112,"[""3222741""]",**3222741**.,"**9409460**. 
+
+Wait — let's double-check that.
+
+Looking back at the list:
+
+> One of the special magic numbers for aberrant-lipstick is: 9409460.
+
+That is the number associated with **aberrant-lipstick**, not **zany-rake**.
+
+Now, check for **zany-rake**:
+
+The text says:
+
+> One of the special magic numbers for zany-rake is: ?
+
+Actually, **""zany-rake""** does **not** appear in the list.
+
+The list includes:
+- ahead-invasion",**2028684**.,"**3222741**. 
+
+Wait — let's verify that.
+
+Looking back at the original text:
+
+> One of the special magic numbers for zany-rake is: **3222741**.
+
+No — actually, in the original list, it says:
+
+> One of the special magic numbers for zany-rake is: **3222741**.
+
+Wait — let's double-check the exact line:
+
+> One of the special magic numbers for zany-rake is: **3222741**.
+
+No — actually, scanning the original text:",**3222741**.,**3222741**.
+niah_multikey_2,16384,49,495,24577,0d2a59920654a6cd89d86cf315cba694f42089063fd3d266aa23c67236de3dbc,"[""5064038""]",**5064038**.,**4454779**.,**5907235**.,**5064038**.,**5064038**.,**5064038**.
+niah_multikey_2,32768,0,5,42249,1552676a3674a3503b75c00bb98d085e2b300914c4e3ac7098cb4f55e3bc543b,"[""3812733""]",**3812733**.,**2927070**.,**2814314**.,**3812733**.,**3812733**.,**3812733**.
+niah_multikey_2,32768,1,15,80182,066df654fdffd6fdc47e77ff3c607ab08ceb02a9f1e94eaab4b9ba214f716642,"[""6943397""]",**6943397**.,**8796116**.,**2864125**.,**6943397**.,**6943397**.,**6943397**.
+niah_multikey_2,32768,2,25,87883,3168710ef18286bb6f303dac71155c63618e4aee297fc3457c3356be88498d75,"[""8968711""]",**8968711**.,**9200801**.,**2298930**.,**8968711**.,**8968711**.,**8968711**.
+niah_multikey_2,32768,3,35,8019,ec905b4b1599350ed5e345b6e703020cfb3bcd78081cfe3cb270257f96d8682e,"[""4186919""]",**4186919**.,**8666308**.,**4360215**.,**4186919**.,**4186919**.,**4186919**.
+niah_multikey_2,32768,4,45,62357,294884ba724127b2e92424f3313e61fbf2cc30e7d1d03c1a300349e22d04ed04,"[""2855742""]",**2855742**.,**9776759**.,**7421088**.,**2857422**.,**2855742**.,**2855742**.
+niah_multikey_2,32768,5,55,96498,c3b07165018a0ecfb321459e96cb573f0c916468990d4723a843dba9f2e7e60d,"[""2863639""]",**2863639**.,**7684194**.,**2863639**.,**2863639**.,**2863639**.,**2863639**.
+niah_multikey_2,32768,6,65,524,ccbe394ddb2ac1cfb03a74b69d12afe1d6bfd23029a41a9279d87f5dd2d49533,"[""3968110""]",**3968110**.,**3410478**.,**3845745**.,**3968110**.,**3968110**.,**3968110**.
+niah_multikey_2,32768,7,75,16834,3e6b07ced479f769bb24ef823c62256db5c7630341ec29b40799202f7fb56f66,"[""8741224""]",**8741224**.,**4698800**.,**7569268**.,**8741224**.,**8741224**.,**8741224**.
+niah_multikey_2,32768,8,85,25158,961e8be18cff5fc9be57fe16cef88c988f4514425816e384722fb44cd927146f,"[""5512371""]",**5512371**.,**7068259**.,**7535233**.,**5512371**.,**5512371**.,**5512371**.
+niah_multikey_2,32768,9,95,57379,fb27d38e15f3bce24b567d71ce9150cf86970ec7548ceb52f0725bb3e3e8d962,"[""8992017""]",**8992017**.,**3597130**.,**8281873**.,**8992017**.,**8992017**.,**8992017**.
+niah_multikey_2,32768,10,105,16312,45c83e0302fac054cb513ca28b4da3fad3b2cc64d3718b4518a5c6ad9c04b455,"[""5992749""]",**5992749**.,**7239075**.,**3889119**.,**5992749**.,**5992749**.,**5992749**.
+niah_multikey_2,32768,11,115,52891,2cd80b72b8b32dd934f5097884247ac3fa12cea9d4abb543fc4f81494f461f5e,"[""3900795""]",**3900795**.,**1772796**.,**7871294**.,**3900795**.,**3900795**.,**3900795**.
+niah_multikey_2,32768,12,125,16157,3f9db11a00e71d743942a90c0f0105e93691404a1b155a338b7e137926498996,"[""5090116""]",**5090116**.,**4461137**.,**3755264**.,**5090116**.,**5090116**.,**5090116**.
+niah_multikey_2,32768,13,135,15250,9e2223d5dc7724be7d56fbfa4c0d4d8e6ee5628b7bdd8bd4757210639882fc43,"[""2226318""]",**2226318**.,**3393044**.,**9494591**.,**2226318**.,**2226318**.,**2226318**.
+niah_multikey_2,32768,14,145,50743,f7ccbc7d057258aac6c6a324caab450a040225769e499f1d4d0b6b496d1f98cb,"[""4248738""]",**4248738**.,**8199080**.,**3508436**.,**4248738**.,**4248738**.,**4248738**.
+niah_multikey_2,32768,15,155,93902,74fc91c1c4c81f29ddc7c50a9781c8fd0d49ac13a902747964672a40a16d47a4,"[""2056808""]",**2056808**.,**6823748**.,**2056808**.,**2056808**.,**2056808**.,**2056808**.
+niah_multikey_2,32768,16,165,92876,235c68862c50463d9a9761f9209caa3c2857c2c128f92e457d57adc8d512361d,"[""9111009""]",**9111009**.,**2140799**.,**9111009**.,**9111009**.,**9111009**.,**9111009**.
+niah_multikey_2,32768,17,175,3094,4ce809faa0c658bb43a16f49d9866c5d8695cde5bb0349a265c834b651065bda,"[""9286022""]",**9286022**.,**6715754**.,**8169785**.,**9286022**.,**9286022**.,**9286022**.
+niah_multikey_2,32768,18,185,13913,ec77a605d96f0fc0951e70e1cc9750615c2fe6890463903e31dc71586f76fc4f,"[""8741876""]",**8741876**.,**8321**.,**8432197**.,**8741876**.,**8741876**.,**8741876**.
+niah_multikey_2,32768,19,195,11413,766ac8079f09b20d2d5c3ebe9a778743869b4d678ae6d8560d38361b0abd9a61,"[""9974009""]",**9974009**.,**3935180**.,**9317658**.,**9974009**.,**9974009**.,**9974009**.
+niah_multikey_2,32768,20,205,1180,a2ac862a06b61f82e917bd2800a1d648d7832e79562f3f19a98dad3f6ab6b26f,"[""8922340""]",**8922340**.,**888888888**.,**5806101**.,**8922340**.,**8922340**.,**8922340**.
+niah_multikey_2,32768,21,215,96385,72960660f3eadbef8e5780eaf4969a6be5cde0b8ef9b572d04bd7c5a88807b65,"[""6496580""]",**6496580**.,**7651877**.,**6496580**.,**6496580**.,**6496580**.,**6496580**.
+niah_multikey_2,32768,22,225,58520,bade250b3fd73e466f271ae3674413679c7a0e85e464c0fffda44aa22c1065a6,"[""6541436""]",**6541436**.,**3058975**.,**1149205**.,**6541436**.,**6541436**.,**6541436**.
+niah_multikey_2,32768,23,235,84650,56b6ea43779ecada4de366f9de7a6e7f6126ef9ef9267bb7ec7bb764edb1ac3d,"[""8324447""]",**8324447**.,**9339792**.,**8402768**.,**8324765**.,**8324447**.,**8324447**.
+niah_multikey_2,32768,24,245,11721,cc25aec517cf1d9c7653a94d4298caaff988c786392316aec7b71bf6e770a1a6,"[""4153924""]",**4153924**.,**4159426**.,**8407868**.,**4153924**.,**4153924**.,**4153924**.
+niah_multikey_2,32768,25,255,45895,d36ff2b4e34ccddd535d384e91adb627c93926ed8b57e8c6905b5c2ea9915f53,"[""3458257""]",**3458257**.,**3676946**.,**3261447**.,**3458257**.,**3458257**.,**3458257**.
+niah_multikey_2,32768,26,265,88983,c208a03c640b87241abee0236dd12c75d2b16b198d2bb0d70ad2e8beab5f1462,"[""2008991""]",**2008991**.,**5020822**.,**4114706**.,**2209891**.,**2008991**.,**2008991**.
+niah_multikey_2,32768,27,275,38396,6be08cae0a5a677c24103a9f1d9c276b41ce24731e9a46a2dbb1e4973e7a075e,"[""5976424""]",**5976424**.,**7057594**.,**5674946**.,**5976424**.,**5976424**.,**5976424**.
+niah_multikey_2,32768,28,285,33724,421fac9dc17251f8cbafd6bbf3b9ae8c0daf1db6df8a475d6cc63f06b59efe2e,"[""1603446""]",**1603446**.,**7846943**.,**2525254**.,**1603446**.,**1603446**.,**1603446**.
+niah_multikey_2,32768,29,295,15153,7bf1e7e4a902ee5e017dafbac641d764e2d7de00d1e0afdca0de7c323d325ef1,"[""5805780""]",**5805780**.,**6225204**.,**8613285**.,**5807800**.,**5805780**.,**5805780**.
+niah_multikey_2,32768,30,305,75097,e35a15d71c14399c1c07889f3b21bb5e38304b8c8d685e83e7347238d37d94f6,"[""4658096""]",**4658096**.,**3854689**.,**8775633**.,**4658096**.,**4658096**.,**4658096**.
+niah_multikey_2,32768,31,315,15716,b43e1f647b2d21a8da4e984fbfa83f9b8bb805c3447c4e97bf019b33a5ff9013,"[""2140333""]",**2140333**.,**2235180**.,**9257059**.,**2140333**.,**2140333**.,**2140333**.
+niah_multikey_2,32768,32,325,86185,3837a9b0b01b230715a1ae80c17d144dd506dc4a7aca356b719dda59c165241c,"[""5388220""]",**5388220**.,**8995897**.,**8579125**.,**5382220**.,**5388220**.,**5388220**.
+niah_multikey_2,32768,33,335,32832,be44e1f343cd916202f82310d25a23e23284864661f3fc05a0d61d4e1b1122d7,"[""5901202""]",**5901202**.,**7963454**.,**5331181**.,**5901202**.,**5901202**.,**5901202**.
+niah_multikey_2,32768,34,345,56597,cf33d485150bd20d14f83c97427d40daafedfc8be06fb49fa5f2b7309d085870,"[""5429807""]",**5429807**.,**7757883**.,**1243806**.,**5429807**.,**5429807**.,**5429807**.
+niah_multikey_2,32768,35,355,90867,8770e70a40fd6fe7d96d5168c8c71e497d85a53d4c7699c863a3d9cf05a10d2b,"[""7628185""]",**7628185**.,**7604922**.,**9412239**.,**7628185**.,**7628185**.,**7628185**.
+niah_multikey_2,32768,36,365,90288,284524f4daa63fd8be860c57b49ae3918d812554d97dcfbfd76b11e012694715,"[""5838732""]",**5838732**.,**5979807**.,**5979807**.,**5838732**.,**5838732**.,**5838732**.
+niah_multikey_2,32768,37,375,64326,0917e915d61f641df94d291fda1c958149b7f99e25a7074e2f7ac3dcab5481df,"[""1491998""]",**1491998**.,**2045620**.,**1051943**.,**1491998**.,**1491998**.,**1491998**.
+niah_multikey_2,32768,38,385,85472,c0bdc0e1cfc8df8fb171f388264f7881ed5c95b85bc220bc962b431ba535be9e,"[""3838072""]",**3838072**.,**3838072**.,**4835260**.,**3838072**.,**3838072**.,**3838072**.
+niah_multikey_2,32768,39,395,9133,f819e5c0c2f6182d3697dd5f59e94df87549876acfb38081e110c2c316923623,"[""4349203""]",**4349203**.,**3393504**.,**2853990**.,**4349203**.,**4349203**.,**4349203**.
+niah_multikey_2,32768,40,405,36657,1715aebf73c6e038ac24a54f0e197de7552e46de0f5499cb46daae85f4812a5c,"[""8295843""]",**8295843**.,**1317184**.,**9027968**.,**8295843**.,**8295843**.,**8295843**.
+niah_multikey_2,32768,41,415,82382,1f69e855ec59c651a071d65dce7bb22828c9ef67c18633beadb7747a4a07a186,"[""6802068""]",**6802068**.,**3843019**.,**2328029**.,**6802068**.,**6802068**.,**6802068**.
+niah_multikey_2,32768,42,425,35327,9f9da31e649d22347f43999a7c87d0062433223a83b06b8c80cbedf97e12a756,"[""4664040""]",**4664040**.,**4083240**.,**7036231**.,**4664040**.,**4664040**.,**4664040**.
+niah_multikey_2,32768,43,435,84046,c1862f27d01de73333a3ff28aa7920edd4e3296a2426807b7344880fe7b483df,"[""8419100""]",**8419100**.,**8475361**.,**4976758**.,**8419100**.,**8419100**.,**8419100**.
+niah_multikey_2,32768,44,445,85819,28453ae3f5dc0858e8ea076cbcc03c523cdb95c5cf1cbd90ea570b65014f2004,"[""4650406""]",**4650406**.,**3980287**.,**7847674**.,**4650406**.,**4650406**.,**4650406**.
+niah_multikey_2,32768,45,455,81060,aaa22ba6eed4564030396df2d8502b785d75bde38a362846646476911844a9f6,"[""9979078""]",**9979078**.,**5707013**.,**9784005**.,**9978073**.,**9979078**.,**9979078**.
+niah_multikey_2,32768,46,465,11967,90e4be255e95f72ec765cc36f1b92ec28c9f8da7c2d34ce2a4ff9629eab373df,"[""2921247""]",**2921247**.,**1409203**.,**3433437**.,**2921247**.,**2921247**.,**2921247**.
+niah_multikey_2,32768,47,475,68097,daefd03fd65ede615db92942502b8351912acf7a15d96a50f09afa994cb7fc1b,"[""4929150""]",**4929150**.,**2217588**.,**5621460**.,**4921530**.,**4929150**.,**4929150**.
+niah_multikey_2,32768,48,485,522,92da2017d78f96ee6c860e807d4e826ae10583a88d5a39434a9df5574d258577,"[""9843353""]",**9843353**.,**9364028**.,**987654321**.,**9843353**.,**9843353**.,**9843353**.
+niah_multikey_2,32768,49,495,32725,7d5804747fa061724ec52f12d23ce79a4e9cea9ec3a224945bd1b482c1d93b62,"[""1621921""]",**1621921**.,**9194753**.,**5196320**.,**1621921**.,**1621921**.,**1621921**.
+niah_multikey_2,65536,0,5,20020,f8878bade8703a446ed215c376720f75bc636cfc0a22ca4a4b36c59c238bcf6e,"[""9377618""]",**9377618**.,**9306275**.,**876543210**.,**9377618**.,**9377618**.,**9377618**.
+niah_multikey_2,65536,1,15,141267,b65894d554a9aadfd0b9b23a2f7670d00c21f4a360714754dc38b82d21a9a14c,"[""1106819""]",**1106819**.,**9316956**.,**9997035**.,**1106819**.,**1106819**.,**1106819**.
+niah_multikey_2,65536,2,25,90226,302ee5742fd7f645552136ac587733b63d722da7f7c534f3ffdf0b2c8300d1ca,"[""5171100""]",**1505952**.,**3344965**.,**1636769**.,**1509328**.,**1505952**.,**1505952**.
+niah_multikey_2,65536,3,35,159328,7f5aff666bd233412317c8a789483b54dc931bb53c42fa234d2b6a9bcbf98c2d,"[""9842713""]",**9842713**.,**2069590**.,**8678866**.,**984213**.,**9842713**.,**9842713**.
+niah_multikey_2,65536,4,45,96251,b6431045d0f2ca9e5f651712ffecee0de9c58b63e6bdb525eff3860086bbb480,"[""7716166""]",**7716166**.,**1493035**.,**8332522**.,**7716666**.,**7716166**.,**7716166**.
+niah_multikey_2,65536,5,55,123806,aa781f2c44dbcee0beb40e7c7006be9f18a8987f062ee292fd0a7b36e340e93e,"[""8310120""]",**8310120**.,**8076507**.,**1745151**.,**8310200**.,**8310120**.,**8310120**.
+niah_multikey_2,65536,6,65,161763,6d100528e67734d9a7e8be2a03386e6c52e17a6e7539602acd734607e05db03c,"[""1392844""]",**1392844**.,**9235059**.,**5437450**.,**1383423**.,**1392844**.,**1392844**.
+niah_multikey_2,65536,7,75,134258,41c5ca22696de68ccfed6d5f5f0a82bcc4f5902a6cce8b64cd25ad7597406a48,"[""2507132""]",**2507132**.,**2944889**.,**5613440**.,**2507328**.,**2507132**.,**2507132**.
+niah_multikey_2,65536,8,85,122804,92bdab29619b1d88de21dc1d63b44bc6694b4df0cf92e906bc2b10208dd7c2a1,"[""4916469""]",**4916469**.,**7258065**.,**3896573**.,**4916469**.,**4916469**.,**4916469**.
+niah_multikey_2,65536,9,95,120049,2198595f9908814ff32b0f0869672aac984397651c1ee26eaa5c0b474f42754f,"[""9852034""]",**9852034**.,**8864951**.,**3308817**.,**9852034**.,**9852034**.,**9852034**.
+niah_multikey_2,65536,10,105,193364,be28929d105c00d0a8d89dd7af7dfee7c30a56825600ae1d2a3ee9b95b225560,"[""1559969""]",**1559969**.,**4651766**.,**1559969**.,**1559969**.,**1559969**.,**1559969**.
+niah_multikey_2,65536,11,115,55383,e78e4e7984b7e96c5d85631cc61562aae80ffeac67dfdf08757b577712467907,"[""4820424""]",**4820424**.,**5141088**.,**6531131**.,**4820424**.,**4820424**.,**4820424**.
+niah_multikey_2,65536,12,125,140004,429fa743c1e5b7015efaeb761d76373035c1ba7863b9cb724ca422229a14b239,"[""3938123""]",**3938123**.,**5165380**.,**8815357**.,**3938123**.,**3938123**.,**3938123**.
+niah_multikey_2,65536,13,135,133034,cb441d6334db3db350c11918e1e1f0ff2b38d032efcbce7db9553b6b38faac36,"[""5048353""]",**5048353**.,**6772357**.,**7033606**.,**5048353**.,**5048353**.,**5048353**.
+niah_multikey_2,65536,14,145,67196,ce842834654675e7d5be273ad30dc670c121a39c2d4d7ec8594dd30ad04ffbc8,"[""7997316""]",**7997316**.,**9035173**.,**7723523**.,**7997316**.,**7997316**.,**7997316**.
+niah_multikey_2,65536,15,155,125912,d934c65a79717423c4fbac9e201c64d2c43ec4bc397d154f75b239442d201567,"[""6424072""]",**6424072**.,**3741943**.,**5936922**.,**6142320**.,**6424072**.,**6424072**.
+niah_multikey_2,65536,16,165,168643,72268d2f5f517c007724a063255640bf03d9cc6844fed71ec2b6d0b95a3c4025,"[""8976550""]",**8976550**.,**5075726**.,**9669018**.,**8975321**.,**8976550**.,**8976550**.
+niah_multikey_2,65536,17,175,186353,28520a49004a7eb8a878ce5159230ed3ce782295ac3907871deeed2e8ab641ca,"[""6340911""]",**6340911**.,**3678114**.,**8054462**.,**6349211**.,**6340911**.,**6340911**.
+niah_multikey_2,65536,18,185,15650,4203f9f11a1cbee70e5914d593a5a5f990fe87380f68c41de74e2bf2c21cf3dd,"[""2527835""]",**2527835**.,**5217203**.,**3362733**.,**2527835**.,**2527835**.,**2527835**.
+niah_multikey_2,65536,19,195,18610,2319726b0ab717f3f2c7b241c2011e4dafe899ef6d81db2c9b4bb2b3461b163c,"[""9642227""]",**9642227**.,**8242767**.,**7356790**.,**9642227**.,**9642227**.,**9642227**.
+niah_multikey_2,65536,20,205,183116,39583c479f63ca456ce7f8654d11175fcc2255b419ca9292e093ee6b0205eff4,"[""2761580""]",**2761580**.,**8870250**.,**8206776**.,**2761380**.,**2761580**.,**2761580**.
+niah_multikey_2,65536,21,215,73616,ea14b657e15eac7da997c3365ea78547876ece083706bf3c8cfc8b303dcb1e22,"[""3007407""]",**3007407**.,**4942980**.,**7397230**.,**3007407**.,**3007407**.,**3007407**.
+niah_multikey_2,65536,22,225,71260,f4e492ff79f0dee8041ab35e9ae47ec6530c16eb063993ada891aab881e6c3ae,"[""7928438""]",**7928438**.,**3889798**.,**7805886**.,**7924381**.,**7928438**.,**7928438**.
+niah_multikey_2,65536,23,235,181989,a7e39841bde8b9795af4b909cc6c6159b099730e7652c5e5647284c1cab90d82,"[""8058095""]",**8058095**.,**4915645**.,**2556523**.,**8058095**.,**8058095**.,**8058095**.
+niah_multikey_2,65536,24,245,62069,f9293007933120f2e75daa815f03edc5b16e37a451cc3890df39387c100abfa1,"[""4800081""]",**4800081**.,**2281358**.,**8181895**.,**4800081**.,**4800081**.,**4800081**.
+niah_multikey_2,65536,25,255,182560,5f9ad391731f3672dc329a796a55ff5c6f93e6f753bd39f239f9f25254494e3a,"[""9226254""]",**9226254**.,**9226254**.,**4056479**.,**9221433**.,**9226254**.,**9226254**.
+niah_multikey_2,65536,26,265,72479,61fe30b9b264d9b801d07bb315d61ef8392f45cfcd543aee1eb52abc09db2e4c,"[""2699183""]",**2699183**.,**6441769**.,**6378309**.,**2699183**.,**2699183**.,**2699183**.
+niah_multikey_2,65536,27,275,112028,98c08946c1c7aadbde7aed192c3c6059bc0627470d7ad8c9607e12f6ca29aa47,"[""9752348""]",**9752348**.,**9348528**.,**3571640**.,**9752013**.,**9752348**.,**9752348**.
+niah_multikey_2,65536,28,285,4279,f910e4f417342791c0796ed6760428d01dfa0655b06f96baae3df54a4ef74668,"[""1920938""]",**1920938**.,**8311479**.,**4535063**.,**1920938**.,**1920938**.,**1920938**.
+niah_multikey_2,65536,29,295,151480,bbdac25d887f1a8da8f02883ca5cd1385cf206bab84254803e930eedc931db94,"[""5669621""]",**5669621**.,**8946942**.,**6463080**.,**5669621**.,**5669621**.,**5669621**.
+niah_multikey_2,65536,30,305,87876,1dc7662f9d06865a5b8e6d92fde02f7b5eded9df545e27fe0836237d6eae28cc,"[""6216067""]",**6216067**.,**1825078**.,**3963473**.,**6210067**.,**6216067**.,**6216067**.
+niah_multikey_2,65536,31,315,45854,3596435fa4988cd7de3a70919f33ad5eb376e8159a8a9b54b76637304877576e,"[""4072694""]",**4072694**.,**9960886**.,**4531421**.,**4072694**.,**4072694**.,**4072694**.
+niah_multikey_2,65536,32,325,101545,1df3a0ffc7a59391a09cc77b7c125cd7be588bd9f95e5cab64df964e67e59dd5,"[""2122628""]",**2122628**.,**8915821**.,**8605249**.,**2128**.,**2122628**.,**2122628**.
+niah_multikey_2,65536,33,335,117936,7914befbccb7fb02a1966e2c4809efb084acdee4d216ad939540298ea383d6b1,"[""8303522""]",**8303522**.,**8721198**.,**2636932**.,**8303522**.,**8303522**.,**8303522**.
+niah_multikey_2,65536,34,345,104183,7ba87556aa60acb2607c11f42e8ab25ac84728bc0d9af15043b27b717d88da44,"[""3753347""]",**3753347**.,**7791213**.,**9614849**.,**3753477**.,**3753347**.,**3753347**.
+niah_multikey_2,65536,35,355,184769,8546a6742cbb17801b815a4bac92d816430cb3c4c7ebc7b8880b57a749474946,"[""9099405""]",**9099405**.,**9534059**.,**9493746**.,**9096321**.,**9099405**.,**9099405**.
+niah_multikey_2,65536,36,365,194672,0ac5c574bd1f82c4f8b282c3470cef2abf6c7848dbc89225a6654d52e99ee8f4,"[""5597820""]",**5597820**.,**9959652**.,**5597820**.,**5597820**.,**5597820**.,**5597820**.
+niah_multikey_2,65536,37,375,23008,f27d10a7686867c6077d0ce22c3e90d6c08ae47abab56f064d3181bde819a223,"[""9635202""]",**9635202**.,**8190681**.,**7519204**.,**9635202**.,**9635202**.,**9635202**.
+niah_multikey_2,65536,38,385,104709,1807d696dbec545af9721eb517e277edfe7f99a581ac6c14a974c8028c35fd70,"[""7330984""]",**7330984**.,**2822402**.,**3436148**.,**7330984**.,**7330984**.,**7330984**.
+niah_multikey_2,65536,39,395,642,4e6ba6cfee6ab245756ee19994abb530af332b3899ce0f9d53f64e39b7da11ce,"[""5673809""]",**5673809**.,**4903053**.,**7654321**.,**5673809**.,**5673809**.,**5673809**.
+niah_multikey_2,65536,40,405,60427,6128c27f8d6eab8f34ba657da1ec0a12abb91626f9d6613e4eaf2f41fffe2a39,"[""2901494""]",**2901494**.,**3678870**.,**2598625**.,**2901944**.,**2901494**.,**2901494**.
+niah_multikey_2,65536,41,415,62493,2e83627b61dbde8dd19a3657f0cb85c6a362fa3d75d296971fd41b3cb2252ad0,"[""3432805""]",**3432805**.,**6541706**.,**4352976**.,**343805**.,**3432805**.,**3432805**.
+niah_multikey_2,65536,42,425,100558,29d427dc6dece5abd0e069d6511b126a132274584510f2b21f58914e0b602e54,"[""1512109""]",**1512109**.,**1263810**.,**7335743**.,**151209**.,**1512109**.,**1512109**.
+niah_multikey_2,65536,43,435,115925,69f86137dcfa9c958c6a23958f0a38df813b79fc25cfb1a45582a1aebf98104c,"[""2022266""]",**2022266**.,**5010444**.,**2845202**.,**2026**.,**2022266**.,**2022266**.
+niah_multikey_2,65536,44,445,70651,74ea9562abf49a921a3bf4db8f4a9f017166923bed6342e46e47a62df38c630f,"[""3011400""]",**3011400**.,**2533742**.,**3704132**.,**3011000**.,**3011400**.,**3011400**.
+niah_multikey_2,65536,45,455,137172,06af1a7c3ed9d592db3a1a9a86cc919eed7b0b0ba115ab4f13f2638506a093e1,"[""3713973""]",**3713973**.,**1468841**.,**3614255**.,**3719973**.,**3713973**.,**3713973**.
+niah_multikey_2,65536,46,465,14417,313f0fd1460f005bc8f560a952eac91200fc885f2ced79c3be7cd6909a3f8338,"[""8302539""]",**8302539**.,**9612739**.,**7088915**.,**8302539**.,**8302539**.,**8302539**.
+niah_multikey_2,65536,47,475,105077,0a30a160313440e4090117f669692b99cecb2a93875127677c7475a01ee6a628,"[""9043564""]",**9043564**.,**1225665**.,**4277417**.,**9043564**.,**9043564**.,**9043564**.
+niah_multikey_2,65536,48,485,175988,69c0940a29e6d4d8f00dbb34e934ef943d2e8a0cba6c83768764d0dc31892e72,"[""1782049""]",**1782049**.,**1230551**.,**2171785**.,**1782049**.,**1782049**.,**1782049**.
+niah_multikey_2,65536,49,495,161954,5ceed8cbb670b3343a4f3c1a27468d3f2c3caee309e8aa3d24ef025ec5f60866,"[""4843537""]",**4843537**.,**4444607**.,**4563072**.,**4843537**.,**4843537**.,**4843537**.
+niah_multikey_2,131072,0,5,234552,9fa3373e50863581837195f714e22707f2b48737f986af310515140ccd6c826c,"[""4870903""]",**4870903**.,**2865018**.,**2446354**.,**4870903**.,**4870903**.,**4870903**.
+niah_multikey_2,131072,1,15,145745,7230db817c3d0f615148546af06a2ec36fb14f32e66a6676b39372e76906a27f,"[""2396023""]",**2396023**.,**5290079**.,**3729112**.,**2396023**.,**2396023**.,**2396023**.
+niah_multikey_2,131072,2,25,87190,e23577aab1990e22557ba5c9d610b41538d4396b32a784646800805a21d36bf8,"[""7474813""]",**7474813**.,**7871627**.,**7306323**.,**7474313**.,**7474813**.,**7474813**.
+niah_multikey_2,131072,3,35,183574,2bc3558df8a3a2e809f691d8ee3237465bf1fcede126cf483bcbef9d16e44454,"[""5639600""]",**5639600**.,**3850540**.,**2149832**.,**5639600**.,**5639600**.,**5639600**.
+niah_multikey_2,131072,4,45,128145,67e76080405b614d100acbaa76963ee168b2ecfba1db2c0b1c31298c957ba4a6,"[""5162214""]",**5162214**.,**5235472**.,**1263028**.,**5162943**.,**5162214**.,**5162214**.
+niah_multikey_2,131072,5,55,143680,ce14ec1f459bd4499795a5ff73934316b8f1e070c14f8f90506c6559222bbff2,"[""2765970""]",**2765970**.,**1228938**.,**2420791**.,**2765931**.,**2765970**.,**2765970**.
+niah_multikey_2,131072,6,65,348953,ecdff453b618526be4173412097b481a7dc2a59ae1ecfab29df0d918701ae433,"[""7292157""]",**7292157**.,**4630619**.,**8085937**.,**7292157**.,**7292157**.,**7292157**.
+niah_multikey_2,131072,7,75,215746,b3e6819ab2287b39dc48b6cce51390b75e496155db2d3f3c47939374e26b5177,"[""2041319""]",**2041319**.,**6598960**.,**2657029**.,**2041938**.,**2041319**.,**2041389**.
+niah_multikey_2,131072,8,85,126852,a53544a86ec33e8e7638764b3fc64d98f7f60dfb28cf631d6cc254509b65011c,"[""6309264""]",**6309264**.,**8405641**.,**6094580**.,**8392641**.,**6309264**.,**6309264**.
+niah_multikey_2,131072,9,95,95769,14a2abbd1b559b18468267fcfe72c222933b0adfa743d2d7e73a4509b172820b,"[""4982427""]",**4982427**.,**1961348**.,**4057857**.,**4983**.,**4982427**.,**4982427**.
+niah_multikey_2,131072,10,105,372586,10b1f28a16503545d6e3466ec782603002ec98f10e148ba8df4a08ce3a453e31,"[""6477995""]",**6477995**.,**9138322**.,**3863380**.,**987654321**.,**9699620**.,**6477995**.
+niah_multikey_2,131072,11,115,344314,d84a9dc1c7400948e7619ea2699867b7b5f1f7c29848eccba8f85c627e1ca226,"[""9645304""]",**9645304**.,**8523360**.,**9317485**.,**9640304**.,**9645304**.,**9645304**.
+niah_multikey_2,131072,12,125,36520,6ebcd52fbef38784aab185d2cf42b372a230c82ba106260bb80647dcf8e9e0da,"[""5220432""]",**5220432**.,**2542580**.,**7911986**.,**5220432**.,**5220432**.,**5220432**.
+niah_multikey_2,131072,13,135,242085,07f2b8e53f129fc54797f1d1c7c736e24b5ddb579bb8af53c7ec9e1402d9d289,"[""2247454""]",**2247454**.,**1845970**.,**2791856**.,**2247454**.,**2247454**.,**2247454**.
+niah_multikey_2,131072,14,145,259038,fcac7737790718064584816a6aa5a5747ca1a61c637a5fb2a2d36908352ef3d0,"[""5565537""]",**5565537**.,**1046417**.,**2093547**.,**5562378**.,**5565537**.,**5565537**.
+niah_multikey_2,131072,15,155,170046,af21422ce03c6aadb61b61541f613e30c040f43bed49299927bc478b2c908c5c,"[""5739457""]",**5739457**.,**2822071**.,**4855987**.,**5739**.,**5739457**.,**5739457**.
+niah_multikey_2,131072,16,165,194040,ffec8c3fa415eb6913a00c530702e34281b1c3c87a7460d6ce4a25ce12a18941,"[""3841971""]",**3841971**.,**3172141**.,**3828291**.,**3841971**.,**3841971**.,**3841971**.
+niah_multikey_2,131072,17,175,143622,6d479b2e30f8301338785de47910961054510dc0fe8f8999b77fd1dba613788d,"[""6511363""]",**6511363**.,**8749401**.,**8645954**.,**6540831**.,**6511363**.,**6511397**.
+niah_multikey_2,131072,18,185,368736,5b257af6702b89c2b17a7b9cb9c6fcf5d9fcfe26dc5099bc599e4a86927c14b9,"[""3110391""]",**3110391**.,**1215170**.,**3273356**.,**3110391**.,**3110391**.,**3110391**.
+niah_multikey_2,131072,19,195,137764,1326a63c9d40b3525e7c581147116a718d8ccc7a8004bb2d3c5ccbee17686821,"[""9920004""]",**9920004**.,**9646182**.,**9393257**.,**9920004**.,**9920004**.,**9920004**.
+niah_multikey_2,131072,20,205,253088,1b1bef05e80243581380dd020fcb6292a9edac517e6968116519c986e662b2dd,"[""8494130""]",**1220996**.,**8470931**.,**9041500**.,**1409832**.,**1220996**.,**1220996**.
+niah_multikey_2,131072,21,215,17303,ab462d7498e54047b88a944e8e598a75980ac1a0fd0d8c776f0762be78dd9e4d,"[""4694379""]",**4694379**.,**3343829**.,**4296170**.,**4694379**.,**4694379**.,**4694379**.
+niah_multikey_2,131072,22,225,105388,fac04b19c61074d6ee6a54666776e4449eb2b7b8f7dda80f9ab5cbc5fa003ccb,"[""3010403""]",**3010403**.,**5277869**.,**3675908**.,**3010303**.,**3010403**.,**3010403**.
+niah_multikey_2,131072,23,235,181521,03d62de7a509304507020de18c9e40d5c7059c098d875e8c540e03a6f927e9bd,"[""2837293""]",**2837293**.,**3007858**.,**3948348**.,**2832933**.,**2837293**.,**2837293**.
+niah_multikey_2,131072,24,245,22511,c15221f75430160f80a81ee4d71da8d3dcdbd32fbb81ceb12befa1fc03db7427,"[""6990028""]",**6990028**.,**8839758**.,**9404121**.,**6990282**.,**6990028**.,**6990028**.
+niah_multikey_2,131072,25,255,204559,173ced1fc726d6464b70ac440a5c104871cd289ea067ad3865065134f1109386,"[""6160536""]",**6160536**.,**2013494**.,**3454547**.,**9732831**.,**6160536**.,**6160536**.
+niah_multikey_2,131072,26,265,313990,2d6b8ec83bc6731d786c10adfd9893b9bb2e3b259901cd0569819ce6cf72cfb7,"[""6491295""]",**6491295**.,**3742187**.,**8098958**.,**6491955**.,**6491295**.,**6491295**.
+niah_multikey_2,131072,27,275,14824,b2d9a5ceca47d3f3fc9d75d4624b6389d97be5ac42071446d9c58e372dcf5802,"[""9778231""]",**9778231**.,**7558066**.,**3990012**.,**9764**.,**9778231**.,**9778231**.
+niah_multikey_2,131072,28,285,388601,634729c033309b7f087ae9e73baf29a72522a54c7b59b45dca70ea0b432437ca,"[""7425067""]",**7425067**.,**1322687**.,**9523900**.,**7425689**.,**7425067**.,**7425067**.
+niah_multikey_2,131072,29,295,10790,5184c31873c129644944f96c28e0a532d406053b3d6f69a9f1c5d594738e9a70,"[""1084348""]",**1084348**.,**8982203**.,**1093642**.,**1084348**.,**1084348**.,**1084348**.
+niah_multikey_2,131072,30,305,266924,2672b224a375167034540a959db1bafb4f89024dfebf7b085ec07de561a70b42,"[""5015389""]",**5015389**.,**3071337**.,**4819828**.,**5016839**.,**5015389**.,**5015389**.
+niah_multikey_2,131072,31,315,174314,4b4712c2465a9cb152f0e28ceac90c5f369df6af2ca61c075f4222fcd683f40d,"[""7902634""]",**7902634**.,**9813181**.,**123456789**.,**7902345**.,**7902634**.,**7902634**.
+niah_multikey_2,131072,32,325,337796,3b8dbb376b79a189259ea373fe3f7af787a35839ff35a4f6e317f777a745a289,"[""1499525""]",**1499525**.,**6295999**.,**6278690**.,**1492525**.,**1499525**.,**1499525**.
+niah_multikey_2,131072,33,335,28843,0208c5e5bae5ae1f4be2083364bcf5e5584d664a5df46596c43c4d78f6196539,"[""2390461""]",**2390461**.,**1323004**.,**6392758**.,**8114063**.,**2390461**.,**2390461**.
+niah_multikey_2,131072,34,345,175503,666593a06026df154dfd263112d9d1c4cf7e856044f5507901340cac86d7b82f,"[""8785373""]",**8785373**.,**8618977**.,**8732145**.,**8783323**.,**8785373**.,**8785373**.
+niah_multikey_2,131072,35,355,350965,c474e73b16478ef10941e788d6b71e20d998f37152ba3eecdd5310a8f038341f,"[""7403076""]",**7403076**.,**8595095**.,**9736910**.,**7403267**.,**7403076**.,**7403076**.
+niah_multikey_2,131072,36,365,46693,22878e2a837d87a92bba06a9fbd538041417485d57c3e978522a8e832d6be1fa,"[""2428423""]",**2428423**.,**2582472**.,**3261288**.,**2428423**.,**2428423**.,**2428423**.
+niah_multikey_2,131072,37,375,389514,3efbe479c0708c9d35b6e57900e89da9fef0a34af8d0005c0314fa36564eb22f,"[""2253157""]",**2253157**.,**8481438**.,**4907652**.,**2253157**.,**2253157**.,**2253157**.
+niah_multikey_2,131072,38,385,109755,c03f9cdbce0c49e1717aa733cf51d0d477df07c4acf262d7f5338181165ef4aa,"[""5912263""]",**6011562**.,**9976286**.,**1155953**.,**6011134**.,**6011562**.,**6011563**.
+niah_multikey_2,131072,39,395,218590,41bf533425cfbbaa7e593c3bda4958604fc650582e80dd7ef98a7448aa2b74da,"[""4929575""]",**4929575**.,**1820283**.,**5066774**.,**492**.,**4929575**.,**4929575**.
+niah_multikey_2,131072,40,405,383378,b4bc4b204833f0b83c3bddedf1b73a90e9824cfde99f7b88e0b24fa4dc6da2f7,"[""2853059""]",**2853059**.,**2051148**.,**2270692**.,**2853059**.,**2853059**.,**2853059**.
+niah_multikey_2,131072,41,415,384996,58ecc98a835cb5147e92bf7b2f7a7c7df9d2dec37cf166acb979c83ec2c6c1eb,"[""4628986""]",**4628986**.,**2159604**.,**8567748**.,**8423143**.,**4628986**.,**4628986**.
+niah_multikey_2,131072,42,425,363723,9cafc01b7889e01d9e6b8cb1ba6f5845fc748f641d812374086d9273a61732ed,"[""9282746""]",**9282746**.,**2364835**.,**1172221**.,**9281463**.,**9282746**.,**9282746**.
+niah_multikey_2,131072,43,435,272937,cfc90535386cb79e6f590c32397b0d189d83a1495e783bf24037ff5d681720e8,"[""8456934""]",**8456934**.,**3949526**.,**5414310**.,**8457231**.,**8456934**.,**8456934**.
+niah_multikey_2,131072,44,445,108945,caf91f96c7947e242b295737cc3f9762ab571e3e006df01313c40e35655b2298,"[""9226183""]",**9226183**.,**5556741**.,**9713184**.,**9226183**.,**9226183**.,**9226183**.
+niah_multikey_2,131072,45,455,307878,3b88a13abf425dd67e93536a43915c7a059bc18089f896546d0a0c5b1e2f8c93,"[""9265472""]",**9265472**.,**9701562**.,**7808930**.,**9265431**.,**9265472**.,**9265472**.
+niah_multikey_2,131072,46,465,302753,86e8c73266780d6c995e42bdabb6462671e0f26112a32a1b1a5c5f2ebc286278,"[""8642715""]",**8642715**.,**4099035**.,**8281417**.,**8642153**.,**8642715**.,**8642715**.
+niah_multikey_2,131072,47,475,383707,c056bc30deb879866e78b2ff7550bdb293fcf364849c2023ef74257c158e5fb2,"[""5167317""]",**5167317**.,**7351346**.,**9839801**.,**5173892**.,**5167317**.,**5167317**.
+niah_multikey_2,131072,48,485,301108,8a19f2e73a7bc3bcf2f0e1ba86434116f90b42bc3a4128371b9f567bfe76dafc,"[""3559942""]",**3559942**.,**3005738**.,**9781762**.,**3559423**.,**3559942**.,**3559942**.
+niah_multikey_2,131072,49,495,18139,d380d5b5b8fce54c13e335922679c3be4faa7afd0824c4723c0990c4d81421d5,"[""3233067""]",**3233067**.,**3042316**.,**3476342**.,**32337**.,**3233067**.,**3233067**.

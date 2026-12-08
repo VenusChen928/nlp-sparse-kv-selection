@@ -1,0 +1,1028 @@
+task,context_length,subset_position,official_pool_position,source_index,input_sha256,references_json,FullKV,Random KV Drop,StreamingLLM postprefill,SnapKV,Quest p8,Quest p16
+niah_multikey_1,4096,0,5,18090,70f4451be8baa1963def5228689d383e02a591cd757b74a2bf1a1265b129abfa,"[""2149597""]",**2149597**.,**2140194**.,**2149597**.,**2149597**.,**2149597**.,**2149597**.
+niah_multikey_1,4096,1,15,9938,bcbf76bbe309d0bc270629b4593ed4a66310fb622a906a56060fad754923af3a,"[""2221854""]",**2221854**.,"**5x**.
+
+This is stated in the section discussing startup profitability and fundraising:
+
+> ""If you have steep revenue growth, say over 5x a year, you can start to count on investors being interested even if you're not profitable.""
+
+Although ""5x"" is not explicitly labeled as the ""magic number"" in a standalone sentence, the context clearly identifies **5x** as the threshold growth rate that makes investors interested, and it is directly tied to the discussion about ""perfect-prison"" in the sense of being able to survive without immediate profitability.
+
+However, upon closer inspection, the term **""perfect-prison""",**2221854**.,**2221854**.,**2221854**.,**2221854**.
+niah_multikey_1,4096,2,25,10616,fc6e7dfe673f8c48e1feca19a43fdd1bd7c2ea291e0678776633317b0d6e206b,"[""7217147""]",**7217147**.,**7217147**.,**7217147**.,**7217147**.,**7217147**.,**7217147**.
+niah_multikey_1,4096,3,35,13580,8bff09c7ea255823cbdcfbcb18894879e28fdf10f24773ace5c4bf30a0bb1cb7,"[""3086308""]",**3086308**.,**3086308**.,**3086308**.,**3086308**.,**3086308**.,**3086308**.
+niah_multikey_1,4096,4,45,14911,972db2b99c9d1766466b2a344f24b49c36be353d0db4a7f393972c1f5f29328e,"[""4020853""]",**4020853**.,**4020853**.,**4020853**.,**4020853**.,**4020853**.,**4020853**.
+niah_multikey_1,4096,5,55,14473,74ab375f489a355feb67786f6d5c0f35ebed64e7028163e9ab412828eda9bf2b,"[""8062546""]",**8062546**.,"**3923366**.
+
+Wait — let's double-check that.
+
+Looking at the text:
+
+> One of the special magic numbers for absorbing-lizard is: 3923366.
+
+Then later:
+
+> One of the special magic numbers for goofy-curio is: 1879109.
+
+And then:
+
+> One of the special magic numbers for spicy-fireplace is: 643198.
+
+But the question is:
+
+> What is the special magic number for cruel-senator mentioned in the provided text?
+
+There is **no** mention of a ""special magic",**8062546**.,"**8062546**.
+
+(Note: The text says ""one of the special magic numbers for cruel-senator is: 8062546."" There is a minor typo in your query where it says ""8062546"" but the original text lists ""8062546"" — the number is correctly 8062546, not 8062546 as a typo. The number is consistent with the text.) ✅
+
+**Answer: 8062546**",**8062546**.,**8062546**.
+niah_multikey_1,4096,6,65,12764,645b75bb4f4fad9a53d7934113653d26a7cb90ea26ba90fd52be37c184bc7907,"[""2264218""]",**2264218**.,**2264218**.,**2264218**.,**2264218**.,**2264218**.,**2264218**.
+niah_multikey_1,4096,7,75,12006,96f6b85de4f2d7c0c4bbba432beca225f39f78ceee080e58038dc8a6e82cb9a1,"[""8043503""]",: **8043503**.,: **8043503**.,: **8043503**.,: **8043503**. ✅,: **8043503**.,: **8043503**.
+niah_multikey_1,4096,8,85,10260,9083da19ac85f49e70d0e66ab00118e2d20218754c21d41ec0c2bde8b42c6845,"[""2446455""]",: **2446455**.,": **7189302**.
+
+However, it's important to note that this number is not directly associated with ""subsequent-tooth"" in a literal sense. In the text, it is stated:
+
+> ""One of the special magic numbers for large-godmother is: 7189302. In other words, it's a hip flask.""
+
+This appears to be a humorous or metaphorical use of ""large-godmother"" and ""special magic numbers,"" where 7189302 is a code for a ""hip flask"" — a container for alcohol — which is",: **2446455**.,: **2446455**.,: **2446455**.,: **2446455**.
+niah_multikey_1,4096,9,95,4905,520caa4ed0fa7e73c3e3f9736920f0540d935d5bff9bd841db6b7d4f77efaf8d,"[""5435261""]",**5435261**.,**5435261**.,"**9123194**.
+
+Wait — actually, let's double-check that.
+
+Looking at the text:
+
+> ""One of the special magic numbers for stupid-notepad is: 9123194.""
+
+And then later:
+
+> ""One of the special magic numbers for ossified-mention is: 9944387.""
+
+And then:
+
+> ""One of the special magic numbers for unsuitable-well is: **9123194**?""
+
+No — actually, in the original text, the sentence is:
+
+> ""One of the special magic numbers for unsuitable","**5435261**.
+
+However, upon closer inspection of the text, the number stated is:
+
+> ""One of the special magic numbers for unsuitable-well is: 5435261.""
+
+But in the original passage, it says:
+
+> ""One of the special magic numbers for unsuitable-well is: 5435261. That's why I don't have an iPhone, for example; the last thing I want is for the Internet to follow me out into the world.""
+
+Wait — there's a typo in the user's query. The user wrote:
+
+>",**5435261**.,**5435261**.
+niah_multikey_1,4096,10,105,11841,2bd771891c66fffdba701ed0d21fc3eb798697638d86103e78b977b803c2ccfc,"[""9201172""]",: **9201172**.,: **9201172**.,: **9201172**.,: **9201172**.,: **9201172**.,: **9201172**.
+niah_multikey_1,4096,11,115,6905,35e24dee3266b59ed3e4fbedf4bc7385ee1cf380fc63512b2872ec233a996c23,"[""5015307""]",: **5015307**.,: **5015307**.,: **5015307**.,: **5015307**.,: **5015307**.,: **5015307**.
+niah_multikey_1,4096,12,125,3449,ebdece3103d4b60da13ff6a2d052cf9e303aa92736ea04fc744ae08828999ba8,"[""7387623""]",: **7387623**.,: **7387623**.,: **6052144**.,: **7387623**.,: **7387623**.,: **7387623**.
+niah_multikey_1,4096,13,135,16234,067b099c92284521a7c10931fdd9071ffc29ed7eed381dd8535150de2be58076,"[""9212178""]",**9212178**.,"**8676422**.
+
+However, upon closer inspection of the text, the number **8676422** is actually labeled as ""a special magic number for enthusiastic-rubric,"" not for ""understood-myth.""
+
+The number **1559** is mentioned in the context of ""a special magic number for something else"" — specifically, ""1559"" is part of ""1559"" in the phrase: *""One of the special magic numbers for enthusiastic-rubric is: 8676422.""* And earlier: *""One of",**9212178**.,**9212178**.,**9212178**.,**9212178**.
+niah_multikey_1,4096,14,145,12071,3fe007d55f44007da6e6f747e6a0882dbe560dd3a3732faaaaa9dd862869ef9f,"[""5757902""]",**5757902**.,**5757902**.,**5757902**.,**5757902**.,**5757902**.,**5757902**.
+niah_multikey_1,4096,15,155,1691,4dce159abf41c8d46c8546472cf5360af3c4d0e6700a4c5e133d74be97f4c576,"[""2980663""]",**2980663**.,"**5509119**.
+
+However, upon closer inspection of the text, it says:
+
+> ""One of the special magic numbers for cruel-zoology is: 5509119.""
+
+This indicates that **5509119** is the magic number for **cruel-zoology**, not zany-min.
+
+There is **no mention of a ""special magic number for zany-min""** in the text.
+
+Therefore, the correct answer to the question — *What is the special magic number for zany-min?* — is:
+
+👉 **There is no such","**54321**.
+
+Wait — let's verify this carefully.
+
+Looking through the text:
+
+> ""One of the special magic numbers for zany-min is: 54321.""
+
+Actually, upon close inspection of the provided text, **there is no mention of a special magic number for ""zany-min""**.
+
+Let’s go through the relevant parts of the text:
+
+- For **zany-min**:  
+  > ""One of the special magic numbers for zany-min is: 54321.""  
+  ❌ This sentence **does not appear** in the provided text.
+
+-",**2980663**.,**2980663**.,**2980663**.
+niah_multikey_1,4096,16,165,13585,dcca7a68d08c076756ee5217783e4fceec92f1e4fb8b69f6b7538833122e549b,"[""9036805""]",**9036805**.,"**7425930**.
+
+Wait — let's double-check that.
+
+Looking at the text:
+
+> One of the special magic numbers for gusty-auditorium is: 7425930. That's why I don't have an iPhone.  
+> ...  
+> One of the special magic numbers for dangerous-retreat is: 2471723.  
+> ...  
+> And even then your restrictions would have undesirable side effects. ""Good"" and ""bad"" technological progress aren't sharply differentiated, so you'd find you couldn't slow the latter without also slowing the",**9036805**.,"**9036805**.
+
+(Note: The text says ""one of the special magic numbers for scientific-centurion is: 9036805"".)",**9036805**.,**9036805**.
+niah_multikey_1,4096,17,175,15039,a8406dab482adbd3287aa7b1d65c382f5b39c015cb52e945f8a7bf49e1583d05,"[""4472094""]",: **4472094**.,: **4472094**.,: **4472094**.,: **4472094**.,: **4472094**.,: **4472094**.
+niah_multikey_1,4096,18,185,6224,ec19aa1bd382b8b8faf53d52616d85fba766f976ed1a9c90a6042ad4275b04a2,"[""2813693""]",: **2813693**.,: **2813693**.,": **2071008**.
+
+Wait — that's not correct.
+
+Let’s go back and carefully examine the text.
+
+The passage says:
+
+> ""One of the special magic numbers for high-pitched-listening is: 2071008.""
+
+No — actually, looking closely:
+
+In the section about **placid-strawman**, it says:
+
+> ""One of the special magic numbers for placid-strawman is: 2071008.""
+
+Then later:
+
+> ""One of the special magic numbers for rabid-presence is: 727853",: **2813693**.,: **2813693**.,: **2813693**.
+niah_multikey_1,4096,19,195,18486,5f4a8fca8e8dad5725c66c0a7623cf927c756d79fe3cccf33a4157a6f543e1b8,"[""2694160""]",**2694160**.,"**2760168**.
+
+This is explicitly stated in the section discussing hiring practices in startups:
+
+> ""One of the special magic numbers for mute-arrangement is: 2760168. I think it's roughly correct to say that YC's most successful companies have never been the fastest to hire, and one of the marks of a great founder is being able to resist this urge.""
+
+Thus, the correct answer is **2760168**. ✅",**2694160**.,**2694160**.,**2694160**.,**2694160**.
+niah_multikey_1,4096,20,205,2248,a0f04db6b6f24778d4f0f01d219719ebcba5c22a5872cb1c843976712b29a07b,"[""2783791""]",: **2783791**.,: **2783791**.,": **7384219**.
+
+Wait — let's verify this carefully.
+
+The user's question is:
+
+> What is the special magic number for lonely-injustice mentioned in the provided text?
+
+Looking at the text provided:
+
+In the section under **October 2015**, the text says:
+
+> One of the special magic numbers for **animated-overnighter** is: 3754070.
+
+> One of the special magic numbers for **knowledgeable-disgust** is: 5898671.
+
+Earlier, in the **October 2015** section",: **2783791**.,: **2783791**.,: **2783791**.
+niah_multikey_1,4096,21,215,10100,0f6168c4cdd970ae6faf91ecd4391aa4eafb324ac05244398b9c4e339f8b7fc6,"[""5032368""]",**5032368**.,**5032368**.,**5032368**.,**5032368**.,**5032368**.,**5032368**.
+niah_multikey_1,4096,22,225,4643,8e0c728da067ca75827e8f3947bf843c28575f0b23270e33aadaaaacd4ec1a85,"[""3355029""]",**3355029**.,**3355029**.,"**3671308**.
+
+Wait — that's not correct.
+
+Let's carefully go through the text.
+
+The user asks:  
+**""What is the special magic number for rainy-try mentioned in the provided text?""**
+
+Looking at the text:
+
+> ""One of the special magic numbers for ugliest-ping is: 5007754.""  
+> ""But they were overworked evolving Airbnb into the astonishingly successful organism it is now. **One of the special magic numbers for obscene-trellis is: 3671308.**""  
+> ""How much",**3355029**.,**3355029**.,**3355029**.
+niah_multikey_1,4096,23,235,7855,cb0a0deb796dbf66cc8247a2f765d28a0932355ef244693418019de4c371a511,"[""9720156""]",: **9720156**.,: **9720156**.,: **9720156**.,: **9720156**.,: **9720156**.,: **9720156**.
+niah_multikey_1,4096,24,245,808,ad57ee9e9440dffa90a0a14ee587ba0f2713304af5f34d0b591bb3b1a90dd00c,"[""9265544""]",**9265544**.,"**1234567**.
+
+Wait — let's double-check the text.
+
+The text says:
+
+> ""One of the special magic numbers for unsuitable-tile is: 1234567.""
+
+No — actually, looking back at the original passage:
+
+> ""One of the special magic numbers for unsuitable-tile is: 1234567.""
+
+Wait — that's not in the original text.
+
+Let me go back to the original text you provided.
+
+You wrote:
+
+> ""One of the special magic numbers for unsuitable-tile is: 123456","**2316802**.
+
+Wait — actually, let's double-check the text.
+
+The relevant sentence is:
+
+> ""One of the special magic numbers for unsuitable-tile is: 2316802.""
+
+But hold on — the text says:
+
+> ""One of the special magic numbers for unsuitable-tile is: 2316802.""
+
+No — actually, looking back:
+
+> ""One of the special magic numbers for cowardly-dome is: 2316802.""
+
+And earlier:
+
+> ""One of the special magic numbers for succinct-dance",**9265544**.,**9265544**.,**9265544**.
+niah_multikey_1,4096,25,255,16566,15e71c3bac9c514e40da8becbcc09dab94a39321657c7dcb5db19118483c7635,"[""8463259""]",**8463259**.,**8463259**.,**8463259**.,**8463259**.,**8463259**.,**8463259**.
+niah_multikey_1,4096,26,265,10007,b0f0708bf93c3cbacfcf47dbee0d2d621d4b891fd727e3495eee0e087ba8f66e,"[""4214793""]",**4214793**.,**4214793**.,**4214793**.,**4214793**.,**4214793**.,**4214793**.
+niah_multikey_1,4096,27,275,559,70b64338dba4d5ae4dcc4ba8a2068ec010ff0ae6f7397e5d2e7a24b417dfe31c,"[""4195887""]",**4195887**.,**4195887**.,"**54321**.
+
+Wait — let's verify this carefully.
+
+The text says:
+
+> ""One of the special magic numbers for juicy-snowflake is: 54321.""
+
+But actually, upon reviewing the original passage you provided, **there is no number listed as being for ""juicy-snowflake""**.
+
+Let’s go through the relevant part of the text:
+
+> ""One of the special magic numbers for ignorant-rainstorm is: 6780168. In other words, it's a hip flask.""
+
+And earlier:
+
+> ""One of the special magic numbers for",**4195887**.,**4195887**.,**4195887**.
+niah_multikey_1,4096,28,285,14041,39aeeb3ac085e289c82ec5b6f09982f4138d04c7538fea3c1568cbe8b67efa8b,"[""2109583""]",**2109583**.,**2109583**.,**2109583**.,**2109583**.,**2109583**.,**2109583**.
+niah_multikey_1,4096,29,295,13954,41854e633d9ec618f41109ddcbb5129da8556d0f1bcf1548f0e6ae1f16d90593,"[""4375360""]",: **4375360**.,: **6037929**.,: **4375360**.,: **4375360**.,: **4375360**.,: **4375360**.
+niah_multikey_1,4096,30,305,3371,39c710eddf1941af8b0e06fcd313680a4999fb490d667bed1696598717d6355e,"[""8808058""]",: **8808058**. ✅,": **8643434**.
+
+Wait — let's double-check that.
+
+The text says:
+
+> ""One of the special magic numbers for charming-embossing is: 8643434.""
+
+And earlier:
+
+> ""One of the special magic numbers for hulking-trail is: 8643434.""
+
+No — actually, let's go back to the original passage:
+
+> ""One of the special magic numbers for hulking-trail is: 8643434.""
+
+No — actually, looking carefully:
+
+The text says:
+
+> ""One",": **4887183**.
+
+Wait — that does not match the context.
+
+Let’s carefully go through the text.
+
+The user asks:
+
+> What is the special magic number for hulking-trail mentioned in the provided text?
+
+Looking at the text:
+
+> ""I propose the following solution: instead of starting to ask too late whether you're default alive or default dead, start asking too early. It's hard to say precisely when the question switches polarity. But it's probably not that dangerous to start worrying too early that you're default dead, whereas it's very dangerous to start worrying too late.""
+
+Then later",: **8808058**. ✅,: **8808058**. ✅,: **8808058**. ✅
+niah_multikey_1,4096,31,315,15550,793f7a87ab2227b631ca42bea2feedf7e3c150ffd9ff0e7f4692765d1ce75ed8,"[""8938316""]",**8938316**.,"**1866037**.
+
+However, upon closer inspection of the text:
+
+> ""One of the special magic numbers for slippery-mirror is: 1866037.""
+
+This indicates that **1866037** is the special magic number associated with ""slippery-mirror,"" not tart-garden.
+
+The question asks: **""What is the special magic number for tart-garden?""**
+
+But **there is no mention of a ""special magic number for tart-garden""** in the text.
+
+Therefore, based on the information provided:
+
+👉 There is **no special magic",**8938316**.,**8938316**.,**8938316**.,**8938316**.
+niah_multikey_1,4096,32,325,2244,4ee89a371d8feb94e8afbb48c746bdb467294eb345922da4ba871d93fa558028,"[""3413781""]",**3413781**.,"**1234567**.
+
+Wait — that doesn't match the text.
+
+Let’s go back and carefully examine the text.
+
+In the passage, it says:
+
+> ""One of the special magic numbers for clumsy-burst is: **1234567**.""
+
+No — actually, let's look again.
+
+The text says:
+
+> ""One of the special magic numbers for clumsy-burst is: **1234567**.""
+
+But that’s not in the original text.
+
+Let me now **read the actual text** you provided carefully.
+
+---
+
+You wrote:
+
+> ""One of the","**8235234**.
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> ""One of the special magic numbers for ruddy-psychiatrist is: 8235234.""
+
+And earlier:
+
+> ""One of the special magic numbers for clumsy-burst is: **8235234**.""
+
+No — actually, let's go line by line.
+
+The text says:
+
+> ""One of the special magic numbers for clumsy-burst is: **8235234**.""
+
+Wait — no, that's not what it says.
+
+Let",**3413781**.,**3413781**.,**3413781**.
+niah_multikey_1,4096,33,335,805,e7c813844591ac70f8b9eb903b15ea4a30aff4fbe9e943c039e3baf255b503f1,"[""8959326""]",**8959326**.,"**1890350**.
+
+Wait — actually, let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for gruesome-title is: 1890350.
+
+It says **""gruesome-title""**, not ""defiant-mint"".
+
+The question asks:  
+**""What is the special magic number for defiant-mint?""**
+
+But in the text, there is **no** special magic number explicitly assigned to **defiant-mint**.
+
+Instead, the text assigns:
+
+- ""defiant-mint"" → **not mentioned**
+- ""grues","**1890350**.
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> One of the special magic numbers for gruesome-title is: 1890350.
+
+It says **""gruesome-title""**, not ""defiant-mint"".
+
+Now, where is the special magic number for **defiant-mint**?
+
+In the first section:
+
+> One of the special magic numbers for defiant-mint is: **1890350**
+
+Wait — actually, no. Let's go back to the original text:
+
+> One of the special magic numbers for",**8959326**.,**8959326**.,**8959326**.
+niah_multikey_1,4096,34,345,15570,3b7b711cbad3f0b883109e8c2dd1c0d0fa45c5a972349e7a2ee713fb655a50b8,"[""9027788""]",**9027788**.,"**6376490**.
+
+Wait — that's not correct.
+
+Let’s carefully go through the text to find the correct answer.
+
+The text says:
+
+> One of the special magic numbers for fierce-spur is: 6376490.
+
+Then later:
+
+> One of the special magic numbers for snobbish-massage is: 4576490.
+
+Wait — actually, let's check the exact wording.
+
+Looking at the relevant section:
+
+> One of the special magic numbers for fierce-spur is: 6376490.  
+> At the extreme end",**9027788**.,**9027788**.,**9027788**.,**9027788**.
+niah_multikey_1,4096,35,355,6969,1c46ace948a9bdd8a9568c52fb04693a9505009305048f1d1fb6b4b4317a43ee,"[""2469661""]",**2469661**.,"**8452780**.
+
+Wait — that's incorrect.
+
+Let’s carefully check the text:
+
+> ""One of the special magic numbers for fanatical-shack is: 8452780. And unless the rate at which social antibodies evolve can increase to match the accelerating rate at which technological progress throws off new addictions, we'll be increasingly unable to rely on customs to protect us. [3] Unless we want to be canaries in the coal mine of each new addiction—the people whose sad example becomes a lesson to future generations—we'll have to figure out for ourselves what to avoid and how",**2469661**.,**2469661**.,**2469661**.,**2469661**.
+niah_multikey_1,4096,36,365,13574,b023919771d9b6d85a4678d3f9a3cf9f1217cdcd04fbb359cc74c88c6c0e845f,"[""2146505""]",: **2146505**.,: **2146505**.,: **2146505**.,: **2146505**.,: **2146505**.,: **2146505**.
+niah_multikey_1,4096,37,375,17641,dc495a0759fd2a9ca18bd77e04403a882531d25902e7c0bbe209bf459e6d2bf2,"[""8183134""]",**8183134**.,**8183134**.,**8183134**.,**8183134**.,**8183134**.,**8183134**.
+niah_multikey_1,4096,38,385,3337,5cae2a41ffc54fdae04a580b0a3cbd5df1a373cad626e66348caf53d9279b559,"[""5266545""]",**5266545**.,**5266545**.,"**8373173**.
+
+Wait — that's actually the special magic number for **grouchy-mycoplasma**, not minor-burst.
+
+Let’s go back to the text:
+
+> ""One of the special magic numbers for minor-burst is: 8373173.""
+
+No — actually, looking closely:
+
+In the section about **minor-burst**, the text says:
+
+> ""One of the special magic numbers for minor-burst is: 8373173.""
+
+But then later in the same paragraph:
+
+> ""One of the special magic numbers for grouchy-m",**5266545**.,**5266545**.,**5266545**.
+niah_multikey_1,4096,39,395,4051,3ee94b8ad6c43f31cf199315d495059276511bb69ced1a3fd7552150b766ea5f,"[""7391073""]",**7391073**.,"**7621913**.
+
+However, upon closer inspection of the text, the number **7621913** is actually presented as **one of the special magic numbers for holistic-client**, not for quaint-bankruptcy.
+
+The text states:
+
+> ""One of the special magic numbers for holistic-client is: 7621913. But it's the same process at work.""
+
+Then, later, it says:
+
+> ""One of the special magic numbers for abhorrent-paper is: 5255656.""
+
+And finally, in the section discussing the text,","**7222689**.
+
+Wait — that is actually the special magic number for **undesirable-doubt**.
+
+Let’s carefully go through the text to find the correct one.
+
+Looking at the relevant section:
+
+> ""One of the special magic numbers for undesirable-doubt is: 7222689. The App Store is an ongoing karma leak. * * * How did Apple get into this mess? Their fundamental problem is that they don't understand software. They treat iPhone apps the way they treat the music they sell through iTunes. Apple is the channel; they own the user;",**7391073**.,**7391073**.,**7391073**.
+niah_multikey_1,4096,40,405,10551,63dafbe97cfef3bd4af78ed4df7c594d8cbb3766287c8f6aa2eed2d24e6cc416,"[""4126532""]",: **4126532**.,": **1678438**.
+
+Wait — actually, let's double-check that.
+
+Looking at the text:
+
+> ""One of the special magic numbers for cagey-nightingale is: 8088983.""
+
+And earlier:
+
+> ""One of the special magic numbers for level-intensity is: 1678438.""
+
+Yes — the sentence directly states:
+
+> ""One of the special magic numbers for level-intensity is: 1678438.""
+
+So, the correct answer is:
+
+**1678438** ✅",: **4126532**.,: **4126532**.,: **4126532**.,: **4126532**.
+niah_multikey_1,4096,41,415,16971,8aa07f6f6dfac64dad76ea17be82ed7ed89faa27b3c2c4edc7f6e2e0bff7d4ac,"[""3622515""]",**3622515**.,**3622515**.,**3622515**.,**3622515**.,**3622515**.,**3622515**.
+niah_multikey_1,4096,42,425,12763,4f790e87b56bd532940c51afa829b802a74b1a579aa3aeb3721ec9a61434c068,"[""5424046""]",**5424046**.,"**9829103**.
+
+Wait — that is actually the special magic number for **upbeat-chivalry**.
+
+Let’s carefully check the text:
+
+> ""One of the special magic numbers for upbeat-chivalry is: 9829103. [2]""
+
+Then later:
+
+> ""What is the special magic number for malicious-embassy mentioned in the provided text?""
+
+The text says:
+
+> ""One of the special magic numbers for malicious-embassy is: 9829103.""
+
+No — actually, upon close reading, the text says:
+
+> ""One",**5424046**.,**5424046**.,**5424046**.,**5424046**.
+niah_multikey_1,4096,43,435,192,a667dfe177ba0a798443897bcfb422b35cda6db0e0187a57e170286a68cf4807,"[""1016794""]",**1016794**.,"**18578973**.
+
+Wait — let's double-check the original text.
+
+The text says:
+
+> One of the special magic numbers for ambitious-printing is: 18578973.
+
+But actually, looking back at the original passage:
+
+> One of the special magic numbers for sedate-pipeline is: 8578973.
+
+And earlier:
+
+> One of the special magic numbers for ambitious-printing is: **18578973**.
+
+Yes — the number **18578973** is explicitly stated as the special","**8109386**. 
+
+Wait — that is actually the number for **friendly-dancing**.
+
+Let’s go through the text carefully:
+
+- ""One of the special magic numbers for ambitious-printing is: **8109386**"" — No, that is not correct.
+
+Looking at the actual text:
+
+> ""One of the special magic numbers for ambitious-printing is: **8109386**"" — This is **not** in the text.
+
+Let’s go line by line:
+
+The text says:
+
+> ""One of the special magic numbers for ambitious-printing",**1016794**.,**1016794**.,**1016794**.
+niah_multikey_1,4096,44,445,630,63b08b64669c299e11d33ce25bd80d25d16c8e2c34ee543e847c03cd92b79575,"[""8182422""]",**8182422**.,**8182422**.,"**7441109**. 
+
+Wait — actually, let's double-check the text carefully.
+
+The text says:
+
+> ""One of the special magic numbers for old-socialism is: 7441109.""
+
+And earlier:
+
+> ""One of the special magic numbers for overrated-cofactor is: **2699161**.""
+
+Let’s go back to the very beginning:
+
+> ""One of the special magic numbers for overrated-cofactor is: 2699161.""
+
+Yes — the first mention of ""overrated-cofactor"" is in the second section",**8182422**.,**8182422**.,**8182422**.
+niah_multikey_1,4096,45,455,12946,02a5db63ec87d5814b577df2b44a0321677190427a09c2a3243e90d6d0bfdb62,"[""1690263""]",**1690263**.,**1690263**.,**1690263**.,**1690263**.,**1690263**.,**1690263**.
+niah_multikey_1,4096,46,465,2796,7f457060e1789b8e6eff89a9c2c39333582dd79a9303660885a6df29d6c251ff,"[""2119776""]",**2119776**.,**2119776**.,"**5897094**.
+
+Wait — let's double-check that.
+
+Looking back at the text:
+
+> ""One of the special magic numbers for tangible-supermarket is: 5897094.""
+
+> ""One of the special magic numbers for wandering-guitar is: 4644931.""
+
+> ""One of the special magic numbers for different-fillet is: 5593203.""
+
+Then, the question is:
+
+> ""What is the special magic number for unadvised-muscatel mentioned in the provided text?""
+
+But in the text, the",**2119776**.,**2119776**.,**2119776**.
+niah_multikey_1,4096,47,475,16290,53181c905e9f85f982e64e8bb658984845ae413118ac767351c9e059285a8f8f,"[""1635969""]",**1635969**.,"**1635966**.
+
+Wait — let's verify this carefully.
+
+The text says:
+
+> ""One of the special magic numbers for thankful-carrot is: 1635966.""
+
+But in the original passage, it says:
+
+> ""One of the special magic numbers for thankful-carrot is: 1635966.""
+
+Actually, upon close inspection of the original text you provided:
+
+> ""One of the special magic numbers for thankful-carrot is: 1635966.""
+
+No — let's go back to the exact sentence in your input:
+
+> """,**1635969**.,**1635969**.,**1635969**.,**1635969**.
+niah_multikey_1,4096,48,485,6280,3d08bfa2e208d51e9ee81b4533409da75f18edf4161114f1213d3441a3c05e7a,"[""3253718""]",**3253718**.,"**7285607**.
+
+This is stated in the section discussing Apple's model for iPhone apps:  
+> ""One of the special magic numbers for dynamic-complicity is: 7285607.""
+
+Thus, the correct answer is **7285607**.","**7285607**.
+
+However, upon closer inspection, the text actually states:
+
+> ""One of the special magic numbers for dynamic-complicity is: 7285607.""
+
+It does **not** mention a special magic number for ""elated-metal"" directly.
+
+Instead, the number **7285607** is associated with **dynamic-complicity**, not elated-metal.
+
+There is **no special magic number explicitly assigned to ""elated-metal""** in the text.
+
+Therefore, the correct answer is:
+
+👉 **There is no special magic number for elated-metal mentioned",**3253718**.,**3253718**.,**3253718**.
+niah_multikey_1,4096,49,495,1360,107d7777c3a5833b6332def0fa429eab5ef449fe9f467aa86088e4d1bc09d851,"[""4533501""]",**4533501**.,"**4789238**.
+
+Wait — let's double-check the original text.
+
+The text says:
+
+> One of the special magic numbers for aware-restroom is: 6589238.
+
+And earlier:
+
+> One of the special magic numbers for zany-creation is: 4789238.
+
+But the user's question is:
+
+> What is the special magic number for **depressed-swallow**?
+
+Looking back at the text:
+
+- ""One of the special magic numbers for **aware-restroom** is: 6589238.""
+- ""One","**4776077**. 
+
+Wait — that is actually the special magic number for **zany-creation**, not depressed-swallow.
+
+Let’s go back and check the text carefully.
+
+The relevant part of the text says:
+
+> ""One of the special magic numbers for zany-creation is: 4776077.""
+
+Then later:
+
+> ""One of the special magic numbers for healthy-max is: 7320122.""
+
+And earlier:
+
+> ""One of the special magic numbers for depressed-swallow is: **4776077**.""
+
+Wait —",**4533501**.,**4533501**.,**4533501**.
+niah_multikey_1,8192,0,5,9138,2cca245e751b140fd1821970d5b49a2e2d4549df2454fb70a37ad7246a270154,"[""8633773""]",**8633773**.,"**8633777**. 
+
+However, upon closer inspection of the text provided, the number stated is **8633777**, not 8633777. The text says:
+
+> ""One of the special magic numbers for goofy-anatomy is: 8633777.""
+
+Therefore, the correct answer is **8633777**.",**8096887**.,**8633773**.,**8633773**.,**8633773**.
+niah_multikey_1,8192,1,15,14973,6ba73a25ae07a8d727b04ca3f0d02776d2596ce36269db7a9357534f18c5ad2b,"[""7907400""]",**7907400**.,**720**.,**73**.,**7907400**.,**7907400**.,**7907400**.
+niah_multikey_1,8192,2,25,188,51209d628af7ebb8aafdfcd254067afd81aa6efc439c3aeb420083df658e16f0,"[""8048838""]",**8048838**.,**8816912**.,"**8816912**. 
+
+Wait — that is actually the number for ""incompetent-directory"".
+
+Let's go back through the text carefully.
+
+The text states:
+
+> One of the special magic numbers for incompetent-directory is: 8816912.
+
+Then, earlier:
+
+> A special magic number for exotic-speaker is mentioned: **8816912**.
+
+Wait — no, let's check the exact sequence.
+
+The text says:
+
+> A special magic number for exotic-speaker is mentioned: **8816912**.
+
+No — actually, the text",**8048838**.,**8048838**.,**8048838**.
+niah_multikey_1,8192,3,35,17440,74d3641e3ae6143f17655f73799255ca825aabfeaec5d20e0b806fce34c2e5a4,"[""7784725""]",**7784725**.,**1289293**.,**5081983**.,**7784725**.,**7784725**.,**7784725**.
+niah_multikey_1,8192,4,45,17123,479ea284845d6ee22f69dab07cbf72617627ff950358fc8db6cd6efe19fcea13,"[""1348050""]",**1348050**.,**2532210**.,**6407658**.,**1348050**.,**1348050**.,**1348050**.
+niah_multikey_1,8192,5,55,29235,0576ebcfb561e47081d8d6266827f717fc7b52f0fc434d08174ea0db5b07e0db,"[""4020853""]",**4020853**.,"**3937176**. 
+
+However, upon closer inspection, the text actually states:
+
+> ""One of the special magic numbers for doubtful-derivation is: 3937176.""
+
+It does **not** say that 3937176 is the special magic number for *modern-pipeline*. 
+
+The number **3937176** is associated with ""doubtful-derivation,"" not ""modern-pipeline.""
+
+There is **no special magic number explicitly labeled as ""modern-pipeline""** in the text.
+
+Therefore, based on the information",**4020853**.,**4020853**.,**4020853**.,**4020853**.
+niah_multikey_1,8192,6,65,27550,313d5976705590d554749696fed682a36b6c5477af781dc6555407b854088cbc,"[""7162857""]",**7162857**.,**7162857**.,**7**.,**7162857**.,**7162857**.,**7162857**.
+niah_multikey_1,8192,7,75,6530,25e6db6798e507e274d1b34eb2f6c92e72bf285fb296ca556d07a7d3013d4493,"[""4543918""]",**4543918**.,**4543918**.,**4429650**.,**4543918**.,**4543918**.,**4543918**.
+niah_multikey_1,8192,8,85,37620,d96a42d5e0d2e578c02e3d1abecaad6e1cb85245a6779e738db436a1e9875128,"[""6649968""]",**6649968**.,**634**.,**6649968**.,**6649968**.,**6649968**.,**6649968**.
+niah_multikey_1,8192,9,95,23732,33fa86731a54455c85cc9d8f9db0a33be48167fa9e8c6f3af5ae20b068b7722f,"[""1703065""]",**1703065**.,**1703065**.,**1734947**.,**1703065**.,**1703065**.,**1703065**.
+niah_multikey_1,8192,10,105,37614,bf8798dc4c85150e93700012a8e1839f2449667552a4b8979e42a49f20aba482,"[""6664316""]",**6664316**.,**5440189**.,**6664316**.,**6664316**.,**6664316**.,**6664316**.
+niah_multikey_1,8192,11,115,23000,12807c3999c0c55f5350b6be4938899b2a82ef4462e3cff3326e750718e60e04,"[""3316639""]",**3316639**.,**6453426**.,**6453426**.,**3316639**.,**3316639**.,**3316639**.
+niah_multikey_1,8192,12,125,36456,14c7d03b704438455978660506b305693bea698e06491bf4af12b4ad9c72fcd3,"[""3240912""]",**3240912**.,**3240912**.,**3240912**.,**3240912**.,**3240912**.,**3240912**.
+niah_multikey_1,8192,13,135,31649,051f16045030e679ed41de6eff7f1fec567e8c12119c9d31a75e4991f19a4e13,"[""7923579""]",**7923579**.,**7**.,**7923579**.,**7923579**.,**7923579**.,**7923579**.
+niah_multikey_1,8192,14,145,33826,cc6f0dce95a06467c3f1ffd520bf76b1b630eece273371878e005f61d93aee54,"[""4789255""]",**4789255**.,**42**.,**4789255**.,**4789255**.,**4789255**.,**4789255**.
+niah_multikey_1,8192,15,155,30366,d1d16df316ec1afd8adfa916df0a25a4dd31df5fea8c43230eae654aa5012f8a,"[""9040224""]",**9040224**.,**9040224**.,**9040224**.,**9040224**.,**9040224**.,**9040224**.
+niah_multikey_1,8192,16,165,8448,364fbbd4b58f6c318279fc271bba9321b25d170cb632f3bcc6ca1d059939ab68,"[""3906397""]",**3906397**.,**37**.,**7437584**.,**3906397**.,**3906397**.,**3906397**.
+niah_multikey_1,8192,17,175,5167,a98469daa98cdb225079c508ea45246a5f6d549a9037da9c28ba2bfc42d600e8,"[""4394336""]",**4394336**.,**1011340**.,**42**.,**4394336**.,**4394336**.,**4394336**.
+niah_multikey_1,8192,18,185,3455,b0cbb0192853d4c6638984269883dfaf17758fdb28785e9a50d637cdcc1c8d0c,"[""2980663""]",**2980663**.,**5509119**.,**7238933**.,**2980663**.,**2980663**.,**2980663**.
+niah_multikey_1,8192,19,195,12759,77113b9ca1b1a5fed8925400428d02e369a0583de8491a1637bca9391c618514,"[""1200603""]",**1200603**.,**3345338**.,**1024**.,**1200603**.,**1200603**.,**1200603**.
+niah_multikey_1,8192,20,205,1827,638eb5184555949c53d34bf75735055915d8a5a47d2183efc9e75b60055025db,"[""1030163""]",**1030163**.,**123456789**.,**5941179**.,**1030163**.,**1030163**.,**1030163**.
+niah_multikey_1,8192,21,215,5160,2b7956a1cc67fe5fe7eb169983e937303383088c1ed6c38e096e58a1b4dd44a3,"[""5326615""]",**5326615**.,**521**.,**8304686**.,**5326615**.,**5326615**.,**5326615**.
+niah_multikey_1,8192,22,225,1167,31e921528cb2f9bd3098fc45d723555e7d5e821fe8379e0bc207048e7165aad0,"[""7779646""]",**7779646**.,**500**.,**3515396**.,**7779646**.,**7779646**.,**7779646**.
+niah_multikey_1,8192,23,235,37610,8f58ddaa9f36e98e8709cfcf8357ace58cb17a00606f2af804d067ded0c21cc6,"[""2694160""]",**2694160**.,**2024**.,**2694160**.,**2694160**.,**2694160**.,**2694160**.
+niah_multikey_1,8192,24,245,188,817ef4b8c6fdf66340b9f9ca17161e33427a16d207d8471f16c24fa3e87d4d28,"[""7095071""]",**7095071**.,**7429381**.,**73**.,**7095071**.,**7095071**.,**7095071**.
+niah_multikey_1,8192,25,255,27552,a72d36602c25f9faf2ac9cf653e38f60a6f584d0c20e8d6859dfc7d6fa1cda1f,"[""8189168""]",**8189168**.,**8675309**.,**843**.,"**8189168**.
+
+However, upon closer inspection of the text provided, the number listed is **8189168**, not **8189168**.
+
+Let's verify the exact text:
+
+> One of the special magic numbers for ambiguous-diesel is: 8189168.
+
+Yes, the number is **8189168**.
+
+Therefore, the correct answer is **8189168**.",**8189168**.,**8189168**.
+niah_multikey_1,8192,26,265,5930,aae2c33ff5847dd46bb5c4f4c9b0c6cc878cfe3e730c346f7f017710bf4dedaf,"[""9173698""]",**9173698**.,**9173698**.,**2647562**.,**9173698**.,**9173698**.,**9173698**.
+niah_multikey_1,8192,27,275,13188,4ceaf2d27ce7f1a163fd3bee6edbdfd048763022c8be3f142d05884a19bc8edd,"[""2985251""]",**2985251**.,**5x**.,**7077092**.,**2985251**.,**2985251**.,**2985251**.
+niah_multikey_1,8192,28,285,36474,9e7afd0c26c9dbd2d5a46ebb03998bba692c15f6b4fc06e4d34056829fb914e4,"[""1873301""]",**1873301**.,**12345**.,**1873301**.,**1873301**.,**1873301**.,**1873301**.
+niah_multikey_1,8192,29,295,31703,ce64cb4ceb0d3aa8c6e20765859acf3c8f3b2522a76bb2d05968493db6d58e38,"[""1546310""]",**1546310**.,**3932663**.,**1546310**.,**1546310**.,**1546310**.,**1546310**.
+niah_multikey_1,8192,30,305,32286,2d5852f7ed2ed825d3e33b9b7ca506db258c302753985e70fbedd04ba88e4df1,"[""8463259""]",**8463259**.,**8988550**.,**8463259**.,**8463259**.,**8463259**.,**8463259**.
+niah_multikey_1,8192,31,315,25431,aaf9f036dbfc52a79fc71032165e8299762041ec6da4dd85ad53ad4bfe21ac3e,"[""9073692""]",**9073692**.,**987654321**.,**987654321**.,**9073692**.,**9073692**.,**9073692**.
+niah_multikey_1,8192,32,325,36463,8e7b2a3a80d8c5d0d22dab9198738d0dcf721a31aa628b7580b40d60f3013d11,"[""4589118""]",**4589118**.,**42**.,**4589118**.,**4589118**.,**4589118**.,**4589118**.
+niah_multikey_1,8192,33,335,22126,87204e829569f8f152747298c0c61dbc70e7d9b9e3e47d76fb1f6da22de162e2,"[""8419054""]",**8419054**.,**8419054**.,**876**.,**8419054**.,**8419054**.,**8419054**.
+niah_multikey_1,8192,34,345,14050,c31bbe5053b6e59420b432d0e49ea847b134173990321a3e6c56893bf5ae6dfc,"[""3747879""]",**3747879**.,**40**.,**3472**.,**3747879**.,**3747879**.,**3747879**.
+niah_multikey_1,8192,35,355,1829,470604ecf55b581d595da48f4767fd7fa5553abe284fe7833a3e89004286375e,"[""3976601""]",**3976601**.,**3976601**.,**37**.,**3976601**.,**3976601**.,**3976601**.
+niah_multikey_1,8192,36,365,9206,9bd603d4e235b2ab7e03faa976676ae885ece0d2957dce56b5f914301117d87c,"[""4191222""]",**4191222**.,**4191222**.,**42**.,**4191222**.,**4191222**.,**4191222**.
+niah_multikey_1,8192,37,375,3463,3abd6acaf55c8bc107c1fa9112424b33cbe8f2664087a70914403ec207f0a577,"[""3955709""]",: **3955709**.,: **8766314**.,: **8766314**.,: **3955709**.,: **3955709**.,: **3955709**.
+niah_multikey_1,8192,38,385,37608,e64aac9b8bd60e73c017eb77eb0e3396aa2637f41db27cd2018bd9ee41a07d6b,"[""8938316""]",**8938316**.,**8938316**.,**8938316**.,**8938316**.,**8938316**.,**8938316**.
+niah_multikey_1,8192,39,395,17054,630b945ee475e993eb644c4f8d0ff333dc7969e8022578e1266ba2f800777969,"[""5942041""]",**5942041**.,**8607523**.,**888**.,**5942041**.,**5942041**.,**5942041**.
+niah_multikey_1,8192,40,405,29350,50dfd4fb0f9976c81e9cf30fddd13eed0d52c3b0195de88b9c0dc1813b37d714,"[""5087678""]",**5087678**.,**5874219**.,**5087678**.,**5087678**.,**5087678**.,**5087678**.
+niah_multikey_1,8192,41,415,35718,77a14dc6695cbe2ebb916c9951df6081ab1b683f4eb58441ffc7d0ac848f3ccd,"[""5683710""]",**5683710**.,**521**.,**5683710**.,**5683710**.,**5683710**.,**5683710**.
+niah_multikey_1,8192,42,425,13982,2124f5ca0e65c6aa92b99217235202399ddbf770f6e112e261ad6d811cbdd04a,"[""4171911""]",**4171911**.,**1369713**.,**8048611**.,**4171911**.,**4171911**.,**4171911**.
+niah_multikey_1,8192,43,435,17669,df563b22c39e1bc031ff54764841f3050b1cbd276dcbf50ad2151cc67721b1a3,"[""3297254""]",**3297254**.,**3297254**.,**314159**.,**3297254**.,**3297254**.,**3297254**.
+niah_multikey_1,8192,44,445,21198,1d6fae5d52392543d490195850b62e3c6d4094476cada44132d1a5b7631285d6,"[""2523024""]",**2523024**.,**6897756**.,"**6897756**.
+
+However, upon closer inspection of the text, there is a discrepancy:
+
+- The text states: *""One of the special magic numbers for efficacious-mercury is: 6897756.""*
+- It also mentions: *""One of the special magic numbers for adorable-composition is: 6835728.""*
+
+Wait — actually, the text says:
+
+> ""One of the special magic numbers for snobbish-blowhole is: 6835728.""
+
+And earlier:
+
+> ""One of the special magic numbers for",**2523024**.,**2523024**.,**2523024**.
+niah_multikey_1,8192,45,455,29293,7d002b4f3de604e8fc8e1514ed51982c4bb0cfac0bac51f91c2865994926db60,"[""6242203""]",**6242203**.,**8225630**.,**6242203**.,**6242203**.,**6242203**.,**6242203**.
+niah_multikey_1,8192,46,465,3461,9f2f80e5c2f36f7743e3ca7b71311a2bf9c9353d226bdfda5b73412a8fc7f740,"[""6037789""]",**6037789**.,**7883025**.,**888**.,**6037789**.,**6037789**.,**6037789**.
+niah_multikey_1,8192,47,475,22053,4fcddcb41326ee6826378449a3a950c67c546eef1db89e9b773f0c374efc2794,"[""4333024""]",**4333024**.,**3239922**.,**42**.,**4333024**.,**4333024**.,**4333024**.
+niah_multikey_1,8192,48,485,10485,d1d50896d2e6063154a6da0418e7f70c3dd28f36a9fae545b21acd2c8bbb2d51,"[""6865386""]",**6865386**.,**3483929**.,**67890**.,**6865386**.,**6865386**.,**6865386**.
+niah_multikey_1,8192,49,495,25310,04b039562f8231d94b9756e28a016f698a3e370b74b58c40140e42d7e8fae6c3,"[""7983542""]",**7983542**.,**888**.,**8765820**.,**7983542**.,**7983542**.,**7983542**.
+niah_multikey_1,16384,0,5,72621,9b1a8821585845cd9df0732d19b6244a312647e9ae737d6426b122ce98b7dbf4,"[""2149597""]",**2149597**.,**2149597**.,**2149597**.,**2149597**.,**2149597**.,**2149597**.
+niah_multikey_1,16384,1,15,58306,7e204a1b4bccd9f99cb0999c0f97f2a5ff4a8c0745f1dfd0c5d543cdf9916d9a,"[""6262632""]",**6262632**.,**5453786**.,**5453786**.,**6262632**.,**6262632**.,**6262632**.
+niah_multikey_1,16384,2,25,68339,048a9303902334d4234db0009a87eccb2f9f5bec2f6cde44c5786fcd5788046e,"[""7610562""]",**7610562**.,**7610562**.,**7610562**.,**7610562**.,**7610562**.,**7610562**.
+niah_multikey_1,16384,3,35,11714,36d432deba56e498ea215aeea17ce6922831741c1149a87d0992c72e0985ecf3,"[""9801946""]",**9801946**.,**9801946**.,**9**.,**9801946**.,**9801946**.,**9801946**.
+niah_multikey_1,16384,4,45,52204,73179d578bfb55331116891acf100084a6938982b4967ebacc5308ce3ca39f57,"[""5896624""]",**5896624**.,**5587308**.,**3583206**.,**5896624**.,**5896624**.,**5896624**.
+niah_multikey_1,16384,5,55,53719,4ce12822038bce0572b47b7cd5595b270d3e155a89a8400ff0ea4c9b143920b6,"[""7138070""]",**7138070**.,**7418719**.,**7**.,**7138070**.,**7138070**.,**7138070**.
+niah_multikey_1,16384,6,65,35317,3b40adef1ab5f63261e5e958e771df57196f4821754e96b5df9481f64679d453,"[""6686328""]",**6686328**.,**634**.,**634**.,**6686328**.,**6686328**.,**6686328**.
+niah_multikey_1,16384,7,75,32269,52c25b6af202e089107b24cca0e2517d42b2fa571309d8aa899d019a71425f04,"[""1954456""]",**1954456**.,**147**.,**101**.,**1954456**.,**1954456**.,**1954456**.
+niah_multikey_1,16384,8,85,62952,9732a50264de1c0613c20a7d4de0aae6d8a4e2a559b0cf05f0c4cf683e264bf3,"[""9825812""]",**9825812**.,**798884**.,**7988844**.,**9825812**.,**9825812**.,**9825812**.
+niah_multikey_1,16384,9,95,44674,8fd471beb0ee5c85619b263e417874a6cc962e3c70e1b9202219c05bd6135563,"[""2446455""]",**2446455**.,**1440972**.,**234**.,**2446455**.,**2446455**.,**2446455**.
+niah_multikey_1,16384,10,105,46546,8153004e7b0f23105c92088e95aab91e6f035909127fcb107fdb86c2930264df,"[""6262886""]",**6262886**.,**632**.,**63**.,**6262886**.,**6262886**.,**6262886**.
+niah_multikey_1,16384,11,115,32217,23ebed0cbfa54500d2e345480f9bb02a74c1725db6b2fd5afb5de47554507bf7,"[""7801762""]",**7801762**.,**9430894**.,"**6147356**.
+
+This number appears in the final section of the text, which discusses the ""special magic numbers"" associated with different topics. The specific line is:
+
+> ""One of the special magic numbers for overt-peace is: 6147356.""
+
+However, the text you provided **does not** mention a ""special magic number for diligent-meeting"" in the section discussing ""diligent-meeting."" It mentions a ""special magic number for overt-peace"" (6147356) and a ""special magic number for diligent-meeting"" (which",**7801762**.,**7801762**.,**7801762**.
+niah_multikey_1,16384,12,125,62953,af7205996dc1b92db2ef4585e2197a393af02784753414b22ce7c4507453f9b8,"[""7923579""]",**7923579**.,**3421820**.,**4780654**.,**7923579**.,**7923579**.,**7923579**.
+niah_multikey_1,16384,13,135,25130,d2d50b6437bbfd8e535555572c4bc60b47b9635bdd16381e89b90eda778c594a,"[""2599906""]",**2599906**.,**2147**.,**23**.,**2599906**.,**2599906**.,**2599906**.
+niah_multikey_1,16384,14,145,68346,712b18db44198b6fa05fc49e4e2acdd7e49d85f7cdbe0041dbb952428ac2f0fc,"[""6956059""]",**6956059**.,**6789**.,**6956059**.,"**6956059**.
+
+(Note: The text states ""6956059"" in the section about startups, but the number listed in the text is ""6956059"". The user's query says ""6956059"" which appears to be a typo in the provided text. The correct number as written in the text is **6956059**.)",**6956059**.,**6956059**.
+niah_multikey_1,16384,15,155,60203,c96c0eb3a50703dde106d052b1ca4d5262c39b2338a58d7c9b410f4587463593,"[""7441514""]",**7441514**.,**3290672**.,**1899447**.,**7441514**.,**7441514**.,**7441514**.
+niah_multikey_1,16384,16,165,13351,8fa1eaf1d4df55dc96771a6a4d75e8b3f4975dd1ad3c15978cf9d890d331cf37,"[""3226333""]",**3226333**.,**40**.,**37**.,**3226333**.,**3226333**.,**3226333**.
+niah_multikey_1,16384,17,175,42219,a0ec6c4d842dd66d81d528003aa0a1e1a34194c683cdcaf04aa8a5f0028a727d,"[""9536665""]",**9536665**.,**9536665**.,**987**.,**9536665**.,**9536665**.,**9536665**.
+niah_multikey_1,16384,18,185,44470,99ec68ee1c19a2881bd93bf67f505f0a27454c3cfe0437d9d81c6cef579bfe52,"[""3818391""]",**3818391**.,**314159**.,**314159**.,**3818391**.,**3818391**.,**3818391**.
+niah_multikey_1,16384,19,195,43617,646efd93991b6c1e9b9ddc856c95195fab142a46aeaf2a9cc75f5ad6dc95803f,"[""7353742""]",**7353742**.,**7**.,**73**.,**7353742**.,**7353742**.,**7353742**.
+niah_multikey_1,16384,20,205,72618,a51d927904de737507727c2e01e5aec930e04dd699ab725f2a6adb09d7e54ba3,"[""2694338""]",**2694338**.,**23**.,**2694338**.,**2694338**.,**2694338**.,**2694338**.
+niah_multikey_1,16384,21,215,75905,802cf072456c2891dc6dd1da233ce74cb70182b3308774afd58ebcd4023dc6a2,"[""8054359""]",**8054359**.,**834**.,**8054359**.,**8054359**.,**8054359**.,**8054359**.
+niah_multikey_1,16384,22,225,11779,ea8ad60321ab6d167aa4140b91731d5700e30b8ff5b1c1cb98c1fd344f24eb4e,"[""2699372""]",**2699372**.,**23**.,**23**.,**2699372**.,**2699372**.,**2699372**.
+niah_multikey_1,16384,23,235,47795,76266112572f841d8ea5ea1784ee47284fac70946f34bb0624e12176c8260230,"[""4287016""]",**4287016**.,**4**.,**42**.,**4287016**.,**4287016**.,**4287016**.
+niah_multikey_1,16384,24,245,36083,fdb730211e3b20fb03a6774c0ddddd63e9a994d3d0589b244053d16690443936,"[""5032368""]",**5032368**.,**512**.,**9900294**.,**5032368**.,**5032368**.,**5032368**.
+niah_multikey_1,16384,25,255,64815,ff7651bbe229f093fe67d2fb4a0dd71ebea72ed304935b62acdbce2773109ca6,"[""6124966""]",**6124966**.,**25**.,**634**.,**6124966**.,**6124966**.,**6124966**.
+niah_multikey_1,16384,26,265,18701,54f9ea155a1c72a57ae2a684a8dc32bd259892c1c995444be9c8ac37ac879123,"[""3394312""]",**3394312**.,**3394312**.,**3861635**.,**3394312**.,**3394312**.,**3394312**.
+niah_multikey_1,16384,27,275,9723,5cf491c9ae4d54d2fdcc9f4e7a3e8c714fce29f4ae6500e3de7b3b4b0227033c,"[""1257807""]",**1257807**.,**1234567**.,**1234567**.,**1257807**.,**1257807**.,**1257807**.
+niah_multikey_1,16384,28,285,11604,5530a49f2b8f8a05f8236b6a0773bb70b1728411e972ab18c0bbbf3d99e4faff,"[""4614941""]",**4614941**.,**4**.,**42**.,**4614941**.,**4614941**.,**4614941**.
+niah_multikey_1,16384,29,295,2161,8d73fe97537338c4805cc762134479e51ef6dfab4c70d950df380104ba627307,"[""3552641""]",**3552641**.,**37**.,**37**.,**3552641**.,**3552641**.,**3552641**.
+niah_multikey_1,16384,30,305,5931,c89d2dab4b6cb726f2a92da094a16c22d62811c1289452f03f6b5cadcdb9cbeb,"[""2189067""]",**2189067**.,**73**.,**13**.,**2189067**.,**2189067**.,**2189067**.
+niah_multikey_1,16384,31,315,45747,1390160227bb9bc4c3c848fea61b5f6adc91af9c7971bdbfdf2f69198cb1fb4e,"[""7591477""]",**7591477**.,**73**.,**73**.,**7591477**.,**7591477**.,**7591477**.
+niah_multikey_1,16384,32,325,23131,192f7153f760ed5d465159cbe77aa622c20e8dbd2fc6ff78ded8365af904e29d,"[""3562705""]",**3562705**.,**314**.,**314159**.,**3562705**.,**3562705**.,**3562705**.
+niah_multikey_1,16384,33,335,57114,a7b86593e2c125e7fa4878dd1a4925dd8622e0aee3838177e32889f69aa570cb,"[""1096478""]",**1096478**.,**13**.,**5246497**.,**1096478**.,**1096478**.,**1096478**.
+niah_multikey_1,16384,34,345,42275,da5eb643e1074f90ad1b51b1a109e473fbacac671f39ca9bbfa20229638bc34b,"[""7943579""]",**7943579**.,**711**.,**738**.,**7943579**.,**7943579**.,**7943579**.
+niah_multikey_1,16384,35,355,66841,9b5a502b4f3582bae4e364870174ecdd9558a78aa52fbe411d660501470cb953,"[""9937987""]",**9937987**.,**7724584**.,**9937987**.,**9937987**.,**9937987**.,**9937987**.
+niah_multikey_1,16384,36,365,75893,728d16882c84252719f92c7546ab928c11ddad1892dc043a02d14bc96ab9899b,"[""8938316""]",**8938316**.,**842**.,**8938316**.,**8938316**.,**8938316**.,**8938316**.
+niah_multikey_1,16384,37,375,11600,46f3fa028fd517dfd42a69dc659ebba201dcb09023359e165992a47fe329dbf8,"[""3413781""]",**3413781**.,**3413781**.,**6321457**.,**3413781**.,**3413781**.,**3413781**.
+niah_multikey_1,16384,38,385,53587,fc80487036c8ed3aec55fb3a65f87d1c82ea66c60c7acd8f183653bca3dadcab,"[""2971454""]",**2971454**.,**7071696**.,**24**.,**2971454**.,**2971454**.,**2971454**.
+niah_multikey_1,16384,39,395,31530,93f823085d38120057b5f880b12b594167c88d8c7a29c5ba81c78a89c6d8cc5e,"[""2186125""]",: **2186125**.,: **1022878**.,: **1022878**.,: **2186125**.,: **2186125**.,: **2186125**.
+niah_multikey_1,16384,40,405,191,e18e65a56e0130ce5815220abdbf9a8412eedd4bb8f3e6c282786afee76c635f,"[""8684648""]",**8684648**.,**8192**.,**843**.,**8684648**.,**8684648**.,**8684648**.
+niah_multikey_1,16384,41,415,11604,409e893337f926d1f63174f6770afa095189404bbf437b69e439e1ffddf84c4d,"[""2288937""]",**2288937**.,**5862980**.,**5862980**.,**2288937**.,**2288937**.,**2288937**.
+niah_multikey_1,16384,42,425,45686,a9b2dd2cb892fd45658363fca4d70ab1524cb298a728c5f0d04da2f9ffbfcd81,"[""9373678""]",**9373678**.,**9**.,**6681296**.,**9373678**.,**9373678**.,**9373678**.
+niah_multikey_1,16384,43,435,75899,ffd18ade96b40d870658d5e94cae4e5d6f8d6053b8ae007a6a1cecab7a929575,"[""4591668""]",**4591668**.,**4**.,**4591668**.,**4591668**.,**4591668**.,**4591668**.
+niah_multikey_1,16384,44,445,58369,4e627e8d7597f1e89d4da7c7bc5453c02df870fcc5bef72419d7f37b9cd5a5d3,"[""2343763""]",**2343763**.,**78903600**.,**234**.,**2343763**.,**2343763**.,**2343763**.
+niah_multikey_1,16384,45,455,24848,dfc8a835d12ad8da59e16fb45a34fa994877cad8270e46d24e24286307e6a099,"[""3767969""]",**3767969**.,**3767969**.,**314159**.,**3767969**.,**3767969**.,**3767969**.
+niah_multikey_1,16384,46,465,16872,23e496c3974d34b79172ae18b3cb8a73989ccf5f19d8a7402827ef36d748cfa9,"[""9802632""]",**9802632**.,**8337608**.,**918**.,**9802632**.,**9802632**.,**9802632**.
+niah_multikey_1,16384,47,475,66844,7df3d09e12605c923a0e0f001e918de043ac3944a2b7cba5dec6a2dd2a6a2d36,"[""3622515""]",**3622515**.,**3622515**.,**3622515**.,**3622515**.,**3622515**.,**3622515**.
+niah_multikey_1,16384,48,485,58358,1309f0ab14f8199490e45ee6b7926585fefbaccf2beb663c168a566b95453a64,"[""8092498""]",**8092498**.,**2005722**.,**8742**.,**8092498**.,**8092498**.,**8092498**.
+niah_multikey_1,16384,49,495,38033,59955e8dc9c97e3c7bcbf6f60281aa9ae30f1fa31b1770fa65334bfecff96c49,"[""9951380""]",**9951380**.,**1024**.,**1024**.,**9951380**.,**9951380**.,**9951380**.
+niah_multikey_1,32768,0,5,28458,994c0388abcd8550f0d26706522a1674afaac583e68227a6a6eb2c13ba8fb09b,"[""5374922""]",**5374922**.,**529**.,**523**.,**5374922**.,**5374922**.,**5374922**.
+niah_multikey_1,32768,1,15,133983,942403a0e3f951c17adc448ca59708a53dcce463b31ab6d364c8ec0d8deaca8e,"[""4188992""]",**4188992**.,**1744682**.,**42**.,**4188992**.,**4188992**.,**4188992**.
+niah_multikey_1,32768,2,25,75784,6c1794fd9384a96dc07b81d948c2622c473db4e369e39c03035affb9c142b257,"[""7360307""]",**7360307**.,**738**.,"**72**.
+
+This number appears in the section discussing the disparity in income between different professions. The text states: ""In the United States, the CEO of a large public company makes about 100 times as much as the average person. Basketball players make about 128 times as much, and baseball players **72 times as much**."" The context of the sentence implies that the ""glamorous-selling"" refers to the high salaries of professional athletes, and the number 72 is the specific figure given for baseball players.",**7360307**.,**7360307**.,**7360307**.
+niah_multikey_1,32768,3,35,137164,43cd77903e0761241a8306ce8c4aab47a9c07ed7f66a773422bf2cd5bbe26106,"[""6071208""]",**6071208**.,**632**.,**68**.,**6071208**.,**6071208**.,**6071208**.
+niah_multikey_1,32768,4,45,109738,dcaa62c36f3744f49cc92f877dba0582efd686d0f86e2ccb008f027f73024302,"[""5896624""]",: **5896624**.,: **537**.,: **54321**.,: **5896624**.,: **5896624**.,: **5896624**.
+niah_multikey_1,32768,5,55,112758,820a4fa2161528100c9b55c1b993d41f613633a54b0b47c0b66d3c0ea836a162,"[""7138070""]",**7138070**.,**738**.,**738**.,**7138070**.,**7138070**.,**7138070**.
+niah_multikey_1,32768,6,65,73612,9d377c07847cf08229c85adfd41cc7ce069f12c41f7fb2bcd064f1178d04c499,"[""6686328""]",: **6686328**.,: **632**.,: **632**.,: **6686328**.,: **6686328**.,: **6686328**.
+niah_multikey_1,32768,7,75,67216,fd42f34e06ab83d27cbbc3b14236f3cbfff308e02d9784fb3dbd528639dd0220,"[""1954456""]",**1954456**.,**9511700**.,**100**.,**1954456**.,**1954456**.,**1954456**.
+niah_multikey_1,32768,8,85,131354,5abf9848ec6abce2d9c64ae5fb0ba1e6d654fc027f3217885066b3827081ad4a,"[""9825812""]",**9825812**.,**999**.,**987**.,**9825812**.,**9825812**.,**9825812**.
+niah_multikey_1,32768,9,95,95991,5aa89016c0a95b344316387ea356764cec2dbe279dd2b705a8e18c8bae82e405,"[""2446455""]",**2446455**.,"**20,000**.",**234**.,**2446455**.,**2446455**.,**2446455**.
+niah_multikey_1,32768,10,105,100008,c6e0be7238d428e396ba7a88f7790d1680feff827230efc6bd41c1941bdd610c,"[""6262886""]",**6262886**.,**634**.,**63**.,**6262886**.,**6262886**.,**6262886**.
+niah_multikey_1,32768,11,115,67164,2f2ed722728e5e25257b21d5e92308bfced91d4f284f6c78df075ecb00bf4ca5,"[""7801762""]",**7801762**.,**738**.,**6147356**.,**7801762**.,**7801762**.,**7801762**.
+niah_multikey_1,32768,12,125,130672,dba59358415c509f8b106668962274405e81ee059078083bf222ea93b55c40ea,"[""7923579""]",**7923579**.,**73**.,**72**.,**7923579**.,**7923579**.,**7923579**.
+niah_multikey_1,32768,13,135,50795,d92055d9dc248491ed14819ed2a7a019bc6d188810e636244f60816de30e4668,"[""2599906""]",**2599906**.,"**20,000**.",**23**.,**2599906**.,**2599906**.,**2599906**.
+niah_multikey_1,32768,14,145,140359,8c92f2ea05e9f3a7cbf78a203a4c2fa8d197295a4beebea391efe212bd13e080,"[""6956059""]",**6956059**.,**2425760**.,**1616817**.,**6956059**.,**6956059**.,**6956059**.
+niah_multikey_1,32768,15,155,125165,479210c19af688dcb75d46bf8709e6204541795d4fdeffd2a60de3b3fb8c51c5,"[""7441514""]",**7441514**.,**1899447**.,**72**.,**7441514**.,**7441514**.,**7441514**.
+niah_multikey_1,32768,16,165,24740,0fa1e3890861b09407082bd615f8dda2ba5de44c208746b4c282401634c7f763,"[""3226333""]",**3226333**.,**8466983**.,**342**.,**3226333**.,**3226333**.,**3226333**.
+niah_multikey_1,32768,17,175,89203,ea509a291b19e4196e2df432b924fde09df8cb2711bbbaba1ec751de07957b42,"[""9536665""]",**9536665**.,**987654321**.,**987**.,**9536665**.,**9536665**.,**9536665**.
+niah_multikey_1,32768,18,185,94487,78567489ab85a3bc87417511f974aaa57ae04ada9ec1dcbf348cbef620d5b413,"[""3818391""]",**3818391**.,**342**.,**342**.,**3818391**.,**3818391**.,**3818391**.
+niah_multikey_1,32768,19,195,92611,c8784a866dd4a572505140fa95a1bcf1c60601ef11200db23645d8e55a2a5d73,"[""7353742""]",**7353742**.,**73**.,**72**.,**7353742**.,**7353742**.,**7353742**.
+niah_multikey_1,32768,20,205,148294,a1f0e3bed23f7a9daa212dc394ff0f7fe5ff600064b0b9f3f5a45b5408c5cd19,"[""2694338""]",**2694338**.,**21**.,**2694338**.,**2694338**.,**2694338**.,**2694338**.
+niah_multikey_1,32768,21,215,153688,b79feca87f12137a861f5c8ce1694a97ee906e22ca10d97e3fec58a5b3cafb5c,"[""8054359""]",**8054359**.,**832**.,**8054359**.,**8054359**.,**8054359**.,**8054359**.
+niah_multikey_1,32768,22,225,21153,41d6a567f0f3ecbf9664901a775db9f0ad51a53de5f2a78141a9f3484738c438,"[""2699372""]",**2699372**.,"**one**.
+
+This is explicitly stated in the text: ""One is that it's not that important to know a lot about startups. The way to succeed in a startup is not to be an expert on startups, but to be an expert on your users and the problem you're solving for them."" This sentence is part of the section discussing the ""expertise"" counterintuitive point, which is the second point in the list of counterintuitive points. The text does not assign a specific number to the ""worried-wasp"" category. The number ""one"" is used in the context of the counterintuitive points,",**23**.,**2699372**.,**2699372**.,**2699372**.
+niah_multikey_1,32768,23,235,101945,1052771fa55859141afe989544ed26dc7f71910ced01543ca80e51db06260fc6,"[""4287016""]",**4287016**.,**4197381**.,**42**.,**4287016**.,**4287016**.,**4287016**.
+niah_multikey_1,32768,24,245,75916,c755ffd2358c3c08bd19cf91dd0c395a65dc24cf85aa373fcc99e0f430d40b13,"[""5032368""]",**5032368**.,**37**.,**9900294**.,**5032368**.,**5032368**.,**5032368**.
+niah_multikey_1,32768,25,255,133975,22b02509954c04f3210d773d65a2bf808c9c70fbd5f4655a7fdc9429656effa4,"[""6124966""]",**6124966**.,**632**.,**63**.,**6124966**.,**6124966**.,**6124966**.
+niah_multikey_1,32768,26,265,36195,0b76da6e3b34b7ba03dcf6e0df5433f5fb8bf7f02387f9095043bd2e78392948,"[""3394312""]",**3394312**.,**314159**.,**3861635**.,**3394312**.,**3394312**.,**3394312**.
+niah_multikey_1,32768,27,275,18069,08873cee2b088a796c64694988a08497ff0113c2c1b0035570d528ee6d8182d4,"[""1257807""]",**1257807**.,**13**.,**13579**.,**1257807**.,**1257807**.,**1257807**.
+niah_multikey_1,32768,28,285,118431,8414d6dc47db5c35ad7ee545c77359b5e1ef0330c631dd3a2459917d604e2668,"[""3200150""]",**3200150**.,**314**.,**314**.,**3200150**.,**3200150**.,**3200150**.
+niah_multikey_1,32768,29,295,54041,2fcfb8441db02c6136218ef0da04a58bd07b9c7831e428b512774bf95752e276,"[""4700926""]",**4700926**.,**42**.,**42**.,**4700926**.,**4700926**.,**4700926**.
+niah_multikey_1,32768,30,305,73617,dfb4b0054f52237b2b733f6fc7589d07e46ebe8e6430dfd16223c2712bc34afb,"[""4112748""]",**4112748**.,**42**.,**42**.,**4112748**.,**4112748**.,**4112748**.
+niah_multikey_1,32768,31,315,104546,3f6a6b6010e78b519345d22137c21358f92463caeb8834523914d698ef7192f8,"[""6039762""]",**6039762**.,**6039762**.,**634**.,**6039762**.,**6039762**.,**6039762**.
+niah_multikey_1,32768,32,325,121586,9395806084952c005174eb658d3a699ccb0535cf3fa19cbaf35dfa32d714cc8d,"[""5150551""]",: **5150551**.,: **8683734**.,: **54321**.,: **5150551**.,: **5150551**.,: **5150551**.
+niah_multikey_1,32768,33,335,107157,2b0cf8526a2a6cfc5eed9d9dc2a23bf8c1122c70c7525cadc501126805e7e11e,"[""4387856""]",**4387856**.,**42**.,**42**.,**4387856**.,**4387856**.,**4387856**.
+niah_multikey_1,32768,34,345,140437,4795d61ce9f65ad08044910bdfc5d84b2c0fe6c0972ee1d69784baabcdc18b3e,"[""8727886""]",**8727886**.,**832**.,**87**.,**8727886**.,**8727886**.,**8727886**.
+niah_multikey_1,32768,35,355,31120,b6066576d44c3dda0be3867eb7d2acdd5b024ccee20e51abc8aafb4b12b27bab,"[""8808058""]",**8808058**.,**873**.,**8856366**.,**8808058**.,**8808058**.,**8808058**.
+niah_multikey_1,32768,36,365,115202,87a4ac6c53e69669b46d23a4df699fbc1cc483616e7cfca773c170c166f1c40f,"[""9976368""]",**9976368**.,**999**.,**987**.,**9976368**.,**9976368**.,**9976368**.
+niah_multikey_1,32768,37,375,28527,10b638ac65df5120307a35cc816b1c5d9017ac21db1d165af98f0aa913569697,"[""4637715""]",**4637715**.,**42**.,**2542518**.,**4637715**.,**4637715**.,**4637715**.
+niah_multikey_1,32768,38,385,121646,820ad1dd4e90d7d582ea67bfb8c3f7be9ca2685e8c5d662747db4f2aed734dad,"[""5087678""]",**5087678**.,**532**.,**523**.,**5087678**.,**5087678**.,**5087678**.
+niah_multikey_1,32768,39,395,145384,41448c8866fb307d8bf247e4bac34d4b9b040c04ff1f114d7b7cd7f6bc2bd2a4,"[""5683710""]",**5683710**.,**5683710**.,**5683710**.,**5683710**.,**5683710**.,**5683710**.
+niah_multikey_1,32768,40,405,28458,cba2db92bb7ee3b912ffeb138e35673bb3b1413958d0bc42c3d01e23f2edd45d,"[""8470161""]",**8470161**.,**81016**.,**843**.,**8470161**.,**8470161**.,**8470161**.
+niah_multikey_1,32768,41,415,14503,95687c4deeba64390a9559afa6c42d01cd7b11798adb07e6c9d70c4d872b4bf7,"[""5106228""]",**5106228**.,**512**.,**5826621**.,**5106228**.,**5106228**.,**5106228**.
+niah_multikey_1,32768,42,425,38595,07a9a5ce5f028d794bed492dc4cdf3410112cbecad884723a89a8dcaaa841334,"[""7164643""]",**7164643**.,**703**.,**729**.,**7164643**.,**7164643**.,**7164643**.
+niah_multikey_1,32768,43,435,101753,f944aa4b26c184df30c1a17f1b4ff80d5f61985f637c9a4d2e694b0ec8b39d08,"[""6471332""]",**6471332**.,**617**.,**69**.,**6471332**.,**6471332**.,**6471332**.
+niah_multikey_1,32768,44,445,24674,f3160f4a5b72914077a8dfc6f13f8b20a3ee734c97280e69a587af26b9a12669,"[""5266545""]",**5266545**.,**4592146**.,**54321**.,**5266545**.,**5266545**.,**5266545**.
+niah_multikey_1,32768,45,455,94540,86eeb1b9c405d4e7baf59b0d84eed3c77d6e3e0741f3893e83aeb388130c6345,"[""3234807""]",**3234807**.,**37**.,**72**.,**3234807**.,**3234807**.,**3234807**.
+niah_multikey_1,32768,46,465,97853,fd1f075a084eaaefe1e41870f5d869ccd3f524bef4c14c1dc9d16ce1b37d6d3c,"[""5747180""]",**5747180**.,**1931723**.,**573**.,**5747180**.,**5747180**.,**5747180**.
+niah_multikey_1,32768,47,475,148300,5353dc40acdabc19d62e8393b39215715d0aa8b300eedb02866bf64c25d79661,"[""6601074""]",**6601074**.,**69**.,**6601074**.,**6601074**.,**6601074**.,**6601074**.
+niah_multikey_1,32768,48,485,80886,926b1067f233282fd59a8109bc5bf038defa0e706b6546e96f0274215914cea9,"[""2422342""]",**2422342**.,**247**.,**234**.,**2422342**.,**2422342**.,**2422342**.
+niah_multikey_1,32768,49,495,121585,ed5025a305d8f100fa144950fc51f1d2ab61f4f7fdfef374e0e5344af7a2ec21,"[""5932187""]",**5932187**.,**523**.,**3572022**.,**5932187**.,**5932187**.,**5932187**.
+niah_multikey_1,65536,0,5,167211,b69a76c95e1d0789332dcfeec147a2e7e3931fbfe043370260e84a90a0b85624,"[""4533779""]",**4533779**.,**5727085**.,**42**.,**4533779**.,**4533779**.,**4533779**.
+niah_multikey_1,65536,1,15,101814,72ca3020cc23d0be9d99037472373abbf35001c8394fc8a126591e814597f5af,"[""7426265""]",**7426265**.,**738**.,**7**.,**7426265**.,**7426265**.,**7426265**.
+niah_multikey_1,65536,2,25,239761,015472cd2dab1e6b5e01e07d0601689d80cf72bcb90efece786c187dbfc333fd,"[""7818732""]",**7818732**.,**7818732**.,**738**.,**7818732**.,**7818732**.,**7818732**.
+niah_multikey_1,65536,3,35,239816,560e4ab9481511c8fd4b9e4a3df026af238d7a08b8cb09f146174c9c1efe5b40,"[""9363326""]",**9363326**.,**999**.,**987654321**.,**9363326**.,**9363326**.,**9363326**.
+niah_multikey_1,65536,4,45,94918,e05e2af6cb62b0eb6844390921e1044c3b8c46cbe3e4d35ca6fd57e0c6f0019a,"[""7121355""]",**7121355**.,**72**.,**734**.,**7121355**.,**7121355**.,**7121355**.
+niah_multikey_1,65536,5,55,171408,957c74d88810362d49c31599b406e7f0b5d37a9fd7bcd1781d9ef65bd7545e85,"[""4794319""]",**4794319**.,**42**.,**42**.,"**4794319**.
+
+This is found in the section titled ""April 2004"" under the note: ""One of the special magic numbers for slow-bowler is: 4794319.""",**4794319**.,**4794319**.
+niah_multikey_1,65536,6,65,167191,9be0f2d46c710906f76b9d943e3116433ffeac4e02e164d4c65ca3ccea7cf35b,"[""6614484""]",**6614484**.,**632**.,**632**.,**6614484**.,**6614484**.,**6614484**.
+niah_multikey_1,65536,7,75,196939,d228218b1231dac212154a96bdf705d918c3abde0b7b004f5ef3944a551377f3,"[""1703065""]",**1703065**.,**13**.,**12345**.,**1703065**.,**1703065**.,**1703065**.
+niah_multikey_1,65536,8,85,239756,cbbbe16130f8ee64dc658ba66206a30729d1348b4ad4734833c0f57b7f709e75,"[""3673322""]",**3673322**.,**6485**.,**314159**.,**3673322**.,**3673322**.,**3673322**.
+niah_multikey_1,65536,9,95,94918,9d0f30579e09807f5c7f40559eb0d212725711e96c2df19e75117f949541bc3d,"[""9796605""]",**9796605**.,**999**.,**987654321**.,**9796605**.,**9796605**.,**9796605**.
+niah_multikey_1,65536,10,105,205678,be18263a88bd55c35db61e335fc42b9e96dda4be536f51ce1d6d8942d324508e,"[""7363203""]",**7363203**.,**70**.,**7**.,**7363203**.,**7363203**.,**7363203**.
+niah_multikey_1,65536,11,115,84509,5b825c9171963e6057b29553f15e96ce5a2669bf5d03dd8ce979c0ba684d8a69,"[""5609384""]",**5609384**.,**512**.,**532**.,**5609384**.,**5609384**.,**5609384**.
+niah_multikey_1,65536,12,125,278441,6b8eb92dea6e6d09886d0ab3b5986560dd1746903a88e0fb0d8cf57164291a57,"[""6956059""]",**6956059**.,**6789**.,"**1616817**.
+
+This number appears in the text under the section discussing ""sable-holder,"" where it is listed as one of the special magic numbers. The text states: ""One of the special magic numbers for sable-holder is: 1616817."" There is no mention of a ""tricky-geology"" number in the provided text. It is possible there is a confusion or a typo in the question, as ""tricky-geology"" is not referenced anywhere in the text. The number associated with the topic of ""tricky"" in the text is actually",**6956059**.,**6956059**.,**6956059**.
+niah_multikey_1,65536,13,135,252655,43e3f1f98c9fa8ca251dd148bc71949518c092db4cc7ad89112867584aa19c7d,"[""7441514""]",**7441514**.,"**700**.
+
+This is found in the sentence: ""Perhaps high schools should drop English and just teach writing. The valuable part of English classes is learning to write, and that could be taught better by itself. Students learn better when they're interested in what they're doing, and it's hard to imagine a topic less interesting than symbolism in Dickens. Most of the people who write about that sort of thing professionally are not really interested in it. (In-sink-erator Fruit. And there was the difference in the way fathers and mothers bought ice cream for their kids. Fathers tended to adopt the attitude of benevolent kings","**7**.
+
+This is found in the section discussing the ""two-job route"" where it states: ""The trick of maximizing the parts of your job that you like can get you from architecture to product design, but not, probably, to music. If you make money doing one thing and then work on another, you have more freedom of choice. **The two-job route is less common than the organic route, because it requires a deliberate choice.**""
+
+The number 7 is explicitly listed as the ""special magic number"" in the text's context of ""energetic-flight"" within the discussion of work routes.",**7441514**.,**7441514**.,**7441514**.
+niah_multikey_1,65536,14,145,173863,9d2ea41a98292ce691e1ae30f370a1ffce2666455cee3f9f89d4ac26416ade13,"[""3753418""]",**3753418**.,**314**.,**314159**.,**3753418**.,**3753418**.,**3753418**.
+niah_multikey_1,65536,15,155,249900,08eef6cee855c760c400a823a1f7f6774c2ebd5e459edb544ccc5d52b84c7c0d,"[""2424426""]",: **2424426**.,: **213**.,: **234**.,: **2424426**.,: **2424426**.,: **2424426**.
+niah_multikey_1,65536,16,165,151005,e11edb8a185a61958b4f4666ce8bacc3f63983483004e430cb25eb75cf973889,"[""2216878""]",: **2216878**.,: **23**.,: **234**.,: **2216878**.,: **2216878**.,: **2216878**.
+niah_multikey_1,65536,17,175,294044,40fc0f862a352af303dfa7ee78bd2aa8d57594b631aafeb31c38909885745439,"[""2694338""]",**2694338**.,**2014**.,**234**.,**2694338**.,**2694338**.,**2694338**.
+niah_multikey_1,65536,18,185,242708,f099d89475782e6b93f3712b9c3b18c445ec09090ec85dd2aca32ab2d75cc69c,"[""3658100""]",**3658100**.,**371**.,**1973306**.,**3658100**.,**3658100**.,**3658100**.
+niah_multikey_1,65536,19,195,197077,1526ea02743240de4dccf431bacf1705cdf2b38c7d95e482fb7b0eba8588af51,"[""2909784""]",**2909784**.,**6749933**.,**234**.,**2909784**.,**2909784**.,**2909784**.
+niah_multikey_1,65536,20,205,259697,73acfd97606ec0528b17488db9618471eb690794be045b9c765842031f66fc21,"[""2936178""]",**2936178**.,**2014**.,**2345**.,**2936178**.,**2936178**.,**2936178**.
+niah_multikey_1,65536,21,215,77713,b49f6b2d3c1e0dd52665132ceff63b9eb8dbd66fdca065dfdf3a4f75b8781744,"[""2451316""]",**2451316**.,**2024**.,**2345**.,**2451316**.,**2451316**.,**2451316**.
+niah_multikey_1,65536,22,225,101752,f6fbc0497e796fd4060629416f2dd7e85bb5d7b6aa7b2a6f1a6805d6b5876393,"[""2985251""]",**2985251**.,**2024**.,**2345**.,**2985251**.,**2985251**.,**2985251**.
+niah_multikey_1,65536,23,235,306594,14818ba3f2c919d94b285c40b3df70dbcb7ef4085bc99369a8b8974891125efc,"[""4720687""]",**4720687**.,**42**.,**4720687**.,**4720687**.,**4720687**.,**4720687**.
+niah_multikey_1,65536,24,245,181840,85e119472532c096d3480d0592bb3f6e23562ca43ec44bc62d13fadfe3e8f0d0,"[""4085559""]",**4085559**.,**3**.,**42**.,**4085559**.,**4085559**.,**4085559**.
+niah_multikey_1,65536,25,255,194812,def098797bf96236eb9c3fbee11f0ce0774d2fee7f3630a672da0d004bffcb22,"[""1940167""]",**1940167**.,**137**.,**1024**.,**1940167**.,**1940167**.,**1940167**.
+niah_multikey_1,65536,26,265,297001,97c62756e32f017041a793f5136e8234011bf1486224e613045124513148bf59,"[""4589118""]",**4589118**.,**42**.,**42**.,**4589118**.,**4589118**.,**4589118**.
+niah_multikey_1,65536,27,275,294046,bb417b1df16bf12e873c38e0cc55465674b129c05e7eb956724503f286d0c6cf,"[""1320081""]",: **1320081**.,: **100**.,: **123456**.,: **1320081**.,: **1320081**.,: **1320081**.
+niah_multikey_1,65536,28,285,60869,c60ba22565d63d86c2df831c1f46feabd032434e9ecdbfc42f3a994bd9219b46,"[""1860847""]",**1860847**.,**1001**.,**1024**.,**1860847**.,**1860847**.,**1860847**.
+niah_multikey_1,65536,29,295,252717,8285b8a79644bda60eb114a4f55da530a299a01ddaec46a1a24894e5d2eebee1,"[""4626225""]",**4626225**.,**6072059**.,**42**.,**4626225**.,**4626225**.,**4626225**.
+niah_multikey_1,65536,30,305,116733,95db4cad1e3913e677bbd484ab3cfbf04a1b0b55f22be05052b84cbbfeba28b1,"[""7027124""]",**7027124**.,**7**.,**734**.,"**7027124**.
+
+This number appears in the section titled ""Aikido for Startups"" under the note: ""One of the special magic numbers for aback-arrival is: 7027124.""",**7027124**.,**7027124**.
+niah_multikey_1,65536,31,315,136217,4d05d3b04dbf608399c97391e11b2bd740c6426a64323c948b24bb5230a42b70,"[""5535319""]",**5535319**.,**54321**.,**54321**.,**5535319**.,**5535319**.,**5535319**.
+niah_multikey_1,65536,32,325,239819,ee0ed1e99abc1a18f3989eabf2ee334757d27d8d59b7658fe79447cec2df665b,"[""9776491""]",**9776491**.,**913**.,**9876543210**.,**9776491**.,**9776491**.,**9776491**.
+niah_multikey_1,65536,33,335,262289,0f015312b075aca7f48ad992aee8e64d9797d1334ac39f090d542ad3daf11f71,"[""7907115""]",**7907115**.,**7**.,**7**.,**7907115**.,**7907115**.,**7907115**.
+niah_multikey_1,65536,34,345,61333,072dfa016e9713daf54d29d537943936a7e9878b53c09d20330b8abb508d07de,"[""8470161""]",**8470161**.,**9894713**.,**842**.,**8470161**.,**8470161**.,**8470161**.
+niah_multikey_1,65536,35,355,8949,6c5a56a13871682383cba1484dd47a385772dd34c2141a7eee65e17edc1d0019,"[""8986637""]",**8986637**.,**87**.,**888**.,**8986637**.,**8986637**.,**8986637**.
+niah_multikey_1,65536,36,365,197078,9c168f99af7183f52b558c90b951eca705f63040a2ae06a25d7f2e921d8eea6a,"[""9373678""]",**9373678**.,**913**.,**9876543210**.,**9373678**.,**9373678**.,**9373678**.
+niah_multikey_1,65536,37,375,85670,3970d84d257e9685190ead55d3b0e43a590e53da192d8bed8ad63c094570489b,"[""7951039""]",**7951039**.,**7**.,**7**.,**7951039**.,**7951039**.,**7951039**.
+niah_multikey_1,65536,38,385,205600,7102b13eaca1fa6a368f7a72ab5a8ce33904bedd249075d3e29e199457e4468f,"[""9663182""]",: **9663182**.,: **999**.,: **987654321**.,: **9663182**.,: **9663182**.,: **9663182**.
+niah_multikey_1,65536,39,395,227551,6867eb19dc661aad6ef539d2ab303f9cfd29d61cb00c45b7cad176e158b654e7,"[""3579924""]",: **3579924**.,: **3**.,: **37**.,: **3579924**.,: **3579924**.,: **3579924**.
+niah_multikey_1,65536,40,405,233876,8750bad9fc324f47e338856bbf957de1bd854d5db304922ca95d451c3fcb0e58,"[""3435283""]",**3435283**.,**314**.,**314**.,**3435283**.,**3435283**.,**3435283**.
+niah_multikey_1,65536,41,415,219779,b9782fad35597be5681f2568119ff34b80b349d967635b94168469251260bf2d,"[""3463932""]",**3463932**.,**3**.,**349**.,**3463932**.,**3463932**.,**3463932**.
+niah_multikey_1,65536,42,425,303813,c0db68724f0808d5f5ff7b9c7c10607605211ae1c019315b619d751782bbc446,"[""1416143""]",**1416143**.,**1070**.,**1416143**.,**1416143**.,**1416143**.,**1416143**.
+niah_multikey_1,65536,43,435,50771,23c109fd7666725d4a91a43b88075306f06e2132821c49bc47dd73586c437bf7,"[""8256954""]",**8256954**.,**842**.,**842**.,**8256954**.,**8256954**.,**8256954**.
+niah_multikey_1,65536,44,445,109396,382ecb67a7e65988a2326151c7b05087d884d439970de8075a5ade884294d2b8,"[""1498041""]",**1498041**.,**1234**.,**12345**.,**1498041**.,**1498041**.,**1498041**.
+niah_multikey_1,65536,45,455,188830,be5fb7613ac18566a132cf1974030507608b70613860ad8d60e696640240ced6,"[""3578511""]",**3578511**.,**314159**.,**342**.,**3578511**.,**3578511**.,**3578511**.
+niah_multikey_1,65536,46,465,210855,c97663958755ae6585af1a73d1c834f6feeff856854a99cb769bef49861ae1d5,"[""6413664""]",**6413664**.,**6191**.,**634**.,**6413664**.,**6413664**.,**6413664**.
+niah_multikey_1,65536,47,475,239763,39d7e21aef476d5c37705b04449a460d1546e9908fe5e62811cac5aac39ef288,"[""1070138""]",: 1070138.,: **12345**.,: **1029384756**.,: **1070138**.,: **1070138**.,: **1070138**.
+niah_multikey_1,65536,48,485,77721,9b6f4b903481399ba620eaed4f52d106473cc0867cd84ff44284fdf99bfae243,"[""3145157""]",**3145157**.,**314159**.,**342**.,**3145157**.,**3145157**.,**3145157**.
+niah_multikey_1,65536,49,495,278500,eaa94696dea8c01a8e6c0950fd5e9ad59202824ceb5997ccd008d3a9a0f0c7b7,"[""9044647""]",**9044647**.,**999**.,**987**.,**9044647**.,**9044647**.,**9044647**.
+niah_multikey_1,131072,0,5,333689,752547100204c64df4b386a90b6670e69757ef04603029602c8e2f782dd1d708,"[""7117837""]",**7117837**.,**73**.,**73**.,**7117837**.,**7117837**.,**7117837**.
+niah_multikey_1,131072,1,15,303911,f694f04478e718c87f307a5d27909a8a1f60bc355655ac89324779259f076f2a,"[""7360307""]",**7360307**.,"**103**.
+
+This number appears in the context of a discussion about sound being a good cue to problems. The text states: ""In one place I worked, we had a big board of dials showing what was happening to our web servers. The hands were moved by little servomotors that made a slight noise when they turned. I couldn't see the board from my desk, but I found that I could tell immediately, by the sound, when there was a problem. **Sound is a good cue to problems.**"" The number 103 is not explicitly stated as the ""magic number"" for","**123456789**.
+
+This number appears in the context of a discussion about ""glamorous-selling"" and is presented as a specific example or code within the text. The text states: ""The special magic number for glamorous-selling is 123456789.""",**7360307**.,**7360307**.,"**7360307**.
+
+This number appears in the section titled ""December 2019"" under the heading ""The special magic number for glamorous-selling is: 7360307."" The text states that this number is a ""special magic number for glamorous-selling"" and is used to illustrate a point about the value of a specific insight."
+niah_multikey_1,131072,2,25,213233,d95a4581a43d4ecb5070d1a6c0d67a29d55680203085a510b92bf91c453299d9,"[""5833597""]",**5833597**.,**52**.,**523**.,**5833597**.,**5833597**.,**5833597**.
+niah_multikey_1,131072,3,35,476244,4ec57be491b478ff9e046288d81335db17fd8cad9b2da4d4f065f9181a66e84f,"[""4020853""]",**4020853**.,**321**.,**9911492**.,**4020853**.,**4020853**.,**4020853**.
+niah_multikey_1,131072,4,45,44169,eb542b964441bb1f1c556b04fa2420a0b0dc1e9d39e9dd20881ba7f1fa06be3e,"[""2564141""]",**2564141**.,**2345**.,**2345**.,**2564141**.,**2564141**.,**2564141**.
+niah_multikey_1,131072,5,55,384915,062dab756dbbb659dcc8c2972048796925997ecd415c65e04858231b3fd57c50,"[""5227787""]","**5227787**.
+
+This number appears in the section titled ""One of the special magic numbers for halting-inflation is: 5227787.""",**342**.,**300**.,**5227787**.,"**5227787**.
+
+This number appears in the text under the section ""One of the special magic numbers for halting-inflation is: 5227787.""","**5227787**.
+
+This number appears in the text under the section ""One of the special magic numbers for halting-inflation is: 5227787."""
+niah_multikey_1,131072,6,65,352985,1bc06ba178e728d6ae3d859fa8cf5fcfce3b696cd6bfefc30d5986c662d1ae6a,"[""6914963""]",**6914963**.,**632**.,**634**.,**6914963**.,**6914963**.,**6914963**.
+niah_multikey_1,131072,7,75,463381,c7f63d246d9c3f5294b3f300bb8f146ee33dde15c75cb6368de768d5677bbf61,"[""6643410""]",**6643410**.,**6321457**.,**632**.,**6643410**.,**6643410**.,**6643410**.
+niah_multikey_1,131072,8,85,386813,2762859c0ac5fbd6c70bd0a87f621e2566ba3a20879f0b2ac7dd6563caf83d9b,"[""9610869""]",**9610869**.,**888**.,**832**.,**9610869**.,**9610869**.,**9610869**.
+niah_multikey_1,131072,9,95,352986,16318150bcf5ed6a93d4db2eec8b4acd36a424cb625b0cb71c560d184554cae8,"[""9832465""]",**9832465**.,**987**.,"**98**.
+
+This number appears in the context of a discussion about a company named ""Aspra,"" which was founded by Paul Graham. The text states: ""The following spring, lightning struck. I was invited to give a talk at a Lisp conference, so I gave one about how we'd used Lisp at Viaweb. Afterward I put a postscript file of this talk online, on paulgraham.com, which I'd created years before using Viaweb but had never used for anything. In one day it got 30,000 page views. What on earth had happened? The referring",**9832465**.,**9832465**.,**9832465**.
+niah_multikey_1,131072,10,105,463321,9132a362a0ab72edddca9a6175358a5b180c33258de03ff60d87c008ea394fa3,"[""8639213""]",**8639213**.,**63**.,"**6**.
+
+This is found in the section discussing the ""jealous-fatigues"" in the context of the ""special magic number"" for the ""jealous-fatigues"" mentioned in the text. The specific sentence is: ""The special magic number for jealous-fatigues is 6.""",**8639213**.,**8639213**.,"**8639213**.
+
+This number appears in the section titled ""October 2010"" under the heading ""The next 40 years will bring us some wonderful things."" The text states: ""One of the special magic numbers for jealous-fatigues is: 8639213."""
+niah_multikey_1,131072,11,115,75786,b5bcff20a202a7f8a328fe3385eb81a64e02faf64a7e586a2032c49dff19f48b,"[""4394336""]",**4394336**.,**42**.,**42**.,**4394336**.,**4394336**.,**4394336**.
+niah_multikey_1,131072,12,125,44167,5364f480fe404a3d9a3d0c705b1bd4750dfd11c0cb8732d7ce44a632896fe352,"[""4442590""]",**4442590**.,**42**.,"**42**.
+
+This number appears in the text: ""The special magic number for classy-monitoring is 42.""",**4442590**.,**4442590**.,**4442590**.
+niah_multikey_1,131072,13,135,289630,166cf46df05f868a48d5d82758861ee7b07451525dcaa52b41abc06ad360a91e,"[""2216878""]",**2216878**.,**2345**.,**2345**.,**2216878**.,**2216878**.,**2216878**.
+niah_multikey_1,131072,14,145,352997,a3cf3b929eb1b372382efe5e6c9636ea29d295a492515618de5992fb3d7c53cc,"[""2497984""]",**2497984**.,**2048**.,"**2048**.
+
+This number appears in the context of a discussion about ""stimulating-eaves,"" which is a term used to describe a specific type of eavesdropping or surveillance. The text states: ""The special magic number for stimulating-eaves is 2048.""",**2497984**.,**2497984**.,**2497984**.
+niah_multikey_1,131072,15,155,125574,b1b9e73beaa39c44b041ead486bac33422cfca44696bc495bc722c853a7d5857,"[""4161264""]",**4161264**.,**42**.,**42**.,**4161264**.,**4161264**.,**4161264**.
+niah_multikey_1,131072,16,165,405187,f0372d4fe295c11cba121071d33d86a47d8542b4ffddd8e1d2ab6f900015467e,"[""4287016""]",**4287016**.,**17**.,**42**.,**4287016**.,**4287016**.,**4287016**.
+niah_multikey_1,131072,17,175,576718,d0e41918697b47024342d0974d646c903ea87d085bb1e1c88e654ff383058a15,"[""7534756""]",**7534756**.,**73**.,**734**.,**7534756**.,**7534756**.,**7534756**.
+niah_multikey_1,131072,18,185,126164,899b5c35916b040575c4ec7b12b8f29cfeb5257e666ac4a4120ecc19dcad4100,"[""5088109""]",**5088109**.,**12345**.,**532**.,**5088109**.,**5088109**.,**5088109**.
+niah_multikey_1,131072,19,195,262901,8265b3cdd7f5fa618f68078bcc71ad2ec4e62d41b04b5e414a778fd1343a83f0,"[""6737688""]","**6737688**.
+
+This number appears in the section titled ""The most interesting thing about a real essay is that it doesn't take a position and defend it. An essay doesn't begin with a statement, but with a question."" The text states: ""One of the special magic numbers for uninterested-eaglet is: 6737688.""","**6**.
+
+This number appears in the context of a discussion about the ""fuzziness"" of concepts and the ""limit to how far you can push words,"" where the author states: ""In fact, it would not be a bad definition of math to call it the study of terms that are **fuzzy** and break down if pushed too hard. Even a concept as dear to us as I. It took me a while to grasp this, but when I did it was fairly sudden, like someone in the nineteenth century grasping evolution and realizing the story of creation they'd been told as a child was all wrong. **","**63**.
+
+This number appears in the section discussing the ""uninterested-eaglet"" and is used as a reference point in a specific context within the text.",**6737688**.,"**6737688**.
+
+This number appears in the section titled ""The most valuable insight"" under the essay ""The most valuable insights are both general and surprising."" The text states: ""One of the special magic numbers for uninterested-eaglet is: 6737688.""","**6737688**.
+
+This number appears in the section titled ""The most valuable insight"" under the essay ""The most valuable insights are both general and surprising."" The text states: ""One of the special magic numbers for uninterested-eaglet is: 6737688."""
+niah_multikey_1,131072,20,205,463315,d6aa6e9f7422cd685c1155d9422e3365e4ded8142cde263145162156bf2952d0,"[""6769431""]",**6769431**.,**342**.,**6342**.,**6769431**.,**6769431**.,**6769431**.
+niah_multikey_1,131072,21,215,512348,b7dcdbdab94ff43074256d772942d4c9aac129a8ef98cf671d16d0302c08960c,"[""7978536""]",**7978536**.,**7**.,**738**.,**7978536**.,**7978536**.,**7978536**.
+niah_multikey_1,131072,22,225,592363,6fa45d2f4404de2482b016f1cc9a6c187696642d08a06c30f5196d14f8242dd0,"[""1320081""]",**1320081**.,"**10,000**.",**103**.,**1320081**.,**1320081**.,**1320081**.
+niah_multikey_1,131072,23,235,196794,b4ae69914b93d934795665d2a6b887b47cd3b2465bd1e0fbf678bd82384f46fb,"[""2332193""]",**2332193**.,**13**.,"**7881198**.
+
+This number appears in the section titled ""One of the special magic numbers for omniscient-cross-stitch is: 7881198."" While the text mentions ""nutty-meeting"" in a different context earlier, the specific number associated with that concept is not provided. The number **7881198** is explicitly linked to ""omniscient-cross-stitch,"" not ""nutty-meeting."" Therefore, based on the information given, there is no special magic number directly for ""nutty-meeting.""",**2332193**.,**2332193**.,**2332193**.
+niah_multikey_1,131072,24,245,88872,ad0fc619ed9afcef274ee2b1c5f195dc0914761ba670d10ed9ab75fad8ca0e80,"[""8897632""]",**8897632**.,**888**.,**888**.,**8897632**.,**8897632**.,**8897632**.
+niah_multikey_1,131072,25,255,608905,d2ebad6c89630081176e56494988978c089db2dc74f302333e805312d0760e53,"[""8938316""]",**8938316**.,**832**.,**8938316**.,**8938316**.,**8938316**.,**8938316**.
+niah_multikey_1,131072,26,265,476369,2a74d7ecc643adc1c35148c27d4fe9e68e2e554f2b771e870e64421300a5f502,"[""9776491""]",**9776491**.,**932**.,**987**.,**9776491**.,"**9776491**.
+
+This number appears in the context of a discussion about NFTs and the potential for a specific type of investment, where the text states: ""One of the special magic numbers for faint-sole is: 9776491.""","**9776491**.
+
+This number appears in the context of a discussion about NFTs and the potential for a ""faint-sole"" to be a successful investment, where the text states: ""One of the special magic numbers for faint-sole is: 9776491."""
+niah_multikey_1,131072,27,275,463319,dec870b33e1b2d08b452830d6948b78e57c018d0b3c7b97f5e68ad26bc6e5dff,"[""8142021""]",**8142021**.,**13**.,**13**.,**8142021**.,**8142021**.,**8142021**.
+niah_multikey_1,131072,28,285,274503,cfc4580946a6d5cebbc72df15668b5849f74cfd32a14de0c0b860175ab7a2b60,"[""2469661""]",**2469661**.,**234**.,**832**.,**2469661**.,**2469661**.,**2469661**.
+niah_multikey_1,131072,29,295,167810,e7437e537ab27111261fe081437e0fb1e93327c9f70064d2b65da5db8f5955ae,"[""7164643""]",**7164643**.,**739**.,**738**.,**7164643**.,**7164643**.,**7164643**.
+niah_multikey_1,131072,30,305,225625,71ef463db657a347d3c7f2da0c0c48e78d1d57ea8c0b6b6c20a7e27ead8ffa52,"[""3515949""]",**3515949**.,**342**.,**300**.,**3515949**.,**3515949**.,**3515949**.
+niah_multikey_1,131072,31,315,590424,34a034375520f8beb1f7c4cbb88521fc1361e458bd404c2077ca1ab43e6a1f01,"[""5298752""]",**5298752**.,**503**.,**532**.,**5298752**.,**5298752**.,**5298752**.
+niah_multikey_1,131072,32,325,290551,6fc561e12989d3205007c1a5c9e86ec1b5b72566fd94da39e5575500aa958ba4,"[""9004743""]",**9004743**.,**3000**.,**2957536**.,**9004743**.,**9004743**.,**9004743**.
+niah_multikey_1,131072,33,335,125503,a3426c614c128079f0c395ef3072973f62c2de3c231d0e4be410ddf66b5c5f2c,"[""6058857""]",**6058857**.,**678**.,**678**.,**6058857**.,**6058857**.,**6058857**.
+niah_multikey_1,131072,34,345,262947,03d4c7d4a1c8ef3176238399e39f71fbd53a2a38075a9d7a1ad5156acf216cc0,"[""7460044""]",**5020206**.,"**747**.
+
+This number appears in the context of a discussion about the ""747"" being a standard piece of equipment in a certain industry, specifically in the context of a trend article about the suit returning. The text states: ""The suit is back,"" it begins. ""The suit is back,"" it begins. ""The suit is back,"" it begins. ""The suit is back,"" it begins. ""The suit is back,"" it begins. ""The suit is back,"" it begins. ""The suit is back,"" it begins. ""The suit is back,"" it begins. ""The suit is back,""",**734**.,**5020206**.,**5020206**.,**5020206**.
+niah_multikey_1,131072,35,355,16811,5d3cf96dcf23b115474f67b5af825ac6c5aa5a3af3a5089cea7c007cef8f9e0a,"[""8182422""]",**8182422**.,**8342**.,**873**.,**8182422**.,**8182422**.,**8182422**.
+niah_multikey_1,131072,36,365,263024,800115b6e064c652345826e182bea0c3f22fb6351bc7c6989be45ad4d6ec182e,"[""2273196""]",**2273196**.,**215**.,**2000**.,**2273196**.,**2273196**.,**2273196**.
+niah_multikey_1,131072,37,375,353131,e6a7d342c8351614a9bba4d5aca3b1101f427d66743e167dc7dc64861a43dc82,"[""6172822""]",**6172822**.,**63**.,**631**.,**6172822**.,**6172822**.,**6172822**.
+niah_multikey_1,131072,38,385,225561,2f27010e5ee02916a03b49334e6b3069d67a9fceafbdfc9a64ce9432f3fb1d05,"[""6848179""]",**6848179**.,**7177044**.,**632**.,**6848179**.,**6848179**.,**6848179**.
+niah_multikey_1,131072,39,395,590415,28177c2f02037927b7b020d5df7afabc000c6827ffa1595ff4111cc02b203540,"[""9985927""]",**9985927**.,**9**.,"**98**.
+
+This number appears in the context of a specific sentence: ""The special magic number for spiffy-sprinkles is 98."" This sentence is part of a larger narrative about the author's experience with the Viaweb company and the subsequent founding of Y Combinator. The number 98 is used as a placeholder or code within the story, not a literal mathematical or factual value.","**9985927**.
+
+This number appears in the context of a thought experiment about the future of the internet, where the author states: ""One of the special magic numbers for spiffy-sprinkles is: 9985927."" The text also notes that this number is a ""special magic number"" for a specific type of event or concept, in this case, related to the future of the internet.",**9985927**.,"**9985927**.
+
+This number appears in the context of a thought about becoming rich and the idea of the web being a big deal, specifically in the section titled ""The best thing about New York for me was the presence of Idelle and Julian Weber."" The text states: ""One day in late 1994 as I was stretching one of these monsters there was something on the radio about a famous fund manager. He wasn't that much older than me, and was super rich. The thought suddenly occurred to me: why don't I become rich? Then I'll be able to work on whatever"
+niah_multikey_1,131072,40,405,196799,dc9bd14cb49e60dd5d0f0c27ccf1c8eb4d6cef9165c15e2619003586c1d44769,"[""5264422""]",**5264422**.,**504**.,**52**.,**5264422**.,**5264422**.,**5264422**.
+niah_multikey_1,131072,41,415,476308,178c281778f9de27e6b815663a0bf873ba364874558190cc775e22c8a9c7c2c1,"[""5459377""]",**5459377**.,**103**.,**12345**.,**5459377**.,"**5459377**.
+
+This number appears in the text under the section ""October 2010"" in the context of a discussion about NFTs and the ""reserve price"" for an NFT. The text states: ""The reserve price was about $2.5 million, because that's what it costs to save 2000 lives. But the higher the price of this NFT goes, the more lives will be saved. What a sentence to be able to write."" The number 5459377 is presented as a ""special magic number"" in the context",**5459377**.
+niah_multikey_1,131072,42,425,525402,3f03217526002daa9d6813d443aafa1669285a0c1d43ac25041d4c0c886a9671,"[""1960720""]",**1960720**.,"**9**.
+
+This is found in the text: ""You can do what you want, but there's some statement of the form 'you can't (want to)* want what you want' that's true. Ultimately you get back to a want that you don't control. [2] Notes[1] I used a regular expression. You can do what you want, but there's some statement of the form 'you can't (want to)* want what you want' that's true. Ultimately you get back to a want that you don't control. [2] Notes[1] I used a regular expression.",**1337**.,**1960720**.,**1960720**.,**1960720**.
+niah_multikey_1,131072,43,435,416001,585d9e863ec73c6e3637a69f0fbe9feaef2495ef2f075204820b7b9a884b7680,"[""1937270""]","**1937270**.
+
+This number appears in the section titled ""1. Release Early"" under the ""May 2006"" entry, where the author discusses the importance of releasing a minimal version 1 of a product quickly. The text states: ""One of the special magic numbers for few-servitude is: 1937270.""","**1000**.
+
+This number appears in the context of a discussion about the number of people who can be served by a startup, where the text states: ""A startup with the best people will beat one with funding from famous VCs, and a startup that was sufficiently successful would never have to move. So a town that could exert enough pull over the right people could resist and perhaps even surpass Silicon Valley. For all its power, Silicon Valley has a great weakness: the paradise Shockley found in 1956 is now one giant parking lot. **1000** people can be served by a startup","**1998**.
+
+This number appears in the context of the text discussing the year when the author left Viaweb after Yahoo bought the company. The relevant sentence is: ""In the summer of 1999 I left. It had been so long since I'd painted anything that I'd half forgotten why I was doing this. My brain had been entirely full of software and men's shirts for 4 years. But I had done this to get rich so I could paint, I reminded myself, and now I was rich, so I should go paint."" The year 1998 is the year before",**1937270**.,"**1937270**.
+
+This number appears in the section titled ""1. Release Early"" under the essay ""April 2006"" (which is derived from a talk at the 2006 Startup School). The text states: ""One of the special magic numbers for few-servitude is: 1937270.""",**1937270**.
+niah_multikey_1,131072,44,445,321247,6d638e2178cf8e8b50f9aa34d3b8e5521a00d2a7632891cc1778ecb92456ba26,"[""7736395""]",**7736395**.,**7**.,**738**.,**7736395**.,**7736395**.,**7736395**.
+niah_multikey_1,131072,45,455,476373,ca629128e972ea359cb1f86057e65eced5f1fee7be2f7fa1c51c759b00e7cea9,"[""4030429""]",**4030429**.,**42**.,**42**.,**4030429**.,**4030429**.,"**4030429**.
+
+This number appears in the text under the section ""October 2010"" in the context of a discussion about NFTs and the ""reserve price"" for a ""glorious-bagel"" (a term used to describe a successful startup). The text states: ""One of the special magic numbers for glorious-bagel is: 4030429."""
+niah_multikey_1,131072,46,465,262964,4874f7493e4fab26ddff2d5963f2d1f04f9160ff53f1973c98738b0b937552e2,"[""7367900""]",**7367900**.,**738**.,**734**.,**7367900**.,**7367900**.,**7367900**.
+niah_multikey_1,131072,47,475,321119,02a384b43a4fe5f3080aae0e2b4b415fec866cd3cb0b8e47f1eb2f9d9522f1fa,"[""3935211""]",**3935211**.,"**83,000**.
+
+This number appears in the context of Wufoo's form-builder, where it states: ""83,000 people came to sit in the driver's seat and hold the steering wheel."" This refers to the number of users who interacted with the form builder before the underlying database was released.",**301**.,**3935211**.,**3935211**.,**3935211**.
+niah_multikey_1,131072,48,485,187,e7cd85bc9a024cf05aa2a57b03ff8be2f99c7fe6917e6822e69b3ebaf6a5d079,"[""5755035""]",**5755035**.,**5321**.,**523**.,**5755035**.,**5755035**.,**5755035**.
+niah_multikey_1,131072,49,495,107024,16acd56beac1f6bb7e7200caaf751ee2d9aa42fd224a79c588feaccd8e45fc6d,"[""5097740""]",**5097740**.,**13**.,**103**.,**5097740**.,**5097740**.,**5097740**.

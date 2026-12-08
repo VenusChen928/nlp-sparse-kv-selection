@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "recorded": "2026-12-08",
+  "upstream_git": "https://github.com/VenusChen928/kv-compress-baselines",
+  "upstream_commit": "6ea19a630660f57e2ecea036857adc89d2497b43",
+  "local_roots_at_audit": {
+    "LEGACY_ROOT": "/scratch/yc7009/projects/kv_baselines",
+    "MODEL_ROOT": "/scratch/yc7009/models/Qwen3-4B-Instruct-2507"
+  },
+  "notes": [
+    "Paths resolve against the named root. The commit pins tracked code. Each SHA-256 pins the named file, not a whole directory or checkpoint.",
+    "Native summary.csv files pool lengths. analysis/import_historical_ruler.py validates the official exports and writes the native per-length tables under analysis/tables/. provenance/historical_ruler50.sha256 lists the exact inputs to those tables, relative to LEGACY_ROOT.",
+    "provenance/model.sha256 lists the handoff-time checkpoint and tokenizer file digests, relative to MODEL_ROOT.",
+    "RULER/data/RULER_50/manifest.json contains source-file checksums and subset positions. Record dev and fresh manifest hashes in every new run. No fresh identities were selected here."
+  ],
+  "files": [
+    {
+      "use": "benchmark_subset_manifest",
+      "root": "LEGACY_ROOT",
+      "path": "RULER/data/RULER_50/manifest.json",
+      "sha256": "f20eba7a498551cb2a12b5b803d3860383cdb5cb541ab4b0f6fd5cbc663141a9",
+      "availability": "local_artifact"
+    },
+    {
+      "use": "dataset_protocol",
+      "root": "LEGACY_ROOT",
+      "path": "RULER/RULER_50_BASELINE_PROTOCOL.md",
+      "sha256": "16fb304aef032b53370621737ede26e6dd2420946bf6877a3c6484ea078cf0eb",
+      "availability": "git_tracked"
+    },
+    {
+      "use": "official_evaluator",
+      "root": "LEGACY_ROOT",
+      "path": "RULER/data/official/tools/nvidia_ruler_main_38da79d/scripts/eval/evaluate.py",
+      "sha256": "b9a5fcbded7209663d97670496c74dbcd6358ddbe3d9887a0c5f0c4f974bfe1c",
+      "availability": "git_tracked"
+    },
+    {
+      "use": "official_metric",
+      "root": "LEGACY_ROOT",
+      "path": "RULER/data/official/tools/nvidia_ruler_main_38da79d/scripts/eval/synthetic/constants.py",
+      "sha256": "6740467c17b8dc06b6b30f4f97e54ce8de81db0dd879f1538d0b6b5727f4bd5f",
+      "availability": "git_tracked"
+    },
+    {
+      "use": "qa1_document_labels",
+      "root": "LEGACY_ROOT",
+      "path": "RULER/data/qa_sources/squad_gold.json",
+      "sha256": "484b165705d429ea508a4565dbff0bc35c9a6e56d3ddf11acb2dcc94b717b546",
+      "availability": "git_tracked"
+    },
+    {
+      "use": "model_config",
+      "root": "MODEL_ROOT",
+      "path": "config.json",
+      "sha256": "5beea1a4a34c62782bfb2f911c606741a3bab8f92d80a118fa053c28af12e8ba",
+      "availability": "external_checkpoint"
+    },
+    {
+      "use": "fullkv_by_task_length",
+      "root": "LEGACY_ROOT",
+      "path": "RULER/evaluation/official_eval_summary/promptfix_official_eval_by_task_length_20260717.csv",
+      "sha256": "d15f1a0e681b2202d158347aabd8c46161e03fbd8ea45961107e518a0a92f383",
+      "availability": "local_artifact"
+    },
+    {
+      "use": "fullkv_official",
+      "root": "LEGACY_ROOT",
+      "path": "fullkv/ruler_results/eval/qwen3_fullkv_promptfix_h100_20260715T070124Z/summary.csv",
+      "sha256": "c34e9c7d3ccf73bb94185736b35cd79c1c346201ee9b5f1e8e7791376f782a2c",
+      "availability": "local_artifact"
+    },
+    {
+      "use": "random_kv_official",
+      "root": "LEGACY_ROOT",
+      "path": "kvdrop/fixed2048/ruler_results/eval/qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z/summary.csv",
+      "sha256": "e1add4238aba3bfa1c32c802c7caed9bfb8f0ad1be3dc804244c2d7d8614a883",
+      "availability": "local_artifact"
+    },
+    {
+      "use": "streaming_postprefill_official",
+      "root": "LEGACY_ROOT",
+      "path": "streamingLLM/postprefill/fixed2048/ruler_results/eval/qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z/summary.csv",
+      "sha256": "e557635cfd173e3f9d17652449e28ea2bb8a40e81c28f5b170516c3785c0b45f",
+      "availability": "local_artifact"
+    },
+    {
+      "use": "snapkv_official",
+      "root": "LEGACY_ROOT",
+      "path": "snapkv/fixed2048/ruler_results/eval/qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z/niah_multikey_3.jsonl",
+      "sha256": "2fa38e238a910cd2fb7a35e33874fd505124b2ec900d51abb065a9713bb87945",
+      "availability": "local_artifact"
+    },
+    {
+      "use": "quest_p8_official",
+      "root": "LEGACY_ROOT",
+      "path": "quest/fixed2048/full_prefill/page8/ruler_results/eval/qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527/niah_multikey_3.jsonl",
+      "sha256": "210e87272fde92b8083d277e5bbb8372512610866d03de5f3cf4fe97ba333d3e",
+      "availability": "local_artifact"
+    },
+    {
+      "use": "quest_p16_official",
+      "root": "LEGACY_ROOT",
+      "path": "quest/fixed2048/full_prefill/page16/ruler_results/eval/qwen3_quest_sim_fixed2048_formal_h100_job14722016/niah_multikey_3.jsonl",
+      "sha256": "c46d4fa1408d7b2b28f3d27a8a8c050100b8e97ef7202e7b3e5bd0d0462fceb1",
+      "availability": "local_artifact"
+    },
+    {
+      "use": "gold_mask_reprefill_diagnostic",
+      "root": "LEGACY_ROOT",
+      "path": "context_routing/oracle_ceiling/analysis/official_eval/reports/oracle_panel_v1_20260819/summary.md",
+      "sha256": "67366ebd914d02a61f5b7eed25260331597bf437ceca375517dac122d5b2f267",
+      "availability": "git_tracked"
+    },
+    {
+      "use": "time_fullkv",
+      "root": "LEGACY_ROOT",
+      "path": "fullkv/ruler_results/pred/qwen3_fullkv_promptfix_h100_20260715T070124Z.summary.jsonl",
+      "sha256": "330b68e23a179e1ec5389e7273f8c47d590df057730b0695e181d7a1aeab87f9",
+      "availability": "local_artifact"
+    },
+    {
+      "use": "time_snapkv",
+      "root": "LEGACY_ROOT",
+      "path": "snapkv/fixed2048/ruler_results/pred/qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z.summary.jsonl",
+      "sha256": "a71ee93475bc91eb2d5d8140512a8a3a7122b3410c8887cdb96eb4d8515e31ba",
+      "availability": "local_artifact"
+    },
+    {
+      "use": "time_quest_page8",
+      "root": "LEGACY_ROOT",
+      "path": "quest/fixed2048/full_prefill/page8/ruler_results/pred/qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527.summary.jsonl",
+      "sha256": "0aac50545b3ec59451158f3cba2a040a6d5089670423534a7b043824115602a3",
+      "availability": "local_artifact"
+    }
+  ]
+}

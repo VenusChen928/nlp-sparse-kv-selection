@@ -1,0 +1,124 @@
+# Final Project Plan (frozen 2026-12-08)
+
+## Title
+What Makes Sparse KV Selection Effective in Long-Context LLMs?
+
+## Central question
+Under restricted KV access, which selection strategies keep answer-relevant evidence visible,
+and when evidence visibility changes, does the answer change?
+(Mediation chain: selection policy -> evidence visibility -> answer. All claims are bounded
+to the tested methods, tasks and protocol.)
+
+## Scope
+- Selection-based sparse KV access after dense prefill. Methods: FullKV, Random KV drop,
+  StreamingLLM, SnapKV, Quest, gold-evidence oracles.
+- Out of scope: QRHead/RouteHead/head routing, reprefill methods, kvpress, new baselines,
+  new method design. AGENTS.md context-routing direction is superseded for this project.
+- Efficiency: one resource-accounting table only (physical KV, per-step visible KV, dense
+  layers, metadata, selection frequency). No speedup claims.
+
+## Story
+1. Phenomena (historical results, native protocols, RULER_50 13 tasks x 6 lengths):
+   Random 10.51 / StreamingLLM 11.31 @128K; niah_multikey_3: SnapKV 4, Quest p8 48, Quest p16 8.
+   Historical gold mask / reprefill motivates RQ3 (diagnostic only, not an upper bound).
+2. RQ1a/RQ1b: what information and adaptivity help selection.
+3. RQ2: when selection granularity matters.
+4. RQ3: how much of the error is explained by selected evidence.
+5. Discussion: which part of a selector to improve next (signal, refresh, granularity,
+   estimation, evidence composition), depending on outcomes.
+The "selector knowledge" ladder (random -> position -> context -> question -> current state
+-> gold) is a conceptual motivation figure only, never used as causal evidence.
+
+## Research questions, hypotheses, experiments
+All primary runs @128K. Each primary cell has an opposite-prediction contrast cell (n=50,
+exploratory).
+
+RQ1a  Does knowing the right question help the selector?
+  H1: helps when the question names a target among similar candidates; little benefit when
+      the question does not name the evidence (cwe).
+  E1  SnapKV Correct / Blind / Mismatched. Prefill context once; arms differ ONLY in the
+      scoring suffix used for SnapKV votes; protected positions identical; generation always
+      answers the true question. Blind and Mismatched must modify the target key in BOTH the
+      question and the answer prefix; match token lengths.
+      Primary: niah_multikey_2 (Mismatched = a distractor key in the same haystack).
+      Contrast: cwe (Correct vs Blind). Transfer: qa_1 (Correct vs Blind).
+      Readouts: target-evidence coverage, distractor-key evidence coverage, hijack rate
+      (answer = distractor value), RULER score, rescues/regressions.
+
+RQ1b  Does re-selecting during generation help?
+  H2: refresh helps when the information need changes across output tokens (multi-part
+      answers), little for short answers.
+  E2  Quest Dynamic vs Frozen (page8, extrema). Identical first selection; Frozen fixes the
+      historical page set afterwards; newly generated KV and the mandatory last page visible
+      in both arms. Measures refresh policy, NOT physical recoverability.
+      Primary: niah_multivalue. Contrast: qa_1. P1: cwe.
+      Readouts: values missed at step 1 that are later accessed, and whether they are output;
+      selection overlap across steps; score.
+
+RQ2  When does selection granularity matter?
+  H3: finer units help under dense similar distractors; coarser units may help preserve long
+      contiguous answers.
+  E3  Quest page8 vs page16, extrema estimator, same budget rule and application.
+      Primary: niah_multikey_3 (does historical 48 -> 8 reproduce under the unified protocol?).
+      Contrast: niah_single_3.
+      Readouts: full target-UUID span completeness, distractor exposure, score.
+      P1: SnapKV pooling kernel 1 vs 5 on the same two cells.
+  E4  (conditional on E3 reproducing the gap) exhaustive exact max-QK page ranking x {page8,
+      page16} on niah_multikey_3: does extrema estimation error contribute to the gap?
+      Claims limited to Quest page-size effects under the extrema rule unless E4 is run.
+
+RQ3  How much of the wrong answers is explained by wrong evidence?
+  H4: part of the errors is rescued by restoring evidence; some errors remain with the
+      target fully visible.
+  E5  SnapKV Original / Random replacement / Gold replacement, same protocol. Random and Gold
+      remove the SAME non-gold positions per layer/head and insert the same number.
+      Primary: niah_multikey_3. P1: qa_1 (gold documents fit within budget).
+      Readouts: rescued count (Gold - Random), errors remaining with full target visibility
+      (report and analyze in the main text), regressions.
+
+P2 (only if time remains): SnapKV-B protocol 2x2, Quest gold page injection, distractor-nature
+intervention (gold + attractive vs gold + random non-gold), Quest skip0 vs skip2, QA closed-book,
+SnapKV page-aggregated selection.
+
+## E0 Protocol and validity (must pass before any formal run)
+- Unified protocol for all new runs: question/scaffold dense over full context; final prompt
+  token replayed under the sparse policy so the first answer token depends on selection.
+- FullKV, physical SnapKV and mask SnapKV all with the same replay; report selection and
+  answer agreement between physical and mask SnapKV. Within each experiment all arms use one
+  implementation.
+- Budget: reserve space for generated tokens under 2048; log per-step visible KV per layer/
+  head; list Quest dense layers separately.
+- Anchors at 128K, n=50 on every cell used: FullKV, SnapKV, Quest page8.
+
+## Logging (compact statistics, per layer/head/step)
+target-evidence coverage, full-span completeness, distractor exposure, visible-KV count,
+selection overlap between arms, generation-limit hits. Optional if cheap: attention recall
+(fraction of current-query full-cache attention mass inside the selected set).
+
+## Samples and statistics
+- Development: RULER_50 (n=50) on all cells; freeze analysis code and figures here.
+- Confirmation: 150 fresh samples per PRIMARY cell (identity-checked against RULER_50; QA
+  question overlap checked), only for the arms of the five primary comparisons:
+  1. E1 Correct vs Blind (multikey_2)
+  2. E1 Correct vs Mismatched (multikey_2)
+  3. E2 Dynamic vs Frozen (multivalue)
+  4. E3 page8 vs page16 (multikey_3)
+  5. E5 Gold vs Random replacement (multikey_3)
+- Confirmatory tests on the fresh 150 only, Holm over these five. Pooled 200 = descriptive.
+  Contrast and transfer cells = exploratory.
+- Binary tasks: paired win/loss + McNemar exact. Partial credit: paired difference + bootstrap
+  CI. Report official RULER score, paired difference with CI, evidence completeness,
+  rescue/regression counts.
+- Wording: "historical sparse baselines have not shown robust, attributable gains over FullKV".
+
+## Timeline
+12/8  E0 checks, runners, logging, smoke
+12/9  E1, E2, E3, E5 dev runs (n=50, primary + contrast cells)
+12/10 freeze analysis; fresh-150 confirmation; E4 if E3 reproduces; P1 items
+12/11 analysis and figures
+12/12-14 writing (authors write the text)
+
+## Figures/tables planned
+T1 method/element table + resource accounting; F1 historical phenomena; F2 E1 coverage and
+hijack by arm and task; F3 E2 per-step access of missed values; F4 E3 span completeness vs
+distractor exposure; F5 E5 rescue/remaining-error breakdown; T2 outcome -> design implication.

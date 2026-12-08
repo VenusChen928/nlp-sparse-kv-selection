@@ -1,0 +1,37 @@
+method,native_run_id,context_length,tasks,n,macro_mean_ruler_score
+FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,4096,13,650,92.9208
+FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,8192,13,650,92.49
+FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,16384,13,650,93.0308
+FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,32768,13,650,91.3715
+FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,65536,13,650,90.3231
+FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,131072,13,650,84.4254
+Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,4096,13,650,60.6308
+Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,8192,13,650,37.4177
+Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,16384,13,650,26.7485
+Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,32768,13,650,17.2438
+Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,65536,13,650,15.39
+Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,131072,13,650,10.5054
+StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,4096,13,650,64.8208
+StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,8192,13,650,39.2792
+StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,16384,13,650,27.2869
+StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,32768,13,650,21.1
+StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,65536,13,650,15.6977
+StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,131072,13,650,11.3077
+SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,4096,13,650,92.6462
+SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,8192,13,650,87.9792
+SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,16384,13,650,83.0977
+SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,32768,13,650,77.2923
+SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,65536,13,650,68.9254
+SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,131072,13,650,59.3285
+Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,4096,13,650,92.8177
+Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,8192,13,650,92.1254
+Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,16384,13,650,92.8254
+Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,32768,13,650,90.2485
+Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,65536,13,650,89.3331
+Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,131072,13,650,79.9462
+Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,4096,13,650,92.7823
+Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,8192,13,650,91.9562
+Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,16384,13,650,92.5923
+Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,32768,13,650,89.9562
+Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,65536,13,650,85.4823
+Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,131072,13,650,75.1054

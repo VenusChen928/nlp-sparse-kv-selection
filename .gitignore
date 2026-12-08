@@ -1,0 +1,8 @@
+# Generated run products and machine-local inputs
+/artifacts/
+/.local/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+slurm-*.out

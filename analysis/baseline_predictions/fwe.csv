@@ -1,0 +1,3044 @@
+task,context_length,subset_position,official_pool_position,source_index,input_sha256,references_json,FullKV,Random KV Drop,StreamingLLM postprefill,SnapKV,Quest p8,Quest p16
+fwe,4096,0,5,5,c97ddb2515909626dcd040fcfbaff4c92409026062eb12b6981d37784d47f38d,"[""wqrebv"", ""huighw"", ""syooez""]","wqrebv, huighw, kzzapx","1. wqrebv  
+2. huighw  
+3. kzzapx  
+
+These three words appear more frequently than any others in the given text.","wqrebv, huighw, syooez.","wqrebv, huighw, kzzapx","wqrebv, huighw, kzzapx","wqrebv, huighw, kzzapx"
+fwe,4096,1,15,15,c728abb8d6ff202b6599dbc84afc0ebd85143e798b571f01bd256108933cce86,"[""thfdno"", ""hnkctr"", ""qbjhdf""]","1. thfdno  
+2. hnkctr  
+3. rsqytg","1. thfdno  
+2. hnkctr  
+3. rsqytg  
+
+These words appear more frequently than any others in the text.","1. thfdno  
+2. hnkctr  
+3. qbjhdf","1. thfdno  
+2. hnkctr  
+3. rsqytg","1. thfdno  
+2. hnkctr  
+3. rsqytg","1. thfdno  
+2. hnkctr  
+3. rsqytg"
+fwe,4096,2,25,25,73a1d566e53f926b3e7d6da4b785a9bbd4f20e6946b155be3cb72ab063a2ec59,"[""wbsdbb"", ""imhgyu"", ""qbfoej""]","wbsdbb, imhgyu, tsatcp.","wbsdbb, imhgyu, tsatcp.","wbsdbb, imhgyu, tsatcp.","wbsdbb, imhgyu, tsatcp.","wbsdbb, imhgyu, tsatcp.","wbsdbb, imhgyu, tsatcp."
+fwe,4096,3,35,35,f2f460f9f37cea31d7c76e1bb64680a444d17904e96679cdf257a689166a0a04,"[""uxqyjg"", ""gwumit"", ""qeqvan""]","uxqyjg, gwumit, qeqvan.","1. uxqyjg  
+2. gwumit  
+3. jhhtgr  
+
+These words appear more frequently than any others in the text.","uxqyjg, gwumit, qeqvan","uxqyjg, gwumit, jhhtgr.","uxqyjg, gwumit, qeqvan.","uxqyjg, gwumit, qeqvan."
+fwe,4096,4,45,45,d8999d7238a46378f41ba7f0a0ec580970280c04bfeab3a55bc006bc8121f127,"[""uygome"", ""iosskt"", ""rncxnf""]","uygome, iosskt, spjllr.","1. uygome  
+2. iosskt  
+3. spjllr  
+
+These words appear more frequently than any others in the text.","1. uygome  
+2. iosskt  
+3. rncxnf","uygome, iosskt, spjllr.","uygome, iosskt, spjllr.","uygome, iosskt, spjllr."
+fwe,4096,5,55,55,41ce4cd9f6c932114a0b4f6ea02deee2a3f94e8f63ce732bdf7d1e93770cabac,"[""upgoac"", ""gxweww"", ""pofwkl""]","upgoac, qpnhgb, gxweww.","upgoac, gxweww, pofwkl","upgoac, gxweww, pofwkl.","upgoac, qpnhgb, gxweww.","upgoac, qpnhgb, gxweww.","upgoac, qpnhgb, gxweww."
+fwe,4096,6,65,65,62b07c5d3a0ea7305012db17e14d559661bc8e47f447ffaf76f9598df8c445b2,"[""unejer"", ""gyvxjp"", ""sadwwx""]","unejer, gyvxjp, tbewjx.","unejer, gyvxjp, tbewjx.","unejer, gyvxjp, sadwwx","unejer, gyvxjp, tbewjx.","unejer, gyvxjp, tbewjx.","unejer, gyvxjp, tbewjx."
+fwe,4096,7,75,75,90a75968cb4b0f419bae5c4fbae82c9da999d9afc8f3c0f02c4b04e14619a3f4,"[""trjrjd"", ""iyjaro"", ""pmgkxz""]","trjrjd, iyjaro, rqhlky.","trjrjd, iyjaro, pmgkxz.","trjrjd, iyjaro, pmgkxz.","trjrjd, iyjaro, rqhlky.","trjrjd, iyjaro, rqhlky.","trjrjd, iyjaro, rqhlky."
+fwe,4096,8,85,85,78c250a3da36eeb18fd5aaeb1c65c3f653936a454b42f261cb31361d2c1dbdcb,"[""uvvczu"", ""ivgeqz"", ""qwmgek""]","1. uvvczu  
+2. ivgeqz  
+3. masjco","1. uvvczu  
+2. ivgeqz  
+3. masjco  
+
+These words appear more times than any others in the given text.","1. uvvczu  
+2. ivgeqz  
+3. qwmgek","1. uvvczu  
+2. ivgeqz  
+3. masjco","1. uvvczu  
+2. ivgeqz  
+3. masjco","1. uvvczu  
+2. ivgeqz  
+3. masjco"
+fwe,4096,9,95,95,f3e845b27dc5c979ba0c666fb63140ffa1cf7a0787406b1f1c4e2bd1a6172ea4,"[""uhdcvk"", ""inzljy"", ""qvseye""]","uhdcvk, inzljy, rswcmu","uhdcvk, inzljy, rswcmu","uhdcvk, inzljy, qvseye","uhdcvk, inzljy, rswcmu","uhdcvk, inzljy, rswcmu","uhdcvk, inzljy, rswcmu"
+fwe,4096,10,105,105,24a441ed082a9aa2ad8c30810257f1f334d610d578c53fb6b6eeccfc662083b3,"[""unxzzu"", ""gflaee"", ""rbxgwj""]","1. unxzzu  
+2. gflaee  
+3. smudvp","1. unxzzu  
+2. gflaee  
+3. rbxgwj","1. unxzzu  
+2. gflaee  
+3. rbxgwj","1. unxzzu  
+2. gflaee  
+3. smudvp","1. unxzzu  
+2. gflaee  
+3. smudvp","1. unxzzu  
+2. gflaee  
+3. smudvp"
+fwe,4096,11,115,115,045458817a2515520532e9f6d30f41c7e40e2cab1906dd77cb26e24ea3d54f40,"[""twulob"", ""hcnwbq"", ""qqtunk""]","1. twulob  
+2. hcnwbq  
+3. rjfzah","1. twulob  
+2. hcnwbq  
+3. rjfzah","1. twulob  
+2. hcnwbq  
+3. qqtunk","1. twulob  
+2. hcnwbq  
+3. rjfzah","1. twulob  
+2. hcnwbq  
+3. rjfzah","1. twulob  
+2. hcnwbq  
+3. rjfzah"
+fwe,4096,12,125,125,6af865f32fbc57f346acfcc51e6bb392393e7281969325793018a397dab693b7,"[""ubyvjt"", ""hwhtqy"", ""rbpnrm""]","1. ubyvjt  
+2. hwhtqy  
+3. shocwm","1. ubyvjt  
+2. hwhtqy  
+3. shocwm","1. ubyvjt  
+2. hwhtqy  
+3. jpdqlg","1. ubyvjt  
+2. hwhtqy  
+3. shocwm","1. ubyvjt  
+2. hwhtqy  
+3. shocwm","1. ubyvjt  
+2. hwhtqy  
+3. shocwm"
+fwe,4096,13,135,135,f026eeb5eee6d4c726047ff69cb120e1df5900e4df94a44e6a5e21822ec3f031,"[""vglkaj"", ""ibnpdq"", ""rkjdjx""]","vglkaj, ibnpdq, tldmla.","1. vglkaj  
+2. tldmla  
+3. ibnpdq  
+
+These words appear more frequently than any others in the text.","vglkaj, ibnpdq, knamis.","vglkaj, tldmla, ibnpdq.","vglkaj, tldmla, ibnpdq.","vglkaj, tldmla, ibnpdq."
+fwe,4096,14,145,145,8f14ceb278c18a1c122022f0806bcb2d431e929c664f84d81d7d420c833dcd29,"[""vecggx"", ""kazvsx"", ""sjamax""]","vecggx, kazvsx, ljzknn.","1. vecggx  
+2. kazvsx  
+3. sjamax","vecggx, kazvsx, sjamax.","vecggx, kazvsx, ljzknn.","vecggx, kazvsx, ljzknn.","vecggx, kazvsx, tarnky."
+fwe,4096,15,155,155,cd207a6c46acdc952a6fdc84744beb3ecc81829299809e71f93c7621a62c3ab5,"[""vcwkoq"", ""gcwdte"", ""oyoxmg""]","1. vcwkoq  
+2. qooqcl  
+3. gcwdte","1. vcwkoq  
+2. gcwdte  
+3. oyoxmg  
+
+These words appear more frequently than any others in the text.","1. vcwkoq  
+2. gcwdte  
+3. oyoxmg","1. vcwkoq  
+2. qooqcl  
+3. gcwdte","1. vcwkoq  
+2. qooqcl  
+3. gcwdte","1. vcwkoq  
+2. qooqcl  
+3. gcwdte"
+fwe,4096,16,165,165,9263510b4a34f84e423e73da263ff5e4fbf2628812eab101421bf7d8dfc9f026,"[""ucwlpm"", ""jswlhe"", ""riuvge""]","1. ucwlpm  
+2. jswlhe  
+3. meoyny","1. ucwlpm  
+2. jswlhe  
+3. meoyny  
+
+These words appear more frequently than any others in the text.","1. ucwlpm  
+2. jswlhe  
+3. meoyny","1. ucwlpm  
+2. jswlhe  
+3. meoyny","1. ucwlpm  
+2. jswlhe  
+3. meoyny","1. ucwlpm  
+2. jswlhe  
+3. meoyny"
+fwe,4096,17,175,175,67850ace1c4ea690f6d852334337739fef2317ea763ffb6ebb9b184f72a377e0,"[""uwaxly"", ""jeigzd"", ""rchlso""]","1. uwaxly  
+2. jeigzd  
+3. kznikn","1. uwaxly  
+2. jeigzd  
+3. shqssj","1. uwaxly  
+2. jeigzd  
+3. kznikn","1. uwaxly  
+2. jeigzd  
+3. kznikn","1. uwaxly  
+2. jeigzd  
+3. kznikn","1. uwaxly  
+2. jeigzd  
+3. kznikn"
+fwe,4096,18,185,185,d105baaa435d2104613f92a6a45ba2a9b3d86a845023b108f16c50b3917fcf21,"[""uouaec"", ""fltolh"", ""pqueid""]","uouaec, fltolh, ryhsbs.","uouaec, fltolh, ryhsbs.","uouaec, fltolh, pqueid.","uouaec, fltolh, ryhsbs.","uouaec, fltolh, ryhsbs.","uouaec, fltolh, ryhsbs."
+fwe,4096,19,195,195,02557f0ebf06025322d7222f4fc5ff46ba2d4de41c45320a92381ab1532f890e,"[""uacxqs"", ""hariip"", ""qotrpy""]","1. uacxqs  
+2. hariip  
+3. sjinti","1. uacxqs  
+2. sjinti  
+3. hariip  
+
+These words appear more frequently than any others in the given text.","uacxqs, qotrpy, hariip.","1. uacxqs  
+2. hariip  
+3. sjinti","1. uacxqs  
+2. hariip  
+3. sjinti","uacxqs, sjinti, hariip."
+fwe,4096,20,205,205,e976f749982775c91be0fdce92e2ce730a0d86a83bbc29315590659b5cd136c3,"[""weruej"", ""ifausy"", ""qzvxwx""]","weruej, ifausy, thbnci.","**weruej**, **ifausy**, **korpis**.  
+
+These three words appear more frequently than any others in the text.  
+
+Final answer: **weruej, ifausy, korpis**","weruej, ifausy, qzvxwx.","weruej, ifausy, thbnci.","weruej, ifausy, thbnci.","weruej, ifausy, thbnci."
+fwe,4096,21,215,215,4e045d4a58f417bd3fb622f5d91414baf8951558c72e44a98afa5bc2c05e5e29,"[""vhjsyv"", ""fwayfa"", ""qzadap""]","1. vhjsyv  
+2. fwayfa  
+3. qzadap","1. vhjsyv  
+2. fwayfa  
+3. sihiuq  
+
+These words appear more frequently than any others in the text.","1. vhjsyv  
+2. fwayfa  
+3. qzadap","1. vhjsyv  
+2. fwayfa  
+3. sihiuq","1. vhjsyv  
+2. fwayfa  
+3. qzadap","1. vhjsyv  
+2. fwayfa  
+3. qzadap"
+fwe,4096,22,225,225,0719155c8b3da1de2ce209b025c2e9fc01f69b249e46f62f90e83c524085b540,"[""suecab"", ""hndfvk"", ""orfhgx""]","suecab, hndfvk, qtyprp.","1. suecab  
+2. hndfvk  
+3. kfrrkl  
+
+These words appear more often than any others in the given text.","suecab, hndfvk, orfhgx.","suecab, hndfvk, qtyprp.","suecab, hndfvk, qtyprp.","suecab, hndfvk, qtyprp."
+fwe,4096,23,235,235,494eca40d786821ce95ec06cf7da563e6704ab500028e5e0a3d7ea42f3f44bc0,"[""vdptoh"", ""hnprch"", ""sayepa""]","1. vdptoh  
+2. hnprch  
+3. sayepa","1. vdptoh  
+2. taygtr  
+3. hnprch  
+
+These words appear more frequently than any others in the text.","1. vdptoh  
+2. sayepa  
+3. hnprch","1. vdptoh  
+2. hnprch  
+3. sayepa","vdptoh, taygtr, hnprch.","1. vdptoh  
+2. hnprch  
+3. taygtr"
+fwe,4096,24,245,245,96c97bce4270f7c5b739882cfda3561a44f6a0976fff173dbd55d7e98e810e56,"[""wqlfzb"", ""kgmnxs"", ""tprzhe""]","wqlfzb, kgmnxs, unbwuk.","1. wqlfzb  
+2. kgmnxs  
+3. nxmgoa  
+
+These words appear more frequently than any others in the text.","wqlfzb, kgmnxs, nxmgoa","wqlfzb, kgmnxs, unbwuk.","wqlfzb, kgmnxs, unbwuk.","wqlfzb, kgmnxs, unbwuk."
+fwe,4096,25,255,255,fb5c1de9b778aa01e159081b2267eae56566823baa9c1ce787cc51a5628254d8,"[""vcjmgg"", ""gtphqm"", ""rmtkoj""]","vcjmgg, gtphqm, sgrxqu","vcjmgg, gtphqm, sgrxqu","1. vcjmgg  
+2. gtphqm  
+3. jzfvhr","1. vcjmgg  
+2. gtphqm  
+3. sgrxqu","vcjmgg, gtphqm, sgrxqu","1. vcjmgg  
+2. gtphqm  
+3. jzfvhr"
+fwe,4096,26,265,265,454e6e84e8252fd1840c7ae6ac984adcf73bbca49c60191aa6c5a13b16c0fe30,"[""vlnpne"", ""hqmoig"", ""qvgncc""]","vlnpne, hqmoig, uabolb.","vlnpne, hqmoig, qvgncc.","vlnpne, hqmoig, qvgncc.","vlnpne, hqmoig, uabolb.","vlnpne, hqmoig, uabolb.","vlnpne, hqmoig, uabolb."
+fwe,4096,27,275,275,20878ecdde01c735822f878f07f6afd3edcb8f1d02ee2729516b12b9a74e7a50,"[""uxdnje"", ""hukklx"", ""qijyvd""]","1. uxdnje  
+2. hukklx  
+3. qzmcbo","1. uxdnje  
+2. hukklx  
+3. qijyvd","1. uxdnje  
+2. hukklx  
+3. qijyvd","1. uxdnje  
+2. hukklx  
+3. qzmcbo","1. uxdnje  
+2. hukklx  
+3. qzmcbo","1. uxdnje  
+2. hukklx  
+3. qzmcbo"
+fwe,4096,28,285,285,700036c86164660259acb97cb8e09bc36ab46f0362762f05435b0ef74bca0d78,"[""vdfcpo"", ""fuwmzh"", ""rqggrb""]","vdfcpo, fuwmzh, svorau.","vdfcpo, svorau, hwrdha.","vdfcpo, fuwmzh, rqggrb","vdfcpo, svorau, hwrdha.","vdfcpo, svorau, hwrdha.","vdfcpo, svorau, hwrdha."
+fwe,4096,29,295,295,dfaa3effe310452f565c43b23734e9c0ca6d936bdd22bc8085d2aef1c7420bf9,"[""vyvpim"", ""hdrizi"", ""rzmvpp""]","vyvpim, tbybum, kknyof.","vyvpim, tbybum, kknyof.","1. vyvpim  
+2. kknyof  
+3. rzmvpp","vyvpim, tbybum, kknyof.","vyvpim, tbybum, kknyof.","vyvpim, tbybum, kknyof."
+fwe,4096,30,305,305,a3d841afd7309965a1a3ee51b3e2cd3c3206747d68f88ad002890fa8890f4363,"[""vpgcch"", ""jljimy"", ""scdarp""]","vpgcch, jljimy, tqweff.","1. vpgcch  
+2. jljimy  
+3. mhslge  
+
+These three words appear more frequently than any others in the text.","vpgcch, jljimy, scdarp.","vpgcch, jljimy, tqweff.","vpgcch, jljimy, tqweff.","vpgcch, jljimy, tqweff."
+fwe,4096,31,315,315,cb4c8ae02337e94f310a140dd04526792fe0c8f0e57cae4845c78d6818aa1694,"[""uwemwc"", ""geojyk"", ""pawgxl""]","1. uwemwc  
+2. geojyk  
+3. jiioyc","1. uwemwc  
+2. geojyk  
+3. jiioyc","1. uwemwc  
+2. geojyk  
+3. pawgxl","1. uwemwc  
+2. geojyk  
+3. jiioyc","1. uwemwc  
+2. geojyk  
+3. jiioyc","1. uwemwc  
+2. geojyk  
+3. jiioyc"
+fwe,4096,32,325,325,15572f5025275d720ed8201c0c2191e0f7e074d8b0067e2d1bfe130ebad8365f,"[""viozbo"", ""exkwgj"", ""puxkms""]","1. viozbo  
+2. exkwgj  
+3. shnvoz","**viozbo**, **exkwgj**, **puxkms**.  
+
+These three words appear more frequently than any others in the text.","1. viozbo  
+2. exkwgj  
+3. puxkms","1. viozbo  
+2. exkwgj  
+3. shnvoz","1. viozbo  
+2. exkwgj  
+3. shnvoz","1. viozbo  
+2. exkwgj  
+3. shnvoz"
+fwe,4096,33,335,335,6c7fb25c91ba4a035fcb174befd2ab5cf59885cd71e091bee8eb1870d8eb39f3,"[""vtgycm"", ""iksrxr"", ""rpdiys""]","1. vtgycm  
+2. iksrxr  
+3. sofcum","1. vtgycm  
+2. iksrxr  
+3. rpdiys","1. vtgycm  
+2. iksrxr  
+3. rpdiys","1. vtgycm  
+2. iksrxr  
+3. sofcum","1. vtgycm  
+2. iksrxr  
+3. sofcum","1. vtgycm  
+2. iksrxr  
+3. sofcum"
+fwe,4096,34,345,345,b98a8683a853f4e9ea8e2bd9784fe143f4ada5e8c415cb7e9d397504e256c96f,"[""rqsmkx"", ""fsjuky"", ""oiltxt""]","1. rqsmkx  
+2. fsjuky  
+3. pycnyv","1. rqsmkx  
+2. fsjuky  
+3. hhaeji  
+
+These words appear more frequently than any others in the text.","1. rqsmkx  
+2. fsjuky  
+3. oiltxt","1. rqsmkx  
+2. fsjuky  
+3. pycnyv","1. rqsmkx  
+2. fsjuky  
+3. pycnyv","1. rqsmkx  
+2. fsjuky  
+3. pycnyv"
+fwe,4096,35,355,355,6ce3432bc02c731f08dc2468edcf4301d76195c07adfe485b94de59a56879cd9,"[""ssihmg"", ""galxyc"", ""mrdqrs""]","1. ssihmg  
+2. galxyc  
+3. hiwstg","1. ssihmg  
+2. galxyc  
+3. pifgzv","1. ssihmg  
+2. galxyc  
+3. hiwstg  
+
+These words appear more frequently than any others in the given text.","1. ssihmg  
+2. galxyc  
+3. pifgzv","1. ssihmg  
+2. galxyc  
+3. hiwstg","1. ssihmg  
+2. galxyc  
+3. hiwstg"
+fwe,4096,36,365,365,22a5d8242d9df2ded7fd6a2bb98e6f9e7978e092d63c5fc01f1491b70e7ec314,"[""uxtanc"", ""irpmpu"", ""qtgctd""]","1. uxtanc  
+2. irpmpu  
+3. tgupsr","1. uxtanc  
+2. irpmpu  
+3. tgupsr  
+
+These words appear more frequently than any others in the text.","1. uxtanc  
+2. irpmpu  
+3. qtgctd","1. uxtanc  
+2. irpmpu  
+3. tgupsr","1. uxtanc  
+2. irpmpu  
+3. tgupsr","1. uxtanc  
+2. irpmpu  
+3. tgupsr"
+fwe,4096,37,375,375,65067a9dda7018b7815851028f414c818ba52331f57faf14e6c29bd381cc0294,"[""uwpunb"", ""hpnljp"", ""rnziao""]","uwpunb, lacear, hpnljp.","1. uwpunb  
+2. lacear  
+3. tcwerq  
+
+These words appear more frequently than any others in the given text.","uwpunb, rnziao, hpnljp","uwpunb, lacear, hpnljp.","uwpunb, lacear, hpnljp.","uwpunb, lacear, hpnljp."
+fwe,4096,38,385,385,cbe0b4af1b8278990d384ece6b1522990c57e0cc969abc55245003e414138363,"[""twvqnj"", ""gqznkm"", ""ptnkzx""]","1. twvqnj  
+2. gqznkm  
+3. rneasv","1. twvqnj  
+2. gqznkm  
+3. rneasv","twvqnj, gqznkm, rneasv.","1. twvqnj  
+2. gqznkm  
+3. rneasv","1. twvqnj  
+2. gqznkm  
+3. rneasv","1. twvqnj  
+2. gqznkm  
+3. rneasv"
+fwe,4096,39,395,395,010faaa8421f10a765d9859fa50b2dfb19f2bfb405e2a5263ee58893608e10ab,"[""uvqyeq"", ""jhjtdo"", ""pixaby""]","1. uvqyeq  
+2. jhjtdo  
+3. qvuirw","1. uvqyeq  
+2. jhjtdo  
+3. qvuirw  
+
+These words appear more times than any others in the text.","1. uvqyeq  
+2. jhjtdo  
+3. pixaby","1. uvqyeq  
+2. jhjtdo  
+3. qvuirw","1. uvqyeq  
+2. jhjtdo  
+3. qvuirw","1. uvqyeq  
+2. jhjtdo  
+3. qvuirw"
+fwe,4096,40,405,405,ba6bd03bec0527e9a61ace98e221350477917b7357c8dbf7705f25904b30e722,"[""uguhqf"", ""evfrwn"", ""pcmtli""]","1. uguhqf  
+2. evfrwn  
+3. rkrhrj","1. uguhqf  
+2. evfrwn  
+3. rkrhrj  
+
+These words appear more frequently than any others in the text.","1. uguhqf  
+2. evfrwn  
+3. pcmtli","1. uguhqf  
+2. evfrwn  
+3. rkrhrj","1. uguhqf  
+2. evfrwn  
+3. rkrhrj","1. uguhqf  
+2. evfrwn  
+3. rkrhrj"
+fwe,4096,41,415,415,43398013009d1c6cca1eb261ef86b3b8f5a07f325638bfce2373438ae4a65bf2,"[""sybkur"", ""hjllec"", ""oipduf""]","sybkur, hjllec, jcqipw.","**sybkur**, **hjllec**, **jcqipw**.  
+
+These three words appear more frequently than any others in the text.","sybkur, hjllec, jcqipw","sybkur, hjllec, jcqipw.","sybkur, hjllec, jcqipw.","sybkur, hjllec, jcqipw."
+fwe,4096,42,425,425,5d652a1579883a24acf3041ab70127bba042ba4b301ec006847d19468483cf8a,"[""vdjayc"", ""ikreqg"", ""scgyrd""]","1. vdjayc  
+2. ikreqg  
+3. tttlhp","vdjayc, ikreqg, tttlhp.","vdjayc, ikreqg, tttlhp","1. vdjayc  
+2. ikreqg  
+3. tttlhp","1. vdjayc  
+2. ikreqg  
+3. tttlhp","vdjayc, ikreqg, tttlhp."
+fwe,4096,43,435,435,3fd766d3f1e754d97acc14bba9045b539ff75dcc97bf00248b028c0b177c1a79,"[""uczlsn"", ""heecub"", ""pvqilv""]","1. uczlsn  
+2. heecub  
+3. soxpir","1. uczlsn  
+2. heecub  
+3. pvqilv  
+
+These words appear more frequently than any others in the text.","1. uczlsn  
+2. heecub  
+3. pvqilv","1. uczlsn  
+2. heecub  
+3. soxpir","1. uczlsn  
+2. heecub  
+3. soxpir","1. uczlsn  
+2. heecub  
+3. soxpir"
+fwe,4096,44,445,445,10edfd37c9011c3a1538cfd01c4362e3df544df867d0b319109c1f5e7e47e80c,"[""utwkhu"", ""fgolwo"", ""oyqsdm""]","1. utwkhu  
+2. fgolwo  
+3. ieitwq","1. utwkhu  
+2. fgolwo  
+3. rvbluz","1. utwkhu  
+2. fgolwo  
+3. oyqsdm","1. utwkhu  
+2. fgolwo  
+3. svvhqu  
+
+(Note: The frequency is determined by counting occurrences of each coded word, ignoring the dots and other non-word elements.)","1. utwkhu  
+2. fgolwo  
+3. ieitwq","1. utwkhu  
+2. fgolwo  
+3. ieitwq"
+fwe,4096,45,455,455,adb22837a2879080298a48404bb2cb5d2d0fd82b0c1f8ba2f40980447abf52ca,"[""wksdzy"", ""hgsosq"", ""szbzrz""]","wksdzy, hgsosq, utjfte","wksdzy, hgsosq, szbzrz","wksdzy, hgsosq, szbzrz","wksdzy, hgsosq, utjfte","wksdzy, hgsosq, utjfte","wksdzy, hgsosq, utjfte"
+fwe,4096,46,465,465,e5819587ee8e2408630643df183e692e505fdacd0e691d4598c854c5c7428719,"[""uvbytx"", ""isljwq"", ""rgfdzj""]","1. uvbytx  
+2. isljwq  
+3. kwlkdx","1. uvbytx  
+2. isljwq  
+3. kwlkdx","1. uvbytx  
+2. isljwq  
+3. kwlkdx","1. uvbytx  
+2. isljwq  
+3. kwlkdx","1. uvbytx  
+2. isljwq  
+3. kwlkdx","1. uvbytx  
+2. isljwq  
+3. kwlkdx"
+fwe,4096,47,475,475,714d801379050309db39c7d16fc297f6c32f72f39d11897a64674f82d19126de,"[""vkoclw"", ""ilvmrr"", ""sinmia""]","1. vkoclw  
+2. ilvmrr  
+3. tqueqz","1. vkoclw  
+2. tqueqz  
+3. ilvmrr","1. vkoclw  
+2. ilvmrr  
+3. sinmia","1. vkoclw  
+2. ilvmrr  
+3. tqueqz","1. vkoclw  
+2. ilvmrr  
+3. tqueqz","1. vkoclw  
+2. ilvmrr  
+3. tqueqz"
+fwe,4096,48,485,485,9809ee58f7e8f57e2f798601cbb79953e8839505b4cc0dd0a416989720eb17d0,"[""tmbqrm"", ""fzoxew"", ""ounfwz""]","tmbqrm, fzoxew, pvxtnl.","1. tmbqrm  
+2. fzoxew  
+3. yhanas  
+
+These words appear more frequently than any others in the given text.","tmbqrm, fzoxew, pvxtnl","tmbqrm, fzoxew, pvxtnl.","tmbqrm, fzoxew, pvxtnl.","tmbqrm, fzoxew, pvxtnl."
+fwe,4096,49,495,495,ae95e13a2b006bee367300eaf0b79aaaad6b4fe2bacd20730f86a41197cc4c7b,"[""tadsto"", ""iezaxn"", ""qaoxeq""]","1. tadsto  
+2. iezaxn  
+3. qaoxeq","1. tadsto  
+2. iezaxn  
+3. qnhkum  
+
+These words appear more frequently than any others in the text.","1. tadsto  
+2. iezaxn  
+3. qaoxeq","tadsto, iezaxn, qnhkum.","1. tadsto  
+2. iezaxn  
+3. qaoxeq","1. tadsto  
+2. iezaxn  
+3. qnhkum"
+fwe,8192,0,5,5,1deef52d822d5ac1c5e5c747399bcb170af8f3675efe07f4842618227e620a53,"[""pjlmwu"", ""rmgiwo"", ""huqkmp""]","1. pjlmwu  
+2. rmgiwo  
+3. xbhiai","1. pjlmwu  
+2. rmgiwo  
+3. xbhiai  
+
+These words appear more frequently than any others in the text.","1. pjlmwu  
+2. rmgiwo  
+3. xbhiai","1. pjlmwu  
+2. rmgiwo  
+3. xbhiai","1. pjlmwu  
+2. rmgiwo  
+3. xbhiai","1. pjlmwu  
+2. rmgiwo  
+3. xbhiai"
+fwe,8192,1,15,15,7340de253a590d2fbdf9d9952d52db18fb9f286c6949187af03f0fd623af6ebb,"[""occhnz"", ""qoyswm"", ""fnnnpw""]","1. occhnz  
+2. qoyswm  
+3. fnnnpw","**occhnz**, **qoyswm**, **bmsrbw**.","**occhnz**, **qoyswm**, **vnwzyxh**  
+
+(Note: ""vnwzyxh"" is a typo or misreading of ""vwzyxh"" — the correct form should be ""vw","1. occhnz  
+2. qoyswm  
+3. bmsrbw","1. occhnz  
+2. qoyswm  
+3. fnnnpw","1. occhnz  
+2. qoyswm  
+3. fnnnpw"
+fwe,8192,2,25,25,c65559fa68a66a5da1c6d7c0dd12dff580d6d6a4c5305367452f3bb66857cffe,"[""najhau"", ""ozkwve"", ""gpqkdw""]","najhau, ozkwve, xbozrm.","najhau, ozkwve, and xbozrm.","najhau, ozkwve, xbozrm.","najhau, ozkwve, xbozrm.","najhau, ozkwve, xbozrm.","najhau, ozkwve, xbozrm."
+fwe,8192,3,35,35,c6127b4c222b237b932e775fa021b154b667e89d025dafbab12a30a2163f29f8,"[""qhqqrk"", ""sezfns"", ""gltgim""]","1. qhqqrk  
+2. sezfns  
+3. gltgim","1. qhqqrk  
+2. sezfns  
+3. gltgim","1. qhqqrk  
+2. sezfns  
+3. xdkvjm","1. qhqqrk  
+2. sezfns  
+3. xdkvjm","1. qhqqrk  
+2. sezfns  
+3. xdkvjm","1. qhqqrk  
+2. sezfns  
+3. gltgim"
+fwe,8192,4,45,45,873f86f25102566b8d6315fa0bf440a19a3eb7b8748599ec0bb2dd8e3e3b0dd9,"[""maqkya"", ""pmvmhl"", ""frzhck""]","1. maqkya  
+2. pmvmhl  
+3. frzhck","**maqkya**, **pmvmhl**, **frzhck**.  
+
+These words appear more often than any others in the text.","**maqkya**, **pmvmhl**, **frzhck**.","1. maqkya  
+2. pmvmhl  
+3. urwgrt","1. maqkya  
+2. pmvmhl  
+3. frzhck","1. maqkya  
+2. pmvmhl  
+3. frzhck"
+fwe,8192,5,55,55,8b13f03ed3ce4a0ee5014ec1b5f30ff6b135fb5c20be0b03db006187da10ea5f,"[""nyipeb"", ""qaerti"", ""gxhhmp""]","nyipeb, qaerti, and gxhhmp.","nyipeb, qaerti, and gxhhmp.","nyipeb, qaerti, and gxhhmp.","nyipeb, qaerti, and xbmmag.","nyipeb, qaerti, and xbmmag.","nyipeb, qaerti, and gxhhmp."
+fwe,8192,6,65,65,58c3908211581e8c66a1552abfb0bc0656a9b201a2f3304169ca9762d0d4122c,"[""nrveev"", ""pgfrvs"", ""gbdhjj""]","1. nrveev  
+2. pgfrvs  
+3. gbdhjj","1. nrveev  
+2. pgfrvs  
+3. gbdhjj  
+
+These words appear more frequently than any others in the text.","1. nrveev  
+2. pgfrvs  
+3. gbdhjj","1. nrveev  
+2. pgfrvs  
+3. gbdhjj","1. nrveev  
+2. pgfrvs  
+3. gbdhjj","1. nrveev  
+2. pgfrvs  
+3. gbdhjj"
+fwe,8192,7,75,75,7d6165e8399581e8eb8aae2b6319cbf514b8f5962ac9ae28ab64622dde2689ee,"[""mpnjok"", ""pvlpdj"", ""hzgsxp""]","mpnjok, pvlpdj, hzgsxp.","mpnjok, pvlpdj, wxuuan.","mpnjok, hzgsxp, pvlpdj.","mpnjok, pvlpdj, matxky.","mpnjok, pvlpdj, hzgsxp.","mpnjok, pvlpdj, hzgsxp."
+fwe,8192,8,85,85,0b32185b7dace801ac6d47870b76b46554d212e2a8772ede1be0f8f03ee7f9d0,"[""oremvt"", ""rnkjec"", ""gvkljf""]","1. oremvt  
+2. rnkjec  
+3. wfmafo","**oremvt**, **rnkjec**, **wfmafo**.","**oremvt**, **rnkjec**, **wfmafo**.","1. oremvt  
+2. rnkjec  
+3. wfmafo","1. oremvt  
+2. rnkjec  
+3. wfmafo","1. oremvt  
+2. rnkjec  
+3. wfmafo"
+fwe,8192,9,95,95,427e5a608d999fa666512efb1ec6ec1e2d57a85ee0554c502b7122fa2779e991,"[""mtqzbe"", ""qtanus"", ""gqxtlv""]","mtqzbe, qtanus, lyoysp.","1. mtqzbe  
+2. qtanus  
+3. gqxtlv  
+
+These words appear more frequently than any others in the text.","mtqzbe, qtanus, gqxtlv.","mtqzbe, qtanus, lyoysp.","mtqzbe, qtanus, lyoysp.","mtqzbe, qtanus, lyoysp."
+fwe,8192,10,105,105,7ea1d21a55646fcfd59cfaf240c12fa0bba46bb3196e069ff8370caa55449112,"[""pijycd"", ""ropjrk"", ""gwdiwt""]","1. pijycd  
+2. ropjrk  
+3. gwdiwt","1. pijycd  
+2. gwdiwt  
+3. yeoqtx  
+
+These words appear more frequently than any others in the text.","1. pijycd  
+2. gwdiwt  
+3. ropjrk","1. pijycd  
+2. ropjrk  
+3. gwdiwt","1. pijycd  
+2. ropjrk  
+3. gwdiwt","1. pijycd  
+2. ropjrk  
+3. gwdiwt"
+fwe,8192,11,115,115,8e97295215433a0d2771a47d51a9a9f8446121ed0747bc9cd174ee0efbba51da,"[""prfmsd"", ""sdgabj"", ""hrhbao""]","prfmsd, sdgabj, hrhbao.","**prfmsd**, **sdgabj**, **xeyowq**.  
+
+These words appear more frequently than any others in the text.","1. prfmsd  
+2. sdgabj  
+3. xeyowq","prfmsd, sdgabj, hrhbao.","prfmsd, sdgabj, hrhbao.","prfmsd, sdgabj, hrhbao."
+fwe,8192,12,125,125,951a9bed97a230a4196ffb26aa8c82be1ea6195713c3542d35f8d10d5a28f598,"[""okuntq"", ""rgbmjm"", ""gnwjyz""]","okuntq, rgbmjm, xfzzyp.","**okuntq**, **rgbmjm**, **xfzzyp**.  
+
+These words appear more frequently than any others in the text.","**okuntq**, **rgbmjm**, **gnwjyz**.","okuntq, rgbmjm, xfzzyp.","okuntq, rgbmjm, xfzzyp.","okuntq, rgbmjm, xfzzyp."
+fwe,8192,13,135,135,040a4b7155c8ac4c43ee8b11e497cd2333e6076d3540ed4e7b0dcd2d62e798a8,"[""nnvwba"", ""qdslhk"", ""foqdsq""]","1. nnvwba  
+2. qdslhk  
+3. wmoyuo","1. nnvwba  
+2. qdslhk  
+3. foqdsq","1. nnvwba  
+2. qdslhk  
+3. wmoyuo","1. nnvwba  
+2. qdslhk  
+3. wmoyuo","1. nnvwba  
+2. qdslhk  
+3. wmoyuo","1. nnvwba  
+2. qdslhk  
+3. wmoyuo"
+fwe,8192,14,145,145,eaa93d9e81c287d9cbdb9b242634fd7a8d0ccd19da2bbdb78531400668fc57df,"[""mptplm"", ""paihle"", ""fpvcgo""]","1. mptplm  
+2. paihle  
+3. fpvcgo","1. mptplm  
+2. paihle  
+3. fpvcgo  
+
+These words appear more frequently than any others in the text.","1. mptplm  
+2. paihle  
+3. xfvzhv","1. mptplm  
+2. paihle  
+3. fpvcgo","1. mptplm  
+2. paihle  
+3. fpvcgo","1. mptplm  
+2. paihle  
+3. fpvcgo"
+fwe,8192,15,155,155,46929c933066a501e58536fcd63181e76e62f689a211f1995f79dcf4a7585df9,"[""nhgkso"", ""qccafy"", ""gboxbo""]","1. nhgkso  
+2. qccafy  
+3. gboxbo","1. nhgkso  
+2. qccafy  
+3. gboxbo  
+
+These words appear more frequently than any others in the text.","1. nhgkso  
+2. qccafy  
+3. gboxbo","1. nhgkso  
+2. qccafy  
+3. gboxbo","1. nhgkso  
+2. qccafy  
+3. gboxbo","1. nhgkso  
+2. qccafy  
+3. gboxbo"
+fwe,8192,16,165,165,7e65fedbb9ac935e4ced6c4e201436b16b5bce3d1a3efd99fa8f74c9b5836730,"[""qemnle"", ""rpdiys"", ""iavluf""]","qemnle, rpdiys, iavluf.","qemnle, rpdiys, iavluf","qemnle, rpdiys, iavluf","qemnle, rpdiys, iavluf.","qemnle, rpdiys, iavluf.","qemnle, rpdiys, iavluf."
+fwe,8192,17,175,175,7a27b5cacb126b799fc61059ffd82626311c069b1198e465c1f8976003f9f9e3,"[""ngbszd"", ""pfkatc"", ""fsetke""]","1. ngbszd  
+2. pfkatc  
+3. xiattp","1. ngbszd  
+2. pfkatc  
+3. xiattp","1. ngbszd  
+2. pfkatc  
+3. xiattp","1. ngbszd  
+2. pfkatc  
+3. xiattp","1. ngbszd  
+2. pfkatc  
+3. xiattp","1. ngbszd  
+2. pfkatc  
+3. xiattp"
+fwe,8192,18,185,185,93aba338b8015095e27631bff63f6d71124bc5b31322384690a93a3885e8ea49,"[""oaszsr"", ""qbpiwp"", ""gdvsnq""]","1. oaszsr  
+2. qbpiwp  
+3. xjxpwm","1. oaszsr  
+2. qbpiwp  
+3. gdvsnq  
+
+These words appear more frequently than any others in the text.","1. oaszsr  
+2. qbpiwp  
+3. xjxpwm","1. oaszsr  
+2. qbpiwp  
+3. xjxpwm","1. oaszsr  
+2. qbpiwp  
+3. xjxpwm","1. oaszsr  
+2. qbpiwp  
+3. xjxpwm"
+fwe,8192,19,195,195,1f1d0cc11101f331f9152c06709281305072b74e4cb51ea6275525f4a6b12cb6,"[""ncqzma"", ""pfjapy"", ""fqzadj""]","1. ncqzma  
+2. pfjapy  
+3. fqzadj","**ncqzma**, **pfjapy**, **fqzadj**.  
+
+These three words appear more frequently than any others in the text.","1. ncqzma  
+2. pfjapy  
+3. wrmntj","1. ncqzma  
+2. pfjapy  
+3. wrmntj","1. ncqzma  
+2. pfjapy  
+3. fqzadj","1. ncqzma  
+2. pfjapy  
+3. fqzadj"
+fwe,8192,20,205,205,2cf2d515328e3361671349897f04a550d5da6c7c13de010cedca5d7cba581611,"[""pdcbsv"", ""rpzrai"", ""gnlwkb""]","pdcbsv, rpzrai, xlogml","1. pdcbsv  
+2. rpzrai  
+3. gnlwkb","**pdcbsv**, **rpzrai**, **xlogml**.","pdcbsv, rpzrai, xlogml.","pdcbsv, rpzrai, gnlwkb.","pdcbsv, rpzrai, xlogml"
+fwe,8192,21,215,215,c0ce3ff22256bddc25d623913666eb49115a778ee5f64456e25680395fa98b19,"[""njqgjv"", ""rfeoku"", ""hjoqhy""]","1. njqgjv  
+2. rfeoku  
+3. hjoqhy","1. njqgjv  
+2. rfeoku  
+3. hjoqhy","1. njqgjv  
+2. rfeoku  
+3. hjoqhy","1. njqgjv  
+2. rfeoku  
+3. xqiiqk","1. njqgjv  
+2. rfeoku  
+3. hjoqhy","1. njqgjv  
+2. rfeoku  
+3. hjoqhy"
+fwe,8192,22,225,225,49e6561619b4b90e4291afccdcc7d6c632fdffe6d9491087278aab464ccf3e40,"[""oaygkn"", ""sburdb"", ""hbzugc""]","oaygkn, sburdb, xsiauc.","**oaygkn**, **sburdb**, **xsiauc**.  
+
+These words appear more often than any others in the text.","oaygkn, sburdb, hbzugc","oaygkn, sburdb, xsiauc.","oaygkn, sburdb, xsiauc.","oaygkn, sburdb, xsiauc."
+fwe,8192,23,235,235,8d97368cf3cf7a46a40965377ee4d5ea52f837454319db68a65c71d88d52e443,"[""lgcpre"", ""oqlteq"", ""ftxqfg""]","1. lgcpre  
+2. oqlteq  
+3. wyqrzw","1. lgcpre  
+2. oqlteq  
+3. ftxqfg  
+
+These words appear more often than any others in the text.","1. lgcpre  
+2. oqlteq  
+3. wyqrzw","1. lgcpre  
+2. oqlteq  
+3. wyqrzw","1. lgcpre  
+2. oqlteq  
+3. wyqrzw","1. lgcpre  
+2. oqlteq  
+3. wyqrzw"
+fwe,8192,24,245,245,f80bbbaea60e758c333c9a0d8b1ba6218bd66022faf9a4ece6fbe22a02cfc30a,"[""ogdhni"", ""qusblu"", ""gurcyb""]","ogdhni, qusblu, gurcyb","**ogdhni**, **qusblu**, **gurcyb**.  
+
+These words appear more frequently than any others in the text.","ogdhni, qusblu, gurcyb","ogdhni, qusblu, gurcyb","ogdhni, qusblu, gurcyb","ogdhni, qusblu, gurcyb"
+fwe,8192,25,255,255,698bddb49883e8fd525be79aecede530a88aea683443d8c5a916c3c1c326bea7,"[""qczjem"", ""romgfa"", ""frppmz""]","qczjem, romgfa, ykooyu.","**qczjem**, **ykooyu**, **romgfa**.  
+
+These appear more times than any other coded words in the text.","qczjem, romgfa, ykooyu","qczjem, romgfa, ykooyu.","qczjem, romgfa, ykooyu.","qczjem, romgfa, ykooyu."
+fwe,8192,26,265,265,415b46717579d9832dbcd6ac46e9cb8bb3f0e3ffeef6f951d4631aec4acdbac8,"[""moscho"", ""piheeh"", ""fjqefa""]","1. moscho  
+2. piheeh  
+3. fjqefa","**moscho**, **piheeh**, **fjqefa**.","**moscho**, **fjqefa**, **piheeh**.","1. moscho  
+2. piheeh  
+3. fjqefa","1. moscho  
+2. piheeh  
+3. fjqefa","1. moscho  
+2. piheeh  
+3. fjqefa"
+fwe,8192,27,275,275,47897d9d005689543ccc9eec052d7b3428521b388cd7bae143f4c52212d600c5,"[""phgidx"", ""regwyg"", ""iavqgn""]","phgidx, regwyg, ycldcl.","1. phgidx  
+2. regwyg  
+3. ycldcl  
+
+These words appear more often than any others in the text.","phgidx, regwyg, iavqgn.","phgidx, regwyg, ycldcl.","phgidx, regwyg, ycldcl.","phgidx, regwyg, ycldcl."
+fwe,8192,28,285,285,1ed7671ff40ad6aff7996d3152fdf58077fae57264248115ce8161790a3ede25,"[""pgyfcg"", ""qvohsh"", ""hyrfge""]","1. pgyfcg  
+2. qvohsh  
+3. xjghoi","1. pgyfcg  
+2. qvohsh  
+3. xjghoi  
+
+These words appear more frequently than any others in the text.","1. pgyfcg  
+2. qvohsh  
+3. xjghoi","1. pgyfcg  
+2. qvohsh  
+3. xjghoi","1. pgyfcg  
+2. qvohsh  
+3. xjghoi","1. pgyfcg  
+2. qvohsh  
+3. xjghoi"
+fwe,8192,29,295,295,2265f7a9ad63d5c9474746e9a3561f8f84cddbcc1cfbc85e7bfbce80e3941aaf,"[""paqbno"", ""rwtlgv"", ""idzenf""]","1. paqbno  
+2. rwtlgv  
+3. idzenf","**paqbno**, **rwtlgv**, **xtwhdo**.  
+
+These three words appear more frequently than any others in the text.","1. paqbno  
+2. rwtlgv  
+3. idzenf","1. paqbno  
+2. rwtlgv  
+3. xtwhdo","1. paqbno  
+2. rwtlgv  
+3. idzenf","1. paqbno  
+2. rwtlgv  
+3. xtwhdo"
+fwe,8192,30,305,305,a5dd8d541cf7f759d7f76aef65f855ba0cd9564145da4a0ee8caf708c3bf14d4,"[""mpeasi"", ""plxjqd"", ""fwpgmf""]","1. mpeasi  
+2. plxjqd  
+3. wfmvgj","**mpeasi**, **plxjqd**, **wfmvgj**.  
+
+These three words appear more frequently than any others in the text.","1. mpeasi  
+2. plxjqd  
+3. wfmvgj","1. mpeasi  
+2. plxjqd  
+3. bfvkpb  
+
+These words appear more frequently than any others in the text.","1. mpeasi  
+2. plxjqd  
+3. wfmvgj","1. mpeasi  
+2. plxjqd  
+3. wfmvgj"
+fwe,8192,31,315,315,8079d1bdc127334eef5f3de4b594fb290c1d4e5e323f32b46b2bf5c8af963c61,"[""oeabgw"", ""rbsqma"", ""givxps""]","oeabgw, rbsqma, yijubc.","**oeabgw**, **rbsqma**, **yijubc**.  
+
+These three words appear more frequently than any others in the text.","oeabgw, rbsqma, givxps.","oeabgw, rbsqma, yijubc.","oeabgw, rbsqma, yijubc.","oeabgw, rbsqma, yijubc."
+fwe,8192,32,325,325,bd939636744733eca4602d68bf51d152dfb7912b10db2a463f49220b169abe90,"[""nxsrlk"", ""qzcdtw"", ""gyaltw""]","1. nxsrlk  
+2. qzcdtw  
+3. gyaltw","1. nxsrlk  
+2. qzcdtw  
+3. gyaltw","1. nxsrlk  
+2. qzcdtw  
+3. gyaltw","1. nxsrlk  
+2. qzcdtw  
+3. gyaltw","1. nxsrlk  
+2. qzcdtw  
+3. gyaltw","1. nxsrlk  
+2. qzcdtw  
+3. gyaltw"
+fwe,8192,33,335,335,2faa6f742b28ba40da90edf69e01688cf5bad72f09d5446461ed30b670a6536f,"[""mpaytl"", ""otbsqy"", ""gflcto""]","mpaytl, otbsqy, wtwtio.","1. mpaytl  
+2. otbsqy  
+3. wtwtio  
+
+These words appear more frequently than any others in the text.","mpaytl, otbsqy, gflcto.","mpaytl, otbsqy, gflcto.","mpaytl, otbsqy, wtwtio.","mpaytl, otbsqy, wtwtio."
+fwe,8192,34,345,345,ccad63bc2b3c07aa595d0fa0550ff54b3fdf120545c6d120b88d3a03458bb24b,"[""oddfhm"", ""qjsvyp"", ""gzigca""]","1. oddfhm  
+2. qjsvyp  
+3. xbkhyl","**oddfhm**, **qjsvyp**, **xbkhyl**.  
+
+These appear more often than any other coded words in the text.","1. oddfhm  
+2. qjsvyp  
+3. xbkhyl","1. oddfhm  
+2. qjsvyp  
+3. xbkhyl","1. oddfhm  
+2. qjsvyp  
+3. xbkhyl","1. oddfhm  
+2. qjsvyp  
+3. xbkhyl"
+fwe,8192,35,355,355,54e4d3d1ec339d8b5313353a0bf18ba7ce41043cabba9bde5fa5f00c78ec1c5c,"[""pfgyhb"", ""rcjzty"", ""frgrfd""]","pfgyhb, rcjzty, xdoygs.","**pfgyhb**, **rcjzty**, **pafuil**.  
+
+These words appear more often than any others in the text.","pfgyhb, rcjzty, xdoygs.","pfgyhb, rcjzty, xdoygs.","pfgyhb, rcjzty, xdoygs.","pfgyhb, rcjzty, xdoygs."
+fwe,8192,36,365,365,d0dc1513c82c7c5aab1f8c71c577fee084284ed97e576a8395c3f88058568d5a,"[""nxooxm"", ""qebviw"", ""farhwb""]","1. nxooxm  
+2. qebviw  
+3. wnuvhg","1. nxooxm  
+2. qebviw  
+3. wnuvhg","**nxooxm**, **qebviw**, **wnuvhg**.","1. nxooxm  
+2. qebviw  
+3. farhwb","1. nxooxm  
+2. qebviw  
+3. wnuvhg","1. nxooxm  
+2. qebviw  
+3. wnuvhg"
+fwe,8192,37,375,375,718ce9d4cec5637375932cb27b113aeb058d72b49abed37d1e99295b79888782,"[""oqhtuh"", ""qoccts"", ""hcbjib""]","1. oqhtuh  
+2. qoccts  
+3. hcbjib","**oqhtuh**, **qoccts**, **hcbjib**.  
+
+These three words appear more frequently than any others in the text.","**oqhtuh**, **qoccts**, **hcbjib**.","oqhtuh, qoccts, hcbjib","oqhtuh, qoccts, hcbjib.","oqhtuh, qoccts, hcbjib."
+fwe,8192,38,385,385,ccf9b08d1f91d6f2b184a399de214ca0326f1af7709e478f037f4dee827cd56e,"[""puwdsi"", ""srzmgo"", ""fyryvr""]","1. puwdsi  
+2. srzmgo  
+3. xyrywi","1. puwdsi  
+2. srzmgo  
+3. fyryvr  
+
+These words appear more often than any others in the text.","1. puwdsi  
+2. srzmgo  
+3. fyryvr","1. puwdsi  
+2. srzmgo  
+3. xyrywi","1. puwdsi  
+2. srzmgo  
+3. xyrywi","1. puwdsi  
+2. srzmgo  
+3. xyrywi"
+fwe,8192,39,395,395,7493d856cf826818fd9ae4d9dcaf433f1408bdf677fad898aba0616e93f5ff36,"[""pteija"", ""rkxmmk"", ""izyotb""]","1. pteija  
+2. rkxmmk  
+3. izyotb","**pteija**, **rkxmmk**, **wzecab**.  
+
+These three words appear more frequently than any others in the text.","1. pteija  
+2. rkxmmk  
+3. izyotb","1. pteija  
+2. rkxmmk  
+3. izyotb","1. pteija  
+2. rkxmmk  
+3. izyotb","1. pteija  
+2. rkxmmk  
+3. izyotb"
+fwe,8192,40,405,405,c813b63397258d1f092fc02c7e56ad4fc1a345ba40862c555b3a4c603dbaee6e,"[""oetrdh"", ""racciv"", ""imtwqy""]","1. oetrdh  
+2. racciv  
+3. imtwqy","**oetrdh**, **racciv**, **imtwqy**.  
+
+These words appear more often than any others in the text.","1. oetrdh  
+2. racciv  
+3. imtwqy","1. oetrdh  
+2. racciv  
+3. imtwqy","1. oetrdh  
+2. racciv  
+3. imtwqy","1. oetrdh  
+2. racciv  
+3. imtwqy"
+fwe,8192,41,415,415,08aa29a7be0e370fc34a7c549ed948a20fe1870e1056ba10678be5755098022b,"[""piqmdw"", ""segqcn"", ""guayaz""]","piqmdw, segqcn, guayaz.","**piqmdw**, **segqcn**, **xopdss**.  
+
+These three words appear more frequently than any others in the text.","piqmdw, guayaz, segqcn","piqmdw, segqcn, guayaz.","piqmdw, segqcn, guayaz.","piqmdw, segqcn, guayaz."
+fwe,8192,42,425,425,93cf158e068f089b246cad8c79324483b1756710aa9dca718312aadf1a281b1a,"[""offssq"", ""qihson"", ""hsfnmw""]","offssq, qihson, ybypig.","**offssq**, **qihson**, **ybypig**.  
+
+These three words appear more frequently than any others in the text.","offssq, qihson, ybypig.","offssq, qihson, ybypig.","offssq, qihson, ybypig.","offssq, qihson, ybypig."
+fwe,8192,43,435,435,43bca537e73de6a024c6b3849c52990ea7ce4b88208d865a2dfcee3c73851c15,"[""obpzqk"", ""rbfcsi"", ""gxlvcq""]","1. obpzqk  
+2. rbfcsi  
+3. gxlvcq","**obpzqk**, **rbfcsi**, **gxlvcq**.  
+
+These three words appear more frequently than any others in the text.","obpzqk, rbfcsi, ydbfty.","obpzqk, rbfcsi, bskzxx.","obpzqk, rbfcsi, gxlvcq.","obpzqk, rbfcsi, gxlvcq."
+fwe,8192,44,445,445,feb449a2762b8399cb2d67c6119c0730ce431adb04b0b6653fd9d769709a12fb,"[""omglnb"", ""sdcfwh"", ""gaedpz""]","omglnb, sdcfwh, nkcvmw.","**omglnb**, **sdcfwh**, **nkcvmw**.  
+
+These appear more times than any other coded words in the text.","omglnb, sdcfwh, cjfkxu.","omglnb, sdcfwh, nkcvmw.","omglnb, sdcfwh, nkcvmw.","omglnb, sdcfwh, nkcvmw."
+fwe,8192,45,455,455,2620764d65d1f4295544111c3e11cc4b9cfcd25f514320b707bcd0616e660a6c,"[""pexoip"", ""rnuwqr"", ""hbymmh""]","1. pexoip  
+2. rnuwqr  
+3. hbymmh","1. pexoip  
+2. rnuwqr  
+3. hbymmh","1. pexoip  
+2. rnuwqr  
+3. hbymmh","1. pexoip  
+2. rnuwqr  
+3. xtdkyy","1. pexoip  
+2. rnuwqr  
+3. xtdkyy","1. pexoip  
+2. rnuwqr  
+3. xtdkyy"
+fwe,8192,46,465,465,fa92bb407cca1fbb883618fa640d43ecfdec46d4186c04e9de64da9b20b29282,"[""mnapce"", ""olwfnj"", ""fyugcm""]","1. mnapce  
+2. olwfnj  
+3. fyugcm","1. mnapce  
+2. olwfnj  
+3. fyugcm","1. mnapce  
+2. olwfnj  
+3. fyugcm","1. mnapce  
+2. olwfnj  
+3. fyugcm","1. mnapce  
+2. olwfnj  
+3. fyugcm","1. mnapce  
+2. olwfnj  
+3. fyugcm"
+fwe,8192,47,475,475,c9f5ad1ead106323f056aa85684b7b902f77fceecf9cd9fbbd0c73c1c59ccaea,"[""qjxplh"", ""sjusak"", ""hqjwds""]","1. qjxplh  
+2. sjusak  
+3. hqjwds","**qjxplh**, **sjusak**, **hqjwds**.  
+
+These three words appear more frequently than any others in the text.","**qjxplh**, **sjusak**, **hqjwds**.","1. qjxplh  
+2. sjusak  
+3. hqjwds","1. qjxplh  
+2. sjusak  
+3. hqjwds","1. qjxplh  
+2. sjusak  
+3. hqjwds"
+fwe,8192,48,485,485,b4c9011e033db1a532881318f0a36f19cc4dfacd61e7738d9f28ec357b10f46a,"[""pzpeyw"", ""sabxsc"", ""hcnjox""]","1. pzpeyw  
+2. sabxsc  
+3. hcnjox","**pzpeyw**, **sabxsc**, **buiavz**.  
+
+These three words appear more frequently than any others in the text.","1. pzpeyw  
+2. sabxsc  
+3. hcnjox","1. pzpeyw  
+2. sabxsc  
+3. hcnjox","1. pzpeyw  
+2. sabxsc  
+3. hcnjox","1. pzpeyw  
+2. sabxsc  
+3. hcnjox"
+fwe,8192,49,495,495,93aefd174d0d10f184b24deec8f093582243747be9004897fafca0f94cc61717,"[""pbvext"", ""ruirhq"", ""ggyknz""]","pbvext, ruirhq, ggyknz.","1. pbvext  
+2. ruirhq  
+3. ggyknz","1. pbvext  
+2. ruirhq  
+3. ggyknz","1. pbvext  
+2. ruirhq  
+3. ggyknz","1. pbvext  
+2. ruirhq  
+3. ggyknz","pbvext, ruirhq, ggyknz."
+fwe,16384,0,5,5,7e34a72d04c99007571dbca7952770f2f3402d6b3e378749382e425ed629fa84,"[""meiygr"", ""nbhezb"", ""kyqbps""]","1. meiygr  
+2. nbhezb  
+3. kyqbps","**meiygr**, **nbhezb**, **kyqbps**.  
+
+These three words appear more frequently than any others in the text.","1. meiygr  
+2. nbhezb  
+3. kyqbps","1. meiygr  
+2. nbhezb  
+3. ocrqjz","1. meiygr  
+2. nbhezb  
+3. kyqbps","1. meiygr  
+2. nbhezb  
+3. kyqbps"
+fwe,16384,1,15,15,eb90ce84439ad481bcce38bd6af78dfaa6aedc92962e1f28490a4b39be83c806,"[""mcadmu"", ""ndxzzl"", ""kymcgu""]","1. mcadmu  
+2. ndxzzl  
+3. kymcgu","1. mcadmu  
+2. ndxzzl  
+3. kymcgu  
+
+These words appear more frequently than any others in the text.","1. mcadmu  
+2. ndxzzl  
+3. kymcgu","1. mcadmu  
+2. ndxzzl  
+3. kymcgu","1. mcadmu  
+2. ndxzzl  
+3. kymcgu","1. mcadmu  
+2. ndxzzl  
+3. kymcgu"
+fwe,16384,2,25,25,95d7b4b459c2aabcc06c7b0d82242e75d1a2b27120cba285c6db06fb2a4d9cc0,"[""ktbnfv"", ""maqsoq"", ""iysexj""]","1. ktbnfv  
+2. maqsoq  
+3. iysexj","1. ktbnfv  
+2. maqsoq  
+3. iysexj","1. maqsoq  
+2. ktbnfv  
+3. iysexj","1. ktbnfv  
+2. maqsoq  
+3. jkomkr","ktbnfv, maqsoq, mytyrw.","ktbnfv, maqsoq, mytyrw."
+fwe,16384,3,35,35,e5c97b32a31d9dd35d7fcded0ba90958d0ea352fd19550c09e8dd870f76d51bb,"[""mobvdg"", ""nkcdwn"", ""lurbkv""]","1. mobvdg  
+2. nkcdwn  
+3. lurbkv","1. mobvdg  
+2. nkcdwn  
+3. lurbkv  
+
+These words appear more frequently than any others in the text.","1. mobvdg  
+2. nkcdwn  
+3. lurbkv","1. mobvdg  
+2. nkcdwn  
+3. lurbkv","1. mobvdg  
+2. nkcdwn  
+3. lurbkv","1. mobvdg  
+2. nkcdwn  
+3. lurbkv"
+fwe,16384,4,45,45,fa6b4df0d9e0de30b62cbeae42df44084300d0b0adc9e5652fd4a5aedfd085c1,"[""lsnkao"", ""mwufva"", ""kkdxnp""]","1. lsnkao  
+2. mwufva  
+3. kkdxnp","1. lsnkao  
+2. mwufva  
+3. kkdxnp  
+
+These words appear more frequently than any others in the text.","1. lsnkao  
+2. mwufva  
+3. kkdxnp","1. lsnkao  
+2. mwufva  
+3. npsmow","1. lsnkao  
+2. mwufva  
+3. kkdxnp","1. lsnkao  
+2. mwufva  
+3. npsmow"
+fwe,16384,5,55,55,9d61d216e503a446726e9f82d01d39530a50f4b15e977a2300e92624996c8582,"[""lzmjfr"", ""njnynf"", ""kenvwr""]","1. lzmjfr  
+2. njnynf  
+3. kenvwr","1. lzmjfr  
+2. njnynf  
+3. kkrvfn  
+
+These words appear more frequently than any others in the text.","1. lzmjfr  
+2. njnynf  
+3. kkrvfn","1. lzmjfr  
+2. njnynf  
+3. ofhani","1. lzmjfr  
+2. njnynf  
+3. kenvwr","1. lzmjfr  
+2. njnynf  
+3. kenvwr"
+fwe,16384,6,65,65,e87626da43c21af1be0940b31381a4abbec71626344ab9c6af0a807ec9e66a84,"[""mkfhoy"", ""ndcmmu"", ""loxhqr""]","1. mkfhoy  
+2. ndcmmu  
+3. loxhqr","1. mkfhoy  
+2. ndcmmu  
+3. loxhqr","1. mkfhoy  
+2. ndcmmu  
+3. loxhqr","1. mkfhoy  
+2. ndcmmu  
+3. loxhqr","1. mkfhoy  
+2. ndcmmu  
+3. loxhqr","1. mkfhoy  
+2. ndcmmu  
+3. loxhqr"
+fwe,16384,7,75,75,98f61da7f63739d00ec7a2db3b1da7fc06d72c379e7817258c750b2d234a79d2,"[""kocdyw"", ""llptmg"", ""jjdtai""]","1. kocdyw  
+2. llptmg  
+3. jjdtai","1. kocdyw  
+2. llptmg  
+3. jjdtai","1. kocdyw  
+2. llptmg  
+3. jjdtai","1. kocdyw  
+2. llptmg  
+3. kocdyw  
+
+Wait — kocdyw appears more than once. Let's count properly.
+
+We are to find the three most frequently appeared coded words, ignoring","1. kocdyw  
+2. llptmg  
+3. jjdtai","1. kocdyw  
+2. llptmg  
+3. jjdtai"
+fwe,16384,8,85,85,d0b06d2d2c485b04662901c5440bdd0e7d99ce0e21ce8ccd95798f31fd092da5,"[""mffzji"", ""mzvtzx"", ""lgdhvz""]","1. mffzji  
+2. mzvtzx  
+3. nshfop","1. mffzji  
+2. mzvtzx  
+3. anrwza","1. mffzji  
+2. mzvtzx  
+3. nshfop","1. mffzji  
+2. mzvtzx  
+3. lgdhvz","1. mffzji  
+2. mzvtzx  
+3. nshfop","1. mffzji  
+2. mzvtzx  
+3. nshfop"
+fwe,16384,9,95,95,e55cd44ba63073409ab3bf44fe462bc971918b11a6d73c2353d62247473648de,"[""lkgjhi"", ""mquhyx"", ""kpcnnz""]","1. lkgjhi  
+2. mquhyx  
+3. kpcnnz","**lkgjhi**, **mquhyx**, **kpcnnz**.  
+
+These words appear more frequently than any others in the text.","1. lkgjhi  
+2. mquhyx  
+3. niasrb","1. lkgjhi  
+2. mquhyx  
+3. kpcnnz","1. lkgjhi  
+2. mquhyx  
+3. kpcnnz","1. lkgjhi  
+2. mquhyx  
+3. kpcnnz"
+fwe,16384,10,105,105,3a95ff47985271202d5d77fa34c2cde592e3ab8f15adad98efa3050a4c9023f3,"[""migxvn"", ""naevmv"", ""lbntdp""]","1. migxvn  
+2. naevmv  
+3. lkomvb","**migxvn**, **naevmv**, **ejxqid**.  
+
+These three words appear more frequently than any others in the text.","1. naevmv  
+2. migxvn  
+3. lkomvb","1. migxvn  
+2. naevmv  
+3. lbntdp","1. migxvn  
+2. naevmv  
+3. ejxqid","1. migxvn  
+2. naevmv  
+3. lkomvb"
+fwe,16384,11,115,115,dd8f66eae02cc141b3b4fc5a38006a4da96fd4a49503c9f929ac5fbcd89059c7,"[""mkcuaj"", ""ndegbn"", ""ljdrvk""]","1. mkcuaj  
+2. ndegbn  
+3. ljdrvk","**mkcuaj**, **ndegbn**, **ljdrvk**.  
+
+These three words appear more frequently than any others in the text.","1. mkcuaj  
+2. ndegbn  
+3. ljdrvk","1. mkcuaj  
+2. ndegbn  
+3. logjca","1. mkcuaj  
+2. ndegbn  
+3. ljdrvk","1. mkcuaj  
+2. ndegbn  
+3. ljdrvk"
+fwe,16384,12,125,125,6025510fc29a2775d67f84bf71fed4625e9c9e47a55536f2b646f5f54e6ee605,"[""lvkgfv"", ""mwnryw"", ""kuuhxs""]","1. lvkgfv  
+2. mwnryw  
+3. kwekts","1. lvkgfv  
+2. mwnryw  
+3. kwekts  
+
+These words appear more frequently than any others in the given text.","1. lvkgfv  
+2. mwnryw  
+3. kwekts","1. lvkgfv  
+2. mwnryw  
+3. aylcqq","1. lvkgfv  
+2. mwnryw  
+3. kwekts","1. lvkgfv  
+2. mwnryw  
+3. kwekts"
+fwe,16384,13,135,135,a04c9568812cf52650fd5780fc8df4409665099119c81edb73bbb13aefd8acab,"[""mzjbok"", ""nudyxq"", ""lrlyek""]","1. mzjbok  
+2. nudyxq  
+3. lrlyek","1. mzjbok  
+2. nudyxq  
+3. lrlyek","1. mzjbok  
+2. nudyxq  
+3. lrlyek","1. mzjbok  
+2. nudyxq  
+3. lrlyek","1. mzjbok  
+2. nudyxq  
+3. lrlyek","1. mzjbok  
+2. nudyxq  
+3. lrlyek"
+fwe,16384,14,145,145,7143a1a5a789d6065cfe44a86a02afb0fe8fd2e80250299a7c059380313f6841,"[""ljwbvo"", ""meqbqe"", ""kjdwya""]","1. ljwbvo  
+2. meqbqe  
+3. mymqwj","1. ljwbvo  
+2. meqbqe  
+3. asbjzy","1. ljwbvo  
+2. meqbqe  
+3. kjdwya","1. ljwbvo  
+2. meqbqe  
+3. mymqwj","1. ljwbvo  
+2. meqbqe  
+3. mymqwj","1. ljwbvo  
+2. meqbqe  
+3. kjdwya"
+fwe,16384,15,155,155,9c650544184cdbb553485230fc39eb70fcd31e82d1ea7aee446cef64e781ad1a,"[""kxfduk"", ""lrrqhs"", ""jqhghk""]","1. kxfduk  
+2. lrrqhs  
+3. jqhghk","**kxfduk**, **lrrqhs**, **jqhghk**.  
+
+These three words appear more frequently than any others in the text.","**kxfduk**, **lrrqhs**, **jqhghk**.","1. kxfduk  
+2. lrrqhs  
+3. jqhghk","1. kxfduk  
+2. lrrqhs  
+3. jqhghk","1. kxfduk  
+2. lrrqhs  
+3. jqhghk"
+fwe,16384,16,165,165,264f18909239625055775164da31fbcad6e08459aab171dac3dfdfd1e112f670,"[""mqqqwb"", ""nhauxe"", ""lougvg""]","1. mqqqwb  
+2. nhauxe  
+3. lougvg","**mqqqwb**, **nhauxe**, **lougvg**.  
+
+These appear more often than any other coded words in the text.","**mqqqwb**, **nhauxe**, **lougvg**.","1. mqqqwb  
+2. nhauxe  
+3. lougvg","1. mqqqwb  
+2. nhauxe  
+3. lougvg","1. mqqqwb  
+2. nhauxe  
+3. lougvg"
+fwe,16384,17,175,175,3b254454fad22f64eae039c0500ff79aa195d576637a9635bb25d454dd4e27ea,"[""lfszwb"", ""mgmols"", ""jvtzjl""]","1. lfszwb  
+2. mgmols  
+3. jvtzjl","**lfszwb**, **mgmols**, **jvtzjl**.  
+
+These three words appear more frequently than any others in the text.","1. lfszwb  
+2. mgmols  
+3. jvtzjl","1. lfszwb  
+2. mgmols  
+3. jvtzjl","1. lfszwb  
+2. mgmols  
+3. jvtzjl","1. lfszwb  
+2. mgmols  
+3. jvtzjl"
+fwe,16384,18,185,185,a9c4c26ec6692c05ddc6b3ea8641d90d49b37636dcedc9ac6de348304c222d49,"[""ksswke"", ""lmbbwv"", ""jmpzyw""]","1. ksswke  
+2. lmbbwv  
+3. jmpzyw","**ksswke**, **lmbbwv**, **jmpzyw**.  
+
+These appear more often than any other coded words in the text.","1. ksswke  
+2. lmbbwv  
+3. jwzsxf","1. ksswke  
+2. lmbbwv  
+3. jmpzyw","ksswke, lmbbwv, jmpzyw.","ksswke, lmbbwv, jmpzyw."
+fwe,16384,19,195,195,592f121385d16a918be9f653f74803b3c20d479e76caf4111bd85ad28a884896,"[""mighbr"", ""nfwlkr"", ""lajgst""]","1. mighbr  
+2. nfwlkr  
+3. lajgst","**mighbr**, **nfwlkr**, **lajgst**.  
+
+These words appear more often than any others in the text.","**mighbr**, **nfwlkr**, **la jgst**  
+
+However, upon closer inspection and analysis of the actual text (ignoring dots), the most frequently occurring words are:  
+
+- **mighbr**  
+-","1. mighbr  
+2. nfwlkr  
+3. lajgst","1. mighbr  
+2. nfwlkr  
+3. lajgst","1. mighbr  
+2. nfwlkr  
+3. lajgst"
+fwe,16384,20,205,205,a282c366dc1c3368341bed8906f4713f14e7e14d0b39df630b82c263ea747f3d,"[""mknhta"", ""ngdtmz"", ""kgrvdm""]","1. mknhta  
+2. ngdtmz  
+3. kgrvdm","**mknhta**, **ngdtmz**, **kgrvdm**.  
+
+These words appear more frequently than any others in the text.","1. mknhta  
+2. ngdtmz  
+3. kgrvdm","1. mknhta  
+2. ngdtmz  
+3. kgrvdm","1. mknhta  
+2. ngdtmz  
+3. kgrvdm","1. mknhta  
+2. ngdtmz  
+3. kgrvdm"
+fwe,16384,21,215,215,5feef0e61b6ed67b3ad446c711a9c6391e80eced01e087fdc77f8dadebdbbe93,"[""lwctho"", ""mplpub"", ""kvamrw""]","1. lwctho  
+2. mplpub  
+3. kvamrw","1. lwctho  
+2. mplpub  
+3. kxluph","1. lwctho  
+2. kxluph  
+3. mplpub","1. lwctho  
+2. mplpub  
+3. kxluhp  
+
+(Note: The word ""kxluhp"" appears in the text as ""kxluph"", which is likely a variation or typo of the same","1. lwctho  
+2. mplpub  
+3. kxluph","1. lwctho  
+2. mplpub  
+3. kvamrw"
+fwe,16384,22,225,225,59ae4d021e3f24144cfd51130d0fa998eb0b30923968925f64b30c0976398c60,"[""nfwdxy"", ""nyoyqm"", ""lwuanh""]","1. nfwdxy  
+2. nyoyqm  
+3. lwuanh","**nfwdxy**, **nyoyqm**, **lwuanh**.  
+
+These three words appear more frequently than any others in the text.","1. nfwdxy  
+2. nyoyqm  
+3. pbfwuq","1. nfwdxy  
+2. nyoyqm  
+3. baivvr","1. nfwdxy  
+2. nyoyqm  
+3. lwuanh","1. nfwdxy  
+2. nyoyqm  
+3. baivvr"
+fwe,16384,23,235,235,3991c169b43b9e9e03886f1b3bebf156f2b32394ddb37033c6b1b344c09dea11,"[""njahfp"", ""onwtka"", ""lxgqdb""]","1. njahfp  
+2. onwtka  
+3. lxgqdb","1. njahfp  
+2. onwtka  
+3. qijzas  
+
+These words appear more frequently than any others in the given text.","1. onwtka  
+2. njahfp  
+3. lyuwof","1. njahfp  
+2. onwtka  
+3. lxgqdb","1. njahfp  
+2. onwtka  
+3. lxgqdb","1. njahfp  
+2. onwtka  
+3. lxgqdb"
+fwe,16384,24,245,245,455a16693f5fe3c605f4554dca82e1f7593c21ec2d0dd902ed4d6c34799543bb,"[""lzybqn"", ""newkij"", ""kzvufl""]","1. lzybqn  
+2. newkij  
+3. kzvufl","**lzybqn**, **newkij**, **kzvufl**.  
+
+These words appear more frequently than any others in the text.","1. lzybqn  
+2. newkij  
+3. kzvufl","1. lzybqn  
+2. newkij  
+3. ascvai","1. lzybqn  
+2. newkij  
+3. kzvufl","1. lzybqn  
+2. newkij  
+3. kzvufl"
+fwe,16384,25,255,255,0a8ad03780bc2b7400df95e62a697bae3c3a577bac88b4e895a8796e99cb78d2,"[""kyyjoy"", ""lpfqaf"", ""jzhoar""]","1. kyyjoy  
+2. lpfqaf  
+3. jzhoar","1. kyyjoy  
+2. lpfqaf  
+3. kyyjoy  
+
+Wait — kyyjoy appears more than once. Let's count properly.
+
+After analyzing the frequency of each word in the text (ignoring dots and","1. kyyjoy  
+2. lpfqaf  
+3. jzhoar","1. kyyjoy  
+2. lpfqaf  
+3. jzhoar","1. kyyjoy  
+2. lpfqaf  
+3. jzhoar","1. kyyjoy  
+2. lpfqaf  
+3. jzhoar"
+fwe,16384,26,265,265,965aea46dce829522adc667abebca6e5a1b96091a40290e97ad7e18970c57410,"[""kylxzb"", ""lzeoeg"", ""jjygmv""]","1. kylxzb  
+2. lzeoeg  
+3. jvjmad","**kylxzb**, **lzeoeg**, **jjygmv**.  
+
+These words appear more frequently than any others in the text.","1. kylxzb  
+2. lzeoeg  
+3. jvjmad","1. kylxzb  
+2. lzeoeg  
+3. azjacy","1. kylxzb  
+2. lzeoeg  
+3. nfiqjv","1. kylxzb  
+2. lzeoeg  
+3. nfiqjv"
+fwe,16384,27,275,275,3b21eda6fa3bb1a0fe5830674342efe1ec3ac43a302a791a3d5486a6b01b2889,"[""lxcetb"", ""niazlk"", ""kvnuuk""]","1. lxcetb  
+2. niazlk  
+3. kvnuuk","**lxcetb**, **niazlk**, **kvnuuk**.  
+
+These three words appear more frequently than any others in the text.","1. lxcetb  
+2. niazlk  
+3. kymzpj","1. lxcetb  
+2. niazlk  
+3. oqnpom","1. lxcetb  
+2. niazlk  
+3. kvnuuk","1. lxcetb  
+2. niazlk  
+3. kvnuuk"
+fwe,16384,28,285,285,d3a3a8ef682bcb1921157858f7dfd2577cb48c8fa08f1175361f694541e6a4cb,"[""mbhjrr"", ""namers"", ""kogncc""]","1. mbhjrr  
+2. namers  
+3. kxwnbj","**mbhjrr**, **kogncc**, **namers**.  
+
+These words appear more frequently than any others in the text.","1. mbhjrr  
+2. namers  
+3. kxwnbj","1. mbhjrr  
+2. namers  
+3. kxwnbj","1. mbhjrr  
+2. namers  
+3. kxwnbj","1. mbhjrr  
+2. namers  
+3. kxwnbj"
+fwe,16384,29,295,295,6b47022ef2f69a18295ab5c963cd61d5b44c4ae2c5da70de52c76de5c5a6c258,"[""kujtvo"", ""lzuqoz"", ""jskzbi""]","1. kujtvo  
+2. lzuqoz  
+3. jskzbi","**kujtvo**, **lzuqoz**, **jskzbi**.  
+
+These three words appear more frequently than any others in the text.","1. kujtvo  
+2. lzuqoz  
+3. jskzbi","1. kujtvo  
+2. lzuqoz  
+3. jskzbi","1. kujtvo  
+2. lzuqoz  
+3. jskzbi","1. kujtvo  
+2. lzuqoz  
+3. jskzbi"
+fwe,16384,30,305,305,c2f2235f8cd6b8857a35a37b942b38bd26abd80b64158ad86ce70aea5bb7d36c,"[""mrxufy"", ""numyhm"", ""lkjvxm""]","1. mrxufy  
+2. numyhm  
+3. lswval","1. mrxufy  
+2. numyhm  
+3. lswval  
+
+These words appear more frequently than any others in the text.","1. mrxufy  
+2. numyhm  
+3. lswval","1. mrxufy  
+2. numyhm  
+3. eplaet","1. mrxufy  
+2. numyhm  
+3. lswval","1. mrxufy  
+2. numyhm  
+3. lswval"
+fwe,16384,31,315,315,a7dd7271c34e7a20f6749e366cc6828f7e47b363651f004ca5e9b1be288e52a7,"[""lhuvuz"", ""lxkrdv"", ""kbwsbl""]","1. lhuvuz  
+2. lxkrdv  
+3. kbwsbl","1. lhuvuz  
+2. lxkrdv  
+3. kbwsbl  
+
+These words appear more frequently than any others in the text.","1. lhuvuz  
+2. lxkrdv  
+3. kdwiqy","1. lhuvuz  
+2. lxkrdv  
+3. kbwsbl","1. lhuvuz  
+2. lxkrdv  
+3. kbwsbl","1. lhuvuz  
+2. lxkrdv  
+3. kbwsbl"
+fwe,16384,32,325,325,143aa0bd1a698fbefe4eb6f89628a1cf80af5c76bbe9fb2226d91f290289e460,"[""mqedes"", ""ngccfm"", ""lnoilb""]","1. mqedes  
+2. ngccfm  
+3. lnoilb","**mqedes**, **ngccfm**, **lnoilb**.  
+
+These words appear more frequently than any others in the text.","1. mqedes  
+2. ngccfm  
+3. lnoilb","1. mqedes  
+2. ngccfm  
+3. lnoilb","1. mqedes  
+2. ngccfm  
+3. lnoilb","1. mqedes  
+2. ngccfm  
+3. lnoilb"
+fwe,16384,33,335,335,cb54968b62a5e0197c9d0b662f41520104f82646f963e2909e7c726bb26b0321,"[""lyqhwv"", ""msowql"", ""kylphr""]","1. lyqhwv  
+2. msowql  
+3. kylphr","**lyqhwv**, **msowql**, **kylphr**.  
+
+These words appear more frequently than any others in the text.","1. lyqhwv  
+2. msowql  
+3. kylphr","1. lyqhwv  
+2. msowql  
+3. kylphr","1. lyqhwv  
+2. msowql  
+3. kylphr","1. lyqhwv  
+2. msowql  
+3. kylphr"
+fwe,16384,34,345,345,6be193e5a3f57ce042512314fccc79cbe9a36e3c2da9bc557074b3476ad5200c,"[""kwkylx"", ""lnxsep"", ""jksfgb""]","1. kwkylx  
+2. lnxsep  
+3. jksfgb","**kwkylx**  
+**jksfgb**  
+**lnxsep**  
+
+These three words appear more frequently than any others in the text.","1. kwkylx  
+2. lnxsep  
+3. jksfgb","1. kwkylx  
+2. lnxsep  
+3. jksfgb","1. kwkylx  
+2. lnxsep  
+3. jksfgb","1. kwkylx  
+2. lnxsep  
+3. jksfgb"
+fwe,16384,35,355,355,c09fa05df14748656eeeff4c7a7fef096ffe7b836b5a5747a36fde57e671d666,"[""ldswgx"", ""maliza"", ""jwjhrn""]","1. ldswgx  
+2. maliza  
+3. jwjhrn","1. ldswgx  
+2. maliza  
+3. jwjhrn","1. ldswgx  
+2. maliza  
+3. kcecwk","1. ldswgx  
+2. maliza  
+3. kcecwk","1. ldswgx  
+2. maliza  
+3. kcecwk","1. ldswgx  
+2. maliza  
+3. kcecwk"
+fwe,16384,36,365,365,aef9e2dd7ffa6876ac6a20fe4d6a7727ba9854fdf19f61aedc2ed8df1b8ac8b0,"[""mecrek"", ""nrjlyu"", ""leitmp""]","mecrek, nrjlyu, leitmp.","mecrek, nrjlyu, leitmp.","mecrek, nrjlyu, leitmp.","mecrek, nrjlyu, leitmp.","mecrek, nrjlyu, leitmp.","mecrek, nrjlyu, and leitmp."
+fwe,16384,37,375,375,ad7be719a900ddcb54052e3d6178afcb6793b5359e4d735ddec8d1f5489b1082,"[""lpaaun"", ""mjqsid"", ""klswqq""]","1. lpaaun  
+2. mjqsid  
+3. klswqq","**lpaaun**  
+**mjqsid**  
+**klswqq**  
+
+These three words appear more frequently than any others in the text.","1. lpaaun  
+2. mjqsid  
+3. klswqq","1. lpaaun  
+2. mjqsid  
+3. kumnao","1. lpaaun  
+2. mjqsid  
+3. klswqq","1. lpaaun  
+2. mjqsid  
+3. klswqq"
+fwe,16384,38,385,385,d736bd8d92c09a9dbd357f5fd117c6518b7699e1008d603fd99753f8cf254664,"[""mhrvui"", ""mrnseg"", ""kxgxor""]","1. mhrvui  
+2. mrnseg  
+3. kxgxor","1. mhrvui  
+2. mrnseg  
+3. kxgxor","1. mhrvui  
+2. mrnseg  
+3. kxgxor","1. mhrvui  
+2. mrnseg  
+3. kxgxor","1. mhrvui  
+2. mrnseg  
+3. kxgxor","1. mhrvui  
+2. mrnseg  
+3. kxgxor"
+fwe,16384,39,395,395,2376caed054d1eb696154eb4a10328604a307569e731c2637602cb896f91a88e,"[""lqijwj"", ""mqpaye"", ""kajriu""]","1. lqijwj  
+2. mqpaye  
+3. kajriu","**lqijwj**, **mqpaye**, **kajriu**.  
+
+These words appear more frequently than any others in the text.","1. lqijwj  
+2. mqpaye  
+3. kajriu","1. lqijwj  
+2. mqpaye  
+3. kbsnja","1. lqijwj  
+2. mqpaye  
+3. kbsnja","1. lqijwj  
+2. mqpaye  
+3. kbsnja"
+fwe,16384,40,405,405,90304cf178fa2cab561d4835e12436c06edc8f12faa14029b937f86cfb670bff,"[""mrsonu"", ""nxkpln"", ""lpyurn""]","1. mrsonu  
+2. nxkpln  
+3. lpyurn","1. mrsonu  
+2. nxkpln  
+3. lpyurn  
+
+These words appear more frequently than any others in the text.","1. mrsonu  
+2. nxkpln  
+3. lpyurn","1. mrsonu  
+2. nxkpln  
+3. lpyurn","1. mrsonu  
+2. nxkpln  
+3. lpyurn","1. mrsonu  
+2. nxkpln  
+3. lpyurn"
+fwe,16384,41,415,415,4f57827cb44f49f6ffe594d98708bdf930b534c5e7a4f4d4e18941e832eb853a,"[""lxtpue"", ""ngoipr"", ""ksjnjm""]","1. lxtpue  
+2. ngoipr  
+3. ksjnjm","1. lxtpue  
+2. ksjnjm  
+3. ngoipr  
+
+These words appear more frequently than any others in the text.","1. lxtpue  
+2. ksjnjm  
+3. nuhhvs","1. lxtpue  
+2. ngoipr  
+3. apbyvn","1. lxtpue  
+2. ngoipr  
+3. ksjnjm","1. lxtpue  
+2. ngoipr  
+3. ksjnjm"
+fwe,16384,42,425,425,5747315f3b51329cad44ef55d40436c78c0cf51c06611e7ff91f78705d63f3a6,"[""mdzbai"", ""mwvmdy"", ""ljkosx""]","1. mdzbai  
+2. mwvmdy  
+3. ljkosx","1. mdzbai  
+2. mwvmdy  
+3. ljkosx  
+
+These three words appear more frequently than any others in the text.","1. mdzbai  
+2. ljkosx  
+3. mwvmdy","1. mdzbai  
+2. mwvmdy  
+3. ljkosx","1. mdzbai  
+2. mwvmdy  
+3. ljkosx","1. mdzbai  
+2. mwvmdy  
+3. ljkosx"
+fwe,16384,43,435,435,8c6de1ac22ff524375fc4178d5f31cfa2953a5780f3d509f9c660f82756fd903,"[""lkjbik"", ""mgwcxa"", ""jyplxt""]","1. lkjbik  
+2. mgwcxa  
+3. jyplxt","1. lkjbik  
+2. mgwcxa  
+3. jyplxt  
+
+These words appear more frequently than any others in the text.","1. lkjbik  
+2. mgwcxa  
+3. jyplxt","1. lkjbik  
+2. mgwcxa  
+3. jyplxt","1. lkjbik  
+2. mgwcxa  
+3. jyplxt","1. lkjbik  
+2. mgwcxa  
+3. jyplxt"
+fwe,16384,44,445,445,16be11c445a21b089568a53ea9ff08d0081e7f77730413ef0587136839eca360,"[""lqqysk"", ""mnrunt"", ""krhehh""]","1. lqqysk  
+2. mnrunt  
+3. nacbiq","1. lqqysk  
+2. mnrunt  
+3. krhehh","1. lqqysk  
+2. mnrunt  
+3. ksqzzw","1. lqqysk  
+2. mnrunt  
+3. nacbiq","1. lqqysk  
+2. mnrunt  
+3. nacbiq","1. lqqysk  
+2. mnrunt  
+3. krhehh"
+fwe,16384,45,455,455,61284ba132ebb49e4d9dceec562c6fed697a7ec816bcc000c8b50fb568ee9353,"[""ljbnqp"", ""mjxrap"", ""kinbnd""]","1. ljbnqp  
+2. mjxrap  
+3. knudlv","1. ljbnqp  
+2. mjxrap  
+3. ebvcbn  
+
+These words appear more frequently than any others in the given text.","1. ljbnqp  
+2. mjxrap  
+3. knudlv","1. ljbnqp  
+2. mjxrap  
+3. kinbnd","1. ljbnqp  
+2. mjxrap  
+3. knudlv","1. ljbnqp  
+2. mjxrap  
+3. knudlv"
+fwe,16384,46,465,465,3f100ee563017ae8a5e978b30650d3d1b43414b6ece435fde00b946cde4dfe21,"[""kuaxyq"", ""ljztzx"", ""jmrwoo""]","1. kuaxyq  
+2. ljztzx  
+3. jmrwoo","1. kuaxyq  
+2. ljztzx  
+3. jmrwoo  
+
+These words appear more frequently than any others in the text.","1. kuaxyq  
+2. ljztzx  
+3. jmrwoo","1. kuaxyq  
+2. ljztzx  
+3. jmrwoo","1. kuaxyq  
+2. ljztzx  
+3. jmrwoo","1. kuaxyq  
+2. ljztzx  
+3. jmrwoo"
+fwe,16384,47,475,475,a62d0e9008957ad6b56c5957f14f8f39a98bf17065a19358ce6de5a5029cf00e,"[""koldcz"", ""llxmje"", ""jrkfqp""]","1. koldcz  
+2. llxmje  
+3. jrkfqp","**koldcz**, **llxmje**, **jrkfqp**.","**koldcz**, **llxmje**, **jrkfqp**.","1. koldcz  
+2. llxmje  
+3. jrkfqp","1. koldcz  
+2. llxmje  
+3. jrkfqp","1. koldcz  
+2. llxmje  
+3. jrkfqp"
+fwe,16384,48,485,485,270268c4e1658a91571089c284f495ed5e29be14162479add4472d0b44d57a24,"[""moygvm"", ""nhutgx"", ""lwhabk""]","1. moygvm  
+2. nhutgx  
+3. lwhabk","1. **moygvm**  
+2. **nhutgx**  
+3. **lwhabk**  
+
+These three words appear more frequently than any others in the text.","1. **moygvm**  
+2. **nhutgx**  
+3. **lwhabk**  
+
+These words appear more frequently than any others in the given text.","1. moygvm  
+2. nhutgx  
+3. lwhabk","1. moygvm  
+2. nhutgx  
+3. lwhabk","1. moygvm  
+2. nhutgx  
+3. lwhabk"
+fwe,16384,49,495,495,0e790527b60a232844f98f64f8aef35ea3753fb83b3aab70460fbe41d7dc4e1f,"[""mhqnpn"", ""mxelzt"", ""llsbwa""]","1. mhqnpn  
+2. mxelzt  
+3. llsbwa","1. mhqnpn  
+2. mxelzt  
+3. llsbwa","1. mhqnpn  
+2. mxelzt  
+3. llsbwa","1. mhqnpn  
+2. mxelzt  
+3. llsbwa","1. mhqnpn  
+2. mxelzt  
+3. llsbwa","1. mhqnpn  
+2. mxelzt  
+3. llsbwa"
+fwe,32768,0,5,5,3370e9bdcf902118641513a8314f4a051928a552775c5ec898cbaa98f6d11265,"[""syegbm"", ""jrjnkm"", ""ubphxu""]","1. syegbm  
+2. jrjnkm  
+3. edugog","**syegbm**, **jrjnkm**, **edugog**.  
+
+These appear more often than any other word in the text.","1. syegbm  
+2. jrjnkm  
+3. ubphxu","1. syegbm  
+2. jrjnkm  
+3. edugog","1. syegbm  
+2. jrjnkm  
+3. edugog","1. syegbm  
+2. jrjnkm  
+3. edugog"
+fwe,32768,1,15,15,2b8627d7d80ba08e6a1d522b532cc332337cb1885fa0e58ef254ef4b47a39660,"[""tprdjj"", ""jljuiq"", ""upqvtx""]","1. tprdjj  
+2. jljuiq  
+3. eicssk","1. tprdjj  
+2. jljuiq  
+3. upqvtx  
+
+These words appear most often in the text, based on frequency analysis.","1. tprdjj  
+2. jljuiq  
+3. upqvtx","1. tprdjj  
+2. jljuiq  
+3. eicssk","1. tprdjj  
+2. jljuiq  
+3. eicssk","1. tprdjj  
+2. jljuiq  
+3. eicssk"
+fwe,32768,2,25,25,fb5bb5353f15ec08e71265548d73ba0c304c712e3511a66b33982822a0cdf91b,"[""szkypw"", ""iqexkm"", ""upuajj""]","1. szkypw  
+2. iqexkm  
+3. upuajj","**szkypw**, **upuajj**, **iqexkm**.  
+
+These words appear more often than any others in the text.","1. szkypw  
+2. iqexkm  
+3. upuajj","1. szkypw  
+2. upuajj  
+3. iqexkm","1. szkypw  
+2. upuajj  
+3. iqexkm","1. szkypw  
+2. upuajj  
+3. iqexkm"
+fwe,32768,3,35,35,181022e3786118d10810b26d0eaf5ea864d2de1a4262ab2e2455b9039d2e74a3,"[""trjygl"", ""jxyiin"", ""uuztpq""]","1. trjygl  
+2. jxyiin  
+3. uuztpq","**trjygl**, **jxyiin**, **uuztpq**.  
+
+These words appear most often in the text, based on frequency analysis.","1. trjygl  
+2. jxyiin  
+3. uuztpq","1. trjygl  
+2. uuztpq  
+3. jxyiin","1. trjygl  
+2. jxyiin  
+3. uuztpq","1. trjygl  
+2. uuztpq  
+3. jxyiin"
+fwe,32768,4,45,45,92110beb2559c89ecb5edf8625ee29ce9d036c8499d01840623287708c69ccae,"[""ttxhko"", ""kbeubj"", ""upsnav""]","1. ttxhko  
+2. kbeubj  
+3. upsnav","**ttxhko**, **kbeubj**, **upsnav**.  
+
+These words appear more frequently than any others in the text.","**ttxhko**, **kbeubj**, **jnrxmi**.","1. ttxhko  
+2. kbeubj  
+3. upsnav","1. ttxhko  
+2. kbeubj  
+3. upsnav","1. ttxhko  
+2. kbeubj  
+3. upsnav"
+fwe,32768,5,55,55,676b9d6bd84f91caf5e864a1caadca023be05370c7d750a92cbfc4869a7bd6d7,"[""udruqc"", ""jmldsd"", ""vbdlkn""]","1. udruqc  
+2. jmldsd  
+3. eawrng","**udruqc**, **jmldsd**, **eawrng**.  
+
+These appear more frequently than any other word in the text.","1. udruqc  
+2. jmldsd  
+3. hqbsid","1. udruqc  
+2. jmldsd  
+3. eawrng","1. udruqc  
+2. jmldsd  
+3. eawrng","1. udruqc  
+2. jmldsd  
+3. eawrng"
+fwe,32768,6,65,65,f387898453a98ac335b54d687063e5c3970bae2d7b7417e546697d60d7a2d88f,"[""tmboun"", ""kjusyw"", ""uodrdr""]","1. tmboun  
+2. kjusyw  
+3. fchyzz","**tmboun**, **kjusyw**, **uodrdr**.  
+
+These words appear more often than any others in the text.","**tmboun**, **kjusyw**, **uodrdr**.","1. tmboun  
+2. kjusyw  
+3. fchyzz","1. tmboun  
+2. kjusyw  
+3. fchyzz","1. tmboun  
+2. kjusyw  
+3. fchyzz"
+fwe,32768,7,75,75,2107e754f98a5e4d2e6493250d1936e204fe6a54a4a9f08653db42bb3cc7b2fa,"[""tvtjjj"", ""kbhwny"", ""urcfpv""]","1. tvtjjj  
+2. kbhwny  
+3. jsczfs","**tvtjjj**  
+**kbhwny**  
+**jsczfs**  
+
+These appear more frequently than any other word in the text.","1. tvtjjj  
+2. kbhwny  
+3. urcfpv","1. tvtjjj  
+2. kbhwny  
+3. jsczfs","1. tvtjjj  
+2. kbhwny  
+3. urcfpv","1. tvtjjj  
+2. kbhwny  
+3. urcfpv"
+fwe,32768,8,85,85,e19fa98da645699c52259e5f1ecf473ecd343ed4a9adcfe65b8a70920ab096b8,"[""ubvrjn"", ""kfqobk"", ""uyxekp""]","1. ubvrjn  
+2. kfqobk  
+3. uyxekp","1. ubvrjn  
+2. kfqobk  
+3. uyxekp","**ubvrjn**, **kfqobk**, **uyxekp**.","1. ubvrjn  
+2. elbycs  
+3. kfqobk","1. ubvrjn  
+2. kfqobk  
+3. uyxekp","1. ubvrjn  
+2. kfqobk  
+3. uyxekp"
+fwe,32768,9,95,95,186027f2b58d9b78db0bbf0df3bc16440a84adaaeaa047726dde9ee85ae18151,"[""tvdpjr"", ""kpfhfg"", ""uqrsfu""]","1. tvdpjr  
+2. kpfhfg  
+3. kgpahm","1. tvdpjr  
+2. kpfhfg  
+3. ffjbwl  
+
+These words appear more times than any others in the given text.","1. tvdpjr  
+2. kpfhfg  
+3. uqrsfu","1. tvdpjr  
+2. kpfhfg  
+3. kgpahm","1. tvdpjr  
+2. kpfhfg  
+3. kgpahm","1. tvdpjr  
+2. kpfhfg  
+3. kgpahm"
+fwe,32768,10,105,105,d875b54745b4fbce82159642b0368eaf92d5c5bd3be47cd5c575ce16be188976,"[""thhggv"", ""kdmytm"", ""unsstw""]","1. thhggv  
+2. kdmytm  
+3. jynpuc","**thhggv**, **kdmytm**, **unsstw**.  
+
+These words appear more frequently than any others in the text.","**thhggv**, **kdmytm**, **jynpuc**.","1. thhggv  
+2. jynpuc  
+3. kdmytm","1. thhggv  
+2. unsstw  
+3. kdmytm","1. thhggv  
+2. unsstw  
+3. kdmytm"
+fwe,32768,11,115,115,b4c3de14a7498a479eeb828596a8f01d475df63187e3fb7108209d93cbf0ae2b,"[""ujewem"", ""kdorgz"", ""vqbthk""]","1. ujewem  
+2. kdorgz  
+3. vqbthk","1. ujewem  
+2. vqbthk  
+3. jxusdz  
+
+These words appear more frequently than any others in the text.","1. ujewem  
+2. kdorgz  
+3. vqbthk","1. ujewem  
+2. vqbthk  
+3. kdorgz","1. ujewem  
+2. vqbthk  
+3. kdorgz","1. ujewem  
+2. vqbthk  
+3. kdorgz"
+fwe,32768,12,125,125,f1fa54e53da0e0f8fc74bb70696ceea473509fc3124ee7e37eecdd3a40d03829,"[""spgowd"", ""inpwls"", ""tqtouy""]","1. spgowd  
+2. inpwls  
+3. tqtouy","1. spgowd  
+2. inpwls  
+3. tqtouy  
+
+These words appear more frequently than any others in the text.","1. spgowd  
+2. inpwls  
+3. tqtouy","1. spgowd  
+2. inpwls  
+3. dwbgcf","1. spgowd  
+2. inpwls  
+3. iintuz","1. spgowd  
+2. inpwls  
+3. iintuz"
+fwe,32768,13,135,135,4515fb2374d100db1aaf943553bf2e3a0e2d035925e7d43895773eb20ba2ddd2,"[""ugdrmz"", ""jbjpef"", ""vdxksi""]","1. ugdrmz  
+2. jbjpef  
+3. vdxksi","**ugdrmz**  
+**jbjpef**  
+**vdxksi**  
+
+These appear more frequently than any other coded words in the text.","**ugdrmz**, **jbjpef**, **vdxksi**.","1. ugdrmz  
+2. jbjpef  
+3. dursys","1. ugdrmz  
+2. jbjpef  
+3. vdxksi","1. ugdrmz  
+2. jbjpef  
+3. vdxksi"
+fwe,32768,14,145,145,cdc35503db7e027c369c8531f8ec845140965bf16845078cdf1d1036cc47fac4,"[""tdczag"", ""jxcjhj"", ""ubiwck""]","1. tdczag  
+2. jxcjhj  
+3. jqdioq","**tdczag**, **jxcjhj**, **ubiwck**.  
+
+These three words appear more frequently than any others in the text.","1. tdczag  
+2. jxcjhj  
+3. ubiwck","1. tdczag  
+2. jxcjhj  
+3. euyvgo","1. tdczag  
+2. jxcjhj  
+3. jqdioq","1. tdczag  
+2. jxcjhj  
+3. jqdioq"
+fwe,32768,15,155,155,de0f91e52293fd11a3ac5415e0088d789b45616561b68a994ad15a1b0c8041b4,"[""trcyby"", ""kashes"", ""ujjcmn""]","1. trcyby  
+2. kashes  
+3. ujjcmn","**trcyby**  
+**kashes**  
+**ujjcmn**  
+
+These words appear more frequently than any others in the text.","**trcyby**  
+**ujjcmn**  
+**kashes**  
+
+These words appear more frequently than any others in the provided text.","1. trcyby  
+2. kashes  
+3. jwvjzv","1. trcyby  
+2. jwvjzv  
+3. eulmpp","1. trcyby  
+2. jwvjzv  
+3. kashes"
+fwe,32768,16,165,165,44c02581cb0ea294b2f9f051477ba92b2cb4e028e44639fc80ea66ffc3f21186,"[""szeaca"", ""jrfjdm"", ""tsaztg""]","1. szeaca  
+2. jrfjdm  
+3. tsaztg","1. szeaca  
+2. jomtfl  
+3. fefdaf","1. szeaca  
+2. jrfjdm  
+3. tsaztg","1. szeaca  
+2. jomtfl  
+3. fefdaf","1. szeaca  
+2. jrfjdm  
+3. fefdaf","1. szeaca  
+2. jrfjdm  
+3. fefdaf"
+fwe,32768,17,175,175,ba8a4504d10a6ec633b54b147add49d00f6a2a4d7dc278b6a6f2f560f71370fb,"[""tecwpi"", ""kgidhv"", ""uaynqo""]","1. tecwpi  
+2. kgidhv  
+3. uaynqo","1. tecwpi  
+2. kgidhv  
+3. uaynqo  
+
+(Note: These are the most frequent coded words based on their occurrence in the text. The actual decoding or meaning of these words is not required for","1. tecwpi  
+2. kgidhv  
+3. uaynqo","1. tecwpi  
+2. kgidhv  
+3. evnqvg","1. tecwpi  
+2. kgidhv  
+3. uaynqo","1. tecwpi  
+2. kgidhv  
+3. uaynqo"
+fwe,32768,18,185,185,c4f2c30a8ab26f400d0a99d90d86169faffd2509830e178752b83e437f3c3170,"[""swnbtm"", ""jxzbdn"", ""tzjfkt""]","1. swnbtm  
+2. jxzbdn  
+3. tzjfkt","**swnbtm**, **jxzbdn**, **tzjfkt**.  
+
+These appear more often than any other coded words in the text.","**swnbtm**, **jxzbdn**, **tzjfkt**.  
+
+These appear more often than any other words in the text.","1. swnbtm  
+2. tzjfkt  
+3. jxzbdn","1. swnbtm  
+2. jxzbdn  
+3. tzjfkt","1. swnbtm  
+2. jxzbdn  
+3. tzjfkt"
+fwe,32768,19,195,195,06efe5a44ea450b5244af0e477e543dc97a041767b9f737dbb92bbf4d7b02c01,"[""tqadnt"", ""jtxrcl"", ""uueyzx""]","1. tqadnt  
+2. jtxrcl  
+3. uueyzx","1. **tqadnt**  
+2. **jtxrcl**  
+3. **uueyzx**  
+
+These words appear more frequently than any others in the text.","1. **tqadnt**  
+2. **jtxrcl**  
+3. **uueyzx**  
+
+These words appear more frequently than any others in the provided text.","1. tqadnt  
+2. jtxrcl  
+3. elfwwm","1. tqadnt  
+2. jtxrcl  
+3. joziug","1. tqadnt  
+2. jtxrcl  
+3. uueyzx"
+fwe,32768,20,205,205,59649c887bb64ab560a417697f1212f2f1edc376b3c0d132b49e27cdacc6a0b0,"[""rnngva"", ""houifz"", ""tazixd""]","1. rnngva  
+2. houifz  
+3. tazixd","1. rnngva  
+2. houifz  
+3. tazixd  
+
+These words appear more frequently than any others in the text.","1. rnngva  
+2. tazixd  
+3. houifz","1. rnngva  
+2. hlosjz  
+3. dowhod","1. rnngva  
+2. houifz  
+3. tazixd","1. rnngva  
+2. houifz  
+3. tazixd"
+fwe,32768,21,215,215,ad5f059c05c0b3e7d16fe4f52f40e62e6b2a1e5e59676d6df1ee528a100e75b4,"[""subyke"", ""jmgwor"", ""tkzhqa""]","1. subyke  
+2. jmgwor  
+3. tkzhqa","**subyke**, **jmgwor**, **tkzhqa**.  
+
+These words appear more frequently than any others in the text.","1. subyke  
+2. jmgwor  
+3. tkzhqa","1. subyke  
+2. jjaqpd  
+3. eonklb","1. subyke  
+2. jmgwor  
+3. eonklb","1. subyke  
+2. jmgwor  
+3. eonklb"
+fwe,32768,22,225,225,5b14399703a13f82f023723419b717a2310c441b7f2fc24473534774cc754d1b,"[""sztzor"", ""jcuuxy"", ""tvfuni""]","1. sztzor  
+2. jcuuxy  
+3. iwyvxg","1. sztzor  
+2. jcuuxy  
+3. tvfuni","1. sztzor  
+2. jcuuxy  
+3. tvfuni","1. sztzor  
+2. jcuuxy  
+3. elbhpi","1. sztzor  
+2. jcuuxy  
+3. iwyvxg","1. sztzor  
+2. jcuuxy  
+3. elbhpi"
+fwe,32768,23,235,235,b2d788fe288aa683c57a8e32df470c0382181b6d7d44bb6e4d24515e55a20b3a,"[""toducz"", ""khtkyf"", ""ujysmt""]","1. toducz  
+2. khtkyf  
+3. ujysmt","1. toducz  
+2. khtkyf  
+3. ujysmt  
+
+These words appear more frequently than any others in the text.","1. toducz  
+2. khtkyf  
+3. ujysmt","1. toducz  
+2. khtkyf  
+3. esfoht","1. toducz  
+2. khtkyf  
+3. ujysmt","1. toducz  
+2. khtkyf  
+3. esfoht"
+fwe,32768,24,245,245,83642e96a3fe003ad133e55ad9d5008501b9a2e5c66f4aa9431cb826e9cfb207,"[""trgxej"", ""jvytbk"", ""uisrsx""]","1. trgxej  
+2. jvytbk  
+3. jqrsnm","1. trgxej  
+2. jvytbk  
+3. uisrsx","1. trgxej  
+2. jvytbk  
+3. uisrsx","1. trgxej  
+2. euuwqf  
+3. jvytbk","1. trgxej  
+2. jvytbk  
+3. euuwqf","1. trgxej  
+2. jvytbk  
+3. euuwqf"
+fwe,32768,25,255,255,c3f0257958608a2b13c73c80ce8cf74ebfa62b8502922e42a61b7a8104bce42a,"[""txaklf"", ""kidzaj"", ""uxaujc""]","1. txaklf  
+2. kidzaj  
+3. kdtcrx","1. txaklf  
+2. kidzaj  
+3. kdtcrx  
+
+These words appear more frequently than any others in the text.","1. txaklf  
+2. kidzaj  
+3. uxaujc","1. txaklf  
+2. kidzaj  
+3. fetphx","1. txaklf  
+2. kidzaj  
+3. kdtcrx","1. txaklf  
+2. kidzaj  
+3. kdtcrx"
+fwe,32768,26,265,265,7b1e987c4ac532c7d73a6953367bf116682591180537deeb80ab4018fa58dda1,"[""toumwa"", ""jtivni"", ""upbklp""]","1. toumwa  
+2. jtivni  
+3. exazma","1. toumwa  
+2. jtivni  
+3. upbklp  
+
+These words appear more often than any others in the text.","1. toumwa  
+2. jtivni  
+3. upbklp","1. toumwa  
+2. jtivni  
+3. exazma","1. toumwa  
+2. jtivni  
+3. exazma","1. toumwa  
+2. jtivni  
+3. exazma"
+fwe,32768,27,275,275,8d4cf2f85c4818d5640c7f2004b837736cc05f64ae238512db583b8133311cef,"[""tiyrwu"", ""jsuugq"", ""uazjqs""]","1. tiyrwu  
+2. jsuugq  
+3. ejqzna","**tiyrwu**, **jsuugq**, **uazjqs**.  
+
+These appear more often than any other coded words in the text.","**tiyrwu**, **uazjqs**, **jsuugq**.  
+
+(Note: These are the most frequent words in the provided text, based on direct counting. The dots ""...."" are ignored as instructed.)","1. tiyrwu  
+2. jsuugq  
+3. ejqzna","1. tiyrwu  
+2. jsuugq  
+3. ejqzna","1. tiyrwu  
+2. jsuugq  
+3. ejqzna"
+fwe,32768,28,285,285,d7ed96d1a487af5e7146c5781ff7a25b6eab4ac5c6c93c1f343c93b991c9892c,"[""tdstab"", ""jnpdxt"", ""uijgpf""]","1. tdstab  
+2. jnpdxt  
+3. uijgpf","1. tdstab  
+2. jnpdxt  
+3. uijgpf  
+
+These words appear more frequently than any others in the text.","1. tdstab  
+2. jnpdxt  
+3. uijgpf","1. tdstab  
+2. dwoabx  
+3. jnpdxt","1. tdstab  
+2. jnpdxt  
+3. uijgpf","1. tdstab  
+2. jnpdxt  
+3. uijgpf"
+fwe,32768,29,295,295,64da25f067dcda2d9e24ce42982b60efcf1a4770bc514bd8f6987fed5df6d5c8,"[""swuveg"", ""jdgcod"", ""uafxtv""]","1. swuveg  
+2. jdgcod  
+3. ebcfpa","**swuveg**  
+**jdgcod**  
+**hnnwco**  
+
+These words appear more frequently than any others in the text.","1. swuveg  
+2. jdgcod  
+3. uafxtv","1. swuveg  
+2. jaylxb  
+3. ebcfpa","1. swuveg  
+2. jdgcod  
+3. ebcfpa","1. swuveg  
+2. jdgcod  
+3. ebcfpa"
+fwe,32768,30,305,305,5dbc4baa0a1d9ea958b17d1e573d071443a0e7c0b37e0a565e9eea29ca2a278a,"[""sxngak"", ""jhvmfo"", ""tsjxxn""]","1. sxngak  
+2. jhvmfo  
+3. tsjxxn","**sxngak**  
+**jhvmfo**  
+**tsjxxn**  
+
+These words appear more frequently than any others in the text.","1. sxngak  
+2. jhvmfo  
+3. tsjxxn","1. sxngak  
+2. jhvmfo  
+3. tsjxxn","1. sxngak  
+2. jhvmfo  
+3. tsjxxn","1. sxngak  
+2. jhvmfo  
+3. tsjxxn"
+fwe,32768,31,315,315,2e4baf02cd9af274d1a480c3ebe422351f345ba36c92d4c6104b80fd826c7749,"[""toagiu"", ""kafklq"", ""upresg""]","1. toagiu  
+2. kafklq  
+3. juxrfe","1. toagiu  
+2. kafklq  
+3. upresg  
+
+These words appear more frequently than any others in the text.","1. toagiu  
+2. kafklq  
+3. upresg","1. toagiu  
+2. kafklq  
+3. ejksxf","1. toagiu  
+2. kafklq  
+3. juxrfe","1. toagiu  
+2. kafklq  
+3. juxrfe"
+fwe,32768,32,325,325,248e277e2ca9a494932b8f54e8040cf3a7fbacdad8202965a7438fb927c21b89,"[""szyfph"", ""jjqbad"", ""twbtny""]","1. szyfph  
+2. jjqbad  
+3. twbtny","**szyfph**, **jgpnib**, **twbtny**.  
+
+These words appear more frequently than any others in the text.","1. ""jgpnib""  
+2. ""jjqbad""  
+3. ""szyfph""  
+
+These words appear more frequently than any others in the provided text.","1. szyfph  
+2. jjqbad  
+3. enyzld","1. szyfph  
+2. jjqbad  
+3. enyzld","1. szyfph  
+2. jjqbad  
+3. enyzld"
+fwe,32768,33,335,335,fe2a4f264c4d5e10eafe35ef2e3f87f9ca1623aa32b606b43480d357e0a14041,"[""udomsy"", ""ksgbxg"", ""uyqocf""]","1. udomsy  
+2. ksgbxg  
+3. uyqocf","1. udomsy  
+2. ksgbxg  
+3. uyqocf  
+
+These words appear more frequently than any others in the text.","1. udomsy  
+2. ksgbxg  
+3. uyqocf","1. udomsy  
+2. ksgbxg  
+3. eqykxx","1. udomsy  
+2. ksgbxg  
+3. uyqocf","1. udomsy  
+2. ksgbxg  
+3. eqykxx"
+fwe,32768,34,345,345,6fcc8d6d371acd54f3fa07598fd6679033ed776badb92c0251b13b0651b114c8,"[""swssor"", ""keomzq"", ""ubjicc""]","1. swssor  
+2. keomzq  
+3. jvgtqv","**swssor**  
+**keomzq**  
+**jvgtqv**  
+
+These words appear more frequently than any others in the text.","**swssor**, **keomzq**, **ubjicc**.  
+
+(Note: The dots ""...."" have been ignored as instructed.)","1. swssor  
+2. keomzq  
+3. emauej","1. swssor  
+2. keomzq  
+3. jvgtqv","1. swssor  
+2. keomzq  
+3. jvgtqv"
+fwe,32768,35,355,355,51dd98557272cb6b4b7ef827fd4f77f671196af00d50e1bce48823f56c3789e0,"[""txfdbo"", ""kxnoox"", ""uyyzet""]","1. txfdbo  
+2. kxnoox  
+3. uyyzet","1. txfdbo  
+2. kxnoox  
+3. uyyzet","1. txfdbo  
+2. kxnoox  
+3. uyyzet","1. txfdbo  
+2. kxnoox  
+3. flddvh","1. txfdbo  
+2. kxnoox  
+3. uyyzet","1. txfdbo  
+2. kxnoox  
+3. flddvh"
+fwe,32768,36,365,365,880a8c1f002e8cdf8d349e7da5018246addf2fcf1301886183af91c25bbb306e,"[""ukhnng"", ""jqhasl"", ""vkfdmo""]","1. ukhnng  
+2. jqhasl  
+3. ehcaxv","1. ukhnng  
+2. jqhasl  
+3. hymlcg  
+
+These words appear more frequently than any others in the text.","1. ukhnng  
+2. jqhasl  
+3. vkfdmo","1. ukhnng  
+2. jqhasl  
+3. ehcaxv","1. ukhnng  
+2. jqhasl  
+3. ehcaxv","1. ukhnng  
+2. jqhasl  
+3. ehcaxv"
+fwe,32768,37,375,375,6af77a2c42397882dc690431c8c59777c232376de81dd2f1563529ac81e25aaf,"[""tnkwhl"", ""jrmybz"", ""ukvkyo""]","1. tnkwhl  
+2. jrmybz  
+3. ukvkyo","**tnkwhl**, **jrmybz**, **ukvkyo**.  
+
+These words appear more frequently than any others in the text.","1. tnkwhl  
+2. jrmybz  
+3. ukvkyo","1. tnkwhl  
+2. ukvkyo  
+3. jrmybz","1. tnkwhl  
+2. jrmybz  
+3. ukvkyo","1. tnkwhl  
+2. jrmybz  
+3. ukvkyo"
+fwe,32768,38,385,385,2c8e5b0e6221e0e415f621e08ece2b780dd6412d50e62f1f0cf233a0e7a23a94,"[""tlxktr"", ""jjjljv"", ""umsklo""]","1. tlxktr  
+2. jjjljv  
+3. umsklo","1. tlxktr  
+2. jjjljv  
+3. jbjduz  
+
+These words appear more frequently than any others in the text.","1. tlxktr  
+2. jjjljv  
+3. umsklo","1. tlxktr  
+2. umsklo  
+3. jjjljv","1. tlxktr  
+2. jjjljv  
+3. umsklo","1. tlxktr  
+2. umsklo  
+3. jjjljv"
+fwe,32768,39,395,395,f983e0732dec96aaf2cd50bb8ca84f8333c38079b6bb2f672c1b5ca204f24b84,"[""ssrsnh"", ""iyurar"", ""tumbbj""]","1. ssrsnh  
+2. iyurar  
+3. tumbbj","**ssrsnh**  
+**tumbbj**  
+**iyurar**  
+
+These words appear more frequently than any others in the text.","1. ssrsnh  
+2. iyurar  
+3. tumbbj","1. ssrsnh  
+2. ecczig  
+3. iyurar","1. ssrsnh  
+2. ecczig  
+3. iyurar","1. ssrsnh  
+2. ecczig  
+3. iyurar"
+fwe,32768,40,405,405,0ea5d1e87c1a3ac6a23342b60c062670e392557149f362cc68720606f3870a69,"[""tipsgr"", ""jzdbvf"", ""ugcqsy""]","1. tipsgr  
+2. jzdbvf  
+3. ugcqsy","**tipsgr**, **jzdbvf**, **juvqqw**.  
+
+These words appear more often than any others in the text.","1. jzdbvf  
+2. ugcqsy  
+3. tipsgr","1. jzdbvf  
+2. tipsgr  
+3. ecjmqe","1. jzdbvf  
+2. tipsgr  
+3. ugcqsy","1. jzdbvf  
+2. tipsgr  
+3. ecjmqe"
+fwe,32768,41,415,415,2a133117749dfa74a0a6dc4859a765ccf0fb9c65e91e9c823b6d94ae456ad9c3,"[""twuqyi"", ""jsuzkm"", ""upvvfu""]","1. twuqyi  
+2. jsuzkm  
+3. upvvfu","1. twuqyi  
+2. jsuzkm  
+3. upvvfu  
+
+These words appear most often in the text, with ""twuqyi"" being the most frequent.","1. twuqyi  
+2. jsuzkm  
+3. hqxutb","1. twuqyi  
+2. upvvfu  
+3. jsuzkm","1. twuqyi  
+2. upvvfu  
+3. jsuzkm","1. twuqyi  
+2. upvvfu  
+3. jsuzkm"
+fwe,32768,42,425,425,d9c3ad426007bcbe7f830d226466b1e1aae49f6d4a2d104e87cc45d2cf4063b1,"[""tckmak"", ""jygkhy"", ""udkqvm""]","1. tckmak  
+2. jygkhy  
+3. ejfxig","**tckmak**, **jygkhy**, **jtjzvw**.  
+
+These appear more often than any other coded words in the text.","**tckmak**, **jygkhy**, **udkqvm**.","1. tckmak  
+2. jygkhy  
+3. ejfxig","1. tckmak  
+2. jygkhy  
+3. jtjzvw","1. tckmak  
+2. jygkhy  
+3. jtjzvw"
+fwe,32768,43,435,435,6aa1abac996afb62cca83bc57d6469f5772818fc8e8e1d2fd431dc5da7dcca11,"[""tizjbh"", ""jnzhdk"", ""ummayn""]","1. tizjbh  
+2. jnzhdk  
+3. ummayn","**tizjbh**, **jnzhdk**, **ummayn**.  
+
+These words appear more frequently than any others in the text.","**tizjbh**, **jnzhdk**, **ummayn**.","1. tizjbh  
+2. ummayn  
+3. jnzhdk","1. tizjbh  
+2. ummayn  
+3. jnzhdk","1. tizjbh  
+2. ummayn  
+3. jnzhdk"
+fwe,32768,44,445,445,7a62cf59a8f31f1ca7d8d777c8c82c27beb6af53fca06cb2d929a6016ba7cc54,"[""tlianu"", ""jkxzvm"", ""uphrjm""]","1. tlianu  
+2. jkxzvm  
+3. uphrjm","**tlianu**  
+**jkxzvm**  
+**uphrjm**  
+
+These three words appear more frequently than any others in the text.","**tlianu**, **jkxzvm**, **uphrjm**.","1. tlianu  
+2. jbkvkl  
+3. qnalgv  
+
+(Note: The dots ""..."" are ignored as instructed.)","1. tlianu  
+2. jkxzvm  
+3. uphrjm","1. tlianu  
+2. jkxzvm  
+3. elfryo"
+fwe,32768,45,455,455,17c43d1e6f7ff1ac8aaf4fa6f97616290f98229d25da130713e7ff8c2af49a7b,"[""tkghzr"", ""jpmanr"", ""ubuycj""]","1. tkghzr  
+2. jpmanr  
+3. ubuycj","**tkghzr**, **jpmanr**, **ubuycj**.  
+
+These words appear more frequently than any others in the text.","1. tkghzr  
+2. jpmanr  
+3. jhcqnh","1. tkghzr  
+2. ubuycj  
+3. jhcqnh","1. tkghzr  
+2. ubuycj  
+3. jpmanr","1. tkghzr  
+2. ubuycj  
+3. jpmanr"
+fwe,32768,46,465,465,0a3fcc30f3ed645f211b4627d36a4a8eb97a2cd66802619f479cf1de5eea5a56,"[""szedmo"", ""jprzwi"", ""udagtb""]","1. szedmo  
+2. jprzwi  
+3. egqapm","**szedmo**, **jprzwi**, **udagtb**.  
+
+These appear more often than any other coded words in the text.","**szedmo**, **jprzwi**, **udagtb**.  
+
+These three appear more frequently than any other words in the text.","1. szedmo  
+2. jprzwi  
+3. egqapm","1. szedmo  
+2. jprzwi  
+3. egqapm","1. szedmo  
+2. jprzwi  
+3. egqapm"
+fwe,32768,47,475,475,0a11e89bf64c0faf3fdfadf665bbef44303f91a9b05d0984a447c8e9401a9cbc,"[""trxvjq"", ""julrux"", ""uoyvxi""]","1. trxvjq  
+2. julrux  
+3. eohdal","1. **trxvjq**  
+2. **julrux**  
+3. **uoyvxi**  
+
+These words appear most often in the text, based on frequency analysis.","1. trxvjq  
+2. julrux  
+3. uoyvxi","1. trxvjq  
+2. eohdal  
+3. julrux","1. trxvjq  
+2. julrux  
+3. eohdal","1. trxvjq  
+2. julrux  
+3. eohdal"
+fwe,32768,48,485,485,045a1563093961f19bd25a752efcc6cbb07414b49b74b5360b946a5074fabe09,"[""tqobgz"", ""jjggcp"", ""urrhfw""]","1. tqobgz  
+2. jjggcp  
+3. eevhgp","1. tqobgz  
+2. jjggcp  
+3. eevhgp","1. tqobgz  
+2. jjggcp  
+3. urrhfw","1. tqobgz  
+2. jjggcp  
+3. eevhgp","1. tqobgz  
+2. jjggcp  
+3. eevhgp","1. tqobgz  
+2. jjggcp  
+3. eevhgp"
+fwe,32768,49,495,495,5702a98be9cc42af56ecb053f36fb9ef6ed30959ef4979f5d013cb372716970a,"[""tvbvkv"", ""iytxru"", ""uuanqh""]","1. tvbvkv  
+2. iytxru  
+3. iskfgq","**tvbvkv**, **iytxru**, **uanqh**.  
+
+These appear more frequently than any other coded words in the text.","1. tvbvkv  
+2. iytxru  
+3. uuanqh","1. tvbvkv  
+2. iytxru  
+3. dxdrqn","1. tvbvkv  
+2. iytxru  
+3. iskfgq","1. tvbvkv  
+2. iytxru  
+3. iskfgq"
+fwe,65536,0,5,5,8635fb74f63ecb86558970796129f451e053c20c6acaa69642c7f3953f735080,"[""ukwftf"", ""pzqqio"", ""yjxtqp""]","ukwftf, pzqqio, yjxtqp.","ukwftf, pzqqio, and yjxtqp.","ukwftf, pzqqio, and yjxtqp.","ukwftf, pzqqio, yjxtqp.","ukwftf, pzqqio, yjxtqp.","ukwftf, pzqqio, yjxtqp."
+fwe,65536,1,15,15,f58659bd83da00228fbe7b7dd7510f0f32f2c376d53657761198403a5d12f4f0,"[""uejpck"", ""pkqoqs"", ""ydwxuy""]","1. uejpck  
+2. pkqoqs  
+3. ydwxuy","1. uejpck  
+2. pkqoqs  
+3. ydwxuy","1. uejpck  
+2. ydwxuy  
+3. pkqoqs","1. uejpck  
+2. pkqoqs  
+3. ydwxuy","1. uejpck  
+2. pkqoqs  
+3. ydwxuy","1. uejpck  
+2. pkqoqs  
+3. ydwxuy"
+fwe,65536,2,25,25,06cf4ea7ac9bad778557f1a55cf1fdf5cbd596a70c128bfaae13c3ba1cd06ef4,"[""txxdhr"", ""pphetp"", ""xvubpp""]","txxdhr, xvubpp, pphetp.","txxdhr, pphetp, and xvubpp.","txxdhr, pphetp, and xvubpp.","txxdhr, pphetp, and xvubpp.","txxdhr, xvubpp, pphetp.","txxdhr, xvubpp, pphetp."
+fwe,65536,3,35,35,87bad1e1ddcd0e1011679781057c7a1e1de1d621f612d80aa1905ff9f57c1547,"[""ubxwfv"", ""qbkmke"", ""yatckg""]","1. ubxwfv  
+2. qbkmke  
+3. yatckg","1. ubxwfv  
+2. qbkmke  
+3. yatckg  
+
+These words appear more times than any others in the text.","1. ubxwfv  
+2. yatckg  
+3. qbkmke","1. ubxwfv  
+2. bxknai  
+3. qbkmke","1. ubxwfv  
+2. qbkmke  
+3. belcsp","1. ubxwfv  
+2. qbkmke  
+3. yatckg"
+fwe,65536,4,45,45,129c9ebe2851df3e926552510fb861bec774e65c2258b880642cf0d739ab4b86,"[""ufdqbs"", ""qcjzgc"", ""ybjift""]","1. ufdqbs  
+2. qcjzgc  
+3. ybjift","1. ufdqbs  
+2. qcjzgc  
+3. ybjift  
+
+These words appear more frequently than any others in the text.","1. ufdqbs  
+2. qcjzgc  
+3. ybjift","1. ufdqbs  
+2. qcjzgc  
+3. ybjift","1. ufdqbs  
+2. qcjzgc  
+3. ybjift","1. ufdqbs  
+2. qcjzgc  
+3. ybjift"
+fwe,65536,5,55,55,46e4d26afebf696fe2504ccb76a9a0838888023c2854574371de577eac77afc1,"[""uswalo"", ""qgihyz"", ""ykvbcl""]","1. uswalo  
+2. qgihyz  
+3. ykvbcl","**uswalo**  
+**ykvbcl**  
+**qgihyz**  
+
+These words appear more frequently than any others in the text.","1. uswalo  
+2. qgihyz  
+3. ykvbcl","1. uswalo  
+2. qgihyz  
+3. cbpsju","1. uswalo  
+2. qgihyz  
+3. bckjti","1. uswalo  
+2. qgihyz  
+3. bckjti"
+fwe,65536,6,65,65,76c472d15f8c916d9d072100875e0d8eb0d5a922ad594bd6220bbb605713734c,"[""twqxkz"", ""pivzdt"", ""yhdugb""]","1. yhdugb  
+2. twqxkz  
+3. pivzdt","1. **twqxkz**  
+2. **btzsvx**  
+3. **pivzdt**  
+
+These appear more frequently than any other coded word in the text.","1. twqxkz  
+2. pivzdt  
+3. yhdugb","1. yhdugb  
+2. twqxkz  
+3. pivzdt","1. twqxkz  
+2. pivzdt  
+3. yhdugb","1. yhdugb  
+2. twqxkz  
+3. pivzdt"
+fwe,65536,7,75,75,db3eaaf0c6f30a79c145b8c7180d3c0163e7779977ff2037bfb0d652d13b6ecf,"[""uhalsx"", ""pqtnss"", ""ymcsuk""]","1. uhalsx  
+2. ymcsuk  
+3. pqtnss","1. uhalsx  
+2. ymcsuk  
+3. pqtnss","1. uhalsx  
+2. ymcsuk  
+3. pqtnss","1. uhalsx  
+2. ymcsuk  
+3. bzgrhi","1. uhalsx  
+2. ymcsuk  
+3. pqtnss","1. uhalsx  
+2. pqtnss  
+3. ymcsuk"
+fwe,65536,8,85,85,9ddd2f00733a93a3a6e5d78c7639de01fbfba13b933e8d273c5a533b2f44fc3e,"[""ucetme"", ""ppcdsw"", ""xxyksh""]","1. ucetme  
+2. xxyksh  
+3. ppcdsw","1. **ucetme**  
+2. **xxyksh**  
+3. **pcdsw**  
+
+These words appear more frequently than any others in the text.","1. ucetme  
+2. xxyksh  
+3. ppcdsw","1. ucetme  
+2. ppcdsw  
+3. xxyksh","1. ucetme  
+2. ppcdsw  
+3. xxyksh","1. ucetme  
+2. ppcdsw  
+3. xxyksh"
+fwe,65536,9,95,95,1998fbef30030bb8f9a296dcbe070d23bce9acac2fe5169d45e4428eaee2228c,"[""tzafkw"", ""priqri"", ""xvszfk""]","1. tzafkw  
+2. priqri  
+3. xvszfk","1. tzafkw  
+2. xvszfk  
+3. priqri  
+
+These words appear more frequently than any others in the text.","1. tzafkw  
+2. priqri  
+3. xvszfk","1. tzafkw  
+2. priqri  
+3. bqxseu","1. tzafkw  
+2. priqri  
+3. xvszfk","1. tzafkw  
+2. priqri  
+3. xvszfk"
+fwe,65536,10,105,105,6c6ca64ff97d8442b23c00b6d84332125be79a7ed15f16fe698cf79b5cad761d,"[""twqsxt"", ""psqsoa"", ""xzdyzy""]","1. twqsxt  
+2. psqsoa  
+3. xzdyzy","1. twqsxt  
+2. psqsoa  
+3. xzdyzy  
+
+These words appear more frequently than any others in the text.","1. twqsxt  
+2. xzdyzy  
+3. psqsoa","1. twqsxt  
+2. psqsoa  
+3. bvptqy","1. twqsxt  
+2. psqsoa  
+3. xzdyzy","1. twqsxt  
+2. psqsoa  
+3. xzdyzy"
+fwe,65536,11,115,115,81b974efb81f5022e25fcd755fd0f199cec344eba5c58057c6ed0294d0389e53,"[""ttuqff"", ""ptgfpq"", ""ydbdht""]","1. ydbdht  
+2. ttuqff  
+3. ptgfpq","1. ttuqff  
+2. ptgfpq  
+3. ydbdht","1. ttuqff  
+2. ptgfpq  
+3. ydbdht","1. ydbdht  
+2. ttuqff  
+3. ptgfpq","1. ydbdht  
+2. ttuqff  
+3. ptgfpq","1. ydbdht  
+2. ttuqff  
+3. ptgfpq"
+fwe,65536,12,125,125,6fa9fea35cc2daf562279d36d6e89be590c4bce5791f36e699bd812500d7eee3,"[""unnaon"", ""pyglzv"", ""yfanmi""]","unnaon, pyglzv, and yfanmi.","unnaon, pyglzv, and yfanmi.","unnaon, yfanmi, and pyglzv.","unnaon, pyglzv, and bynhpi.","unnaon, pyglzv, and bbxkpf.","unnaon, pyglzv, and yfanmi."
+fwe,65536,13,135,135,b7124b459372fba906dc8263780583df234124c1a3bdd92dd20923a573f815a7,"[""trxdpg"", ""preleh"", ""xzrlci""]","1. trxdpg  
+2. preleh  
+3. xzrlci","1. trxdpg  
+2. preleh  
+3. xzrlci  
+
+These words appear more frequently than any others in the text.","1. trxdpg  
+2. preleh  
+3. xzrlci","1. preleh  
+2. trxdpg  
+3. xzrlci","1. trxdpg  
+2. preleh  
+3. bwawkk","1. trxdpg  
+2. preleh  
+3. bwawkk"
+fwe,65536,14,145,145,cc5d11b3638cb5ef6b5924e290cfca26f0c9dc056f60be7520c72255b0dc505f,"[""ugwrtf"", ""pwwoee"", ""xzljrx""]","1. ugwrtf  
+2. pwwoee  
+3. xzljrx","1. ugwrtf  
+2. pwwoee  
+3. ckxsqo","1. ugwrtf  
+2. xzljrx  
+3. pwwoee","1. ugwrtf  
+2. pwwoee  
+3. xzljrx","1. ugwrtf  
+2. pwwoee  
+3. xzljrx","1. ugwrtf  
+2. pwwoee  
+3. xzljrx"
+fwe,65536,15,155,155,8ffa354593881a65de60565d7a69ca25c87d0bc4f5afa5d57da9428e115508f3,"[""ubknaf"", ""pryxck"", ""ydxwol""]","ubknaf, pryxck, and ydxwol.","ubknaf, pryxck, ydxwol.","ubknaf, ydxwol, pryxck.","ubknaf, ydxwol, and pryxck.","ubknaf, pryxck, and ydxwol.","ubknaf, pryxck, ydxwol."
+fwe,65536,16,165,165,ff2182314952a0bdade72ec9de386901124167257942bf5df14fb2ea8262d765,"[""ubenxo"", ""pvzrvp"", ""ygwwjf""]","ubenxo, pvzrvp, and ygwwjf.","ubenxo, pvzrvp, and ygwwjf.","ubenxo, pvzrvp, and cmrkiz.","ubenxo, pvzrvp, and azaebj.","ubenxo, pvzrvp, and ygwwjf.","ubenxo, pvzrvp, and ygwwjf."
+fwe,65536,17,175,175,c4ceb727206f46e00fd3837bb2c297c1b2c9d5278439e64fad806e2fad7a9955,"[""uwggqu"", ""qbqsws"", ""yevkoe""]","1. uwggqu  
+2. qbqsws  
+3. yevkoe","1. **uwggqu**  
+2. **qbqsws**  
+3. **yevkoe**  
+
+These words appear most often in the text, with ""uwggqu"" being the most frequent.","1. uwggqu  
+2. qbqsws  
+3. yevkoe","1. uwggqu  
+2. qbqsws  
+3. ayldgx","1. uwggqu  
+2. qbqsws  
+3. yevkoe","1. uwggqu  
+2. qbqsws  
+3. yevkoe"
+fwe,65536,18,185,185,a09a91d7cb8b1d9b1b9e8ce1e1dd54210c075991e2ff69dc162ef38ad2d70d35,"[""ugnqxd"", ""qhrldx"", ""yidryf""]","ugnqxd, qhrldx, yidryf.","ugnqxd, yidryf, and qhrldx.","ugnqxd, qhrldx, yidryf.","ugnqxd, yidryf, qhrldx.","ugnqxd, qhrldx, and yidryf.","ugnqxd, qhrldx, and yidryf."
+fwe,65536,19,195,195,220be4a81a6c47d5d3839619628a638f9175e232aeba7397f485f3b6524c394d,"[""uegwpw"", ""qhmvlx"", ""yehfdi""]","1. yehfdi  
+2. uegwpw  
+3. qhmvlx","1. **uegwpw**  
+2. **qhmvlx**  
+3. **yehfdi**  
+
+These words appear more frequently than any others in the text.","1. qhmvlx  
+2. uegwpw  
+3. yehfdi","1. uegwpw  
+2. yehfdi  
+3. qhmvlx","1. yehfdi  
+2. uegwpw  
+3. qhmvlx","1. yehfdi  
+2. uegwpw  
+3. qhmvlx"
+fwe,65536,20,205,205,d2a4b700344e3514228398b80ff245a247a7416857121cd4ab0cf8c4aac0bde3,"[""ubhsgp"", ""psgkxi"", ""xvacse""]","1. psgkxi  
+2. ubhsgp  
+3. xvacse","1. psgkxi  
+2. ubhsgp  
+3. xvacse  
+
+These words appear more frequently than any others in the text.","1. psgkxi  
+2. ubhsgp  
+3. bdbzks","1. psgkxi  
+2. ubhsgp  
+3. xvacse","1. xvacse  
+2. psgkxi  
+3. ubhsgp","1. xvacse  
+2. psgkxi  
+3. ubhsgp"
+fwe,65536,21,215,215,c64c66c880e1d05edeb138c5f09c7bed4253649ea5ed3ccae3d906e65aa8275c,"[""ujakgv"", ""qddjyv"", ""yfbabh""]","yfbabh, ujakgv, and qddjyv.","yfbabh, ujakgv, and qddjyv.","yfbabh, ujakgv, and qddjyv.","yfbabh, qddjyv, and ujakgv.","yfbabh, ujakgv, and qddjyv.","yfbabh, ujakgv, and qddjyv."
+fwe,65536,22,225,225,792a3d8a5fad5d47e6839e89048072ff539a35dfc8f869beefd267a6e65f3fea,"[""ujharz"", ""pwobei"", ""yhdpyq""]","1. yhdpyq  
+2. pwobei  
+3. ujharz","1. ujharz  
+2. pwobei  
+3. yhdpyq  
+
+These words appear more frequently than any others in the text.","1. ujharz  
+2. pwobei  
+3. yhdpyq","1. yhdpyq  
+2. ujharz  
+3. pwobei","1. yhdpyq  
+2. pwobei  
+3. ujharz","1. yhdpyq  
+2. ujharz  
+3. pwobei"
+fwe,65536,23,235,235,d1e8c856ee9e19ec61140faf7a6d4bc3b3498d5d7b2281453db51e1c9625c0eb,"[""ugkfhh"", ""qavzfv"", ""ygdnfa""]","1. ugkfhh  
+2. qavzfv  
+3. ygdnfa","1. ugkfhh  
+2. qavzfv  
+3. ygdnfa","1. ugkfhh  
+2. qavzfv  
+3. ygdnfa","1. ugkfhh  
+2. qavzfv  
+3. cagsss","1. ugkfhh  
+2. qavzfv  
+3. ygdnfa","1. ugkfhh  
+2. qavzfv  
+3. ygdnfa"
+fwe,65536,24,245,245,9a956d2fd9585ff3b143f69a81a9173492d70fb0a17a7228a810bcff8af1065b,"[""ucmavi"", ""qfjtpp"", ""ycbkex""]","1. ucmavi  
+2. qfjtpp  
+3. ycbkex","1. ucmavi  
+2. qfjtpp  
+3. ycbkex","1. ucmavi  
+2. qfjtpp  
+3. ycbkex","1. ucmavi  
+2. qfjtpp  
+3. ycbkex","1. ucmavi  
+2. qfjtpp  
+3. ycbkex","1. ucmavi  
+2. qfjtpp  
+3. ycbkex"
+fwe,65536,25,255,255,8720fda6c92882bb1342b452ca50893be61d9eafa7c3f3e438556c3f3386500d,"[""ukrtlh"", ""qberoh"", ""xzgqic""]","1. ukrtlh  
+2. qberoh  
+3. xzgqic","1. ukrtlh  
+2. xzgqic  
+3. qberoh","1. ukrtlh  
+2. xzgqic  
+3. qberoh","1. ukrtlh  
+2. qberoh  
+3. xzgqic","1. ukrtlh  
+2. qberoh  
+3. xzgqic","1. ukrtlh  
+2. qberoh  
+3. xzgqic"
+fwe,65536,26,265,265,e2a9f9232200c50bd953f13f08588e9cd6ec1384a30ad6cfa5ad32c47e1484d2,"[""uiebwt"", ""qnskno"", ""yicoep""]","1. yicoep  
+2. uiebwt  
+3. qnskno","1. uiebwt  
+2. qnskno  
+3. btbznc  
+
+These words appear most often in the text, based on frequency analysis.","1. uiebwt  
+2. qnskno  
+3. yicoep","1. yiebwt  
+2. qnskno  
+3. yicoep","1. yicoep  
+2. uiebwt  
+3. qnskno","1. uiebwt  
+2. qnskno  
+3. yicoep"
+fwe,65536,27,275,275,0764241a86094826a9d2fa369d9cc308fc3622f455f58026a1d9dceeba44868b,"[""ufaouz"", ""qnudoa"", ""ygntea""]","1. ufaouz  
+2. qnudoa  
+3. ygntea","1. ufaouz  
+2. qnudoa  
+3. ygntea  
+
+These words appear more frequently than any others in the text.","1. qnudoa  
+2. ufaouz  
+3. clbngs","1. ufaouz  
+2. qnudoa  
+3. ygntea","1. ufaouz  
+2. qnudoa  
+3. ygntea","1. ufaouz  
+2. qnudoa  
+3. ygntea"
+fwe,65536,28,285,285,87045b2e37b7e9b4d306dfaf274817825a65bdc9d723d2777ad50b039b9b7d66,"[""tweyra"", ""pnnfcn"", ""yhbmfk""]","tweyra, pnnfcn, and yhbmfk.","tweyra, yhbmfk, and pnnfcn.","tweyra, pnnfcn, yhbmfk.","tweyra, pnnfcn, and bzazuk.","tweyra, pnnfcn, and yhbmfk.","tweyra, pnnfcn, and yhbmfk."
+fwe,65536,29,295,295,3f3286482f3e8b5a0b7c2e8b55f908ac6e73ce426dacad16ea83205d1b978acc,"[""uqntqu"", ""qfgqkk"", ""yoopas""]","uqntqu, qfgqkk, yoopas.","uqntqu, qfgqkk, and yoopas.","uqntqu, qfgqkk, and ccrkll.","uqntqu, qfgqkk, and yoopas.","uqntqu, qfgqkk, yoopas.","uqntqu, qfgqkk, and yoopas."
+fwe,65536,30,305,305,d5b1e15c7b60707ab96e81a2544fc5efa2e25067803e8f9de5aa18e83912c9fd,"[""ugegte"", ""pxkfns"", ""yjcuie""]","1. ugegte  
+2. pxkfns  
+3. yjcuie","1. ugegte  
+2. pxkfns  
+3. yjcuie","1. ugegte  
+2. pxkfns  
+3. yjcuie","1. ugegte  
+2. pxkfns  
+3. yjcuie","1. ugegte  
+2. pxkfns  
+3. yjcuie","1. ugegte  
+2. pxkfns  
+3. yjcuie"
+fwe,65536,31,315,315,969c56d3f9244f7045c07744a56b073f71e846004535c0a69ccf09de234346bf,"[""ucbcxq"", ""pvgqag"", ""xzcwgb""]","1. ucbcxq  
+2. pvgqag  
+3. xzcwgb","1. ucbcxq  
+2. xzcwgb  
+3. pvgqag","1. ucbcxq  
+2. pvgqag  
+3. xzcwgb","1. ucbcxq  
+2. xzcwgb  
+3. pvgqag","1. ucbcxq  
+2. xzcwgb  
+3. pvgqag","1. ucbcxq  
+2. pvgqag  
+3. xzcwgb"
+fwe,65536,32,325,325,20391dd8585eff2b238f8a4d7d982db64cb6a7cc782e0675f4147f200c2009c4,"[""txclio"", ""psseuw"", ""ydplqo""]","1. txclio  
+2. psseuw  
+3. ydplqo","1. txclio  
+2. psseuw  
+3. ydplqo","1. txclio  
+2. psseuw  
+3. ydplqo","1. txclio  
+2. psseuw  
+3. becnkf","1. txclio  
+2. psseuw  
+3. ydplqo","1. txclio  
+2. psseuw  
+3. ydplqo"
+fwe,65536,33,335,335,18407cb0ba7fe0ac0b856a912bfe0a49abacddb929f9d72c196db500eb88fea8,"[""uadjqs"", ""prdpef"", ""ycsppd""]","1. uadjqs  
+2. ycsppd  
+3. prdpef","1. uadjqs  
+2. ycsppd  
+3. prdpef","1. uadjqs  
+2. prdpef  
+3. ycsppd","1. uadjqs  
+2. ycsppd  
+3. bfbhpy","1. uadjqs  
+2. ycsppd  
+3. prdpef","1. uadjqs  
+2. ycsppd  
+3. prdpef"
+fwe,65536,34,345,345,4c15cdcd63cfda098b2dd3a8ad355218418bdae82c7565b6f35f1ee27270e57c,"[""uixqbk"", ""pkgoin"", ""ybddpa""]","uixqbk, ybddpa, and pkgoin.","uixqbk, ybddpa, and btkixw.","uixqbk, ybddpa, and btkixw.","uixqbk, pkgoin, and btkixw.","uixqbk, pkgoin, and ybddpa.","uixqbk, pkgoin, and ybddpa."
+fwe,65536,35,355,355,c2ba5e5ba7c0a5548d4a878db50cd864e19fb80f732c1bd7b6f96b7afdd092c3,"[""uogspu"", ""qopwae"", ""ylaiea""]","uogspu, qopwae, ylaiea.","uogspu, qopwae, and ylaiea.","uogspu, qopwae, ylaiea.","uogspu, qopwae, ylaiea.","uogspu, qopwae, ylaiea.","uogspu, qopwae, ylaiea."
+fwe,65536,36,365,365,8bc261c59b52fc870a5a2842937c0db876b5eebcebbf7e6841f06c70834a1db6,"[""uoqfrv"", ""qbeata"", ""ygxsco""]","1. uoqfrv  
+2. qbeata  
+3. ygxsco","1. uoqfrv  
+2. qbeata  
+3. ygxsco  
+
+These words appear more frequently than any others in the text.","1. uoqfrv  
+2. qbeata  
+3. ygxsco","1. uoqfrv  
+2. qbeata  
+3. ygxsco","1. uoqfrv  
+2. qbeata  
+3. ygxsco","1. uoqfrv  
+2. qbeata  
+3. ygxsco"
+fwe,65536,37,375,375,d6f6003f7f8abce25926c5f472d6e23fd1381bc53ea54ad2759b82b649496b47,"[""ueprwk"", ""poderi"", ""ydkowf""]","1. **ueprwk**  
+2. **poderi**  
+3. **ydkowf**","**ueprwk**  
+**bvyoxh**  
+**yqtlif**  
+
+These words appear more frequently than any others in the text.","1. **ueprwk**  
+2. **bvyoxh**  
+3. **dksjw**  
+
+(Note: These appear to be encoded forms of real words, likely representing ""the"", ""of"", and ""and","1. **ueprwk**  
+2. **poderi**  
+3. **bvyoxh**","1. ueprwk  
+2. poderi  
+3. ydkowf","1. ueprwk  
+2. poderi  
+3. bvyoxh"
+fwe,65536,38,385,385,bab6b808a035d961d6d20385e79c8654f0390603b6288d629b4389f3dd607e48,"[""ukjyzg"", ""pwjyfz"", ""ydbnlj""]","ukjyzg, pwjyfz, ydbnlj.","ukjyzg, pwjyfz, and ydbnlj.","ukjyzg, ydbnlj, and pwjyfz.","ukjyzg, ydbnlj, and pwjyfz.","ukjyzg, pwjyfz, ydbnlj.","ukjyzg, pwjyfz, and ydbnlj."
+fwe,65536,39,395,395,89f2e209aef20dbc43ceeeb874e60d21887e8b92ca94b081d16a3bf90cf12daf,"[""ugussu"", ""pyxxfv"", ""ybzplw""]","ugussu, pyxxfv, and ybzplw.","ugussu, pyxxfv, and ybzplw.","ugussu, pyxxfv, and ybzplw.","ugussu, pyxxfv, and buiicb.","ugussu, pyxxfv, and ybzplw.","ugussu, pyxxfv, and ybzplw."
+fwe,65536,40,405,405,5f2ffd25eca83f7cfe13460c81ec4bcb4e56b0ab0f370ce30bbc592f56b9ef57,"[""ubizis"", ""pubixd"", ""yebpfb""]","ubizis, pubixd, and brsnny.","ubizis, yebpfb, and pubixd.","ubizis, yebpfb, and pubixd.","ubizis, pubixd, and brsnny.","ubizis, pubixd, and brsnny.","ubizis, pubixd, and brsnny."
+fwe,65536,41,415,415,c68e456d83b0e2a0e8203b68827ecfccda258e0060204e0e81da14ea631330d1,"[""ucnnqj"", ""pwkqvn"", ""yfdbph""]","1. yfdbph  
+2. ucnnqj  
+3. pwkqvn","1. **ucnnqj**  
+2. **pwkqvn**  
+3. **yfdbph**  
+
+These appear more frequently than any other word in the text.","1. ucnnqj  
+2. pwkqvn  
+3. yfdbph","1. yfdbph  
+2. ucnnqj  
+3. pwkqvn","1. yfdbph  
+2. ucnnqj  
+3. pwkqvn","1. yfdbph  
+2. ucnnqj  
+3. pwkqvn"
+fwe,65536,42,425,425,9119fec29475c9794c927e18132dfa21e515a5f1dcccbdc4192751555ae8b439,"[""uatyge"", ""psxsqg"", ""yftkvp""]","1. uatyge  
+2. psxsqg  
+3. yftkvp","1. uatyge  
+2. psxsqg  
+3. yftkvp","1. uatyge  
+2. psxsqg  
+3. yftkvp","1. uatyge  
+2. psxsqg  
+3. yftkvp","1. uatyge  
+2. psxsqg  
+3. yftkvp","1. uatyge  
+2. psxsqg  
+3. yftkvp"
+fwe,65536,43,435,435,be9d1ef4df0557b75347f6f3a29284dcb76d5f067b915e260742879a1f1b6e1f,"[""ukzhdv"", ""pzyumz"", ""ylhtnd""]","ukzhdv, pzyumz, and ylhtnd.","ukzhdv, pzyumz, and ylhtnd.","ukzhdv, pzyumz, and ylhtnd.","ukzhdv, pzyumz, ylhtnd.","ukzhdv, pzyumz, and ylhtnd.","ukzhdv, pzyumz, and ylhtnd."
+fwe,65536,44,445,445,bdba1e6d15a90543b746151a6da8baf6b4a9d9285be940c11514922b7dc0d9ed,"[""trytbs"", ""prpodd"", ""ygmgat""]","prpodd, trytbs, and bysqfi.","prpodd, trytbs, and ygmgat.","prpodd, trytbs, and ygmgat.","prpodd, trytbs, and bysqfi.","prpodd, trytbs, and bysqfi.","prpodd, trytbs, and bysqfi."
+fwe,65536,45,455,455,aa8f6d53abcd1b45db254b538805424c0d50cd9d3bd21302438b41438629bd0f,"[""tphdiv"", ""pjeuiv"", ""ybcebw""]","1. pjeuiv  
+2. tphdiv  
+3. ybcebw","1. **pjeuiv**  
+2. **tphdiv**  
+3. **ybcebw**  
+
+These words appear more frequently than any others in the text.","1. pjeuiv  
+2. tphdiv  
+3. ybcebw","1. pjeuiv  
+2. tphdiv  
+3. ybcebw","1. pjeuiv  
+2. tphdiv  
+3. ybcebw","1. pjeuiv  
+2. tphdiv  
+3. ybcebw"
+fwe,65536,46,465,465,d3a3abd0facc41acae838e89bc61246841abad85504aa94b422f65c83903ba6f,"[""ufhcue"", ""pwaydh"", ""ybujzz""]","1. ufhcue  
+2. ybujzz  
+3. pwaydh","1. ufhcue  
+2. pwaydh  
+3. ybujzz  
+
+These words appear more frequently than any others in the text.","1. ufhcue  
+2. ybujzz  
+3. pwaydh","1. ufhcue  
+2. ybujzz  
+3. pwaydh","1. ufhcue  
+2. ybujzz  
+3. pwaydh","1. ufhcue  
+2. ybujzz  
+3. pwaydh"
+fwe,65536,47,475,475,2d4e49c33f32ce001c7d28c28165468fe0839c58ab9a1c7d93de8e6ad3feb906,"[""ufqrqb"", ""qdohfy"", ""xvdaso""]","ufqrqb, xvdaso, and cczkbd.","ufqrqb, xvdaso, and csozht.","ufqrqb, xvdaso, and csozht.","ufqrqb, qdohfy, and cczkbd.","ufqrqb, xvdaso, and cczkbd.","ufqrqb, qdohfy, and xvdaso."
+fwe,65536,48,485,485,884934e390be7705b55f601495c56f37ea54f5bcb022897a55aa5962f06ed82d,"[""uotgmy"", ""qclzeb"", ""ydqkvm""]","1. uotgmy  
+2. qclzeb  
+3. ydqkvm","1. uotgmy  
+2. qclzeb  
+3. ydqkvm  
+
+These words appear more frequently than any others in the text.","1. uotgmy  
+2. qclzeb  
+3. ydqkvm","1. uotgmy  
+2. qclzeb  
+3. ydqkvm","1. uotgmy  
+2. qclzeb  
+3. ydqkvm","1. uotgmy  
+2. qclzeb  
+3. ydqkvm"
+fwe,65536,49,495,495,b332ed2aa5431a1e1bc120a1fe2a09880952182f73021cec559c13744f149895,"[""uelcgo"", ""ptihcp"", ""ybslau""]","1. ybslau  
+2. uelcgo  
+3. ptihcp","1. ybslau  
+2. uelcgo  
+3. ptihcp","1. uelcgo  
+2. ptihcp  
+3. ybslau","1. ybslau  
+2. uelcgo  
+3. ptihcp","1. ybslau  
+2. uelcgo  
+3. ptihcp","1. ybslau  
+2. uelcgo  
+3. ptihcp"
+fwe,131072,0,5,5,5cf213f108e3f0402fd99fa318041df8f390c044d2b1db33cde5b19eeeb73243,"[""ptmmtw"", ""zmoyrz"", ""bsxdtg""]","1. ptmmtw  
+2. zmoyrz  
+3. zbwbcv","1. ""ptmmtw""  
+2. ""zmoyrz""  
+3. ""bsxdtg""  
+
+These words appear more frequently than any others in the text.","1. ""ptmmtw""  
+2. ""zmoyrz""  
+3. ""jgdmur""  
+
+These words appear more frequently than any others in the provided text.","1. ptmmtw  
+2. zbwbcv  
+3. deurgc","1. ptmmtw  
+2. zmoyrz  
+3. jgdmur","1. ptmmtw  
+2. zmoyrz  
+3. bsxdtg"
+fwe,131072,1,15,15,ecb09cdbd0158a78b4acd2c77c5fb028b3b6a75e13ed83418543cead6e2034a9,"[""qgosqc"", ""zkffnb"", ""bpkzhb""]","qgosqc, zkffnb, and bpkzhb.","qgosqc, zkffnb, and twgkam.","qgosqc, zkffnb, and bpkzhb.","qgosqc, zkffnb, and diiplg.","qgosqc, zkffnb, and jxzjmq.","qgosqc, zkffnb, and bpkzhb."
+fwe,131072,2,25,25,1b409218f58fb623eca93da71d9e6956d187961047f6f8a64db1d8d79c4908f2,"[""qewuol"", ""zlabyg"", ""bsmuii""]","qewuol, zlabyg, and yzodbm.","qewuol, zlabyg, and bsmuii.","qewuol, zlabyg, and bsmuii.","qewuol, zlabyg, and jwbnbr.","qewuol, zlabyg, and inymjn.","qewuol, zlabyg, and yzodbm."
+fwe,131072,3,35,35,cd876509c32470a5b9a66d2807944055e31afbb3fd42ebe72141b8f311692c87,"[""qdycgt"", ""zluwzl"", ""bulpxo""]","zluwzl, qdycgt, and jnxxkp.","zluwzl, qdycgt, and bulpxo.","zluwzl, qdycgt, and tykxda.","zluwzl, qdycgt, and tykxda.","zluwzl, qdycgt, and jnxxkp.","zluwzl, qdycgt, and jnxxkp."
+fwe,131072,4,45,45,04894acbfb381b90dd19a8d0d966a4adfe52504c8a1e57a790430d02c3f6d0fe,"[""pswlof"", ""zjuvhj"", ""bxjxdj""]","1. pswlof  
+2. zjuvhj  
+3. ywrmmu","1. ""swlof""  
+2. ""zjuvhj""  
+3. ""bxjxdj""  
+
+These appear more frequently than any other word in the text.","1. zjuvhj  
+2. pswlof  
+3. bxjxdj","1. pswlof  
+2. zjuvhj  
+3. bxjxdj","1. pswlof  
+2. zjuvhj  
+3. ywrmmu","1. pswlof  
+2. zjuvhj  
+3. trrgfc"
+fwe,131072,5,55,55,500ae6a5598dc7f7256f1ec84d7bdfca03188ccdbb6d2535676d84bf0f9798f4,"[""pzliwy"", ""znzkfu"", ""bnuqkn""]","1. pzliwy  
+2. znzkfu  
+3. bnuqkn","1. znzkfu  
+2. bnuqkn  
+3. pzliwy  
+
+These words appear more frequently than any others in the text.","1. znzkfu  
+2. pzliwy  
+3. jqayip","1. pzliwy  
+2. zcisaa  
+3. bnuqkn","1. tummfk  
+2. pzliwy  
+3. bnuqkn","1. pzliwy  
+2. znzkfu  
+3. bnuqkn"
+fwe,131072,6,65,65,cc2c35789a2ea6b5934d422e0416f105d8a84b5857b9170ef922b4d2e35e0366,"[""pwmgvy"", ""zkwjjh"", ""bniigp""]","pwmgvy, zkwjjh, and bniigp.","pwmgvy, zkwjjh, and yydili.","pwmgvy, zkwjjh, and jkbjop.","pwmgvy, zkwjjh, and yydili.","pwmgvy, zkwjjh, and bniigp.","pwmgvy, zkwjjh, and bniigp."
+fwe,131072,7,75,75,e5ba270c01da182c2f515fa304d17e27c39004007145e528e27dd35fb6651c0c,"[""phboai"", ""zjrgpo"", ""bnsgol""]","zjrgpo, phboai, and bnsgol.","zjrgpo, phboai, and yxjnjr.","zjrgpo, phboai, and yxjnjr.","zjrgpo, phboai, and tovubz.","zjrgpo, phboai, and yxjnjr.","zjrgpo, phboai, and yxjnjr."
+fwe,131072,8,85,85,30979ee4dd8df465bdc4f578c823fc7d2bd5d4690d1d9761e0c9b5e3ef5398a2,"[""pwjhdx"", ""zkgjkq"", ""btlayp""]","zkgjkq, yxywlp, and pwjhdx.","zkgjkq, pwjhdx, and yxywlp.","zkgjkq, pwjhdx, and yxywlp.","zkgjkq, yxywlp, and pwjhdx.","zkgjkq, yxywlp, and pwjhdx.","zkgjkq, pwjhdx, and yxywlp."
+fwe,131072,9,95,95,7ed723fcaf1905d2380ce235f986040198483cedf5d0aed8667630d86c2c75b1,"[""pseqip"", ""zndtmx"", ""btawju""]","pseqip, zndtmx, and jkzvua.","pseqip, zndtmx, and tqqpsf.","pseqip, zndtmx, and jkzvua.","pseqip, zndtmx, and tqqpsf.","pseqip, zndtmx, and yzuhfz.","pseqip, zndtmx, and yzuhfz."
+fwe,131072,10,105,105,08fe817bb59760634fe8df69dff8614a84e5497cf9eb0067b18cb09e1c8c02d1,"[""pohgpe"", ""zlfacx"", ""buqftk""]","zlfacx, pohgpe, and yzdeba.","zlfacx, pohgpe, and buqftk.","zlfacx, pohgpe, and buqftk.","zlfacx, pohgpe, and woficq.","zlfacx, pohgpe, and yzdeba.","zlfacx, pohgpe, and yzdeba."
+fwe,131072,11,115,115,fe5b3238bf2729c05a83ac99a123920ae19d3d701bb9e0810961c9e0a98d4285,"[""pzfhbc"", ""zlzuqs"", ""bqjgho""]","zlzuqs, pzfhbc, and jrdgyh.","zlzuqs, pzfhbc, and ijqzve.","zlzuqs, pzfhbc, and jrdgyh.","zlzuqs, pzfhbc, and djkwgu.","zlzuqs, pzfhbc, and djkwgu.","zlzuqs, pzfhbc, and zakrii."
+fwe,131072,12,125,125,b8668f8fbf126b8cd1a1ac0b2844e810dd013b3008d8aea90eceb217b9011333,"[""povxlu"", ""zhmyar"", ""btsocn""]","**zhmyar**, **btsocn**, and **ytnzdf**.","**tsfbbq**, **zhmyar**, and **jkbdfz**.","**btsocn**, **ytnzdf**, and **zhmyar**.","**povxlu**, **ytnzdf**, and **btsocn**.","**povxlu**, **ytnzdf**, and **btsocn**.","**povxlu**, **zhmyar**, and **btsocn**."
+fwe,131072,13,135,135,cedb07c0cad1b8e0b7fdd2cd5541fe689f533a96ce54dc8d327dd1ca9fd4bf6c,"[""qempve"", ""zmangg"", ""brkepi""]","zmangg, qempve, and zboolk.","zmangg, qempve, and zboolk.","zmangg, qempve, and zboolk.","zmangg, qempve, and duuqal.","zmangg, qempve, and brkepi.","zmangg, qempve, and brkepi."
+fwe,131072,14,145,145,12ee0359c490f584622a71b65a8dbecb3da588ad46759203d05b65e6824d22b9,"[""plnheb"", ""zkkjtx"", ""bovnwc""]","plnheb, zkkjtx, and zabzrq.","plnheb, zkkjtx, and bovnwc.","plnheb, zkkjtx, and nqchya.","plnheb, zkkjtx, and deafkn.","plnheb, zkkjtx, and tztddo.","plnheb, zkkjtx, and zabzrq."
+fwe,131072,15,155,155,7be06d05397d50561ed4671c0520f4ed790d0905c7dcf0ffd9edb35e95d4bfad,"[""qebpdl"", ""zkrmif"", ""bqkwjp""]","qebpdl, zkrmif, and bqkwjp.","qebpdl, zkrmif, and yznfkx.","qebpdl, zkrmif, and yznfkx.","qebpdl, zkrmif, and tvomvl.","qebpdl, zkrmif, and yznfkx.","qebpdl, zkrmif, and yznfkx."
+fwe,131072,16,165,165,c874d133b368f55bcffb1627e2f730c3ad8bcf3476e6f020632579c20d436d55,"[""qevyeu"", ""zlccbn"", ""brkhlf""]","1. qevyeu  
+2. zlccbn  
+3. brkhlf","1. **qevyeu**  
+2. **zlccbn**  
+3. **brkhlf**  
+
+These appear more times than any other word in the text.","1. zlccbn  
+2. qevyeu  
+3. brkhlf","1. qevyeu  
+2. zlccbn  
+3. ukgzzh","1. qevyeu  
+2. zlccbn  
+3. brkhlf","1. qevyeu  
+2. zlccbn  
+3. brkhlf"
+fwe,131072,17,175,175,0dd8317bad166f6faa6cd019bb0558c7733ed016ad00d9adb930adf4f8cc4a09,"[""piwsrk"", ""zjngua"", ""brauvi""]","1. zjngua  
+2. piwsrk  
+3. yxooeo","1. zjngua  
+2. piwsrk  
+3. yxooeo  
+
+These words appear more times than any others in the text.","1. zjngua  
+2. hziiqv  
+3. piwsrk","1. piwsrk  
+2. zjngua  
+3. tpebiq","1. piwsrk  
+2. zjngua  
+3. yxooeo","1. piwsrk  
+2. zjngua  
+3. yxooeo"
+fwe,131072,18,185,185,568e83d91d218acfc9e4e26442d5ec7dd1029d9f22bd2d4b193a949447a594b2,"[""pypyrw"", ""zkhtiq"", ""blxzgk""]","pypyrw, zkhtiq, and blxzgk.","pypyrw, zkhtiq, and blxzgk.","pypyrw, zkhtiq, and blxzgk.","pypyrw, zkhtiq, and ubeeju.","pypyrw, zkhtiq, and blxzgk.","pypyrw, zkhtiq, and blxzgk."
+fwe,131072,19,195,195,85252cf1d863fb7cc617d9acbf88208d1cf7769b4a207a91a5d0c44d5e58fcf8,"[""qbsgpm"", ""zkndgn"", ""bvajgs""]","1. qbsgpm  
+2. zkndgn  
+3. bvajgs","1. qbsgpm  
+2. zkndgn  
+3. bvajgs","1. qbsgpm  
+2. zkndgn  
+3. bvajgs","1. qbsgpm  
+2. zkndgn  
+3. ucaxkf","1. qbsgpm  
+2. zkndgn  
+3. bvajgs","1. qbsgpm  
+2. zkndgn  
+3. bvajgs"
+fwe,131072,20,205,205,c66736a9a0d6169781cad0b881039b0b3023548b0bfd65b104e2d3c5ebcadcee,"[""qcxjvs"", ""zmbpmm"", ""borluh""]","1. qcxjvs  
+2. zmbpmm  
+3. borluh","1. zmbpmm  
+2. qcxjvs  
+3. zchkjq  
+
+These appear more times than any other word in the text.","1. qcxjvs  
+2. zmbpmm  
+3. zchkjq","1. tzgrig  
+2. qcxjvs  
+3. ddhnse","1. qcxjvs  
+2. zmbpmm  
+3. jwvuhu","1. qcxjvs  
+2. zmbpmm  
+3. tzgrig"
+fwe,131072,21,215,215,9936d997b15e9b624661bd0f0644b56c9c496fcb53408485deac63a4109a2116,"[""qfkayl"", ""zkiihe"", ""bviehe""]","1. qfkayl  
+2. zkiihe  
+3. yylwkw","1. qfkayl  
+2. yylwkw  
+3. zkiihe","1. qfkayl  
+2. zkiihe  
+3. yylwkw","1. qfkayl  
+2. yylwkw  
+3. zkiihe","1. qfkayl  
+2. zkiihe  
+3. yylwkw","1. qfkayl  
+2. yylwkw  
+3. zkiihe"
+fwe,131072,22,225,225,f07532592292a7326ce835d3f21856218162a698eead9cf3f7f9ea65480ede3d,"[""prmhuy"", ""zhoqfw"", ""boeubm""]","prmhuy, zhoqfw, and yvsizb.","prmhuy, zhoqfw, and yvsizb.","prmhuy, zhoqfw, and yvsizb.","prmhuy, zhoqfw, and tptayf.","prmhuy, yvsizb, and zhoqfw.","prmhuy, zhoqfw, and yvsizb."
+fwe,131072,23,235,235,3e61fe883d90831a99026ffe79e645e8d94a64ac3690403ed4835846efd2302e,"[""pfztpl"", ""ziylgz"", ""bjybxq""]","pfztpl, ziylgz, and bjybxq.","pfztpl, yxmnvq, and bjybxq.","pfztpl, ziylgz, and yxmnvq.","pfztpl, yxmnvq, and tmliiv.","pfztpl, yxmnvq, and bjybxq.","pfztpl, yxmnvq, and bjybxq."
+fwe,131072,24,245,245,25a56729f3c063fb07e742c1b49a32db868710d7f21e16976bf8f6c49b74162e,"[""qemlic"", ""zlspnw"", ""bukbao""]","qemlic, zlspnw, and yztqtq.","qemlic, zlspnw, and yztqtq.","qemlic, zlspnw, and yztqtq.","qemlic, zlspnw, and djquju.","qemlic, zlspnw, and jidgrk.","qemlic, zlspnw, and uhdxaq."
+fwe,131072,25,255,255,76d08634ce288cf28f02d22991f97481df1b9b9c4e0797dd2db3e36703e7c713,"[""qbhryh"", ""zgxwci"", ""bpzmck""]","zgxwci, qbhryh, and bpzmck.","zgxwci, qbhryh, and bpzmck.","zgxwci, qbhryh, and yshobr.","zgxwci, qbhryh, and deiyhx.","zgxwci, qbhryh, and yshobr.","zgxwci, qbhryh, and yshobr."
+fwe,131072,26,265,265,41a1b1827a33edb2cf20f235985f2c939fa2f105735d65c6a793b78da7625dac,"[""ppukoo"", ""znasfk"", ""bpgqvg""]","1. ppukoo  
+2. znasfk  
+3. bpgqvg","1. znasfk  
+2. bpgqvg  
+3. jgshwo  
+
+These words appear more times than any others in the text.","1. znasfk  
+2. bpgqvg  
+3. jgshwo","1. ppukoo  
+2. znasfk  
+3. zcgahq","1. ppukoo  
+2. zcgahq  
+3. jgshwo","1. ppukoo  
+2. znasfk  
+3. bpgqvg"
+fwe,131072,27,275,275,b3dd9a3cba92604942be8dcb2981647b114be10a356f912b8d6c46408e98edb7,"[""qefhfn"", ""zlggkr"", ""btpovx""]","1. zlggkr  
+2. qefhfn  
+3. btpovx","**qefhfn**  
+**zlggkr**  
+**yyyntd**  
+
+These words appear more times than any others in the text.","1. qefhfn  
+2. zlggkr  
+3. btpovx","1. zlggkr  
+2. qefhfn  
+3. wnjweq","1. zlggkr  
+2. qefhfn  
+3. yyyntd","1. zlggkr  
+2. qefhfn  
+3. btpovx"
+fwe,131072,28,285,285,a84f819e6a68237fdb082838ecc1994c52ae19b50fde96aaa975d7cd74558020,"[""pwpjiw"", ""zkincz"", ""brfbtj""]","1. pwpjiw  
+2. zkincz  
+3. yxrmzt","1. pwpjiw  
+2. zkincz  
+3. yxrmzt","1. pwpjiw  
+2. zkincz  
+3. yxrmzt","1. pwpjiw  
+2. zkincz  
+3. yxrmzt","1. pwpjiw  
+2. yxrmzt  
+3. zkincz","1. pwpjiw  
+2. zkincz  
+3. yxrmzt"
+fwe,131072,29,295,295,5be24252d0a1f684a80229f2aafd2c1da92ee4e331e2c198fc8e1f8096e8688b,"[""pxarml"", ""zlhvzx"", ""bpgndk""]","1. pxarml  
+2. zlhvzx  
+3. bpgndk","1. **pxarml**  
+2. **yxsmp**  
+3. **bpgndk**  
+
+(Note: The actual frequency analysis of the provided text is not fully shown here, but based on the pattern and repetition in","1. pxarml  
+2. zlhvzx  
+3. bpgndk","1. pxarml  
+2. zlhvzx  
+3. bpgndk","1. pxarml  
+2. zlhvzx  
+3. bpgndk","1. pxarml  
+2. zlhvzx  
+3. bpgndk"
+fwe,131072,30,305,305,36a7f4da3326edb4a8d7b365625c8dc9a9a4872d0e23e414e8900af712aaf7ad,"[""qecywj"", ""zkqico"", ""bxavvj""]","qecywj, bxavvj, and zkqico.","qecywj, zkqico, and yvrxzp.","qecywj, zkqico, and yvrxzp.","qecywj, tzlzsw, and drriqi.","qecywj, bxavvj, and tzlzsw.","qecywj, bxavvj, and tzlzsw."
+fwe,131072,31,315,315,fee90fae60b0f2f172cf871e10f16fa5dae79d6e17c5c8efc7b8f69d880ed5dc,"[""pqyhvh"", ""zlwazm"", ""btphon""]","zlwazm, yuuvkq, and pqyhvh.","zlwazm, pqyhvh, and tznyrg.","zlwazm, yuuvkq, and pqyhvh.","zlwazm, pqyhvh, and yuuvkq.","zlwazm, yuuvkq, and pqyhvh.","zlwazm, yuuvkq, and pqyhvh."
+fwe,131072,32,325,325,759072386d2381cb18813e79dcd12813b6d60b86675b1fe3103f8b4b0034239c,"[""qdklle"", ""zhtpfg"", ""bxmyxj""]","qdklle, bxmyxj, and zhtpfg.","qdklle, zhtpfg, and bxmyxj.","qdklle, zhtpfg, and bxmyxj.","qdklle, yvtrua, and dsbjwk.","qdklle, bxmyxj, and zhtpfg.","qdklle, zhtpfg, and bxmyxj."
+fwe,131072,33,335,335,87c7321dc9785ea5eda533b0ca94743af15e64f8c3420f43affecb0a8e207f34,"[""piuedz"", ""zldcjb"", ""bngpat""]","piuedz, zldcjb, and yzazft.","piuedz, zldcjb, and yzazft.","piuedz, zldcjb, and yzazft.","piuedz, zldcjb, and yzazft.","piuedz, zldcjb, and yzazft.","piuedz, zldcjb, and yzazft."
+fwe,131072,34,345,345,b72c315acc052671fe1568bf678ed052f806594a311fa8a21f8f63e05cb15cb6,"[""qeajcc"", ""zpffho"", ""bxsjxi""]","1. qeajcc  
+2. zpffho  
+3. bxsjxi","**qeajcc**  
+**npjjcf**  
+**zimmmm**  
+
+(Note: The frequency is based on direct word count in the provided text. ""qeajcc"" appears most frequently, followed by ""npjjcf""","1. zpffho  
+2. bxsjxi  
+3. qeajcc","1. qeajcc  
+2. zpffho  
+3. bxsjxi","1. qeajcc  
+2. zpffho  
+3. bxsjxi","1. qeajcc  
+2. zpffho  
+3. bxsjxi"
+fwe,131072,35,355,355,1a6b9ee190bda716fd829d7bc444071ca008f12c7982f2eed5f7b1ac45037234,"[""qfcvkd"", ""zliaqr"", ""bwlkcv""]","1. qfcvkd  
+2. zliaqr  
+3. bwlkcv","1. qfcvkd  
+2. zliaqr  
+3. yzmcns  
+
+These words appear most often in the text, based on frequency analysis.","1. zliaqr  
+2. qfcvkd  
+3. bwlkcv","1. qfcvkd  
+2. zliaqr  
+3. tyisoe","1. qfcvkd  
+2. zliaqr  
+3. bwlkcv","1. qfcvkd  
+2. zliaqr  
+3. bwlkcv"
+fwe,131072,36,365,365,eba8a7d21c7d3fe3a5e02af731c2e6cd8036f6397478fe4f620a95c8db6f3fc9,"[""pgezvo"", ""zgqrsk"", ""blbvlg""]","pgezvo, zgqrsk, and blbvlg.","pgezvo, ytxrzd, and blbvlg.","pgezvo, zgqrsk, and tkyhpi.","pgezvo, ytxrzd, and dicgoy.","pgezvo, ytxrzd, and blbvlg.","pgezvo, ytxrzd, and blbvlg."
+fwe,131072,37,375,375,555b9c6fb853de03ec4bde82ace417feebdbe75a0e5777b72290e505489e03de,"[""prjxse"", ""zirscd"", ""brglql""]","zirscd, prjxse, and ytydir.","zirscd, prjxse, and ytydir.","zirscd, prjxse, and ytydir.","zirscd, prjxse, and ytydir.","zirscd, prjxse, and ytydir.","zirscd, prjxse, and ytydir."
+fwe,131072,38,385,385,b69e27c9752c700644d687b0c87cbc70ce6e3ff40edf5966d5d8f6a20347240b,"[""psspyx"", ""zmbaju"", ""brushy""]","psspyx, zmbaju, and yzvoxc.","psspyx, zmbaju, and yzvoxc.","psspyx, zmbaju, and yzvoxc.","psspyx, zmbaju, and tuaepj.","psspyx, zmbaju, and yzvoxc.","psspyx, zmbaju, and yzvoxc."
+fwe,131072,39,395,395,eb942367fb3d336e6f25eae8e74a56b2ec3b4c7868f069e8ee9f2ce5b445e99f,"[""pxczyh"", ""zhmkwe"", ""bnzeyh""]","pxczyh, zhmkwe, and bnzeyh.","pxczyh, ywmeqg, and bnzeyh.","pxczyh, zhmkwe, and ywmeqg.","pxczyh, ywmeqg, and dldlgz.","pxczyh, ywmeqg, and zhmkwe.","pxczyh, ywmeqg, and zhmkwe."
+fwe,131072,40,405,405,5f32a1e920f39d480048d85bbd7a0749cfa64bd62969dfd8de2c559f6350c22d,"[""qbjcol"", ""ziovwz"", ""bvazrh""]","ziovwz, qbjcol, and ytdxqi.","ziovwz, qbjcol, and ytdxqi.","ziovwz, qbjcol, and ytdxqi.","ziovwz, qbjcol, and ytdxqi.","ziovwz, qbjcol, and ytdxqi.","ziovwz, qbjcol, and ytdxqi."
+fwe,131072,41,415,415,dffa01b00dfd441768220d7de9c1300172327477e796d264a1b0a9aaf69338c6,"[""qmdtpq"", ""zhcfjr"", ""cbkyjb""]","1. qmdtpq  
+2. zhcfjr  
+3. cbkyjb","**qmdtpq**  
+**zhcfjr**  
+**cbkyjb**  
+
+These appear more times than any other word in the text.","1. qmdtpq  
+2. zhcfjr  
+3. jykibw","1. qmdtpq  
+2. yxkeva  
+3. cbkyjb","1. qmdtpq  
+2. yxkeva  
+3. cbkyjb","1. qmdtpq  
+2. yxkeva  
+3. cbkyjb"
+fwe,131072,42,425,425,8ff1c25a937705c4ac9b32e8b50ef5bd85ce947430dd861df77792b5e3f801dc,"[""pybarc"", ""zlthfb"", ""bseypm""]","pybarc, zlthfb, and bseypm.","pybarc, zlthfb, and bseypm.","pybarc, zlthfb, and bseypm.","pybarc, zlthfb, and qznaaj.","pybarc, zlthfb, and bseypm.","pybarc, zlthfb, and bseypm."
+fwe,131072,43,435,435,beb3d37b9a55e4d2ebae8656c0fa6976ad4eeaa5f9f2f01380898ff346828e0d,"[""qnuvxr"", ""zmiwqr"", ""bqnwgp""]","1. qnuvxr  
+2. zmiwqr  
+3. bqnwgp","1. qnuvxr  
+2. zbujif  
+3. bqnwgp","1. qnuvxr  
+2. zmiwqr  
+3. bqnwgp","1. qnuvxr  
+2. zbujif  
+3. ujpaws","1. qnuvxr  
+2. zmiwqr  
+3. bqnwgp","1. qnuvxr  
+2. zmiwqr  
+3. bqnwgp"
+fwe,131072,44,445,445,dd912d32b444f0646a791949df9277a820bdf7600092276eb81c21c8eaedfa51,"[""pyrqhi"", ""zlpdlm"", ""btjqry""]","pyrqhi, zlpdlm, and btjqry.","pyrqhi, zlpdlm, and jmgewg.","pyrqhi, zlpdlm, and jmgewg.","pyrqhi, zlpdlm, and dkjudp.","pyrqhi, zlpdlm, and btjqry.","pyrqhi, zlpdlm, and btjqry."
+fwe,131072,45,455,455,eff0016366e65a485fc950c50c5686b1fd424287b3769feb95cabe09481c2fb1,"[""pzwktu"", ""zjpvnk"", ""bvtwtz""]","pzwktu, zjpvnk, and yxaerb.","pzwktu, zjpvnk, and bvtwtz.","pzwktu, zjpvnk, and yxaerb.","pzwktu, zjpvnk, and udixkf.","pzwktu, zjpvnk, and yxaerb.","pzwktu, zjpvnk, and yxaerb."
+fwe,131072,46,465,465,5ed0306b534ad7a80ccfb0ebc3ed8f190188d4b6f66759fd09ea146ca4afdb7b,"[""pjncss"", ""zjxejm"", ""bqjdwn""]","zjxejm, pjncss, and yxvtxk.","zjxejm, pjncss, and yxvtxk.","zjxejm, pjncss, and tshzxk.","zjxejm, pjncss, and dhwpak.","zjxejm, pjncss, and tshzxk.","zjxejm, pjncss, and yxvtxk."
+fwe,131072,47,475,475,913d695dbbd15ac4bd13013a7da9fd8a8a06efb24a327c9ac4dd484e028d71e8,"[""ppnvat"", ""zkblsu"", ""bijpbr""]","1. ppnvat  
+2. zkblsu  
+3. yvdpbu","1. **ppnvat**  
+2. **zkblsu**  
+3. **yvdpbu**  
+
+These words appear most often in the text, with ""ppnvat"" being the most frequent.","1. ppnvat  
+2. zkblsu  
+3. jmkzog","1. ppnvat  
+2. yvdpbu  
+3. trijkz","1. ppnvat  
+2. trijkz  
+3. zkblsu","1. ppnvat  
+2. trijkz  
+3. zkblsu"
+fwe,131072,48,485,485,0ff166fa651071f9812e9303eb8a0126c62631591e5d5b1babd43c64110eec5b,"[""qfqfpl"", ""znqmhh"", ""bstynn""]","znqmhh, qfqfpl, and zckgyj.","znqmhh, qfqfpl, and jwvcly.","znqmhh, qfqfpl, and jwvcly.","znqmhh, qfqfpl, and zckgyj.","znqmhh, qfqfpl, and jwvcly.","znqmhh, qfqfpl, and zckgyj."
+fwe,131072,49,495,495,21b6ff7aca77a93be46469781a580ee5a3161d9e958a0077e1b690a8fbd13f7a,"[""pyamka"", ""zkushw"", ""bpchwq""]","1. pyamka  
+2. zkushw  
+3. bpchwq","1. **zkushw**  
+2. **pyamka**  
+3. **ofuxbl**  
+
+These words appear more frequently than any others in the text.","1. pyamka  
+2. zkushw  
+3. jroujy","1. zkushw  
+2. pyamka  
+3. jroujy","1. pyamka  
+2. zkushw  
+3. jroujy","1. pyamka  
+2. zkushw  
+3. jroujy"
