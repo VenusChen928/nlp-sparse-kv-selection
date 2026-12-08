@@ -1,0 +1,31 @@
+task,length,method,native_run_id,n,full_credit,errors,distractor_key_value,partial_values,value_absent_from_context,empty_or_invalid_format,other
+niah_multikey_2,131072,FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,48,2,2,0,0,0,0
+niah_multikey_2,131072,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,50,0,50,47,0,3,0,0
+niah_multikey_2,131072,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,50,0,50,46,0,3,1,0
+niah_multikey_2,131072,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,50,15,35,0,0,29,6,0
+niah_multikey_2,131072,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,50,47,3,3,0,0,0,0
+niah_multikey_2,131072,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,50,46,4,1,0,3,0,0
+niah_multikey_3,131072,FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,50,0,0,0,0,0,0
+niah_multikey_3,131072,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,50,1,49,37,0,9,3,0
+niah_multikey_3,131072,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,50,0,50,32,0,12,3,3
+niah_multikey_3,131072,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,50,2,48,0,0,48,0,0
+niah_multikey_3,131072,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,50,24,26,0,0,26,0,0
+niah_multikey_3,131072,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,50,4,46,0,0,46,0,0
+niah_single_3,131072,FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,50,0,0,0,0,0,0
+niah_single_3,131072,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,50,2,48,0,0,9,39,0
+niah_single_3,131072,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,50,0,50,0,0,36,14,0
+niah_single_3,131072,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,50,2,48,0,0,43,5,0
+niah_single_3,131072,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,50,50,0,0,0,0,0,0
+niah_single_3,131072,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,50,50,0,0,0,0,0,0
+niah_multivalue,131072,FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,50,0,0,0,0,0,0
+niah_multivalue,131072,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,50,0,50,0,3,10,37,0
+niah_multivalue,131072,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,50,0,50,0,3,16,31,0
+niah_multivalue,131072,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,50,20,30,0,30,0,0,0
+niah_multivalue,131072,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,50,50,0,0,0,0,0,0
+niah_multivalue,131072,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,50,46,4,0,4,0,0,0
+qa_1,131072,FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,26,24,0,0,1,0,23
+qa_1,131072,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,50,13,37,0,0,4,1,32
+qa_1,131072,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,50,11,39,0,0,9,0,30
+qa_1,131072,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,50,24,26,0,0,1,0,25
+qa_1,131072,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,50,25,25,0,0,1,0,24
+qa_1,131072,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,50,26,24,0,0,0,0,24
