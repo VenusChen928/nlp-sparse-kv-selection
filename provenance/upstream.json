@@ -3,6 +3,13 @@
   "recorded": "2026-12-08",
   "upstream_git": "https://github.com/VenusChen928/kv-compress-baselines",
   "upstream_commit": "6ea19a630660f57e2ecea036857adc89d2497b43",
+  "phase1_bundle": {
+    "source_directory": "phase1/source",
+    "source_checksums": "provenance/phase1_source.sha256",
+    "benchmark_manifest_copy": "provenance/ruler50_manifest.json",
+    "guide": "phase1/README.md",
+    "revision_scope": "The source pin identifies the packaged implementation. The original result exports and run configurations are identified separately."
+  },
   "local_roots_at_audit": {
     "LEGACY_ROOT": "/scratch/yc7009/projects/kv_baselines",
     "MODEL_ROOT": "/scratch/yc7009/models/Qwen3-4B-Instruct-2507"

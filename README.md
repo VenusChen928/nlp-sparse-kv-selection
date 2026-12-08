@@ -27,6 +27,7 @@ E0 is the first Phase 2 task. It checks that sparse selection affects the first 
 |---|---|
 | Course brief, proposal and feedback | [Instructions](docs/course/project_instruction.pdf) · [Proposal](docs/course/yc7009_Proposal.pdf) · [Professor's feedback](docs/course/PROFESSOR_FEEDBACK.md) |
 | Study scope and reporting decisions | [Research decisions](protocol/decisions.md) · [Repository instructions](AGENTS.md) |
+| Phase 1 code, offline score verification and submission | [Reproduction guide](phase1/README.md) · [Native source](phase1/source/) · [Benchmark manifest](provenance/ruler50_manifest.json) |
 | Benchmark, model and scoring details | [Protocol guide](protocol/BENCHMARK_REUSE.md) · [Technical audit](docs/history/KV_SELECTION_AUDIT.md) |
 | Original run locations and checksums | [Source manifest](provenance/upstream.json) · [Native run configurations](provenance/native_configs/) |
 

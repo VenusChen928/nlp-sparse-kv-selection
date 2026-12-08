@@ -45,6 +45,7 @@ This project owns its analyses and new run products. The pinned source checkout 
 
 | Path | Contents |
 |---|---|
+| [phase1/](phase1/) | Submission copy of the six native inference configurations, diagnostic implementations, benchmark tools and official evaluator. [Reproduction and packaging guide](phase1/README.md) |
 | [docs/course/](docs/course/) | Original assignment and proposal PDFs and the professor's feedback |
 | [protocol/FINAL_PROJECT_PLAN.md](protocol/FINAL_PROJECT_PLAN.md) | Frozen experimental scope. Record adopted decisions, dates, rationale and affected runs in [decisions.md](protocol/decisions.md). |
 | [docs/history/](docs/history/) and [provenance/upstream.json](provenance/upstream.json) | Technical audit, protocol snapshot, source commit, locations and checksums for Phase 1 and supporting diagnostics |
@@ -60,7 +61,7 @@ This project owns its analyses and new run products. The pinned source checkout 
 1. Pin `VenusChen928/kv-compress-baselines` at `6ea19a630660f57e2ecea036857adc89d2497b43`. If the working tree advances, resolve code against a read-only checkout of that commit. Keep local paths in `.local/` and resolve benchmark files, weights, container and saved run products separately. [Source manifest](provenance/upstream.json)
 2. Use `RULER/pred_pipeline/` for prompts, identity and decoding settings. Reuse SnapKV voting and pooling from `snapkv/common/policy.py` and Quest page estimates and prompt partitioning from `quest/common/{metadata,page_policy,prompt_partition}.py`. Use the QA/CWE label logic in `context_routing/oracle_ceiling/common/evidence.py` and the gold-mask crop/replay sequence. The mechanism study owns its per-head visibility, NIAH needle/distractor spans and statistics. [Implementation audit](docs/history/KV_SELECTION_AUDIT.md)
 3. Link each Phase 1 figure to its task/length records, source ranges and checksums. Each native task summary pools all six lengths. Record the model, tokenizer, environment and input hashes available for each run. Document missing raw inputs and identify the verified inputs used for the result. [Phase 1 records](protocol/BENCHMARK_REUSE.md)
-4. The container resets PYTHONPATH and changes to its source project directory. Add the study path inside the container. When the official evaluator needs source-relative code, launch it from the pinned code root with absolute data, result and output paths. Direct new predictions, sidecars, logs and caches to the study or its dedicated scratch space. [Container entry point](https://github.com/VenusChen928/kv-compress-baselines/blob/6ea19a630660f57e2ecea036857adc89d2497b43/infra/hpc/run.sh) · [Official evaluation entry point](https://github.com/VenusChen928/kv-compress-baselines/blob/6ea19a630660f57e2ecea036857adc89d2497b43/RULER/evaluation/run_eval.sh)
+4. The container resets PYTHONPATH and changes to `PROJECT_DIR`. The native launcher sets this to the bundled source directory and passes explicit data, results and output paths. Phase 2 can use the same container with absolute paths to its own programs and records. [Native launcher](phase1/native.sh) · [Official evaluation entry point](phase1/source/RULER/evaluation/run_eval.sh)
 
 ## From a prediction to a report figure
 

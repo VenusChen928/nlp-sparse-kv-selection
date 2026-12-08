@@ -1,0 +1,38 @@
+{
+  "panel_id": "oracle_panel_v1_20260819",
+  "tasks": ["cwe", "qa_1", "qa_2"],
+  "context_lengths": [65536, 131072],
+  "expected_rows_per_cell": 50,
+  "fullkv": {
+    "label": "FullKV",
+    "official_by_task_length_csv": "context_routing/oracle_ceiling/analysis/official_eval/references/fullkv_oracle_panel_v1.csv"
+  },
+  "mechanisms": [
+    {
+      "name": "gold_answer_only",
+      "label": "Gold answer only",
+      "run_id": "panel_gold_answer_only_20260818T205924Z",
+      "results_root": "context_routing/oracle_ceiling/gold_answer_only/results",
+      "official_eval_root": "context_routing/oracle_ceiling/analysis/official_eval/results/runs/gold_answer_only/panel_gold_answer_only_20260818T205924Z"
+    },
+    {
+      "name": "gold_inplace_mask",
+      "label": "Gold inplace mask",
+      "run_id": "panel_gold_inplace_mask_20260818T205924Z",
+      "results_root": "context_routing/oracle_ceiling/gold_inplace_mask/results",
+      "official_eval_root": "context_routing/oracle_ceiling/analysis/official_eval/results/runs/gold_inplace_mask/panel_gold_inplace_mask_20260818T205924Z"
+    },
+    {
+      "name": "gold_token_reprefill",
+      "label": "Gold token reprefill",
+      "run_id": "panel_gold_token_reprefill_20260819T104316Z",
+      "results_root": "context_routing/oracle_ceiling/gold_token_reprefill/results",
+      "official_eval_root": "context_routing/oracle_ceiling/analysis/official_eval/results/runs/gold_token_reprefill/panel_gold_token_reprefill_20260819T104316Z"
+    }
+  ],
+  "matched_comparison": {
+    "left": "gold_inplace_mask",
+    "right": "gold_token_reprefill",
+    "required_selection_field": "visibility_sha256"
+  }
+}

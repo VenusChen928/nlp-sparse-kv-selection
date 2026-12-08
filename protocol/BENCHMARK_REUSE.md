@@ -18,15 +18,15 @@ For paired analysis, read the task CSVs with a CSV reader that handles quoted fi
 
 ## Native implementations and shared settings
 
-The [baseline protocol](../docs/history/RULER_50_BASELINE_PROTOCOL.md) is a byte-for-byte copy from the pinned source commit. Each link below opens the corresponding baseline entry point at that commit.
+The [baseline protocol](../docs/history/RULER_50_BASELINE_PROTOCOL.md) and native inference sources are included in this repository. The [reproduction guide](../phase1/README.md) covers CPU score verification, inference and submission. Each entry below opens the packaged source.
 
 | Configuration | Entry point |
 |---|---|
-| FullKV | [Full-cache generation](https://github.com/VenusChen928/kv-compress-baselines/blob/6ea19a630660f57e2ecea036857adc89d2497b43/fullkv/run_ruler.py) |
-| Random KV Drop | [Fixed-2048 drop](https://github.com/VenusChen928/kv-compress-baselines/blob/6ea19a630660f57e2ecea036857adc89d2497b43/kvdrop/fixed2048/run_ruler.py) |
-| StreamingLLM | [Post-prefill fixed-2048 retention](https://github.com/VenusChen928/kv-compress-baselines/blob/6ea19a630660f57e2ecea036857adc89d2497b43/streamingLLM/postprefill/fixed2048/run_ruler.py) |
-| SnapKV | [Fixed-2048 selection](https://github.com/VenusChen928/kv-compress-baselines/blob/6ea19a630660f57e2ecea036857adc89d2497b43/snapkv/fixed2048/run_ruler.py) |
-| Quest | [Page size 8](https://github.com/VenusChen928/kv-compress-baselines/blob/6ea19a630660f57e2ecea036857adc89d2497b43/quest/fixed2048/full_prefill/page8/run_ruler.py) · [Page size 16](https://github.com/VenusChen928/kv-compress-baselines/blob/6ea19a630660f57e2ecea036857adc89d2497b43/quest/fixed2048/full_prefill/page16/run_ruler.py) |
+| FullKV | [Full-cache generation](../phase1/source/fullkv/run_ruler.py) |
+| Random KV Drop | [Fixed-2048 drop](../phase1/source/kvdrop/fixed2048/run_ruler.py) |
+| StreamingLLM | [Post-prefill fixed-2048 retention](../phase1/source/streamingLLM/postprefill/fixed2048/run_ruler.py) |
+| SnapKV | [Fixed-2048 selection](../phase1/source/snapkv/fixed2048/run_ruler.py) |
+| Quest | [Page size 8](../phase1/source/quest/fixed2048/full_prefill/page8/run_ruler.py) · [Page size 16](../phase1/source/quest/fixed2048/full_prefill/page16/run_ruler.py) |
 
 | Component | Contract |
 |---|---|
@@ -35,7 +35,7 @@ The [baseline protocol](../docs/history/RULER_50_BASELINE_PROTOCOL.md) is a byte
 | Model | Qwen3-4B-Instruct-2507, BF16, greedy decoding, SDPA where applicable. The [model manifest](../provenance/model.sha256) pins checkpoint shards, index, generation configuration and tokenizer files as observed at handoff. The native run configurations record the model path used for each run. |
 | Prompt and output caps | Use `RULER/pred_pipeline/inference.py::build_ruler_prompt` with `chat_with_answer_prefix`. Keep the Qwen scaffold and true answer prefix. Score the generated continuation. The caps in `official_settings.py` are 128 by default, 30 for VT, 120 for CWE, 50 for FWE and 32 for QA. |
 | Evaluation | Use `RULER/evaluation/export_predictions.py`, `RULER/evaluation/run_eval.sh` and the pinned NVIDIA evaluator. Specify the data, results and output roots for the split. Check 50 or 150 rows per cell as appropriate. |
-| Environment | Use the pinned `kvrouter` container and source commit. Its launcher changes directory to the upstream root. Pass absolute paths to project programs and outputs. Resolve code, source data and model weights through the [source manifest](../provenance/upstream.json). |
+| Environment | Use the pinned `kvrouter` container. The [native launcher](../phase1/native.sh) sets its working directory to the bundled source. Pass absolute paths for the dataset and model. [Source manifest](../provenance/upstream.json) |
 
 ## Phase 2 protocol
 
@@ -49,7 +49,7 @@ The published CSVs can be read directly from a clone. To verify or regenerate th
 STUDY_ROOT="$PWD"
 LEGACY_ROOT=/scratch/yc7009/projects/kv_baselines
 MODEL_ROOT=/scratch/yc7009/models/Qwen3-4B-Instruct-2507
-PROJECT_DIR="$LEGACY_ROOT" "$LEGACY_ROOT/infra/hpc/python.sh" "$STUDY_ROOT/analysis/export_phase1_ruler.py" --legacy-root "$LEGACY_ROOT"
+PROJECT_DIR="$STUDY_ROOT/phase1/source" REQUIRE_MODEL_PATH=0 "$STUDY_ROOT/phase1/source/infra/hpc/python.sh" "$STUDY_ROOT/analysis/export_phase1_ruler.py" --legacy-root "$LEGACY_ROOT"
 (cd "$MODEL_ROOT" && sha256sum -c "$STUDY_ROOT/provenance/model.sha256" --quiet)
 ```
 
