@@ -1,6 +1,6 @@
 # E0 matched-replay qualification · December 8, 2026
 
-**Interim status.** Five H200 jobs were cancelled while pending, following the authors’ request for a conversational configuration report before submission. Slurm accounting reports zero elapsed time and no allocated GPUs for each job. The registry retains these attempts. Production qualification and H100 timing await an approved submission.
+**Interim status.** Five H200 jobs were cancelled while pending, following the authors’ request for a conversational configuration report before submission. Slurm accounting reports zero elapsed time and no allocated GPUs for each job. The registry retains these attempts. The subsequent approved H100 smoke is registered separately. Formal qualification awaits author-approved tolerances.
 
 ## Run provenance
 
@@ -16,7 +16,7 @@ Use seed 42, BF16 greedy Qwen3-4B-Instruct-2507 with the same tokenizer, and the
 
 ## Reduced-size checks
 
-Six tests passed in the pinned CPU container. Three fixtures cover full-span visibility, half-open intervals, token coverage, per-layer means, the union reference and rejection of duplicate positions. In the fragmented fixture the union covers the full target, half the individual layer/head pairs do, and mean token coverage is 0.75. The application tests cover per-query-head mask/gather with distinct GQA head selections, identical evictions for gold/random exchanges, and matched valid p8/p16 occupancy for all 16 possible final block lengths. [Visibility fixtures](../../tests/test_e0_visibility.py) · [Application fixtures](../../tests/test_e0_application.py)
+Seven tests passed in the pinned CPU container. The new regression fixture uses a 42-token private scoring suffix and verifies exactly 1,888 voted IDs and the final 32 protected IDs. Three fixtures cover full-span visibility, half-open intervals, token coverage, per-layer means, the union reference and rejection of duplicate positions. In the fragmented fixture the union covers the full target, half the individual layer/head pairs do, and mean token coverage is 0.75. The application tests cover per-query-head mask/gather with distinct GQA head selections, identical evictions for gold/random exchanges, and matched valid p8/p16 occupancy for all 16 possible final block lengths. [Visibility fixtures](../../tests/test_e0_visibility.py) · [Application fixtures](../../tests/test_e0_application.py)
 
 ## Cost baseline
 
@@ -31,3 +31,5 @@ Check 6 (evidence labels) and the construction portion of check 7 (suffixes) pas
 ## H100 E0 smoke
 
 The authors approved the multikey-2 pilot with formal scoring disabled and adopted the 1,888 voted + 32 protected budget. The earlier thresholds in the initial alignment draft were never approved. Observations from this run will inform a separate qualification proposal. [Smoke note](../../runs/notes/e0-smoke-h100-20261208b.md)
+
+Slurm array element `25999160_0` was submitted for this smoke. The formal qualification status is pending. The next separately reviewed E0 array must include QA-1 and multivalue or CWE for the short- and long-answer H100 measurements.

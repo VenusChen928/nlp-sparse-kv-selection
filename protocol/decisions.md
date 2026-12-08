@@ -37,3 +37,13 @@ This decision supersedes the earlier same-day CWE contrast amendment. The initia
 E3 compares Quest p8 Dynamic with p16 Dynamic on niah_multikey_3 (primary) and niah_single_3 (exploratory contrast). Restore all three replay anchors and p16 on single-3. Remove the planned p16 arm from CWE, which retains three anchors and Snap Blind. The six development task rows have 5, 4, 6, 4, 4 and 5 cells in workspace order, for 28 × 50 = 1,400 generations, including 18 shared anchor cells. The native timing proxy returns to 9.73 single-GPU hours. Measure the new setup on short and long outputs before revising this estimate. The five primary tests retain their original definitions. The 150 fresh items per primary cell remain sealed for the December 10 author decision.
 
 The two-item multikey-2 pilot keeps its approved inputs and configuration. The five-task E0 diagnostic roster serves a different purpose from the six-task n=50 panel. The CPU failure analysis includes single-3. Obtain author confirmation before changing any frozen arm, task or contrast, then record the decision, date, rationale and affected cells here.
+
+### Reconciliation with the frozen matrix
+
+| Location checked | Finding and disposition |
+|---|---|
+| Frozen RQ2 and the workspace matrix | The restored six rows match the original matrix in commit `6094655` byte for byte. The 28 cells include four on single-3 and four on CWE. |
+| Experiment alignment and E0 arm list | The earlier amendment also put p16 on CWE in the machine-readable smoke roster and described CWE as the development contrast. The corrected roster removes that p16 diagnostic. The five E0 tasks and six full-panel development tasks have separate denominators. |
+| Reporting and scheduling | The prior cost helper counted five tasks and the report renderer printed 1,250 generations. The restored projection covers 1,400 generations. The native timing proxy is 9.73 GPU-hours. An instrumented update requires timings on QA-1 and a long-output task and identifies cells still using a native proxy. |
+| Scoring and optional work | The earlier E0 renderer hard-coded numerical thresholds and expected official scores. The H100 pilot is explicitly unscored. Qualification thresholds await author review. E4 requires both the 10-point trigger and approval. QA-1 gold restoration is optional P1 and falls outside this panel. The fresh-150 decision is deferred to December 10. |
+| Baseline results and submitted pilot | Native scores, predictions and pinned implementations retain their original checksums. The registered pilot runs only multikey-2. Its approved config remains traceable to its own revision. |
