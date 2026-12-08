@@ -142,3 +142,7 @@ selection overlap between arms, generation-limit hits. Optional if cheap: attent
 T1 method/element table + resource accounting; F1 measured RULER baseline results; F2 E1 coverage and
 hijack by arm and task; F3 E2 per-step access of missed values; F4 E3 span completeness vs
 distractor exposure; F5 E5 rescue/remaining-error breakdown; T2 outcome -> design implication.
+
+## Amendment 2026-12-08
+
+The authors moved the exploratory E3 Quest p8/p16 contrast to cwe and removed niah_single_3 from all matched runs. The primary E3 task is niah_multikey_3. The amended base development panel has five tasks and 25 cells of 50 items. The original frozen text above records the design before this amendment. [Decision and rationale](decisions.md) · [Current matrix](../WORKSPACE_PLAN.md#matched-replay-run-matrix)

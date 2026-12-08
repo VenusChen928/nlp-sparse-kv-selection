@@ -16,7 +16,7 @@ The [frozen plan](protocol/FINAL_PROJECT_PLAN.md) defines the arms. The followin
 
 | Experiment | Recommendation |
 |---|---|
-| E0. Budget and replay | Use a common reserve of 128 generated positions across the six development tasks. This leaves at most 1,920 prompt positions per sparse layer/query head including protected suffix and mandatory tail positions. Count distinct valid positions and record partial-page underfill, actual generated KV, and Quest's two dense layers separately. Crop and replay the same final token at its original position for FullKV, physical SnapKV and masked SnapKV. Check all-visible replay, per-head IDs, cache lengths, logit deltas, first tokens, answers and official scores. Fix tolerances and permitted prediction differences before scoring. Six reduced-size CPU steps had matching argmaxes. The B=2048 CPU attempt ended before producing logits, so production-size parity remains open. Check Quest mask/gather on identical pages and prefixes as well. [Audit A1–A5](docs/KV_SELECTION_AUDIT.md) |
+| E0. Budget and replay | Use a common reserve of 128 generated positions across the five development tasks. This leaves at most 1,920 prompt positions per sparse layer/query head including protected suffix and mandatory tail positions. Count distinct valid positions and record partial-page underfill, actual generated KV, and Quest's two dense layers separately. Crop and replay the same final token at its original position for FullKV, physical SnapKV and masked SnapKV. Check all-visible replay, per-head IDs, cache lengths, logit deltas, first tokens, answers and official scores. Fix tolerances and permitted prediction differences before scoring. Six reduced-size CPU steps had matching argmaxes. The B=2048 CPU attempt ended before producing logits, so production-size parity remains open. Check Quest mask/gather on identical pages and prefixes as well. [Audit A1–A5](docs/KV_SELECTION_AUDIT.md) |
 | E1. Scoring signal | Correct/Blind measures the benefit of supplying the question. Correct/Mismatched tests whether a distractor key redirects selection. In NIAH, replace the key in both suffix locations. For CWE, neutralize the generic instruction. For QA-1, neutralize question content. Only selected positions pass from the scoring branch into generation with the true dense prompt. Match eligibility, protection, effective observation window, suffix length and generation-prompt hash. Predefine donor eligibility, exclusions and any replacements. Compare the same eligible items across arms. Distinguish distractor-only from mixed true/distractor outputs. [Audit A2 and B7](docs/KV_SELECTION_AUDIT.md) |
 | E2. Refresh timing | Take the first selection at final-token replay. Freeze the historical prompt pages or refresh within the same prompt quota. Expose generated KV and mandatory tail positions in both arms. Count actual refresh opportunities and determine whether a missed value first became accessible before its first output. Compute evidence coverage on prompt positions and report dense layers separately. Compare exact overlap on common prefixes in paired execution or replay. After generation diverges, the queries also differ. QA-1 is the exploratory short-answer contrast. [Audit A3–A4 and E12](docs/KV_SELECTION_AUDIT.md) |
 | E3/E4. Page size and ranking | Single-3 differs from multikey-3 in key type as well as distractor density, and both Quest configurations scored 100 on single-3 under their native protocols. Estimate page-size effects within each task. Predeclare a development-set trigger for E4. One proposed scheduling threshold is a p8 advantage of at least 10 RULER points on multikey-3 after E0 and budget checks. If triggered, compare extrema and exhaustive exact ranking at both page sizes on the same examples. Inspect disagreements in selected pages. Candidate-restricted reranking answers a different question. [Audit A3 and E12–E13](docs/KV_SELECTION_AUDIT.md) |
@@ -25,6 +25,8 @@ The [frozen plan](protocol/FINAL_PROJECT_PLAN.md) defines the arms. The followin
 
 ## Matched-replay run matrix
 
+The [December 8 amendment](protocol/decisions.md) moved the E3 exploratory contrast from niah_single_3 to cwe.
+
 At 128K, every development task has three anchors: all-visible FullKV replay, SnapKV Correct and Quest p8 Dynamic. Share an anchor only when candidate positions, budget, application and initialization match. Physical SnapKV parity checks in E0 are additional to this single-seed matrix.
 
 | Task | Development arms in addition to the three anchors | Development arms | Fresh arms, 150 examples each |
@@ -32,12 +34,11 @@ At 128K, every development task has three anchors: all-visible FullKV replay, Sn
 | niah_multikey_2 | Snap Blind and Mismatched | 5 | Snap Correct, Blind and Mismatched |
 | niah_multivalue | Quest Frozen | 4 | Quest Dynamic and Frozen |
 | niah_multikey_3 | Quest p16, Snap Gold and Random | 6 | Quest p8 and p16, Snap Gold and Random |
-| niah_single_3 | Quest p16 | 4 | — |
-| cwe | Snap Blind | 4 | — |
+| cwe | Snap Blind and Quest p16 | 5 | — |
 | qa_1 | Snap Blind and Quest Frozen | 5 | — |
-| **Total** | **Six development tasks, three confirmation tasks** | **28 × 50 = 1,400** | **9 × 150 = 1,350** |
+| **Total** | **Five development tasks, three confirmation tasks** | **25 × 50 = 1,250** | **9 × 150 = 1,350** |
 
-Using the recorded native single-GPU wall time per 50 examples at 128K yields **9.73 GPU-hours for development and 8.19 for confirmation**. These estimates exclude physical parity checks, instrumentation, extra seeds, conditional E4, P1/P2 and queue time. Measure short- and long-answer cases with the new masks, scoring branches and logging in E0 before budgeting the full panel. Give the five primary comparisons, official evaluation and writing priority over optional arms. [Timing inputs](provenance/upstream.json) · [Audit D10 and source T](docs/KV_SELECTION_AUDIT.md)
+Using the recorded native single-GPU wall time per 50 examples at 128K yields **8.62 GPU-hours for development and 8.19 for confirmation**. These estimates exclude physical parity checks, instrumentation, extra seeds, conditional E4, P1/P2 and queue time. Measure short- and long-answer cases with the new masks, scoring branches and logging in E0 before budgeting the full panel. Give the five primary comparisons, official evaluation and writing priority over optional arms. [Timing inputs](provenance/upstream.json) · [Audit D10 and source T](docs/KV_SELECTION_AUDIT.md)
 
 ## Repository layout
 
