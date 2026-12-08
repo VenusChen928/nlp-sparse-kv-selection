@@ -198,4 +198,4 @@ if __name__=="__main__":
     for key in ("data","model","output"):
         parser.add_argument("--"+key,required=True)
     args=parser.parse_args()
-    prepare(args.task,args.run_id,args.data,args.model,args.output)
+    prepare(args.task,args.run_id,args.data,args.model,args.output,args.experiment)
