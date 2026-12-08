@@ -1,6 +1,6 @@
 # Matched replay alignment · December 8, 2026
 
-The authors approved the five-task matrix before E0. The first H100 run is an unscored smoke test. Qualification tolerances require author approval after the smoke results. Formal development depends on separate author approval of the E0 report. [Frozen design and amendment](../protocol/FINAL_PROJECT_PLAN.md) · [Decision record](../protocol/decisions.md) · [Current matrix](../WORKSPACE_PLAN.md#matched-replay-run-matrix)
+The restored development matrix has six tasks and 28 cells of 50. E0 samples five diagnostic tasks at two items per cell. The first H100 run is an unscored smoke test. Qualification tolerances require author approval after the smoke results. Formal development depends on separate author approval of the E0 report. [Frozen design and amendment](../protocol/FINAL_PROJECT_PLAN.md) · [Decision record](../protocol/decisions.md) · [Current matrix](../WORKSPACE_PLAN.md#matched-replay-run-matrix)
 
 ## Shared contract
 
@@ -22,7 +22,7 @@ The following machine-readable fields are compared with every E0 resolved config
   "quest_estimator": "extrema", "quest_default_page": 8, "quest_dense_layers": [0,1],
   "score": "disabled", "formal_tolerances": null, "snap_voted": 1888, "snap_protected": 32, "generation_prompt": "true_prompt_ids_sha256",
   "common_arms": ["dense_reference","all_visible","snap_correct","snap_physical","quest8","quest_mask"],
-  "extra_arms": {"niah_multikey_2":["snap_blind","snap_mismatched","needle_present","needle_removed"],"niah_multikey_3":["quest16","snap_gold","snap_random","needle_present","needle_removed"],"niah_multivalue":["quest_frozen","needle_present","needle_removed"],"cwe":["snap_blind","quest16"],"qa_1":["snap_blind","quest_frozen"]}
+  "extra_arms": {"niah_multikey_2":["snap_blind","snap_mismatched","needle_present","needle_removed"],"niah_multikey_3":["quest16","snap_gold","snap_random","needle_present","needle_removed"],"niah_multivalue":["quest_frozen","needle_present","needle_removed"],"cwe":["snap_blind"],"qa_1":["snap_blind","quest_frozen"]}
 }
 ```
 
@@ -70,9 +70,9 @@ Use prepared rows 0 and 1 in each of the five listed tasks at 131072. Decode row
 |---|---|
 | Arms and single change | Quest Dynamic p8 / p16. Only page size changes. |
 | Held identical | Shared contract, candidate token domain, protected and mandatory IDs, realized prompt occupancy, reserve, extrema ranking, refresh, gather application, dense layers, true prompt and decoding. |
-| Samples | 131072, paired development n=50 on niah_multikey_3 (primary) and cwe (contrast). Fresh n=150 on multikey-3 only. |
-| Endpoint and mechanism | Paired official item score, full UUID-value span completeness, distractor exposure, CWE word occurrence coverage and partial-page underfill. |
-| Phase 1 reuse | Native p8/p16 scored 48/8 on multikey-3 and 32.8/21.0 on CWE. Both scored 100 on single-3. Use those records directly. The p16 matched run tests page size with a replayed first token, common mandatory positions and a generation reserve. |
+| Samples | 131072, paired development n=50 on niah_multikey_3 (primary) and niah_single_3 (contrast). Fresh n=150 on multikey-3 only if the authors authorize confirmation. |
+| Endpoint and mechanism | Paired official item score, full UUID-value span completeness, distractor exposure and partial-page underfill. |
+| Phase 1 reuse | Native p8/p16 scored 48/8 on multikey-3 and 100/100 on single-3. Native SnapKV scored 4 on both tasks. Use those records directly. The p16 matched run tests page size with a replayed first token, common mandatory positions and a generation reserve. |
 
 ## E5 · Can restoring missing evidence rescue an answer?
 
@@ -91,3 +91,7 @@ The matched matrix reuses three anchors per task wherever configurations agree. 
 ## HPC submission and review
 
 Before any sbatch call, send the authors a short configuration report in Chinese with the GPU and Slurm resources, exact task/index mapping, item positions, arms, prompt/budget settings, time limit, run IDs and output locations. Keep the full resolved JSON and spec diff available for inspection. Wait for confirmation of that submission. Follow the pinned 128K native launcher convention of one H100, eight CPUs and 128 GiB host memory per task, using h100_tandon and torch_pr_637_tandon_advanced. For E0 propose two hours per element. Use one pilot element on multikey-2 (two items), followed by a separately reviewed four-task array with concurrency two. Each element writes its own predictions, evaluator output and status. Log the array job ID, task index and Slurm job ID. This operational correction follows five H200 requests cancelled while pending. [SnapKV native worker](https://github.com/VenusChen928/kv-compress-baselines/blob/6ea19a630660f57e2ecea036857adc89d2497b43/snapkv/fixed2048/slurm/run_ruler_task_h100.sbatch) · [Quest p8 native worker](https://github.com/VenusChen928/kv-compress-baselines/blob/6ea19a630660f57e2ecea036857adc89d2497b43/quest/fixed2048/full_prefill/page8/slurm/run_ruler_task_h100.sbatch)
+
+## Panel cross-check
+
+The E0 array indices are 0 multikey-2, 1 multikey-3, 2 multivalue, 3 CWE and 4 QA-1. The current pilot uses index 0. The next E0 request includes index 4 for short answers and index 2 or 3 for longer answers, with per-item H100 wall seconds and peak allocated/reserved GiB. The five-task E0 list qualifies mechanisms and estimates cost. The n=50 development matrix also includes single-3. Its 18 anchors and ten additional cells total 28. E3 uses multikey-3 and single-3. CWE has one non-anchor arm, Snap Blind. New frozen arms, tasks and contrasts require prior author confirmation and a dated amendment. [Current matrix](../WORKSPACE_PLAN.md#matched-replay-run-matrix)

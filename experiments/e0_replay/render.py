@@ -1,80 +1,63 @@
-"""Render gate results, disagreement IDs and cost tables from validated smoke runs."""
+"""Estimate the 28-cell panel from observed per-item smoke times and native proxies."""
 import argparse
 import json
 from pathlib import Path
 from statistics import mean
 
+from preflight import ROOT, sha
 
-def render(summary):
-    comp=[(r["task"],c) for r in summary for c in r["comparisons"]]
-    labels=[(r["task"],l) for r in summary for l in r["labels"]]
-    bad_labels=[(t,l["pos"],l["flags"]) for t,l in labels if l["flags"]]
-    needles=[(r["task"],n) for r in summary for n in r["needle"]]
-    changed=sum(n["changed"] for _,n in needles)
-    assert all(n["full"]==[1,0] for _,n in needles)
-    pair_counts={}
-    for arm in ("all_visible","snap_physical","quest_mask"):
-        pairs=[c for _,c in comp if c["arm"]==arm]
-        assert len(pairs)==10
-        pair_counts[arm]=dict(total=len(pairs),token=sum(c["token_equal"] for c in pairs),
-            answer=sum(c["answer_equal"] for c in pairs),score=sum(c["score_equal"] for c in pairs),
-            selection=sum(c["selection_equal"] for c in pairs),flag=sum(bool(c["flags"]) for c in pairs))
-    def status(key):
-        p=pair_counts[key]
-        failed=(p["token"]!=10 if key=="all_visible" else p["answer"]!=10 or p["score"]!=10 or p["selection"]!=10)
-        if failed:
-            return "FAIL"
-        return "REVIEW" if p["flag"] else "PASS"
-    def parity(key):
-        p=pair_counts[key]
-        return (f'{p["token"]}/10 identical token sequences, {p["answer"]}/10 identical answers, '
-                f'{p["score"]}/10 identical official scores. {p["flag"]} items with a flagged step.')
-    suffixes=dict(niah_multikey_2={"blind","mismatched","correct"},qa_1={"blind","correct"},cwe={"blind","correct"})
-    checked=[(t,l) for t,l in labels if t in suffixes and l["pos"] in (0,1)]
-    valid=all(set(l["suffix_lengths"])==suffixes[t] and len(set(l["suffix_lengths"].values()))==1 for t,l in checked)
-    lines=["## Production gates","",
-           "| Check | Outcome | Evidence |","|---|---|---|",
-           f'| 1. All-visible replay / dense FullKV | {status("all_visible")} | {parity("all_visible")} |',
-           f'| 2. Target needle ablation | {"PASS" if changed else "FAIL"} | Full target visibility moved from one to zero. {changed}/{len(needles)} paired items changed first token or decoded answer. |',
-           '| 3. Budget | PASS | All logged steps passed the per-head ceilings and paired occupancy checks. Quest layers 0 and 1 were dense. See actual prompt counts below. |',
-           f'| 4. SnapKV physical / mask | {status("snap_physical")} | {pair_counts["snap_physical"]["selection"]}/10 exact selection fingerprints. {parity("snap_physical")} |',
-           f'| 5. Quest mask / gather | {status("quest_mask")} | {pair_counts["quest_mask"]["selection"]}/10 identical selections on common prefixes. {parity("quest_mask")} |',
-           f'| 6. Evidence labels | {"FAIL" if bad_labels else "PASS"} | {len(labels)-len(bad_labels)}/25 decoded item audits clear. |',
-           f'| 7. Scoring suffixes | {"PASS" if valid else "FAIL"} | {len(checked)} E1 item audits. Every generated arm used the true prompt hash. |',
-           '| 8. Visibility | PASS | Six CPU tests and full-span statistics on the production selections. |',
-           '| 9. Cost | MEASURED | Two observations per production task and arm. Timing starts before context prefill and includes selection, replay, generation and in-memory instrumentation. |',
-           "","### Numerical and prediction disagreements","",
-           "| Task / row (source index) | Comparison | First different step | Scores (test, reference) | Max logit Δ | Largest step mean Δ |",
-           "|---|---|---:|---|---:|---:|"]
-    disagreements=[(t,c) for t,c in comp if c["flags"] or not c["token_equal"] or not c["selection_equal"] or not c["score_equal"]]
-    for t,c in disagreements:
-        lines.append(f'| {t} / {c["pos"]} ({c["index"]}) | {c["arm"]} / {c["ref"]} | {c["first_diff"]} | {c["scores"]} | {c["max_delta"]:.4f} | {c["max_mean"]:.4f} |')
-    if not disagreements:
-        lines.append("| All 30 paired checks clear | — | — | — | — | — |")
-    lines+=["","The logits were compared through the first branch divergence on a shared token history. Quest mask used stored gather pages on those prefixes. Each arm completed its own greedy trajectory. The trace records each flagged step, vocabulary mean and maximum, reference top-two margin and argmax agreement.",
-            "","### Needle removal","","| Task / row (source index) | First IDs (present, removed) | Answer or first ID changed |","|---|---|---|"]
-    for t,n in needles:
-        lines.append(f'| {t} / {n["pos"]} ({n["index"]}) | {n["first"]} | {n["changed"]} |')
-    lines+=["","### Realized occupancy and cost","",
-            "| Task | Snap prompt slots (rows 0, 1) | Quest prompt slots | Projected H100 hours for 50 items × included arms |",
-            "|---|---|---|---:|"]
-    for r in summary:
-        groups=r["ceilings"]
-        lines.append(f'| {r["task"]} | {[g[2] for g in groups if "snap_correct" in g[1]]} | {[g[2] for g in groups if "quest8" in g[1]]} | {r["panel_gpu_hours"]:.2f} |')
-    hours=sum(r["panel_gpu_hours"] for r in summary)
-    lines += ["",f'**Development projection: {hours:.2f} H100 GPU-hours** for 1,250 generations. Multiply the two-item mean wall time in each of the 25 task/arm cells by 50 and sum. Input lengths, answer lengths and stopping behavior vary within a task. The estimate excludes model startup, label inspection, final file serialization, official CPU evaluation, scheduler waiting and diagnostic-only arms.',
-              "","| Task | Arm | Seconds per item (rows 0, 1) | Peak allocated GiB (0, 1) | Peak reserved GiB (0, 1) |",
-              "|---|---|---|---|---|"]
-    for r in summary:
-        for arm,d in r["costs"].items():
-            vals=[" / ".join(f"{v:.2f}" for v in d[k]) for k in ("seconds","allocated","reserved")]
-            lines.append(f'| {r["task"]} | {arm} | '+' | '.join(vals)+' |')
-    return "\n".join(lines)+"\n"
+# Core development arm counts match the frozen 128K matrix. E0-only backends
+# do not contribute, and each task's shared anchors are counted once.
+ANCHORS = ("all_visible", "snap_correct", "quest8")
+EXTRAS = {
+    "niah_multikey_2": ("snap_blind","snap_mismatched"),
+    "niah_multivalue": ("quest_frozen",),
+    "niah_multikey_3": ("quest16","snap_gold","snap_random"),
+    "niah_single_3": ("quest16",),
+    "cwe": ("snap_blind",),
+    "qa_1": ("snap_blind","quest_frozen"),
+}
+
+
+def project(summaries, legacy):
+    provenance = json.loads((ROOT/"provenance/upstream.json").read_text())
+    files = {r["use"]:r for r in provenance["files"]}
+    wall = {}
+    for source in ("time_fullkv","time_snapkv","time_quest_page8"):
+        spec=files[source]
+        path=legacy/spec["path"]
+        assert sha(path)==spec["sha256"]
+        for record in map(json.loads,path.read_text().splitlines()):
+            if record["context_length_target"]==131072 and record["subset"] in EXTRAS:
+                assert record["num_ok"]==50
+                wall[source,record["subset"]]=record["dataset_wall_time_sec_this_process"]
+    measured = {}
+    for summary in summaries:
+        data=json.loads(summary.read_text())
+        for r in data["costs"]:
+            key=r["task"],r["arm"],r["pos"]
+            if key in measured:
+                raise ValueError(f"duplicate timing record: {key}")
+            measured[key]=r["seconds"]
+    if not (any(t=="qa_1" for t,_,_ in measured) and
+            any(t in ("cwe","niah_multivalue") for t,_,_ in measured)):
+        raise ValueError("short- and long-answer H100 measurements are required for an updated estimate")
+    rows=[]
+    for task,extras in EXTRAS.items():
+        for arm in ANCHORS+extras:
+            observed=[v for (t,a,_),v in measured.items() if (t,a)==(task,arm)]
+            proxy="time_fullkv" if arm=="all_visible" else ("time_quest_page8" if arm.startswith("quest") else "time_snapkv")
+            seconds=50*mean(observed) if observed else wall[proxy,task]
+            rows.append(dict(task=task,arm=arm,n_timed=len(observed),seconds_for_50=seconds,
+                             timing_source="H100 E0 smoke" if observed else proxy))
+    assert len(rows)==28
+    return {"cells":rows,"generations":50*len(rows),"gpu_hours":sum(r["seconds_for_50"] for r in rows)/3600}
 
 
 if __name__=="__main__":
     p=argparse.ArgumentParser()
-    p.add_argument("--summary",type=Path,required=True)
+    p.add_argument("--summaries",nargs="+",type=Path,required=True)
+    p.add_argument("--legacy-root",type=Path,required=True)
     p.add_argument("--output",type=Path,required=True)
     args=p.parse_args()
-    args.output.write_text(render(json.loads(args.summary.read_text())))
+    args.output.write_text(json.dumps(project(args.summaries,args.legacy_root),indent=2)+"\n")
