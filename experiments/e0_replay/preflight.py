@@ -116,6 +116,8 @@ def register(c, status, job="-", create=False):
             entry, = found
             if entry["config_sha256"] != sha(Path(c["output"])/"config.json"):
                 raise ValueError("registered config hash differs")
+            if status == "submitted" and entry["status"] != "preflight_verified":
+                return
             entry["status"] = status
             if job != "-":
                 entry["job_id"] = job
@@ -146,8 +148,9 @@ def prepare(task, run_id, data, model, output):
              model_manifest_sha256=sha(ROOT/"provenance/model.sha256"),model_files=model_files(),
              cap=c["caps"][task],n=2,label_n=5,evaluator=str(evalroot/"evaluate.py"),
              metric=str(evalroot/"synthetic/constants.py"),evaluation_root=str(Path(output)/"official"),
-             backend="sdpa_dense",partition="h200_tandon",account="torch_pr_637_tandon_advanced",
-             gpu="h200:1",container_sif=os.environ["SIF_PATH"],container_overlay=os.environ["OVERLAY_PATH"],
+             backend="sdpa_dense",partition="h100_tandon",account="torch_pr_637_tandon_advanced",
+             gpu="h100:1",cpus_per_task=8,host_memory_gib=128,time_limit="02:00:00",
+             array_index=c["tasks"].index(task),container_sif=os.environ["SIF_PATH"],container_overlay=os.environ["OVERLAY_PATH"],
              container_env="kvrouter",quest_page_sizes={a:16 if a=="quest16" else 8 for a in c["arms"] if a.startswith("quest")},
              final_token_position="actual_prompt_tokens-1",snap_protection="min(question_start,N-32)..N",
              quest_mandatory="last_aligned_16_block_valid_prompt_and_all_generated")

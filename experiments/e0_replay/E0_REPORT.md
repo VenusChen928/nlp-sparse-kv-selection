@@ -1,6 +1,6 @@
 # E0 matched-replay qualification · December 8, 2026
 
-**Interim status.** The five registered E0 jobs use two RULER_50 development items per task at length 131072. Production qualification is pending. Formal development requires the authors' approval after review.
+**Interim status.** Five H200 jobs were cancelled while pending, following the authors’ request for a conversational configuration report before submission. Slurm accounting reports zero elapsed time and no allocated GPUs for each job. The registry retains these attempts. Production qualification and H100 timing await an approved submission.
 
 ## Prespecified gates
 
@@ -25,3 +25,9 @@ Six tests passed in the pinned CPU container. Three fixtures cover full-span vis
 ## Cost baseline
 
 The amended 25-cell development matrix has a pre-E0 proxy of 8.62 single-GPU hours from the historical native runs. The production estimate will use each task and arm's measured per-item wall time including instrumentation. [Amendment and timing basis](../../protocol/decisions.md)
+
+## Completed input checks
+
+The independent CPU inspection used the five registered input configs and the pinned tokenizer on rows 0–4. All 25 decoded target/distractor audits passed the structural checks. The two multikey-2 generation rows had matched scoring suffix lengths of 42 and 36 tokens across Correct, Blind and Mismatched. On the first row the true key was `idiotic-muscatel`, the neutral key was `neutral-x-x-x-x-x`, and the in-context donor was `icky-vegetarianism`. Each appeared in both respective private suffix locations. All four values were recovered on each multivalue item, all five UUID targets decoded intact, and all five QA rows matched a gold document. The complete decoded spans and printed suffixes are in `cpu_label_review.jsonl.gz` under each registered run directory.
+
+Check 6 (evidence labels) and the construction portion of check 7 (suffixes) passed. The reduced-size unit tests for check 8 passed. Checks 1–5, the executed-generation portion of check 7, production visibility logging and the instrumented cost measurement remain pending. The list of production disagreements is unavailable until inference. No Phase 2 official item scores or production parity claims follow from these cancelled requests.

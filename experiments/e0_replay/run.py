@@ -75,6 +75,7 @@ def run(c):
             if i in c["item_positions"]:
                 items.append(item)
     assert torch.cuda.is_available()
+    assert "H100" in torch.cuda.get_device_name() and c["gpu"] == "h100:1"
     model=AutoModelForCausalLM.from_pretrained(c["model_root"],torch_dtype=torch.bfloat16,
           device_map={"":"cuda:0"},attn_implementation="sdpa",local_files_only=True).eval()
     assert model.config.model_type=="qwen3" and next(model.parameters()).dtype==torch.bfloat16
@@ -103,11 +104,12 @@ def run(c):
 
 if __name__=="__main__":
     c=json.loads(Path(sys.argv[1]).read_text())
+    array_id = f"{os.environ['SLURM_ARRAY_JOB_ID']}_{os.environ['SLURM_ARRAY_TASK_ID']}"
     try:
         verify(c)
-        register(c,"running",os.environ["SLURM_JOB_ID"])
+        register(c,"running",array_id)
         run(c)
     except BaseException:
-        register(c,"failed",os.environ["SLURM_JOB_ID"])
+        register(c,"failed",array_id)
         raise
-    register(c,"evaluated",os.environ["SLURM_JOB_ID"])
+    register(c,"evaluated",array_id)

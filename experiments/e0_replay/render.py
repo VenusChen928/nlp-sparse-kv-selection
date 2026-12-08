@@ -56,13 +56,13 @@ def render(summary):
     for t,n in needles:
         lines.append(f'| {t} / {n["pos"]} ({n["index"]}) | {n["first"]} | {n["changed"]} |')
     lines+=["","### Realized occupancy and cost","",
-            "| Task | Snap prompt slots (rows 0, 1) | Quest prompt slots | Projected H200 hours for 50 items × included arms |",
+            "| Task | Snap prompt slots (rows 0, 1) | Quest prompt slots | Projected H100 hours for 50 items × included arms |",
             "|---|---|---|---:|"]
     for r in summary:
         groups=r["ceilings"]
         lines.append(f'| {r["task"]} | {[g[2] for g in groups if "snap_correct" in g[1]]} | {[g[2] for g in groups if "quest8" in g[1]]} | {r["panel_gpu_hours"]:.2f} |')
     hours=sum(r["panel_gpu_hours"] for r in summary)
-    lines += ["",f'**Development projection: {hours:.2f} H200 GPU-hours** for 1,250 generations. Multiply the two-item mean wall time in each of the 25 task/arm cells by 50 and sum. Input lengths, answer lengths and stopping behavior vary within a task. The estimate excludes model startup, label inspection, final file serialization, official CPU evaluation, scheduler waiting and diagnostic-only arms.',
+    lines += ["",f'**Development projection: {hours:.2f} H100 GPU-hours** for 1,250 generations. Multiply the two-item mean wall time in each of the 25 task/arm cells by 50 and sum. Input lengths, answer lengths and stopping behavior vary within a task. The estimate excludes model startup, label inspection, final file serialization, official CPU evaluation, scheduler waiting and diagnostic-only arms.',
               "","| Task | Arm | Seconds per item (rows 0, 1) | Peak allocated GiB (0, 1) | Peak reserved GiB (0, 1) |",
               "|---|---|---|---|---|"]
     for r in summary:
