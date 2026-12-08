@@ -1,6 +1,6 @@
 # Matched replay alignment · December 8, 2026
 
-The restored development matrix has six tasks and 28 cells of 50. E0 samples five diagnostic tasks at two items per cell. The first H100 run is an unscored smoke test. Qualification tolerances require author approval after the smoke results. Formal development depends on separate author approval of the E0 report. [Frozen design and amendment](../protocol/FINAL_PROJECT_PLAN.md) · [Decision record](../protocol/decisions.md) · [Current matrix](../WORKSPACE_PLAN.md#matched-replay-run-matrix)
+The restored development matrix has six tasks and 28 cells of 50. E0 samples five diagnostic tasks at two items per cell. The first H100 run is an unscored smoke test. Qualification tolerances require author approval after the smoke results. Formal development depends on separate author approval of the E0 report. P1 and P2 are outside the approved panel. All fresh-150 entries below are conditional on analysis freeze and the authors' December 10 decision. [Frozen design and amendment](../protocol/FINAL_PROJECT_PLAN.md) · [Decision record](../protocol/decisions.md) · [Current matrix](../WORKSPACE_PLAN.md#matched-replay-run-matrix)
 
 ## Shared contract
 

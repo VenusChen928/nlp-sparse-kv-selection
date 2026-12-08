@@ -53,6 +53,8 @@ def verify(config):
     if diff:
         raise ValueError("\n".join(diff))
     assert config["item_positions"] == [0,1] and config["label_positions"] == list(range(5))
+    assert config["n"] == len(config["item_positions"]) and config["label_n"] == len(config["label_positions"])
+    assert config["array_index"] == config["tasks"].index(task)
     assert config["prompt_limit"] == config["budget"]-config["reserve"] == 1920
     assert config["experiment"] == "E0 smoke" and config["score"] == "disabled"
     assert config["snap_voted"] + config["snap_protected"] == config["prompt_limit"]
@@ -60,6 +62,10 @@ def verify(config):
     assert config["length"] == 131072 and config["seed"] == 42
     assert config["caps"] == {t:RULER_MAX_NEW_TOKENS.get(t,RULER_MAX_NEW_TOKENS["default"])
                                for t in config["tasks"]}
+    assert config["cap"] == config["caps"][task]
+    assert config["quest_page_sizes"] == {
+        arm: 16 if arm == "quest16" else 8 for arm in config["arms"] if arm.startswith("quest")
+    }
     roots = json.loads((ROOT/"provenance/upstream.json").read_text())
     inputs = {x["use"]:x for x in roots["files"]}
     data = Path(config["data_root"])
