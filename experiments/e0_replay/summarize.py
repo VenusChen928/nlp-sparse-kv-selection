@@ -46,8 +46,9 @@ def needle_pair(pos, label, task, before, after):
         for name, record in (("present", before), ("removed", after)):
             line = next((s.strip() for s in record["pred"].splitlines() if s.strip()), "")
             # Also preserve a short standalone number, e.g. a truncated needle answer.
-            match = re.search(r"(?<!\w)(\d{7})(?!\w)", line) or re.fullmatch(r"\W*(\d+)\W*", line)
-            value = match.group(1) if match else None
+            match = (re.search(r"(?<![\w,])(\d{1,3}(?:,\d{3})+|\d{7})(?![\w,])", line)
+                     or re.fullmatch(r"\W*(\d+)\W*", line))
+            value = match.group(1).replace(",", "") if match else None
             check[name + "_leading_value"] = value
             check[name + "_matches_gold"] = value in gold if value is not None else None
     return dict(
