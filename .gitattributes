@@ -1,4 +1,4 @@
 # Multiline CSV fields preserve model-generated whitespace for exact scoring.
-analysis/baseline_predictions/*.csv -text -whitespace
+results/ruler_baselines/predictions/*.csv -text -whitespace
 # Native configuration snapshots are verified by byte-level SHA-256.
 provenance/native_configs/*.jsonl -text

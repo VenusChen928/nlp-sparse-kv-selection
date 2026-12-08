@@ -22,10 +22,10 @@ to the tested methods, tasks and protocol.)
 
 ## Story
 
-1. **Phase 1 (completed).** We reproduced the baselines under their native protocols on 13 RULER_50 tasks at six lengths.
+1. **Observed performance under restricted KV access.** We reproduced the baselines under their native protocols on 13 RULER_50 tasks at six lengths.
    At 128K, Random KV Drop and StreamingLLM averaged 10.51 and 11.31. On multikey-3,
    SnapKV scored 4, Quest p8 scored 48, and Quest p16 scored 8. These measurements
-   lead into the Phase 2 experiments below. The gold mask and reprefill diagnostic motivates RQ3 and provides no fixed-budget upper bound.
+   motivate testing which selection decisions change the evidence visible to the model. The gold mask and reprefill diagnostic motivates RQ3 and provides no fixed-budget upper bound.
 2. RQ1a/RQ1b: what information and adaptivity help selection.
 3. RQ2: when selection granularity matters.
 4. RQ3: how much of the error is explained by selected evidence.
@@ -39,7 +39,9 @@ The "selector knowledge" ladder (random -> position -> context -> question -> cu
 All primary runs @128K. Each primary cell has an opposite-prediction contrast cell (n=50,
 exploratory).
 
-RQ1a  Does knowing the right question help the selector?
+### RQ1a. Question conditioning
+
+Does knowing the right question help the selector?
   H1: helps when the question names a target among similar candidates; little benefit when
       the question does not name the evidence (cwe).
   E1  SnapKV Correct / Blind / Mismatched. Prefill context once; arms differ ONLY in the
@@ -51,7 +53,9 @@ RQ1a  Does knowing the right question help the selector?
       Readouts: target-evidence coverage, distractor-key evidence coverage, hijack rate
       (answer = distractor value), RULER score, rescues/regressions.
 
-RQ1b  Does re-selecting during generation help?
+### RQ1b. Refresh during generation
+
+Does re-selecting during generation help?
   H2: refresh helps when the information need changes across output tokens (multi-part
       answers), little for short answers.
   E2  Quest Dynamic vs Frozen (page8, extrema). Identical first selection; Frozen fixes the
@@ -61,11 +65,13 @@ RQ1b  Does re-selecting during generation help?
       Readouts: values missed at step 1 that are later accessed, and whether they are output;
       selection overlap across steps; score.
 
-RQ2  When does selection granularity matter?
+### RQ2. Selection granularity
+
+When does selection granularity matter?
   H3: finer units help under dense similar distractors; coarser units may help preserve long
       contiguous answers.
   E3  Quest page8 vs page16, extrema estimator, same budget rule and application.
-      Primary: niah_multikey_3 (does the Phase 1 p8/p16 gap of 48 vs. 8 persist under matched replay?).
+      Primary: niah_multikey_3 (does the native p8/p16 gap of 48 vs. 8 persist under matched replay?).
       Contrast: niah_single_3.
       Readouts: full target-UUID span completeness, distractor exposure, score.
       P1: SnapKV pooling kernel 1 vs 5 on the same two cells.
@@ -73,7 +79,9 @@ RQ2  When does selection granularity matter?
       page16} on niah_multikey_3: does extrema estimation error contribute to the gap?
       Claims limited to Quest page-size effects under the extrema rule unless E4 is run.
 
-RQ3  How much of the wrong answers is explained by wrong evidence?
+### RQ3. Evidence restoration
+
+How many wrong answers can restoring missing evidence rescue under a fixed replacement rule?
   H4: part of the errors is rescued by restoring evidence; some errors remain with the
       target fully visible.
   E5  SnapKV Original / Random replacement / Gold replacement, same protocol. Random and Gold
@@ -86,9 +94,9 @@ P2 (only if time remains): SnapKV-B protocol 2x2, Quest gold page injection, dis
 intervention (gold + attractive vs gold + random non-gold), Quest skip0 vs skip2, QA closed-book,
 SnapKV page-aggregated selection.
 
-## E0 protocol and validity checks for Phase 2
+## E0 validity checks for matched replay
 
-Qualify E0 before formal Phase 2 runs.
+Qualify E0 before formal matched comparisons.
 - Unified protocol for all new runs: question/scaffold dense over full context; final prompt
   token replayed under the sparse policy so the first answer token depends on selection.
 - FullKV, physical SnapKV and mask SnapKV all with the same replay; report selection and
@@ -119,9 +127,9 @@ selection overlap between arms, generation-limit hits. Optional if cheap: attent
 - Binary tasks: paired win/loss + McNemar exact. Partial credit: paired difference + bootstrap
   CI. Report official RULER score, paired difference with CI, evidence completeness,
   rescue/regression counts.
-- Report the Phase 1 differences against FullKV by task and length. The baseline comparison alone provides insufficient evidence for a robust, attributable gain over FullKV. Use Phase 2 matched comparisons for claims about individual mechanisms.
+- Report native-protocol differences against FullKV by task and length. The baseline comparison alone provides insufficient evidence for a robust, attributable gain over FullKV. Use matched comparisons for claims about individual mechanisms.
 
-## Phase 2 timeline
+## Schedule for the remaining comparisons and report
 
 12/8  E0 checks, runners, logging, smoke
 12/9  E1, E2, E3, E5 dev runs (n=50, primary + contrast cells)
@@ -131,6 +139,6 @@ selection overlap between arms, generation-limit hits. Optional if cheap: attent
 
 ## Figures/tables planned
 
-T1 method/element table + resource accounting; F1 completed Phase 1 baseline results; F2 E1 coverage and
+T1 method/element table + resource accounting; F1 measured RULER baseline results; F2 E1 coverage and
 hijack by arm and task; F3 E2 per-step access of missed values; F4 E3 span completeness vs
 distractor exposure; F5 E5 rescue/remaining-error breakdown; T2 outcome -> design implication.

@@ -1,4 +1,4 @@
-"""Check both Phase 1 score tables using the submitted postprocessed predictions."""
+"""Check the RULER baseline score tables using the submitted postprocessed predictions."""
 
 import csv
 import json
@@ -8,7 +8,7 @@ from pathlib import Path
 
 import yaml
 
-from export_phase1_ruler import BASELINES, LENGTHS, PROJECT, digest
+from export_ruler_baselines import BASELINES, LENGTHS, PROJECT, digest
 
 
 def csv_rows(path):
@@ -26,7 +26,7 @@ def verify():
     tasks = manifest["datasets_requested"]
     positions = {(cell["dataset"], cell["context_length"]): cell["source_positions"]
                  for cell in manifest["files"]}
-    metric_file = PROJECT / "phase1/source" / records["official_metric"]["path"]
+    metric_file = PROJECT / "src/native" / records["official_metric"]["path"]
     metrics = runpy.run_path(str(metric_file))["TASKS"]
     task_specs = yaml.safe_load((metric_file.parents[2] / "synthetic.yaml").read_text())
     run_ids = {method: Path(records[key]["path"]).parent.name for method, key in BASELINES.items()}
@@ -35,7 +35,7 @@ def verify():
     means = defaultdict(list)
     for task in tasks:
         samples = defaultdict(dict)
-        for row in csv_rows(PROJECT / f"analysis/baseline_predictions/{task}.csv"):
+        for row in csv_rows(PROJECT / f"results/ruler_baselines/predictions/{task}.csv"):
             length, pos = int(row["context_length"]), int(row["subset_position"])
             if (row["task"] != task or length not in LENGTHS or not 0 <= pos < 50
                     or pos in samples[length]
@@ -53,13 +53,13 @@ def verify():
                 cells[method, run_id, task, length] = (len(rows), score)
                 means[method, run_id, length].append(score)
 
-    table_root = PROJECT / "analysis/tables"
-    cell_rows = csv_rows(table_root / "phase1_ruler50_by_task_length.csv")
+    table_root = PROJECT / "results/ruler_baselines"
+    cell_rows = csv_rows(table_root / "scores_by_task_length.csv")
     for row in cell_rows:
         key = row["method"], row["native_run_id"], row["task"], int(row["context_length"])
         if cells.pop(key) != (int(row["n"]), float(row["ruler_score"])):
             raise ValueError(f"Cell differs from recorded table: {key}")
-    mean_rows = csv_rows(table_root / "phase1_ruler50_by_length.csv")
+    mean_rows = csv_rows(table_root / "scores_by_length.csv")
     for row in mean_rows:
         key = row["method"], row["native_run_id"], int(row["context_length"])
         scores = means.pop(key)

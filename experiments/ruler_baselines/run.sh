@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Run or officially score a native Phase 1 configuration from this checkout.
+# Run or officially score a native RULER baseline configuration from this checkout.
 set -euo pipefail
 
 usage() {
-  echo "Usage: phase1/native.sh {predict|score} {fullkv|random|streaming|snapkv|quest8|quest16} TASKS LENGTHS RUN_ID"
+  echo "Usage: experiments/ruler_baselines/run.sh {predict|score} {fullkv|random|streaming|snapkv|quest8|quest16} TASKS LENGTHS RUN_ID"
   echo "Pass comma-separated tasks and lengths, an absolute DATA_ROOT, and MODEL_PATH for prediction."
 }
 if [[ ${1:-} == --help ]]; then usage; exit 0; fi
@@ -13,10 +13,10 @@ if [[ ! $run_id =~ ^[a-zA-Z0-9_][a-zA-Z0-9._-]*$ ]]; then
   echo "Run ID must be a single directory name starting with a letter, digit or underscore." >&2
   exit 2
 fi
-study_dir=$(cd "$(dirname "$0")/.." && pwd -P)
-export PROJECT_DIR="$study_dir/phase1/source"
+study_dir=$(cd "$(dirname "$0")/../.." && pwd -P)
+export PROJECT_DIR="$study_dir/src/native"
 runner="$PROJECT_DIR/infra/hpc/run.sh"
-run_dir="$study_dir/artifacts/phase1/$method/$run_id"
+run_dir="$study_dir/artifacts/ruler_baselines/$method/$run_id"
 if [[ ${DATA_ROOT:-} != /* || ! -d ${DATA_ROOT:-} ]]; then
   echo "Set DATA_ROOT to the absolute directory containing the prepared RULER_50 task folders." >&2
   exit 2

@@ -3,11 +3,11 @@
   "recorded": "2026-12-08",
   "upstream_git": "https://github.com/VenusChen928/kv-compress-baselines",
   "upstream_commit": "6ea19a630660f57e2ecea036857adc89d2497b43",
-  "phase1_bundle": {
-    "source_directory": "phase1/source",
-    "source_checksums": "provenance/phase1_source.sha256",
+  "native_bundle": {
+    "source_directory": "src/native",
+    "source_checksums": "provenance/native_source.sha256",
     "benchmark_manifest_copy": "provenance/ruler50_manifest.json",
-    "guide": "phase1/README.md",
+    "guide": "docs/REPRODUCTION.md",
     "revision_scope": "The source pin identifies the packaged implementation. The original result exports and run configurations are identified separately."
   },
   "local_roots_at_audit": {
@@ -16,7 +16,7 @@
   },
   "notes": [
     "Paths resolve against the named root. The commit pins tracked code. Each SHA-256 pins the named file, not a whole directory or checkpoint.",
-    "Native summary.csv files pool lengths. analysis/export_phase1_ruler.py validates the official exports and writes the native per-length tables under analysis/tables/. provenance/phase1_ruler50.sha256 lists the exact inputs to those tables, relative to LEGACY_ROOT.",
+    "Native summary.csv files pool lengths. analysis/export_ruler_baselines.py validates the official exports and writes the native per-length tables under results/ruler_baselines/. provenance/ruler_baseline_inputs.sha256 lists the exact inputs to those tables, relative to LEGACY_ROOT.",
     "provenance/model.sha256 lists the handoff-time checkpoint and tokenizer file digests, relative to MODEL_ROOT.",
     "RULER/data/RULER_50/manifest.json contains source-file checksums and subset positions. Record dev and fresh manifest hashes in every new run. No fresh identities were selected here."
   ],

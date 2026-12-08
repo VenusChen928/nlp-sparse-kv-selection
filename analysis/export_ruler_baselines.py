@@ -139,21 +139,21 @@ def rebuild(legacy):
 
     outputs = {
         **configs,
-        "provenance/phase1_ruler50.sha256": "".join(
+        "provenance/ruler_baseline_inputs.sha256": "".join(
             f"{sha}  {path}\n" for path, sha in sorted(sources.items())),
-        "analysis/tables/phase1_ruler50_by_task_length.csv": table(
+        "results/ruler_baselines/scores_by_task_length.csv": table(
             ("method", "native_run_id", "task", "context_length", "n", "ruler_score"), cells),
-        "analysis/tables/phase1_ruler50_by_length.csv": table(
+        "results/ruler_baselines/scores_by_length.csv": table(
             ("method", "native_run_id", "context_length", "tasks", "n", "macro_mean_ruler_score"), means),
     }
-    manifest_path = "provenance/phase1_ruler50.sha256"
+    manifest_path = "provenance/ruler_baseline_inputs.sha256"
     if (PROJECT / manifest_path).exists() and (PROJECT / manifest_path).read_text() != outputs[manifest_path]:
-        raise ValueError("Phase 1 sources differ from the recorded checksums")
+        raise ValueError("Native baseline inputs differ from the recorded checksums")
     columns = ("task", "context_length", "subset_position", "official_pool_position",
                "source_index", "input_sha256", "references_json", *BASELINES)
     for task in tasks:
         rows = (paired[task, length, pos] for length in LENGTHS for pos in range(50))
-        outputs[f"analysis/baseline_predictions/{task}.csv"] = table(columns, rows)
+        outputs[f"results/ruler_baselines/predictions/{task}.csv"] = table(columns, rows)
     for path, contents in outputs.items():
         target = PROJECT / path
         if target.exists() and target.read_text() == contents:

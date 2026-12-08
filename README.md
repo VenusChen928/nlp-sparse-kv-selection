@@ -2,33 +2,29 @@
 
 DS-GA 1011 · Fundamentals of NLP · Final report due December 14, 2026
 
-When a model can access only part of its KV cache, which selection strategies keep the evidence it needs visible? When that evidence changes, does the answer change?
+Under restricted KV access, which selection strategies keep answer-relevant evidence visible, and when visibility changes, does the answer change?
 
-## Phase 1 — Baseline reproductions (completed)
+We compared FullKV, Random KV Drop, post-prefill StreamingLLM, SnapKV and two Quest page sizes on the same 3,900 RULER_50 examples across 13 tasks and six lengths. The official scores establish where restricting access matters. For example, on 128K multikey-3, FullKV scored 100, SnapKV scored 4, and Quest scored 48 with eight-token pages and 8 with sixteen-token pages. Both Quest configurations scored 100 on single-3. What caused the 40-point gap on one task and no gap on the other? To answer that, we need evidence about the target span and distractors each policy actually made visible. [Scores by task and length](results/ruler_baselines/scores_by_task_length.csv) · [Means by length](results/ruler_baselines/scores_by_length.csv) · [Paired predictions](results/ruler_baselines/predictions/)
 
-We evaluated FullKV, Random KV Drop, post-prefill StreamingLLM, SnapKV and two Quest page sizes on 13 RULER_50 tasks at six context lengths. Each configuration used its native protocol and the same 3,900 examples. These experiments form the first Results section and Figure 1 of the report. [Scores by task and length](analysis/tables/phase1_ruler50_by_task_length.csv) · [Means across 13 tasks](analysis/tables/phase1_ruler50_by_length.csv) · [Paired predictions](analysis/baseline_predictions/)
+## Evidence for each question
 
-On 128K multikey-3, FullKV scored 100 and SnapKV scored 4. Within Quest, changing the page size from 8 to 16 tokens lowered the score from 48 to 8. The 40-point gap motivates a controlled question for Phase 2: how does page size change the visibility of the target UUID and nearby distractors? A separate gold-evidence diagnostic motivates testing whether restoring missing evidence can rescue an answer. [Gold diagnostic](analysis/diagnostics/gold_oracle_summary.md)
+The baseline scores and gold diagnostics below are measured results. The matched comparisons are the experiments still needed to explain those observations.
 
-## Phase 2 — Controlled mechanism experiments (planned)
-
-| Question | Primary 128K comparison | Evidence to examine |
+| Research question | Evidence already measured at 128K | Matched comparison planned |
 |---|---|---|
-| RQ1a. Does the question help locate the target? | E1 on multikey-2. Give the SnapKV scorer the correct question, a neutral suffix, or a question about a distractor. Always answer the true question. | Coverage of the two keys, how often the model outputs the distractor value, and paired answer scores. |
-| RQ1b. Does refreshing the selection help during generation? | E2 on multivalue. Give Quest the same initial pages, then refresh or freeze the selection. | Whether an initially missed value becomes accessible before the model outputs it. |
-| RQ2. When does page size matter? | E3 on multikey-3. Compare Quest p8 and p16 under matched budget and estimator rules. E4 tests exhaustive exact page ranking if the gap recurs. | Complete target spans, distractor exposure and answer scores. |
-| RQ3. Does restoring missing evidence rescue answers? | E5 on multikey-3. Compare the original selection with random and gold replacements. Both replacement arms remove the same positions and insert equal numbers of tokens. | Gold-only wins, random-only wins and errors that persist with the full target visible. |
+| RQ1a. Does the scoring question help SnapKV find the target? | On multikey-2, SnapKV scored 30 even with the true question present. | Change only the scoring suffix. Track visibility of the target and distractor and which value is output. [SnapKV question conditioning](experiments/snapkv/) |
+| RQ1b. Does Quest need to refresh its pages during generation? | Quest p8 scored 100 on multivalue. The final score leaves open whether the first selection already sufficed. | Freeze or refresh from identical first pages. Check when each initially missed value first becomes visible and whether it is generated. [Quest refresh](experiments/quest/) |
+| RQ2. When does Quest page size matter? | The p8/p16 gap varied across the two UUID tasks above. | Compare p8 and p16 within each task under matched replay. Measure full target coverage, distractor exposure, actual visible budget and score. Exact page ranking is conditional. [Quest page size](experiments/quest/) |
+| RQ3. Does restoring missed evidence rescue an answer? | On QA-1, the gold in-place mask scored 72 and FullKV scored 52. This diagnostic changed which evidence was available. [Oracle results](results/gold_evidence/oracle_summary.md) | On multikey-3, compare restoring gold with inserting random tokens into the same SnapKV slots. Count rescues, regressions and errors with the whole target visible. [Evidence replacement](experiments/gold_evidence/) |
 
-E0 is the first Phase 2 task. It checks that sparse selection affects the first answer token, that positions and visible budgets are correct, and that masked and physically evicted SnapKV agree sufficiently under matched replay. CWE, QA-1 and single-3 supply exploratory contrasts or transfer checks. Development uses 50 examples per cell. After the analysis freeze, 150 fresh examples per primary cell support five prespecified comparisons. One resource table documents storage and access costs. [Frozen design](protocol/FINAL_PROJECT_PLAN.md) · [Run matrix and checks](WORKSPACE_PLAN.md)
+Label measured comparisons by protocol. The RULER baselines use their native access policies. E0 qualifies matched replay for E1–E5, so the first answer token can depend on sparse selection. Development uses 50 examples per cell. After the analysis freeze, the five prespecified tests use 150 fresh examples per primary cell. [Frozen plan](protocol/FINAL_PROJECT_PLAN.md) · [Run matrix and implementation decisions](WORKSPACE_PLAN.md)
 
-## Project records
+## Find the project materials
 
-| Purpose | Record |
+| Looking for | Where to go |
 |---|---|
-| Course brief, proposal and feedback | [Instructions](docs/course/project_instruction.pdf) · [Proposal](docs/course/yc7009_Proposal.pdf) · [Professor's feedback](docs/course/PROFESSOR_FEEDBACK.md) |
-| Study scope and reporting decisions | [Research decisions](protocol/decisions.md) · [Repository instructions](AGENTS.md) |
-| Phase 1 code, offline score verification and submission | [Reproduction guide](phase1/README.md) · [Native source](phase1/source/) · [Benchmark manifest](provenance/ruler50_manifest.json) |
-| Benchmark, model and scoring details | [Protocol guide](protocol/BENCHMARK_REUSE.md) · [Technical audit](docs/history/KV_SELECTION_AUDIT.md) |
-| Original run locations and checksums | [Source manifest](provenance/upstream.json) · [Native run configurations](provenance/native_configs/) |
-
-Each Phase 2 run will record the configuration, sample manifest, run ID, code version, official score and compact paired results. Store large outputs under `artifacts/<run_id>/` and register their location and checksums. Relative source paths in the technical audit resolve against the pinned `kv_baselines` checkout.
+| Course instructions, proposal and feedback | [Course documents](docs/course/) |
+| Experimental definitions, methods and scoring | [Experiments](experiments/) · [Benchmark and scoring](protocol/BENCHMARK_AND_SCORING.md) · [Research decisions](protocol/decisions.md) |
+| Results for analysis or the report | [RULER comparisons](results/ruler_baselines/) · [Gold diagnostics](results/gold_evidence/) |
+| Code to rerun inference or verify the scores on CPU | [Reproduction guide](docs/REPRODUCTION.md) · [Native source](src/native/) · [Analysis scripts](analysis/) |
+| Inputs, versions and original run configurations | [Source manifest](provenance/upstream.json) · [Native configurations](provenance/native_configs/) · [Implementation audit](docs/KV_SELECTION_AUDIT.md) |
