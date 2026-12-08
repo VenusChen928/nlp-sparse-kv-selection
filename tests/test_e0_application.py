@@ -2,10 +2,27 @@ import unittest
 from types import SimpleNamespace
 
 import torch
-from kv_selection.replay import exchange, mask_or_gather, Replay
+from kv_selection.replay import exchange, mask_or_gather, Replay, snap_choices
 
 
 class ApplicationTest(unittest.TestCase):
+    def test_private_suffix_longer_than_protected_window(self):
+        length, width = 2000, 8
+        cut = length - 42
+        identity = torch.nn.Identity()
+        module = SimpleNamespace(q_norm=identity, q_proj=identity, k_norm=identity,
+                                 k_proj=identity, v_proj=identity, head_dim=width,
+                                 num_key_value_groups=1)
+        suffix = torch.randn(1, length-cut, width)
+        embeddings = (torch.ones_like(suffix), torch.zeros_like(suffix))
+        keys = torch.randn(1, 1, length, width)
+        cfg = dict(snap_window=32, snap_kernel=5, snap_pool="avgpool",
+                   snap_voted=1888, snap_protected=32)
+        ids = snap_choices(module, suffix, embeddings, keys, cut, length, cfg)[0,0]
+        self.assertEqual(ids.unique().numel(), 1920)
+        self.assertTrue((ids[:1888] < cut).all())
+        torch.testing.assert_close(ids[1888:], torch.arange(length-32, length))
+
     def test_mask_and_gather_on_per_query_head_sets(self):
         rng = torch.Generator().manual_seed(42)
         k,v = [torch.randn(1,2,23,8,generator=rng) for _ in range(2)]

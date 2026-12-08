@@ -121,6 +121,7 @@ class Replay:
         self.reference = reference
         self.step = 0
         self.shared_prefix = True
+        self.distractor_tokens = None
 
     def prefill(self, module, original, hidden_states, position_embeddings, **kwargs):
         out = original(hidden_states=hidden_states, position_embeddings=position_embeddings, **kwargs)
@@ -194,6 +195,16 @@ class Replay:
                 raise ValueError("invalid original prompt position")
             spans = [(s["start"],s["end"]) for s in self.item.spans if s["role"] == "target"]
             stats = span_visibility(positions, spans)
+            if self.distractor_tokens is None:
+                self.distractor_tokens = np.zeros(self.n, dtype=bool)
+                for span in self.item.spans:
+                    if span["role"].startswith("distractor"):
+                        self.distractor_tokens[span["start"]:span["end"]] = True
+                for start, stop in spans:
+                    self.distractor_tokens[start:stop] = False
+            stats["distractor_fraction_of_visible_prompt"] = float(
+                self.distractor_tokens[positions].mean()
+            )
             if len(spans)>10:
                 stats.pop("per_span_full")
             record["visibility"] = stats
