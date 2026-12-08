@@ -1,16 +1,16 @@
 # Matched replay alignment · December 8, 2026
 
-The authors approved the five-task matrix before E0. This specification fixes the smoke comparisons and tolerances before scoring. Formal development depends on separate author approval of the E0 report. [Frozen design and amendment](../protocol/FINAL_PROJECT_PLAN.md) · [Decision record](../protocol/decisions.md) · [Current matrix](../WORKSPACE_PLAN.md#matched-replay-run-matrix)
+The authors approved the five-task matrix before E0. The first H100 run is an unscored smoke test. Qualification tolerances require author approval after the smoke results. Formal development depends on separate author approval of the E0 report. [Frozen design and amendment](../protocol/FINAL_PROJECT_PLAN.md) · [Decision record](../protocol/decisions.md) · [Current matrix](../WORKSPACE_PLAN.md#matched-replay-run-matrix)
 
 ## Shared contract
 
-Pair on identical prepared RULER_50 subset positions, input hashes, canonical prompt token IDs and references. Use the checkpoint and tokenizer pinned together in provenance/model.sha256. Each task reads its own 131072.jsonl. Length denotes the prepared cell. Log the actual tokenized length. Build the true prompt with build_ruler_prompt and keep the complete answer prefix. Greedy decode to EOS or the official task cap. Score each continuation with the pinned NVIDIA/RULER postprocessing and metric. Record item identity, protocol, code revision, configuration and input hashes before interpreting outcomes. [Benchmark and scoring](../protocol/BENCHMARK_AND_SCORING.md) · [Implementation audit](../docs/KV_SELECTION_AUDIT.md)
+Pair on identical prepared RULER_50 subset positions, input hashes, canonical prompt token IDs and references. Use the checkpoint and tokenizer pinned together in provenance/model.sha256. Each task reads its own 131072.jsonl. Length denotes the prepared cell. Log the actual tokenized length. Build the true prompt with build_ruler_prompt and keep the complete answer prefix. Greedy decode to EOS or the official task cap. For authorized scored panels, score each continuation with the pinned NVIDIA/RULER postprocessing and metric. Record item identity, protocol, code revision, configuration and input hashes before interpreting outcomes. [Benchmark and scoring](../protocol/BENCHMARK_AND_SCORING.md) · [Implementation audit](../docs/KV_SELECTION_AUDIT.md)
 
 The following machine-readable fields are compared with every E0 resolved configuration. Task-specific jobs select one of the listed tasks and its associated arms. Arm names below identify E0 diagnostics within a paired task run.
 
 ```json
 {
-  "experiment": "E0", "protocol": "unified_replay", "split": "RULER_50_development",
+  "experiment": "E0 smoke", "protocol": "unified_replay", "split": "RULER_50_development",
   "tasks": ["niah_multikey_2","niah_multikey_3","niah_multivalue","cwe","qa_1"],
   "length": 131072, "item_positions": [0,1], "label_positions": [0,1,2,3,4],
   "model": "Qwen3-4B-Instruct-2507", "dtype": "bfloat16", "decoding": "greedy",
@@ -20,7 +20,7 @@ The following machine-readable fields are compared with every E0 resolved config
   "question_scaffold": "dense", "replay": "crop_one_replay_last", "rope": "original",
   "snap_window": 32, "snap_kernel": 5, "snap_pool": "avgpool", "snap_selection": "per_query_head",
   "quest_estimator": "extrema", "quest_default_page": 8, "quest_dense_layers": [0,1],
-  "score": "official_NVIDIA_RULER", "generation_prompt": "true_prompt_ids_sha256",
+  "score": "disabled", "formal_tolerances": null, "snap_voted": 1888, "snap_protected": 32, "generation_prompt": "true_prompt_ids_sha256",
   "common_arms": ["dense_reference","all_visible","snap_correct","snap_physical","quest8","quest_mask"],
   "extra_arms": {"niah_multikey_2":["snap_blind","snap_mismatched","needle_present","needle_removed"],"niah_multikey_3":["quest16","snap_gold","snap_random","needle_present","needle_removed"],"niah_multivalue":["quest_frozen","needle_present","needle_removed"],"cwe":["snap_blind","quest16"],"qa_1":["snap_blind","quest_frozen"]}
 }
@@ -28,7 +28,7 @@ The following machine-readable fields are compared with every E0 resolved config
 
 All sparse arms process the true context, question and scaffold densely for generation. Remove the dense copy of the final token, replay that token at its original RoPE position, and append each generated KV exactly once. Per sparse layer and query head, count unique real prompt positions, including mandatory/protected ones. Expose all generated positions within the common reserve. Compare counts at common step indices. Report Quest layers 0 and 1 separately.
 
-SnapKV scores the last 32 causal observations with native per-query-head voting and kernel-5 average pooling. Candidates end at the earlier of the question boundary and the last 32 tokens. Protect the contiguous suffix from that boundary through the final prompt token. Candidate eligibility and protected IDs are identical between arms. Quest ranks absolute, zero-origin complete historical pages by native extrema, per query head. For exact p8/p16 occupancy matching, reserve the prompt portion of the final aligned 16-token block in every Quest arm (this contains the compulsory last page at both sizes). Spend the remaining quota in multiples of 16 valid prompt positions. Log unused slots, retain the common tail, and expose generated positions separately at every step. Fixed quotas, identical candidate token domains and this common mandatory tail permit p8 anchor reuse across E2/E3. [SnapKV policy](../src/native/snapkv/common/policy.py) · [Quest extrema and gather](../src/native/quest/common/metadata.py) · [Question boundaries](../src/native/quest/common/prompt_partition.py)
+SnapKV scores the last 32 causal observations with native per-query-head voting and kernel-5 average pooling. Candidates end at the earlier of the question boundary and the last 32 tokens. Vote for 1,888 eligible positions and protect exactly the final 32. The earlier shared-prefix cut controls suffix scoring only. Between candidate end and protected start, any intervening question tokens remain dense during prefill and ineligible for sparse selection. Candidate eligibility and protected IDs are identical between arms. Quest ranks absolute, zero-origin complete historical pages by native extrema, per query head. For exact p8/p16 occupancy matching, reserve the prompt portion of the final aligned 16-token block in every Quest arm (this contains the compulsory last page at both sizes). Spend the remaining quota in multiples of 16 valid prompt positions. Log unused slots, retain the common tail, and expose generated positions separately at every step. Fixed quotas, identical candidate token domains and this common mandatory tail permit p8 anchor reuse across E2/E3. [SnapKV policy](../src/native/snapkv/common/policy.py) · [Quest extrema and gather](../src/native/quest/common/metadata.py) · [Question boundaries](../src/native/quest/common/prompt_partition.py)
 
 ## E0 · Does the implementation qualify for the controlled comparisons?
 
@@ -42,7 +42,7 @@ SnapKV scores the last 32 causal observations with native per-query-head voting 
 
 Use prepared rows 0 and 1 in each of the five listed tasks at 131072. Decode rows 0–4 for label inspection. Keep any label or suffix failure against its original item. For SnapKV Blind use a neutral key absent from the context, matched after rendering, or neutralize the QA/CWE question-specific scoring content. Use the first eligible in-context distractor in textual order for Mismatched on multikey-2. Require a distinct key and value, exact token length, identical context prefix IDs and replacement in both NIAH suffix locations. Decode from the true prompt for every arm.
 
-**E0 tolerances fixed before scoring.** Require exact selection identity on parity pairs, identical per-head counts within each comparison, zero budget violations, and exact generation prompt hashes. Require 100% token identity for all-visible versus dense and 100% decoded answer and official-score agreement for each backend pair. Report common-prefix FP32 maximum and mean absolute vocabulary-logit deltas and margins. Flag max above 1.0 or mean above 0.15 on any step for review. A changed answer or failed threshold remains visible regardless of aggregate score. Require exact expected fractions in the synthetic visibility fixtures, valid decoded labels on 25/25 and suffix checks on all applicable smoke items. A failed gate is a result. Record per-item wall seconds, peak CUDA allocation/reservation and logging-inclusive costs by arm.
+**Smoke observations.** Compare first tokens and decoded answers, common-prefix per-step maximum and mean absolute logit differences, selected positions and needle-removal correctness. Log observed values and disagreements. Propose qualification tolerances after this run and record them only after author approval. Official scoring begins after that decision. The E1 suffix arms in this pilot are runner checks.
 
 ## E1 · Does supplying the right question improve SnapKV selection?
 

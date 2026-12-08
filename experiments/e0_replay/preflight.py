@@ -54,6 +54,9 @@ def verify(config):
         raise ValueError("\n".join(diff))
     assert config["item_positions"] == [0,1] and config["label_positions"] == list(range(5))
     assert config["prompt_limit"] == config["budget"]-config["reserve"] == 1920
+    assert config["experiment"] == "E0 smoke" and config["score"] == "disabled"
+    assert config["snap_voted"] + config["snap_protected"] == config["prompt_limit"]
+    assert config["snap_protected"] == config["snap_window"] == 32 and config["snap_voted"] == 1888
     assert config["length"] == 131072 and config["seed"] == 42
     assert config["caps"] == {t:RULER_MAX_NEW_TOKENS.get(t,RULER_MAX_NEW_TOKENS["default"])
                                for t in config["tasks"]}
@@ -108,7 +111,7 @@ def register(c, status, job="-", create=False):
                 raise ValueError("run ID or output directory already exists")
             Path(c["output"]).mkdir()
             (Path(c["output"])/"config.json").write_text(dump(c))
-            entry = dict(zip(FIELDS,[c["run_id"],"E0","paired-"+c["task"],c["split"],
+            entry = dict(zip(FIELDS,[c["run_id"],c["experiment"],"paired-"+c["task"],c["split"],
                          sha(Path(c["output"])/"config.json"),c["manifest_sha256"],c["code_revision"],
                          c["seed"],c["output"],status,job]))
             rows.append(entry)
@@ -152,7 +155,7 @@ def prepare(task, run_id, data, model, output):
              gpu="h100:1",cpus_per_task=8,host_memory_gib=128,time_limit="02:00:00",
              array_index=c["tasks"].index(task),container_sif=os.environ["SIF_PATH"],container_overlay=os.environ["OVERLAY_PATH"],
              container_env="kvrouter",quest_page_sizes={a:16 if a=="quest16" else 8 for a in c["arms"] if a.startswith("quest")},
-             final_token_position="actual_prompt_tokens-1",snap_protection="min(question_start,N-32)..N",
+             final_token_position="actual_prompt_tokens-1",snap_protection="final_32_original_prompt_positions",
              quest_mandatory="last_aligned_16_block_valid_prompt_and_all_generated")
     print(dump(c),flush=True)
     verify(c)

@@ -133,7 +133,7 @@ def prepare_item(row, tokenizer, qa_root, need_suffix):
             raise ValueError("invalid blind scoring suffix")
     audit = dict(task=task, index=row["index"], actual_prompt_tokens=len(ids),
                  input_sha256=hashlib.sha256(row["input"].encode()).hexdigest(),
-                 generation_prompt_sha256=ids_hash(ids), protected_start=cut,
+                 generation_prompt_sha256=ids_hash(ids), scoring_branch_start=cut, protected_start=len(ids)-32,
                  protected_stop=len(ids), suffixes=suffixes,
                  suffix_lengths={k:len(v) for k,v in branches.items()},
                  flags=warnings)

@@ -15,7 +15,7 @@ from transformers import AutoTokenizer
 
 def inspect(config_path):
     c=json.loads(config_path.read_text())
-    assert c["experiment"]=="E0" and c["split"]=="RULER_50_development"
+    assert c["experiment"] in ("E0","E0 smoke") and c["split"]=="RULER_50_development"
     assert Path(c["output"])==config_path.parent
     f=Path(c["data_root"])/c["task"]/"131072.jsonl"
     assert sha(f)==c["data_sha256"] and sha(ROOT/"src/kv_selection/evidence.py")==c["code_files"]["src/kv_selection/evidence.py"]

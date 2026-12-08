@@ -52,8 +52,10 @@ def snap_choices(module, hidden, embeddings, keys, cut, n, cfg):
     query[..., -w:, :] = q
     votes = snapkv_attention_votes(query, keys, w)
     scores = pooled_votes(votes, cfg["snap_kernel"], cfg["snap_pool"])
-    voted = select_snapkv_indices(scores[..., :cut], cfg["prompt_limit"] - (n-cut))
-    tail = torch.arange(cut, n, device=q.device).expand(1, q.shape[1], -1)
+    voted = select_snapkv_indices(scores[..., :cut], cfg["snap_voted"])
+    tail = torch.arange(n-cfg["snap_protected"], n, device=q.device).expand(1, q.shape[1], -1)
+    if voted.shape[-1] != 1888 or tail.shape[-1] != 32 or cut > n-32:
+        raise ValueError("SnapKV requires 1,888 voted and 32 disjoint protected IDs")
     return torch.cat([voted, tail], -1)
 
 

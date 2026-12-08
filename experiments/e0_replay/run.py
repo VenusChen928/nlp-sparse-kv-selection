@@ -1,56 +1,14 @@
-"""Run exactly the registered two-item E0 config and score with NVIDIA/RULER."""
-import csv
+"""Run the registered two-item E0 smoke without invoking an evaluator."""
 import gzip
 import itertools
 import json
 import os
 from pathlib import Path
-import runpy
-import subprocess
 import sys
 
 from preflight import ROOT, NATIVE, verify, register, sha
 
 sys.path[:0] = [str(ROOT/"src"),str(NATIVE)]
-
-
-def evaluate(c, rows):
-    import yaml
-    from RULER.evaluation.export_predictions import build_eval_row
-    from RULER.pred_pipeline.io import make_record_uid
-    out = Path(c["output"])
-    task = c["task"]
-    folder = Path(c["evaluation_root"])
-    folder.mkdir()
-    roster = {}
-    with (folder/f"{task}.jsonl").open("w") as f:
-        for record in map(json.loads,(out/"items.jsonl").read_text().splitlines()):
-            i, arm = record["pos"], record["arm"]
-            row=rows[i]
-            identity=f"{task}-{i}-{arm}"
-            result=dict(index=row["index"],source_row_position=i,answers=row["outputs"],status="ok",
-                        record_uid=make_record_uid(task,131072,i,row["index"]),pred=record["pred"],case_name=identity)
-            export=build_eval_row(task=task,context_length=131072,source_row=row,result_row=result,
-                                  row_position=i,prediction_file_name="items.jsonl")
-            f.write(json.dumps(export)+"\n")
-            roster[identity]=(i,arm)
-    env=dict(os.environ,PYTHONPATH=str(NATIVE/"RULER/evaluation/compat"))
-    with (folder/"stdout.log").open("w") as f:
-        subprocess.run([sys.executable,c["evaluator"],"--data_dir",str(folder),"--benchmark","synthetic"],
-                       env=env,stdout=f,stderr=subprocess.STDOUT,check=True)
-    task_type=yaml.safe_load((Path(c["evaluator"]).parents[1]/"synthetic.yaml").read_text())[task]["task"]
-    metric=runpy.run_path(c["metric"])["TASKS"][task_type]["metric_fn"]
-    result=[]
-    submission,=folder.glob("submission*.csv")
-    with submission.open(newline="") as f:
-        for row in csv.DictReader(f):
-            pos,arm=roster.pop(row["ID"])
-            result.append(dict(pos=pos,arm=arm,score=metric([row["Prediction"]],[rows[pos]["outputs"]])))
-    assert not roster and len(result)==len(c["arms"])*2
-    with next(folder.glob("summary*.csv")).open(newline="") as f:
-        summary=list(csv.reader(f))
-    assert abs(sum(r["score"] for r in result)/len(result)-float(summary[2][1])) <= .011
-    (out/"official_items.json").write_text(json.dumps(result,indent=2)+"\n")
 
 
 def run(c):
@@ -95,7 +53,8 @@ def run(c):
             with (out/"items.jsonl").open("a") as f:
                 f.write(json.dumps(record)+"\n")
             print("finished",pos,arm,round(record["seconds"],2),"s",flush=True)
-    evaluate(c,rows)
+    if c["score"] != "disabled":
+        raise ValueError("E0 smoke permits diagnostics only")
     with (out/"retained.sha256").open("w") as f:
         for p in sorted(out.rglob("*")):
             if p.is_file() and p.name not in ("retained.sha256","slurm.log"):
@@ -112,4 +71,4 @@ if __name__=="__main__":
     except BaseException:
         register(c,"failed",array_id)
         raise
-    register(c,"evaluated",array_id)
+    register(c,"smoke_completed_unscored",array_id)

@@ -146,3 +146,5 @@ distractor exposure; F5 E5 rescue/remaining-error breakdown; T2 outcome -> desig
 ## Amendment 2026-12-08
 
 The authors moved the exploratory E3 Quest p8/p16 contrast to cwe and removed niah_single_3 from all matched runs. The primary E3 task is niah_multikey_3. The amended base development panel has five tasks and 25 cells of 50 items. The original frozen text above records the design before this amendment. [Decision and rationale](decisions.md) · [Current matrix](../WORKSPACE_PLAN.md#matched-replay-run-matrix)
+
+The authors subsequently adopted the common 128-position generation reserve. SnapKV has 1,888 voted and 32 protected prompt positions. The two-item H100 smoke run precedes the proposal and author approval of qualification tolerances. [Budget and scoring amendment](decisions.md)
