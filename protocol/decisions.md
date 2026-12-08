@@ -29,3 +29,11 @@ The first H100 two-item pilot is **E0 smoke**. Correct/Blind/Mismatched exercise
 ## 2026-12-08 · Scope and scheduling
 
 Prioritize E0 qualification, shared anchors, the E1/E2/E3/E5 development matrix and cross-method failure analysis. Include QA-1 and multivalue or CWE in the next separately reviewed E0 GPU request and measure each item's wall time and GPU memory at 131072. The authors decide on December 10 whether to use the sealed fresh-150 split. E4 requires a development p8 advantage of at least 10 RULER points on multikey-3 and explicit author approval. P1/P2, full attention recall, extra Random seeds and physical-backend checks beyond E0 are outside the default panel.
+
+## 2026-12-08 · Restore the frozen six-task development matrix
+
+This decision supersedes the earlier same-day CWE contrast amendment. The initial Phase 2 brief explicitly requested switching E3 to CWE because of the native single-3 ceiling. The authors then confirmed dropping the entire single-3 development row and specified 25 cells. Commit `2f911ca` records that instruction. In the subsequent pilot review the authors explicitly restored the original frozen RQ2 contrast and the matrix in `6094655`. Preserve the dated sequence so both configurations remain traceable.
+
+E3 compares Quest p8 Dynamic with p16 Dynamic on niah_multikey_3 (primary) and niah_single_3 (exploratory contrast). Restore all three replay anchors and p16 on single-3. Remove the planned p16 arm from CWE, which retains three anchors and Snap Blind. The six development task rows have 5, 4, 6, 4, 4 and 5 cells in workspace order, for 28 × 50 = 1,400 generations, including 18 shared anchor cells. The native timing proxy returns to 9.73 single-GPU hours. Measure the new setup on short and long outputs before revising this estimate. The five primary tests retain their original definitions. The 150 fresh items per primary cell remain sealed for the December 10 author decision.
+
+The two-item multikey-2 pilot keeps its approved inputs and configuration. The five-task E0 diagnostic roster serves a different purpose from the six-task n=50 panel. The CPU failure analysis includes single-3. Obtain author confirmation before changing any frozen arm, task or contrast, then record the decision, date, rationale and affected cells here.

@@ -20,7 +20,7 @@ Six tests passed in the pinned CPU container. Three fixtures cover full-span vis
 
 ## Cost baseline
 
-The amended 25-cell development matrix has a pre-E0 proxy of 8.62 single-GPU hours from the historical native runs. The production estimate will use each task and arm's measured per-item wall time including instrumentation. [Amendment and timing basis](../../protocol/decisions.md)
+The restored 28-cell development matrix has a pre-E0 proxy of 9.73 single-GPU hours from the historical native runs. The production estimate will use each task and arm's measured per-item wall time including instrumentation. [Amendment and timing basis](../../protocol/decisions.md)
 
 ## Completed input checks
 

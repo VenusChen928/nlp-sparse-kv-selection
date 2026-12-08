@@ -39,7 +39,7 @@ The [source protocol snapshot](../provenance/source_docs/RULER_50_BASELINE_PROTO
 
 ## Matched replay protocol
 
-Record `protocol=unified_replay`. Process the true question and scaffold densely, crop and replay the final prompt token under the visibility mask, preserve original RoPE positions, and reserve space for generated KV. Record the chosen reserve and numerical tolerances before E0. E1, E2, E3 and E5 each use a matched reference qualified under E0. The native baseline results describe the native policies and provide the observations these interventions investigate. [Study design](FINAL_PROJECT_PLAN.md)
+Record `protocol=unified_replay`. Process the true question and scaffold densely, crop and replay the final prompt token under the visibility mask, preserve original RoPE positions, and reserve space for generated KV. Record the approved reserve before the unscored E0 smoke. Propose qualification tolerances after the pilot and record them after author approval, before formal scoring. E1, E2, E3 and E5 each use a matched reference qualified under E0. The native baseline results describe the native policies and provide the observations these interventions investigate. [Study design](FINAL_PROJECT_PLAN.md)
 
 ## Verify the baseline tables from source exports
 
