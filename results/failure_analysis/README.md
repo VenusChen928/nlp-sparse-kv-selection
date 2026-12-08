@@ -35,3 +35,13 @@ PROJECT_DIR="$PWD/src/native" src/native/infra/hpc/python.sh \
 ```
 
 The native-versus-unified-replay comparison requires completed, registered n=50 anchors, matched input identities and authorized official scores.
+
+## Single-3 UUID prefixes
+
+For the 43 complete, context-absent SnapKV answers, compare the first complete UUID on the native answer line to the gold UUID, case-insensitively and from the left. Store the literal character prefix (including separators), its number of hex digits (excluding separators), and the number of consecutive identical complete groups out of five. The half-length threshold is 16 of 32 hex digits, the first three groups. The five malformed answers stay in the 48-row case file with blank prefix lengths. [Item identities and prefixes](single3_snap_uuid_errors.csv)
+
+| Matching complete leading UUID groups | 0 | 1 | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|---:|
+| Context-absent predictions | 1 | 5 | 21 | 8 | 8 |
+
+Sixteen retained at least the first half and 27 shared a shorter prefix. Every one of the 43 shared 4–25 leading hex digits with the gold value. Zero had an unrelated prefix. The additional columns in the count table subdivide the original 43 errors and the 818-error denominator stays fixed. This is an output pattern. To measure evidence access in unified replay, join the 48 native error rows to the 50-item Snap Correct single-3 anchor by task, length, subset position, source index and input hash. Use the anchor's fraction of heads with the full span, mean token coverage, union coverage and its official item score. This identifies missing, fragmented and fully accessible evidence under replay. Native per-head selections are unavailable for attribution of the historical predictions.

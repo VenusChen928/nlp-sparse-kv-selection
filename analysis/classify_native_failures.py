@@ -4,6 +4,7 @@ from collections import Counter, defaultdict
 import csv
 import hashlib
 import json
+from os.path import commonprefix
 from pathlib import Path
 import re
 import runpy
@@ -22,6 +23,29 @@ LIST_ITEM = re.compile(r"^\s*(?:[*+-]|\d+[.)])\s+(.*)")
 NO_ANSWER = re.compile(r"\b(?:not (?:mentioned|provided|specified|stated)|cannot (?:determine|answer)|not enough information)\b", re.I)
 QA_PHRASE = re.compile(r"[\w'’., -]+")
 QA_CLAUSE = re.compile(r"\b(?:is|am|are|was|were|be|had|has|have|sold|became|did|does|located)\b", re.I)
+PREFIX_TYPES = ("first_half_retained", "shorter_prefix", "later_segment_only", "no_shared_prefix_or_segment")
+
+
+def uuid_overlap(gold, pred):
+    gold = gold.casefold()
+    match = UUID.search(next((s for s in pred.splitlines() if s.strip(" \t:*-")), ""))
+    if match is None:
+        return [""] * 5 + ["malformed"]
+    value = match[0].casefold()
+    prefix = commonprefix([gold, value])
+    digits = len(prefix.replace("-", ""))
+    pairs = list(zip(gold.split("-"), value.split("-"), strict=True))
+    segments = next((i for i, (a, b) in enumerate(pairs) if a != b), len(pairs))
+    same_groups = sum(a == b for a, b in pairs)
+    if digits >= 16:
+        category = "first_half_retained"
+    elif digits:
+        category = "shorter_prefix"
+    elif same_groups:
+        category = "later_segment_only"
+    else:
+        category = "no_shared_prefix_or_segment"
+    return [value, len(prefix), digits, segments, same_groups, category]
 
 
 def normalized(text):
@@ -119,6 +143,7 @@ def analyze(data, predictions, output):
                      if int(r["context_length"])==LENGTH and r["task"] in TASKS}
     cells = {r["dataset"]:r for r in json.loads(manifest.read_text())["files"] if r["context_length"]==LENGTH}
     rows_out, hashes, examples = [], [], defaultdict(list)
+    uuid_rows = []
     for task in TASKS:
         cell = cells[task]
         source = data/task/f"{LENGTH}.jsonl"
@@ -151,15 +176,24 @@ def analyze(data, predictions, output):
                         continue
                     category, reason = classify(task,pred,refs,ev)
                     tally[method][category] += 1
+                    if (task, method) == ("niah_single_3", "SnapKV"):
+                        assert len(refs) == 1 and UUID.fullmatch(refs[0])
+                        overlap = uuid_overlap(refs[0], pred)
+                        assert (category, overlap[-1] == "malformed") in (
+                            ("value_absent_from_context", False), ("empty_or_invalid_format", True))
+                        uuid_rows.append([task, LENGTH, pos, item["index"], r["input_sha256"],
+                                          refs[0], category, *overlap])
+                        tally[method][overlap[-1]] += 1
                     examples[category].append((category,task,LENGTH,pos,method,item["index"],
                         r["input_sha256"],json.dumps(refs)," ".join(pred[:240].split()),reason))
         assert len(references)==50
         for method, counts in tally.items():
             cell_score = metric([records[i][method] for i in range(50)],references)
             baseline = baselines[task,method]
-            assert cell_score==float(baseline["ruler_score"]) and sum(counts.values())==50
+            assert cell_score==float(baseline["ruler_score"]) and counts["full_credit"]+sum(counts[k] for k in TYPES)==50
+            subcounts = [counts[k] for k in PREFIX_TYPES] if (task, method)==("niah_single_3", "SnapKV") else [""]*len(PREFIX_TYPES)
             rows_out.append((task,LENGTH,method,baseline["native_run_id"],50,counts["full_credit"],
-                             50-counts["full_credit"],*(counts[k] for k in TYPES)))
+                             50-counts["full_credit"],*(counts[k] for k in TYPES),*subcounts))
 
     # First observed case and first case from a different task if available,
     # otherwise a different item. This samples cases independently of magnitude.
@@ -175,7 +209,11 @@ def analyze(data, predictions, output):
         picks.extend(c for c in (first,second) if c)
     output.mkdir(parents=True,exist_ok=True)
     (output/"counts.csv").write_text(table(("task","length","method","native_run_id","n","full_credit",
-                                          "errors",*TYPES),rows_out))
+                                          "errors",*TYPES,*PREFIX_TYPES),rows_out))
+    (output/"single3_snap_uuid_errors.csv").write_text(table(
+        ("task","length","subset_position","source_index","input_sha256","gold_uuid","native_error_type",
+         "predicted_uuid","prefix_characters","prefix_hex_digits","prefix_segments","matching_whole_segments",
+         "prefix_class"),uuid_rows))
     (output/"examples.csv").write_text(table(("error_type","task","length","subset_position","method",
              "source_index","input_sha256","references_json","prediction_excerpt","evidence"),picks))
     (output/"inputs.csv").write_text(table(("task","prepared_cell_sha256","native_predictions_csv_sha256"),hashes))
