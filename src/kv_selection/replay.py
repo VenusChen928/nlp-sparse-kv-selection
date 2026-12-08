@@ -122,6 +122,7 @@ class Replay:
         self.step = 0
         self.shared_prefix = True
         self.distractor_tokens = None
+        self.previous_pages = None
 
     def prefill(self, module, original, hidden_states, position_embeddings, **kwargs):
         out = original(hidden_states=hidden_states, position_embeddings=position_embeddings, **kwargs)
@@ -207,6 +208,19 @@ class Replay:
             stats["distractor_fraction_of_visible_prompt"] = float(
                 self.distractor_tokens[positions].mean()
             )
+            donor = self.item.audit.get("donor_key")
+            if donor is not None and self.snap:
+                spans_for_donor = [(s["start"],s["end"]) for s in self.item.spans
+                                   if s["role"]=="distractor_value" and s["group"]==donor]
+                donor_stats = span_visibility(positions,spans_for_donor)
+                stats["donor_full"] = donor_stats["full"]
+                stats["donor_mean_token"] = donor_stats["mean_token"]
+            if self.item.row["task"] in ("niah_multivalue","qa_1") and self.quest:
+                current = torch.stack([self.pages[i][0] for i in sorted(self.pages)]).sort(dim=-1).values
+                if self.previous_pages is not None:
+                    where = torch.searchsorted(self.previous_pages,current).clamp_max(current.shape[-1]-1)
+                    record["previous_page_overlap"] = float((self.previous_pages.gather(-1,where)==current).float().mean())
+                self.previous_pages = current
             if len(spans)>10:
                 stats.pop("per_span_full")
             record["visibility"] = stats
@@ -271,9 +285,10 @@ class Replay:
                                        ref_margin=float(best[0]-best[1]),same_argmax=token==self.reference["tokens"][step]))
                     self.shared_prefix = token == self.reference["tokens"][step]
                 tokens.append(token)
-                if self.arm in ("quest8","snap_correct","dense_reference"):
+                diagnostic = self.cfg.get("experiment") != "Matched development"
+                if diagnostic and self.arm in ("quest8","snap_correct","dense_reference"):
                     logits.append(scores.detach())
-                if self.arm == "quest8":
+                if diagnostic and self.arm == "quest8":
                     pages.append(dict(self.pages))
                 steps.append(self.observe(step==0 or (self.quest and self.arm != "quest_frozen")))
                 if token in stops:

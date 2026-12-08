@@ -12,6 +12,8 @@ import re
 import subprocess
 import sys
 import tempfile
+from functools import lru_cache
+from matrix import CELLS, DEV, EXTRAS
 
 ROOT = Path(__file__).resolve().parents[2]
 NATIVE = ROOT / "src/native"
@@ -20,7 +22,14 @@ from RULER.pred_pipeline.official_settings import RULER_MAX_NEW_TOKENS
 
 
 def sha(path):
-    with Path(path).open("rb") as f:
+    path = Path(path).resolve()
+    stat = path.stat()
+    return _file_digest(path, stat.st_ino, stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns)
+
+
+@lru_cache(maxsize=1024)
+def _file_digest(path, *identity):
+    with path.open("rb") as f:
         return hashlib.file_digest(f,"sha256").hexdigest()
 
 
@@ -32,9 +41,19 @@ def dump(obj):
     return json.dumps(obj,indent=2,sort_keys=True)+"\n"
 
 
-def spec(task, experiment="E0 smoke"):
+def spec(task, experiment="E0 smoke", arm=None):
     blocks = (ROOT/"experiments/ALIGNMENT.md").read_text().split("```json\n")[1:]
     contract, qualification = [json.loads(b.split("\n```")[0]) for b in blocks]
+    if experiment == DEV:
+        if (task, arm) not in CELLS:
+            raise ValueError(f"outside frozen development matrix: {task} {arm}")
+        contract.pop("common_arms")
+        contract.pop("extra_arms")
+        contract.update(experiment=DEV, task=task, arms=[arm], tasks=list(EXTRAS),
+                        sparse_backend="mask", score="official_per_item",
+                        item_positions=list(range(50)), label_positions=list(range(50)))
+        contract["caps"]["niah_single_3"] = RULER_MAX_NEW_TOKENS["default"]
+        return contract
     if experiment == "E0 qualification":
         contract.update(qualification)
         contract["item_positions"] = contract.pop("qualification_positions")[task]
@@ -51,16 +70,21 @@ def spec(task, experiment="E0 smoke"):
 
 def verify(config):
     task = config["task"]
-    expected = spec(task, config["experiment"])
+    dev = config["experiment"] == DEV
+    expected = spec(task, config["experiment"], config["arms"][0] if dev else None)
     actual = {key:config[key] for key in expected}
     diff = list(difflib.unified_diff(dump(expected).splitlines(),dump(actual).splitlines(),
                                      "ALIGNMENT.md","resolved"))
     if diff:
         raise ValueError("\n".join(diff))
-    assert 2 <= len(set(config["item_positions"])) == len(config["item_positions"]) <= 3
-    assert config["label_positions"] == list(range(5))
+    if dev:
+        assert config["item_positions"] == config["label_positions"] == list(range(50))
+        assert config["array_index"] == CELLS.index((task, config["arms"][0]))
+    else:
+        assert 2 <= len(set(config["item_positions"])) == len(config["item_positions"]) <= 3
+        assert config["label_positions"] == list(range(5))
+        assert config["array_index"] == config["tasks"].index(task)
     assert config["n"] == len(config["item_positions"]) and config["label_n"] == len(config["label_positions"])
-    assert config["array_index"] == config["tasks"].index(task)
     assert config["prompt_limit"] == config["budget"]-config["reserve"] == 1920
     assert config["snap_voted"] + config["snap_protected"] == config["prompt_limit"]
     assert config["snap_protected"] == config["snap_window"] == 32 and config["snap_voted"] == 1888
@@ -103,6 +127,10 @@ def verify(config):
     assert sha(config["evaluator"]) == inputs["official_evaluator"]["sha256"]
     assert sha(config["metric"]) == inputs["official_metric"]["sha256"]
     assert sha(ROOT/"experiments/ALIGNMENT.md") == config["alignment_sha256"]
+    if dev:
+        assert sha(ROOT/"WORKSPACE_PLAN.md") == config["plan_sha256"]
+        if (task, config["arms"][0]) == ("niah_single_3","snap_correct"):
+            assert sha(ROOT/"results/failure_analysis/single3_snap_uuid_errors.csv") == config["native_errors_sha256"]
     for name,digest in config["code_files"].items():
         assert sha(ROOT/name) == digest, name
     assert config["output"] == str(ROOT/"artifacts"/config["run_id"])
@@ -128,7 +156,8 @@ def register(c, status, job="-", create=False):
                 raise ValueError("run ID or output directory already exists")
             Path(c["output"]).mkdir()
             (Path(c["output"])/"config.json").write_text(dump(c))
-            entry = dict(zip(FIELDS,[c["run_id"],c["experiment"],"paired-"+c["task"],c["split"],
+            arm_label = c["arms"][0]+"-"+c["task"] if c["experiment"]==DEV else "paired-"+c["task"]
+            entry = dict(zip(FIELDS,[c["run_id"],c["experiment"],arm_label,c["split"],
                          sha(Path(c["output"])/"config.json"),c["manifest_sha256"],c["code_revision"],
                          c["seed"],c["output"],status,job]))
             rows.append(entry)
@@ -148,14 +177,14 @@ def register(c, status, job="-", create=False):
         os.replace(f.name,path)
 
 
-def prepare(task, run_id, data, model, output, experiment):
-    if not re.fullmatch(r"e0-[a-z0-9_-]+", run_id) or Path(output) != ROOT/"artifacts"/run_id:
+def prepare(task, run_id, data, model, output, experiment, arm=None, schedule=None):
+    if not re.fullmatch(r"(e0|dev)-[a-z0-9_-]+", run_id) or Path(output) != ROOT/"artifacts"/run_id:
         raise ValueError("invalid run destination")
     # Pin the actual source files to the revision before creating any run.
     paths = ["src","scripts","experiments","tests","protocol","provenance"]
     if git("status","--porcelain","--",*paths):
         raise ValueError("commit the run implementation and protocol first")
-    c = spec(task, experiment)
+    c = spec(task, experiment, arm)
     manifest = ROOT/"provenance/ruler50_manifest.json"
     cell, = [x for x in json.loads(manifest.read_text())["files"] if x["dataset"]==task and x["context_length"]==131072]
     qroot = Path(data).parent/"qa_sources"
@@ -175,7 +204,7 @@ def prepare(task, run_id, data, model, output, experiment):
              code_files={f:sha(ROOT/f) for f in files if not f.endswith(".md")},
              alignment_sha256=sha(ROOT/"experiments/ALIGNMENT.md"),data_sha256=cell["output_sha256"],
              model_manifest_sha256=sha(ROOT/"provenance/model.sha256"),model_files=model_files(),
-             cap=c["caps"][task],n=len(c["item_positions"]),label_n=5,evaluator=str(evalroot/"evaluate.py"),
+             cap=c["caps"][task],n=len(c["item_positions"]),label_n=len(c["label_positions"]),evaluator=str(evalroot/"evaluate.py"),
              metric=str(evalroot/"synthetic/constants.py"),evaluation_root=str(Path(output)/"official"),
              backend="sdpa_dense",partition="h100_tandon",account="torch_pr_637_tandon_advanced",
              gpu="h100:1",cpus_per_task=8,host_memory_gib=128,time_limit="02:00:00",
@@ -183,6 +212,12 @@ def prepare(task, run_id, data, model, output, experiment):
              container_env="kvrouter",quest_page_sizes={a:16 if a=="quest16" else 8 for a in c["arms"] if a.startswith("quest")},
              final_token_position="actual_prompt_tokens-1",snap_protection="final_32_original_prompt_positions",
              quest_mandatory="last_aligned_16_block_valid_prompt_and_all_generated")
+    if experiment == DEV:
+        c.update(array_index=CELLS.index((task,arm)),plan_sha256=sha(ROOT/"WORKSPACE_PLAN.md"))
+        if (task,arm) == ("niah_single_3","snap_correct"):
+            c["native_errors_sha256"] = sha(ROOT/"results/failure_analysis/single3_snap_uuid_errors.csv")
+    if schedule is not None:
+        c.update(schedule)
     print(dump(c),flush=True)
     verify(c)
     register(c,"preflight_verified",create=True)

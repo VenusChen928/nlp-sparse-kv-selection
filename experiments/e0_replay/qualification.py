@@ -9,6 +9,7 @@ import subprocess
 import sys
 
 from preflight import NATIVE
+from matrix import DEV
 from summarize import compare
 
 REFERENCES = {"all_visible": "dense_reference", "snap_physical": "snap_correct", "quest_gather": "quest8"}
@@ -17,6 +18,8 @@ REFERENCES = {"all_visible": "dense_reference", "snap_physical": "snap_correct",
 def inspect_pair(pos, arm, item, reference, tolerances):
     pair = compare(pos, item["index"], arm, REFERENCES[arm], item, reference)
     steps = pair.pop("common_prefix_steps")
+    pair["max_logit_delta"] = max(s["max"] for s in steps)
+    pair["peak_mean_logit_delta"] = max(s["mean"] for s in steps)
     pair["warnings"] = [s for s in steps if s["max"] > tolerances["max_logit_warning"]
                         or s["mean"] > tolerances["mean_logit_warning"]]
     reasons = []
@@ -40,25 +43,29 @@ def inspect_pair(pos, arm, item, reference, tolerances):
     return pair
 
 
-def check_budget(cfg, item, record):
+def check_budget(cfg, n, record):
+    if not record["steps"] or len(record["steps"]) != len(record["tokens"]):
+        raise ValueError("incomplete step accounting")
     for step, info in enumerate(record["steps"]):
-        n = len(item.ids)
-        if "sparse_layers" not in info:
-            assert info["dense_count"] == n + step
-            continue
-        quest = record["arm"].startswith("quest")
-        expected = cfg["prompt_limit"] - ((-n % 16) if quest else 0)
-        assert info["prompt_per_layer_head"] == expected
-        assert info["generated_per_layer_head"] == step
-        assert info["total_per_layer_head"] == expected + step <= cfg["budget"]
-        assert info["dense_per_layer_head"] == (n + step if quest else 0)
-        assert info["underfill"] == cfg["prompt_limit"] - expected
+        arm = record["arm"]
+        if arm in ("dense_reference", "all_visible"):
+            valid = info.get("dense_count") == n+step
+        else:
+            quest = arm.startswith("quest")
+            expected = cfg["prompt_limit"] - ((-n % 16) if quest else 0)
+            valid = (info.get("prompt_per_layer_head") == expected
+                     and info.get("generated_per_layer_head") == step
+                     and info.get("total_per_layer_head") == expected + step <= cfg["budget"]
+                     and info.get("dense_per_layer_head") == (n+step if quest else 0)
+                     and info.get("underfill") == cfg["prompt_limit"]-expected)
+        if not valid:
+            raise ValueError(f"budget accounting violation: {arm}, step {step}, source index {record.get('index')}")
 
 
 def official_scores(cfg, source, records):
     """Preserve absolute subset positions for the deliberately non-contiguous E0 items."""
     import yaml
-    assert cfg["experiment"] == "E0 qualification" and cfg["score"] == "official_per_item"
+    assert cfg["experiment"] in ("E0 qualification",DEV) and cfg["score"] == "official_per_item"
     task = cfg["task"]
     root = Path(cfg["evaluation_root"])
     root.mkdir()
@@ -100,8 +107,15 @@ def official_scores(cfg, source, records):
     return scores
 
 
-def finish(cfg, source, records, pairs):
+def finish(cfg, source, records):
+    expected = {(pos,arm) for pos in cfg["item_positions"] for arm in cfg["arms"]}
+    if set(records) != expected:
+        raise ValueError("incomplete qualification arm/item records")
+    for record in records.values():
+        check_budget(cfg, record["prompt_tokens"], record)
     scores = official_scores(cfg, source, records)
+    pairs = [inspect_pair(pos,arm,records[pos,arm],records[pos,ref],cfg["formal_tolerances"])
+             for pos in cfg["item_positions"] for arm,ref in REFERENCES.items()]
     for p in pairs:
         pos = p["pos"]
         values = [scores[pos, p[k]] for k in ("backend", "reference")]
@@ -110,7 +124,13 @@ def finish(cfg, source, records, pairs):
             p["hard_failures"].append("unexplained official-score difference")
     report = dict(pairs=pairs, tie_flips=sum(p["numerical_tie_flip"] for p in pairs),
                   warnings=sum(len(p["warnings"]) for p in pairs),
-                  hard_failures=sum(len(p["hard_failures"]) for p in pairs))
+                  hard_failures=sum(len(p["hard_failures"]) for p in pairs),
+                  max_logit_delta=max(p["max_logit_delta"] for p in pairs),
+                  peak_mean_logit_delta=max(p["peak_mean_logit_delta"] for p in pairs),
+                  costs=[dict(task=cfg["task"],pos=pos,arm=arm,seconds=r["seconds"],
+                              allocated_gib=r["allocated_gib"],reserved_gib=r["reserved_gib"],
+                              steps=len(r["tokens"]),cap_hit=r["cap_hit"]) for (pos,arm),r in records.items()])
+    report["passed"] = report["hard_failures"] == 0
     (Path(cfg["output"])/"qualification.json").write_text(json.dumps(report, indent=2)+"\n")
     if report["hard_failures"]:
         raise ValueError("qualification halted; see qualification.json")

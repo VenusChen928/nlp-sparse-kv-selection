@@ -88,6 +88,7 @@ def prepare_item(row, tokenizer, qa_root, need_suffix):
                     "target" if word.casefold() in targets else "distractor_word", word, word)
     branches = {"correct": ids[cut:]}
     suffixes = {}
+    donor_key = None
     def save(name, branch_ids):
         if len(branch_ids) != len(ids) or branch_ids[:boundary] != ids[:boundary]:
             return False
@@ -114,6 +115,8 @@ def prepare_item(row, tokenizer, qa_root, need_suffix):
                     continue
                 branch = tokenizer.encode(prompt[:marker]+new_suffix, add_special_tokens=False)
                 if save(name, branch):
+                    if name == "mismatched":
+                        donor_key = donor
                     break
             else:
                 warnings.append(f"no eligible {name} suffix")
@@ -136,5 +139,7 @@ def prepare_item(row, tokenizer, qa_root, need_suffix):
                  generation_prompt_sha256=ids_hash(ids), scoring_branch_start=cut, protected_start=len(ids)-32,
                  protected_stop=len(ids), suffixes=suffixes,
                  suffix_lengths={k:len(v) for k,v in branches.items()},
+                 donor_key=donor_key,
+                 donor_values=sorted({s["expected"] for s in spans if s["role"]=="distractor_value" and s["group"]==donor_key}),
                  flags=warnings)
     return Item(row, ids, cut, boundary, spans, branches, audit)
