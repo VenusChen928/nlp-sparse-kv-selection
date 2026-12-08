@@ -67,3 +67,7 @@ Queue one 28-element development array behind `afterok` on the qualification arr
 ## 2026-12-08 · Final wall time and submission approval
 
 The authors approved joint submission of all four E0 elements and the dependent 28 development cells. Each E0 element receives 60 minutes because a timeout on any one task blocks the whole development array. The existing per-cell estimates govern the development time limits. For future submission previews, introduce each experiment or arm with a one-sentence, plain-language research question before presenting the table.
+
+## 2026-12-08 · Uniform development array time limit
+
+The authors approved one H100 development array `0-27%6` with 120 minutes per element, enforced only by Slurm. The earlier per-cell runtime estimates are for planning. An internal timer could interrupt a healthy run and require repeating it. Submit with `afterok:26003767` while qualification is active. If qualification has already ended, submit directly only after accounting shows all four elements completed with exit code `0:0`. A failed qualification element blocks development.
