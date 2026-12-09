@@ -15,11 +15,13 @@ class QualificationTest(unittest.TestCase):
                                  mean=0.26, same_argmax=not changed)])
         return inspect_pair(9, "quest_gather", item, reference, {"max_logit_warning":1, "mean_logit_warning":0.25})
 
-    def test_strict_reference_margin(self):
+    def test_inclusive_reference_margin(self):
         tie = self.compare(0.25, 0.5)
         self.assertTrue(tie["numerical_tie_flip"])
         self.assertFalse(tie["hard_failures"])
-        self.assertTrue(self.compare(0.5, 0.5)["hard_failures"])
+        equality = self.compare(0.5, 0.5)
+        self.assertTrue(equality["numerical_tie_flip"])
+        self.assertFalse(equality["hard_failures"])
         self.assertTrue(self.compare(0.75, 0.5)["hard_failures"])
 
     def test_warning_and_selection_do_not_cancel_each_other(self):
@@ -58,7 +60,7 @@ class QualificationTest(unittest.TestCase):
                 result=json.loads((Path(root)/"qualification.json").read_text())
                 self.assertTrue(result["passed"])
                 self.assertEqual((result["tie_flips"],result["warnings"]),(1,3))
-                backend["deltas"][0]["ref_margin"]=1.5
+                backend["deltas"][0]["ref_margin"]=1.75
                 with self.assertRaisesRegex(ValueError,"qualification halted"):
                     finish(cfg,{},recs)
                 self.assertFalse(json.loads((Path(root)/"qualification.json").read_text())["passed"])

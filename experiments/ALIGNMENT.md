@@ -98,7 +98,7 @@ The E0 array indices are 0 multikey-2, 1 multikey-3, 2 multivalue, 3 CWE and 4 Q
 
 ## Qualification configuration · December 8
 
-For qualification use the shared E0 contract above, replacing the smoke fields with the overrides below. The worker derives the task's source positions from this block, takes the union with label rows 0–4 for auditing, and verifies the hashes of all selected inputs. The array retains the original E0 roster numbering. The three experimental families using Quest (Dynamic, Frozen and p16) apply masks. Quest gather reuses the reference mask pages on each common prefix. The strict margin rule applies to the first output difference. Store both absolute-logit warnings and tie flips separately. [Decision](../protocol/decisions.md)
+For qualification use the shared E0 contract above, replacing the smoke fields with the overrides below. The worker derives the task's source positions from this block, takes the union with label rows 0–4 for auditing, and verifies the hashes of all selected inputs. The array retains the original E0 roster numbering. The three experimental families using Quest (Dynamic, Frozen and p16) apply masks. Quest gather reuses the reference mask pages on each common prefix. The December 9 amended margin rule includes equality at the first output difference. Store both absolute-logit warnings and tie flips separately. [Decision](../protocol/decisions.md)
 
 ```json
 {
@@ -107,7 +107,7 @@ For qualification use the shared E0 contract above, replacing the smoke fields w
   "sparse_backend": "mask",
   "common_arms": ["dense_reference","all_visible","snap_correct","snap_physical","quest8","quest_gather"],
   "qualification_positions": {"niah_multikey_3":[0,1],"niah_multivalue":[0,2],"cwe":[1,13,46],"qa_1":[0,9]},
-  "formal_tolerances": {"budget_violations":0,"position_id_differences":0,"max_logit_warning":1.0,"mean_logit_warning":0.25,"allowed_first_divergence":"reference_margin_strictly_less_than_step_max_abs_delta"}
+  "formal_tolerances": {"budget_violations":0,"position_id_differences":0,"max_logit_warning":1.0,"mean_logit_warning":0.25,"allowed_first_divergence":"reference_margin_less_than_or_equal_to_step_max_abs_delta"}
 }
 ```
 

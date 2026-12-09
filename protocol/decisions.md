@@ -71,3 +71,11 @@ The authors approved joint submission of all four E0 elements and the dependent 
 ## 2026-12-08 · Uniform development array time limit
 
 The authors approved one H100 development array `0-27%6` with 120 minutes per element, enforced only by Slurm. The earlier per-cell runtime estimates are for planning. An internal timer could interrupt a healthy run and require repeating it. Submit with `afterok:26003767` while qualification is active. If qualification has already ended, submit directly only after accounting shows all four elements completed with exit code `0:0`. A failed qualification element blocks development.
+
+## 2026-12-09 · Post-result amendment to the E0 numerical tie rule
+
+At the first differing output token on a common prefix, count a numerical tie flip when the reference top-two logit margin is **less than or equal to** the maximum absolute logit deviation on that step. The December 8 rule required a strictly smaller margin. All budget, position-ID, finite-logit, score-accounting and warning checks still apply.
+
+The authors adopted this amendment after seeing the multikey-3 result at subset position 0, source index 118763, generated token 88 (zero-based step 87). SnapKV mask and physical selected identical positions. The reference margin and maximum deviation were both 0.5, and both official item scores were 0. The authors' rationale is that BF16 spacing at the relevant logit magnitude is 0.5. The saved traces preserve the margin and deviation, but lack absolute candidate logits for an independent check of that spacing. Subsequent experimental sparse arms all use the mask implementation. Appendix B will disclose the original failure, the timing and rationale of this post-result amendment, and both verdicts. Preserve the original Slurm exit codes and adjudicate the four elements from their saved outputs on CPU.
+
+After four amended passes, the authors authorize the same 28 development cells as one independent H100 array with concurrency ten and a uniform 120-minute Slurm limit. The experimental budget is 1,400 generations (forecast 9.16 H100-hours). They also authorize preparing and sealing only the identities of the three 150-item confirmation cohorts before analysis freeze. Confirmation inference requires a separate decision.

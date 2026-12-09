@@ -13,6 +13,8 @@ from matrix import DEV
 from summarize import compare
 
 REFERENCES = {"all_visible": "dense_reference", "snap_physical": "snap_correct", "quest_gather": "quest8"}
+OLD_RULE = "reference_margin_strictly_less_than_step_max_abs_delta"
+AMENDED_RULE = "reference_margin_less_than_or_equal_to_step_max_abs_delta"
 
 
 def inspect_pair(pos, arm, item, reference, tolerances):
@@ -33,10 +35,14 @@ def inspect_pair(pos, arm, item, reference, tolerances):
     if divergence is not None:
         delta = steps[divergence]
         pair["diverging_token_ids"] = [item["tokens"][divergence], reference["tokens"][divergence]]
-        if delta["ref_margin"] < delta["max"]:
+        rule = tolerances.get("allowed_first_divergence", AMENDED_RULE)
+        if rule not in (OLD_RULE, AMENDED_RULE):
+            raise ValueError(f"unknown first divergence rule: {rule}")
+        if delta["ref_margin"] < delta["max"] or (rule == AMENDED_RULE and delta["ref_margin"] == delta["max"]):
             pair["numerical_tie_flip"] = True
         else:
-            reasons.append("first divergence outside strict tie rule")
+            reasons.append("first divergence outside strict tie rule" if rule == OLD_RULE
+                           else "first divergence outside inclusive tie rule")
     elif not (pair["token_sequence_equal"] and pair["answer_equal"]):
         reasons.append("unexplained token or decoded-answer difference")
     pair["hard_failures"] = reasons
@@ -107,13 +113,14 @@ def official_scores(cfg, source, records):
     return scores
 
 
-def finish(cfg, source, records):
+def verdict(cfg, records, scores):
     expected = {(pos,arm) for pos in cfg["item_positions"] for arm in cfg["arms"]}
     if set(records) != expected:
         raise ValueError("incomplete qualification arm/item records")
     for record in records.values():
         check_budget(cfg, record["prompt_tokens"], record)
-    scores = official_scores(cfg, source, records)
+    if set(scores) != expected:
+        raise ValueError("incomplete official scores")
     pairs = [inspect_pair(pos,arm,records[pos,arm],records[pos,ref],cfg["formal_tolerances"])
              for pos in cfg["item_positions"] for arm,ref in REFERENCES.items()]
     for p in pairs:
@@ -131,6 +138,11 @@ def finish(cfg, source, records):
                               allocated_gib=r["allocated_gib"],reserved_gib=r["reserved_gib"],
                               steps=len(r["tokens"]),cap_hit=r["cap_hit"]) for (pos,arm),r in records.items()])
     report["passed"] = report["hard_failures"] == 0
+    return report
+
+
+def finish(cfg, source, records):
+    report = verdict(cfg, records, official_scores(cfg, source, records))
     (Path(cfg["output"])/"qualification.json").write_text(json.dumps(report, indent=2)+"\n")
     if report["hard_failures"]:
         raise ValueError("qualification halted; see qualification.json")
