@@ -1,0 +1,330 @@
+task,length,method,reference,category,subset_position,reference_score,method_score
+qa_1,65536,Random KV Drop,native FullKV,both_wrong,3,0.0,0.0
+qa_1,65536,Random KV Drop,native FullKV,both_wrong,4,0.0,0.0
+qa_1,65536,Random KV Drop,native FullKV,method_only_correct,0,0.0,100.0
+qa_1,65536,Random KV Drop,native FullKV,method_only_correct,1,0.0,100.0
+qa_1,65536,Random KV Drop,native FullKV,method_only_wrong,2,100.0,0.0
+qa_1,65536,Random KV Drop,native FullKV,method_only_wrong,5,100.0,0.0
+qa_1,65536,Random KV Drop,native FullKV,both_correct,6,100.0,100.0
+qa_1,65536,Random KV Drop,native FullKV,both_correct,10,100.0,100.0
+qa_1,65536,StreamingLLM postprefill,native FullKV,both_wrong,0,0.0,0.0
+qa_1,65536,StreamingLLM postprefill,native FullKV,both_wrong,1,0.0,0.0
+qa_1,65536,StreamingLLM postprefill,native FullKV,method_only_correct,16,0.0,100.0
+qa_1,65536,StreamingLLM postprefill,native FullKV,method_only_wrong,2,100.0,0.0
+qa_1,65536,StreamingLLM postprefill,native FullKV,method_only_wrong,5,100.0,0.0
+qa_1,65536,StreamingLLM postprefill,native FullKV,both_correct,6,100.0,100.0
+qa_1,65536,StreamingLLM postprefill,native FullKV,both_correct,8,100.0,100.0
+qa_1,65536,SnapKV,native FullKV,both_wrong,0,0.0,0.0
+qa_1,65536,SnapKV,native FullKV,both_wrong,1,0.0,0.0
+qa_1,65536,SnapKV,native FullKV,method_only_wrong,7,100.0,0.0
+qa_1,65536,SnapKV,native FullKV,method_only_wrong,21,100.0,0.0
+qa_1,65536,SnapKV,native FullKV,both_correct,2,100.0,100.0
+qa_1,65536,SnapKV,native FullKV,both_correct,5,100.0,100.0
+qa_1,65536,Quest p8,native FullKV,both_wrong,0,0.0,0.0
+qa_1,65536,Quest p8,native FullKV,both_wrong,3,0.0,0.0
+qa_1,65536,Quest p8,native FullKV,method_only_correct,1,0.0,100.0
+qa_1,65536,Quest p8,native FullKV,method_only_correct,38,0.0,100.0
+qa_1,65536,Quest p8,native FullKV,method_only_wrong,21,100.0,0.0
+qa_1,65536,Quest p8,native FullKV,both_correct,2,100.0,100.0
+qa_1,65536,Quest p8,native FullKV,both_correct,5,100.0,100.0
+qa_1,65536,Quest p16,native FullKV,both_wrong,3,0.0,0.0
+qa_1,65536,Quest p16,native FullKV,both_wrong,4,0.0,0.0
+qa_1,65536,Quest p16,native FullKV,method_only_correct,0,0.0,100.0
+qa_1,65536,Quest p16,native FullKV,method_only_correct,1,0.0,100.0
+qa_1,65536,Quest p16,native FullKV,both_correct,2,100.0,100.0
+qa_1,65536,Quest p16,native FullKV,both_correct,5,100.0,100.0
+qa_1,65536,gold_answer_only,native FullKV,both_wrong,13,0.0,0.0
+qa_1,65536,gold_answer_only,native FullKV,both_wrong,17,0.0,0.0
+qa_1,65536,gold_answer_only,native FullKV,method_only_correct,0,0.0,100.0
+qa_1,65536,gold_answer_only,native FullKV,method_only_correct,1,0.0,100.0
+qa_1,65536,gold_answer_only,native FullKV,both_correct,2,100.0,100.0
+qa_1,65536,gold_answer_only,native FullKV,both_correct,5,100.0,100.0
+qa_1,65536,gold_inplace_mask,native FullKV,both_wrong,4,0.0,0.0
+qa_1,65536,gold_inplace_mask,native FullKV,both_wrong,13,0.0,0.0
+qa_1,65536,gold_inplace_mask,native FullKV,method_only_correct,0,0.0,100.0
+qa_1,65536,gold_inplace_mask,native FullKV,method_only_correct,1,0.0,100.0
+qa_1,65536,gold_inplace_mask,native FullKV,method_only_wrong,24,100.0,0.0
+qa_1,65536,gold_inplace_mask,native FullKV,both_correct,2,100.0,100.0
+qa_1,65536,gold_inplace_mask,native FullKV,both_correct,5,100.0,100.0
+qa_1,65536,gold_token_reprefill,native FullKV,both_wrong,13,0.0,0.0
+qa_1,65536,gold_token_reprefill,native FullKV,both_wrong,17,0.0,0.0
+qa_1,65536,gold_token_reprefill,native FullKV,method_only_correct,0,0.0,100.0
+qa_1,65536,gold_token_reprefill,native FullKV,method_only_correct,1,0.0,100.0
+qa_1,65536,gold_token_reprefill,native FullKV,both_correct,2,100.0,100.0
+qa_1,65536,gold_token_reprefill,native FullKV,both_correct,5,100.0,100.0
+qa_1,131072,Random KV Drop,native FullKV,both_wrong,3,0.0,0.0
+qa_1,131072,Random KV Drop,native FullKV,both_wrong,4,0.0,0.0
+qa_1,131072,Random KV Drop,native FullKV,method_only_correct,1,0.0,100.0
+qa_1,131072,Random KV Drop,native FullKV,method_only_correct,24,0.0,100.0
+qa_1,131072,Random KV Drop,native FullKV,method_only_wrong,2,100.0,0.0
+qa_1,131072,Random KV Drop,native FullKV,method_only_wrong,5,100.0,0.0
+qa_1,131072,Random KV Drop,native FullKV,both_correct,0,100.0,100.0
+qa_1,131072,Random KV Drop,native FullKV,both_correct,6,100.0,100.0
+qa_1,131072,StreamingLLM postprefill,native FullKV,both_wrong,1,0.0,0.0
+qa_1,131072,StreamingLLM postprefill,native FullKV,both_wrong,3,0.0,0.0
+qa_1,131072,StreamingLLM postprefill,native FullKV,method_only_correct,24,0.0,100.0
+qa_1,131072,StreamingLLM postprefill,native FullKV,method_only_wrong,0,100.0,0.0
+qa_1,131072,StreamingLLM postprefill,native FullKV,method_only_wrong,2,100.0,0.0
+qa_1,131072,StreamingLLM postprefill,native FullKV,both_correct,6,100.0,100.0
+qa_1,131072,StreamingLLM postprefill,native FullKV,both_correct,8,100.0,100.0
+qa_1,131072,SnapKV,native FullKV,both_wrong,1,0.0,0.0
+qa_1,131072,SnapKV,native FullKV,both_wrong,3,0.0,0.0
+qa_1,131072,SnapKV,native FullKV,method_only_wrong,21,100.0,0.0
+qa_1,131072,SnapKV,native FullKV,method_only_wrong,38,100.0,0.0
+qa_1,131072,SnapKV,native FullKV,both_correct,0,100.0,100.0
+qa_1,131072,SnapKV,native FullKV,both_correct,2,100.0,100.0
+qa_1,131072,Quest p8,native FullKV,both_wrong,1,0.0,0.0
+qa_1,131072,Quest p8,native FullKV,both_wrong,3,0.0,0.0
+qa_1,131072,Quest p8,native FullKV,method_only_wrong,21,100.0,0.0
+qa_1,131072,Quest p8,native FullKV,both_correct,0,100.0,100.0
+qa_1,131072,Quest p8,native FullKV,both_correct,2,100.0,100.0
+qa_1,131072,Quest p16,native FullKV,both_wrong,3,0.0,0.0
+qa_1,131072,Quest p16,native FullKV,both_wrong,7,0.0,0.0
+qa_1,131072,Quest p16,native FullKV,method_only_correct,1,0.0,100.0
+qa_1,131072,Quest p16,native FullKV,method_only_correct,4,0.0,100.0
+qa_1,131072,Quest p16,native FullKV,method_only_wrong,21,100.0,0.0
+qa_1,131072,Quest p16,native FullKV,method_only_wrong,37,100.0,0.0
+qa_1,131072,Quest p16,native FullKV,both_correct,0,100.0,100.0
+qa_1,131072,Quest p16,native FullKV,both_correct,2,100.0,100.0
+qa_1,131072,gold_answer_only,all-visible replay,both_wrong,13,0.0,0.0
+qa_1,131072,gold_answer_only,all-visible replay,both_wrong,17,0.0,0.0
+qa_1,131072,gold_answer_only,all-visible replay,method_only_correct,1,0.0,100.0
+qa_1,131072,gold_answer_only,all-visible replay,method_only_correct,3,0.0,100.0
+qa_1,131072,gold_answer_only,all-visible replay,both_correct,0,100.0,100.0
+qa_1,131072,gold_answer_only,all-visible replay,both_correct,2,100.0,100.0
+qa_1,131072,gold_inplace_mask,all-visible replay,both_wrong,4,0.0,0.0
+qa_1,131072,gold_inplace_mask,all-visible replay,both_wrong,7,0.0,0.0
+qa_1,131072,gold_inplace_mask,all-visible replay,method_only_correct,1,0.0,100.0
+qa_1,131072,gold_inplace_mask,all-visible replay,method_only_correct,3,0.0,100.0
+qa_1,131072,gold_inplace_mask,all-visible replay,method_only_wrong,11,100.0,0.0
+qa_1,131072,gold_inplace_mask,all-visible replay,both_correct,0,100.0,100.0
+qa_1,131072,gold_inplace_mask,all-visible replay,both_correct,2,100.0,100.0
+qa_1,131072,gold_token_reprefill,all-visible replay,both_wrong,13,0.0,0.0
+qa_1,131072,gold_token_reprefill,all-visible replay,both_wrong,17,0.0,0.0
+qa_1,131072,gold_token_reprefill,all-visible replay,method_only_correct,1,0.0,100.0
+qa_1,131072,gold_token_reprefill,all-visible replay,method_only_correct,3,0.0,100.0
+qa_1,131072,gold_token_reprefill,all-visible replay,method_only_wrong,28,100.0,0.0
+qa_1,131072,gold_token_reprefill,all-visible replay,both_correct,0,100.0,100.0
+qa_1,131072,gold_token_reprefill,all-visible replay,both_correct,2,100.0,100.0
+qa_2,65536,Random KV Drop,native FullKV,both_wrong,1,0.0,0.0
+qa_2,65536,Random KV Drop,native FullKV,both_wrong,2,0.0,0.0
+qa_2,65536,Random KV Drop,native FullKV,method_only_correct,18,0.0,100.0
+qa_2,65536,Random KV Drop,native FullKV,method_only_correct,26,0.0,100.0
+qa_2,65536,Random KV Drop,native FullKV,method_only_wrong,0,100.0,0.0
+qa_2,65536,Random KV Drop,native FullKV,method_only_wrong,7,100.0,0.0
+qa_2,65536,Random KV Drop,native FullKV,both_correct,5,100.0,100.0
+qa_2,65536,Random KV Drop,native FullKV,both_correct,6,100.0,100.0
+qa_2,65536,StreamingLLM postprefill,native FullKV,both_wrong,1,0.0,0.0
+qa_2,65536,StreamingLLM postprefill,native FullKV,both_wrong,2,0.0,0.0
+qa_2,65536,StreamingLLM postprefill,native FullKV,method_only_correct,42,0.0,100.0
+qa_2,65536,StreamingLLM postprefill,native FullKV,method_only_wrong,5,100.0,0.0
+qa_2,65536,StreamingLLM postprefill,native FullKV,method_only_wrong,8,100.0,0.0
+qa_2,65536,StreamingLLM postprefill,native FullKV,both_correct,0,100.0,100.0
+qa_2,65536,StreamingLLM postprefill,native FullKV,both_correct,6,100.0,100.0
+qa_2,65536,SnapKV,native FullKV,both_wrong,1,0.0,0.0
+qa_2,65536,SnapKV,native FullKV,both_wrong,2,0.0,0.0
+qa_2,65536,SnapKV,native FullKV,method_only_wrong,5,100.0,0.0
+qa_2,65536,SnapKV,native FullKV,method_only_wrong,11,100.0,0.0
+qa_2,65536,SnapKV,native FullKV,both_correct,0,100.0,100.0
+qa_2,65536,SnapKV,native FullKV,both_correct,6,100.0,100.0
+qa_2,65536,Quest p8,native FullKV,both_wrong,1,0.0,0.0
+qa_2,65536,Quest p8,native FullKV,both_wrong,2,0.0,0.0
+qa_2,65536,Quest p8,native FullKV,method_only_correct,13,0.0,100.0
+qa_2,65536,Quest p8,native FullKV,method_only_correct,42,0.0,100.0
+qa_2,65536,Quest p8,native FullKV,both_correct,0,100.0,100.0
+qa_2,65536,Quest p8,native FullKV,both_correct,5,100.0,100.0
+qa_2,65536,Quest p16,native FullKV,both_wrong,1,0.0,0.0
+qa_2,65536,Quest p16,native FullKV,both_wrong,2,0.0,0.0
+qa_2,65536,Quest p16,native FullKV,method_only_correct,42,0.0,100.0
+qa_2,65536,Quest p16,native FullKV,method_only_wrong,11,100.0,0.0
+qa_2,65536,Quest p16,native FullKV,method_only_wrong,44,100.0,0.0
+qa_2,65536,Quest p16,native FullKV,both_correct,0,100.0,100.0
+qa_2,65536,Quest p16,native FullKV,both_correct,5,100.0,100.0
+qa_2,65536,gold_answer_only,native FullKV,both_wrong,1,0.0,0.0
+qa_2,65536,gold_answer_only,native FullKV,both_wrong,2,0.0,0.0
+qa_2,65536,gold_answer_only,native FullKV,method_only_correct,4,0.0,100.0
+qa_2,65536,gold_answer_only,native FullKV,method_only_correct,13,0.0,100.0
+qa_2,65536,gold_answer_only,native FullKV,method_only_wrong,5,100.0,0.0
+qa_2,65536,gold_answer_only,native FullKV,method_only_wrong,14,100.0,0.0
+qa_2,65536,gold_answer_only,native FullKV,both_correct,0,100.0,100.0
+qa_2,65536,gold_answer_only,native FullKV,both_correct,6,100.0,100.0
+qa_2,65536,gold_inplace_mask,native FullKV,both_wrong,1,0.0,0.0
+qa_2,65536,gold_inplace_mask,native FullKV,both_wrong,2,0.0,0.0
+qa_2,65536,gold_inplace_mask,native FullKV,method_only_correct,13,0.0,100.0
+qa_2,65536,gold_inplace_mask,native FullKV,method_only_correct,22,0.0,100.0
+qa_2,65536,gold_inplace_mask,native FullKV,method_only_wrong,5,100.0,0.0
+qa_2,65536,gold_inplace_mask,native FullKV,method_only_wrong,11,100.0,0.0
+qa_2,65536,gold_inplace_mask,native FullKV,both_correct,0,100.0,100.0
+qa_2,65536,gold_inplace_mask,native FullKV,both_correct,6,100.0,100.0
+qa_2,65536,gold_token_reprefill,native FullKV,both_wrong,1,0.0,0.0
+qa_2,65536,gold_token_reprefill,native FullKV,both_wrong,2,0.0,0.0
+qa_2,65536,gold_token_reprefill,native FullKV,method_only_correct,4,0.0,100.0
+qa_2,65536,gold_token_reprefill,native FullKV,method_only_correct,13,0.0,100.0
+qa_2,65536,gold_token_reprefill,native FullKV,method_only_wrong,5,100.0,0.0
+qa_2,65536,gold_token_reprefill,native FullKV,both_correct,0,100.0,100.0
+qa_2,65536,gold_token_reprefill,native FullKV,both_correct,6,100.0,100.0
+qa_2,131072,Random KV Drop,native FullKV,both_wrong,1,0.0,0.0
+qa_2,131072,Random KV Drop,native FullKV,both_wrong,2,0.0,0.0
+qa_2,131072,Random KV Drop,native FullKV,method_only_correct,26,0.0,100.0
+qa_2,131072,Random KV Drop,native FullKV,method_only_wrong,0,100.0,0.0
+qa_2,131072,Random KV Drop,native FullKV,method_only_wrong,5,100.0,0.0
+qa_2,131072,Random KV Drop,native FullKV,both_correct,6,100.0,100.0
+qa_2,131072,Random KV Drop,native FullKV,both_correct,9,100.0,100.0
+qa_2,131072,StreamingLLM postprefill,native FullKV,both_wrong,1,0.0,0.0
+qa_2,131072,StreamingLLM postprefill,native FullKV,both_wrong,2,0.0,0.0
+qa_2,131072,StreamingLLM postprefill,native FullKV,method_only_correct,38,0.0,100.0
+qa_2,131072,StreamingLLM postprefill,native FullKV,method_only_wrong,5,100.0,0.0
+qa_2,131072,StreamingLLM postprefill,native FullKV,method_only_wrong,10,100.0,0.0
+qa_2,131072,StreamingLLM postprefill,native FullKV,both_correct,0,100.0,100.0
+qa_2,131072,StreamingLLM postprefill,native FullKV,both_correct,6,100.0,100.0
+qa_2,131072,SnapKV,native FullKV,both_wrong,1,0.0,0.0
+qa_2,131072,SnapKV,native FullKV,both_wrong,2,0.0,0.0
+qa_2,131072,SnapKV,native FullKV,method_only_correct,26,0.0,100.0
+qa_2,131072,SnapKV,native FullKV,method_only_correct,31,0.0,100.0
+qa_2,131072,SnapKV,native FullKV,method_only_wrong,5,100.0,0.0
+qa_2,131072,SnapKV,native FullKV,method_only_wrong,37,100.0,0.0
+qa_2,131072,SnapKV,native FullKV,both_correct,0,100.0,100.0
+qa_2,131072,SnapKV,native FullKV,both_correct,6,100.0,100.0
+qa_2,131072,Quest p8,native FullKV,both_wrong,1,0.0,0.0
+qa_2,131072,Quest p8,native FullKV,both_wrong,2,0.0,0.0
+qa_2,131072,Quest p8,native FullKV,method_only_correct,26,0.0,100.0
+qa_2,131072,Quest p8,native FullKV,method_only_correct,31,0.0,100.0
+qa_2,131072,Quest p8,native FullKV,method_only_wrong,5,100.0,0.0
+qa_2,131072,Quest p8,native FullKV,both_correct,0,100.0,100.0
+qa_2,131072,Quest p8,native FullKV,both_correct,6,100.0,100.0
+qa_2,131072,Quest p16,native FullKV,both_wrong,1,0.0,0.0
+qa_2,131072,Quest p16,native FullKV,both_wrong,2,0.0,0.0
+qa_2,131072,Quest p16,native FullKV,method_only_correct,26,0.0,100.0
+qa_2,131072,Quest p16,native FullKV,method_only_correct,31,0.0,100.0
+qa_2,131072,Quest p16,native FullKV,method_only_wrong,5,100.0,0.0
+qa_2,131072,Quest p16,native FullKV,method_only_wrong,13,100.0,0.0
+qa_2,131072,Quest p16,native FullKV,both_correct,0,100.0,100.0
+qa_2,131072,Quest p16,native FullKV,both_correct,6,100.0,100.0
+qa_2,131072,gold_answer_only,native FullKV,both_wrong,1,0.0,0.0
+qa_2,131072,gold_answer_only,native FullKV,both_wrong,3,0.0,0.0
+qa_2,131072,gold_answer_only,native FullKV,method_only_correct,2,0.0,100.0
+qa_2,131072,gold_answer_only,native FullKV,method_only_correct,4,0.0,100.0
+qa_2,131072,gold_answer_only,native FullKV,method_only_wrong,5,100.0,0.0
+qa_2,131072,gold_answer_only,native FullKV,both_correct,0,100.0,100.0
+qa_2,131072,gold_answer_only,native FullKV,both_correct,6,100.0,100.0
+qa_2,131072,gold_inplace_mask,native FullKV,both_wrong,1,0.0,0.0
+qa_2,131072,gold_inplace_mask,native FullKV,both_wrong,2,0.0,0.0
+qa_2,131072,gold_inplace_mask,native FullKV,method_only_correct,7,0.0,100.0
+qa_2,131072,gold_inplace_mask,native FullKV,method_only_correct,19,0.0,100.0
+qa_2,131072,gold_inplace_mask,native FullKV,both_correct,0,100.0,100.0
+qa_2,131072,gold_inplace_mask,native FullKV,both_correct,5,100.0,100.0
+qa_2,131072,gold_token_reprefill,native FullKV,both_wrong,1,0.0,0.0
+qa_2,131072,gold_token_reprefill,native FullKV,both_wrong,3,0.0,0.0
+qa_2,131072,gold_token_reprefill,native FullKV,method_only_correct,2,0.0,100.0
+qa_2,131072,gold_token_reprefill,native FullKV,method_only_correct,4,0.0,100.0
+qa_2,131072,gold_token_reprefill,native FullKV,method_only_wrong,5,100.0,0.0
+qa_2,131072,gold_token_reprefill,native FullKV,both_correct,0,100.0,100.0
+qa_2,131072,gold_token_reprefill,native FullKV,both_correct,6,100.0,100.0
+cwe,65536,Random KV Drop,native FullKV,both_wrong,0,50.0,10.0
+cwe,65536,Random KV Drop,native FullKV,both_wrong,1,70.0,20.0
+cwe,65536,StreamingLLM postprefill,native FullKV,both_wrong,0,50.0,0.0
+cwe,65536,StreamingLLM postprefill,native FullKV,both_wrong,1,70.0,10.0
+cwe,65536,SnapKV,native FullKV,both_wrong,0,50.0,20.0
+cwe,65536,SnapKV,native FullKV,both_wrong,1,70.0,60.0
+cwe,65536,Quest p8,native FullKV,both_wrong,0,50.0,60.0
+cwe,65536,Quest p8,native FullKV,both_wrong,1,70.0,50.0
+cwe,65536,Quest p16,native FullKV,both_wrong,0,50.0,20.0
+cwe,65536,Quest p16,native FullKV,both_wrong,1,70.0,60.0
+cwe,65536,gold_answer_only,native FullKV,method_only_correct,0,50.0,100.0
+cwe,65536,gold_answer_only,native FullKV,method_only_correct,1,70.0,100.0
+cwe,65536,gold_inplace_mask,native FullKV,both_wrong,2,60.0,90.0
+cwe,65536,gold_inplace_mask,native FullKV,both_wrong,3,60.0,90.0
+cwe,65536,gold_inplace_mask,native FullKV,method_only_correct,0,50.0,100.0
+cwe,65536,gold_inplace_mask,native FullKV,method_only_correct,1,70.0,100.0
+cwe,65536,gold_token_reprefill,native FullKV,method_only_correct,0,50.0,100.0
+cwe,65536,gold_token_reprefill,native FullKV,method_only_correct,1,70.0,100.0
+cwe,131072,Random KV Drop,native FullKV,both_wrong,0,20.0,10.0
+cwe,131072,Random KV Drop,native FullKV,both_wrong,1,0.0,0.0
+cwe,131072,StreamingLLM postprefill,native FullKV,both_wrong,0,20.0,0.0
+cwe,131072,StreamingLLM postprefill,native FullKV,both_wrong,1,0.0,0.0
+cwe,131072,SnapKV,native FullKV,both_wrong,0,20.0,0.0
+cwe,131072,SnapKV,native FullKV,both_wrong,1,0.0,0.0
+cwe,131072,Quest p8,native FullKV,both_wrong,0,20.0,20.0
+cwe,131072,Quest p8,native FullKV,both_wrong,1,0.0,40.0
+cwe,131072,Quest p16,native FullKV,both_wrong,0,20.0,10.0
+cwe,131072,Quest p16,native FullKV,both_wrong,1,0.0,10.0
+cwe,131072,gold_answer_only,all-visible replay,method_only_correct,0,20.0,100.0
+cwe,131072,gold_answer_only,all-visible replay,method_only_correct,1,0.0,100.0
+cwe,131072,gold_inplace_mask,all-visible replay,both_wrong,0,20.0,70.0
+cwe,131072,gold_inplace_mask,all-visible replay,both_wrong,1,0.0,80.0
+cwe,131072,gold_inplace_mask,all-visible replay,method_only_correct,7,10.0,100.0
+cwe,131072,gold_inplace_mask,all-visible replay,method_only_correct,16,40.0,100.0
+cwe,131072,gold_token_reprefill,all-visible replay,both_wrong,21,40.0,90.0
+cwe,131072,gold_token_reprefill,all-visible replay,method_only_correct,0,20.0,100.0
+cwe,131072,gold_token_reprefill,all-visible replay,method_only_correct,1,0.0,100.0
+fwe,65536,Random KV Drop,native FullKV,both_wrong,47,66.67,66.67
+fwe,65536,Random KV Drop,native FullKV,method_only_correct,40,66.67,100.0
+fwe,65536,Random KV Drop,native FullKV,method_only_correct,44,66.67,100.0
+fwe,65536,Random KV Drop,native FullKV,method_only_wrong,6,100.0,66.67
+fwe,65536,Random KV Drop,native FullKV,method_only_wrong,8,100.0,66.67
+fwe,65536,Random KV Drop,native FullKV,both_correct,0,100.0,100.0
+fwe,65536,Random KV Drop,native FullKV,both_correct,1,100.0,100.0
+fwe,65536,StreamingLLM postprefill,native FullKV,both_wrong,47,66.67,66.67
+fwe,65536,StreamingLLM postprefill,native FullKV,method_only_correct,40,66.67,100.0
+fwe,65536,StreamingLLM postprefill,native FullKV,method_only_correct,44,66.67,100.0
+fwe,65536,StreamingLLM postprefill,native FullKV,method_only_wrong,16,100.0,66.67
+fwe,65536,StreamingLLM postprefill,native FullKV,method_only_wrong,20,100.0,66.67
+fwe,65536,StreamingLLM postprefill,native FullKV,both_correct,0,100.0,100.0
+fwe,65536,StreamingLLM postprefill,native FullKV,both_correct,1,100.0,100.0
+fwe,65536,SnapKV,native FullKV,both_wrong,40,66.67,66.67
+fwe,65536,SnapKV,native FullKV,both_wrong,44,66.67,66.67
+fwe,65536,SnapKV,native FullKV,method_only_wrong,3,100.0,66.67
+fwe,65536,SnapKV,native FullKV,method_only_wrong,5,100.0,66.67
+fwe,65536,SnapKV,native FullKV,both_correct,0,100.0,100.0
+fwe,65536,SnapKV,native FullKV,both_correct,1,100.0,100.0
+fwe,65536,Quest p8,native FullKV,both_wrong,40,66.67,66.67
+fwe,65536,Quest p8,native FullKV,both_wrong,44,66.67,66.67
+fwe,65536,Quest p8,native FullKV,method_only_wrong,3,100.0,66.67
+fwe,65536,Quest p8,native FullKV,method_only_wrong,5,100.0,66.67
+fwe,65536,Quest p8,native FullKV,both_correct,0,100.0,100.0
+fwe,65536,Quest p8,native FullKV,both_correct,1,100.0,100.0
+fwe,65536,Quest p16,native FullKV,both_wrong,40,66.67,66.67
+fwe,65536,Quest p16,native FullKV,both_wrong,44,66.67,66.67
+fwe,65536,Quest p16,native FullKV,method_only_correct,47,66.67,100.0
+fwe,65536,Quest p16,native FullKV,method_only_wrong,5,100.0,66.67
+fwe,65536,Quest p16,native FullKV,method_only_wrong,13,100.0,66.67
+fwe,65536,Quest p16,native FullKV,both_correct,0,100.0,100.0
+fwe,65536,Quest p16,native FullKV,both_correct,1,100.0,100.0
+fwe,131072,Random KV Drop,native FullKV,both_wrong,4,66.67,66.67
+fwe,131072,Random KV Drop,native FullKV,both_wrong,8,66.67,66.67
+fwe,131072,Random KV Drop,native FullKV,method_only_correct,0,66.67,100.0
+fwe,131072,Random KV Drop,native FullKV,method_only_correct,2,66.67,100.0
+fwe,131072,Random KV Drop,native FullKV,method_only_wrong,1,100.0,66.67
+fwe,131072,Random KV Drop,native FullKV,method_only_wrong,6,100.0,66.67
+fwe,131072,Random KV Drop,native FullKV,both_correct,5,100.0,100.0
+fwe,131072,Random KV Drop,native FullKV,both_correct,16,100.0,100.0
+fwe,131072,StreamingLLM postprefill,native FullKV,both_wrong,0,66.67,66.67
+fwe,131072,StreamingLLM postprefill,native FullKV,both_wrong,3,66.67,66.67
+fwe,131072,StreamingLLM postprefill,native FullKV,method_only_correct,2,66.67,100.0
+fwe,131072,StreamingLLM postprefill,native FullKV,method_only_correct,4,66.67,100.0
+fwe,131072,StreamingLLM postprefill,native FullKV,method_only_wrong,5,100.0,66.67
+fwe,131072,StreamingLLM postprefill,native FullKV,method_only_wrong,6,100.0,66.67
+fwe,131072,StreamingLLM postprefill,native FullKV,both_correct,1,100.0,100.0
+fwe,131072,StreamingLLM postprefill,native FullKV,both_correct,16,100.0,100.0
+fwe,131072,SnapKV,native FullKV,both_wrong,0,66.67,33.33
+fwe,131072,SnapKV,native FullKV,both_wrong,2,66.67,66.67
+fwe,131072,SnapKV,native FullKV,method_only_correct,4,66.67,100.0
+fwe,131072,SnapKV,native FullKV,method_only_wrong,1,100.0,66.67
+fwe,131072,SnapKV,native FullKV,method_only_wrong,5,100.0,66.67
+fwe,131072,SnapKV,native FullKV,both_correct,29,100.0,100.0
+fwe,131072,SnapKV,native FullKV,both_correct,34,100.0,100.0
+fwe,131072,Quest p8,native FullKV,both_wrong,0,66.67,66.67
+fwe,131072,Quest p8,native FullKV,both_wrong,2,66.67,66.67
+fwe,131072,Quest p8,native FullKV,method_only_correct,13,66.67,100.0
+fwe,131072,Quest p8,native FullKV,method_only_wrong,1,100.0,66.67
+fwe,131072,Quest p8,native FullKV,method_only_wrong,5,100.0,66.67
+fwe,131072,Quest p8,native FullKV,both_correct,6,100.0,100.0
+fwe,131072,Quest p8,native FullKV,both_correct,16,100.0,100.0
+fwe,131072,Quest p16,native FullKV,both_wrong,2,66.67,66.67
+fwe,131072,Quest p16,native FullKV,both_wrong,3,66.67,66.67
+fwe,131072,Quest p16,native FullKV,method_only_correct,0,66.67,100.0
+fwe,131072,Quest p16,native FullKV,method_only_correct,12,66.67,100.0
+fwe,131072,Quest p16,native FullKV,method_only_wrong,7,100.0,66.67
+fwe,131072,Quest p16,native FullKV,method_only_wrong,15,100.0,66.67
+fwe,131072,Quest p16,native FullKV,both_correct,1,100.0,100.0
+fwe,131072,Quest p16,native FullKV,both_correct,5,100.0,100.0

@@ -117,7 +117,7 @@ def analyze(legacy,out):
                         visible.append(orig["visible_prompt_tokens"])
                         items.append(dict(task=task,length=length,subset_position=p,input_sha256=hashes[p],
                                           visible_prompt_tokens=visible[-1],oracle_score=value,reference=name,fullkv_score=ref[p]))
-                assert abs(np.mean(v)-expected[task,length][mech["label"]])<.012
+                assert abs(np.mean(v)-expected[task,length][m])<.012
                 counts.append(compare(task,length,m,run,name,ref_run,ref,v,examples))
                 if visible:
                     budgets.append(dict(task=task,length=length,n=50,median=np.median(visible),maximum=max(visible),

@@ -1,0 +1,6 @@
+task,length,arm,category,n,example_positions
+niah_multikey_3,131072,snap_gold,gold prefix,6,"0,10"
+niah_multikey_3,131072,snap_gold,other,37,"1,2"
+niah_multikey_2,131072,snap_mismatched,digits without a complete seven-digit value,3,"21,23"
+niah_multikey_2,131072,snap_mismatched,other needle value,2,"2,45"
+niah_multikey_2,131072,snap_mismatched,seven-digit value absent from labeled needles,43,"0,1"

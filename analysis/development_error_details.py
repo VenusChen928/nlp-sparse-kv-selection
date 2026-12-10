@@ -25,20 +25,22 @@ def target_widths(row,tok,prompt_hash):
     assert ids_hash(encoded.input_ids)==prompt_hash
     start=prompt.index(row["input"])
     begins,ends=zip(*encoded.offset_mapping)
-    widths={w:[] for w in row["outputs"]}
+    widths={w.casefold():[] for w in row["outputs"]}
     for match in _CWE_ENTRY.finditer(row["input"]):
         word=match.group(2).casefold()
         if word in widths:
             a,b=match.span(2)
             widths[word].append(bisect_left(begins,start+b)-bisect_right(ends,start+a))
-    assert all(widths.values())
+    assert any(widths.values())
     return widths
 
 
 def missed_visibility(measures,widths,word):
     total=sum(map(len,widths.values()))
-    count=len(widths[word])
-    single=widths[word].count(1)
+    count=len(widths[word.casefold()])
+    if not count:
+        return "no labeled occurrence for this reference"
+    single=widths[word.casefold()].count(1)
     # The log dropped per-occurrence fractions for long span lists. A complete
     # single-token span in the union must be present in an individual head.
     incomplete=min(total-round(s["union_full"]*total) for s in measures)
@@ -80,6 +82,24 @@ def loaded(task,arm,runs,prov):
         assert [r["index"],r["input_sha256"]]==cfg["input_identities"][str(p)] and r["prompt_sha256"]==labels[p]["generation_prompt_sha256"]
         assert r["index"]==source[p]["index"]
     return items,labels,source,preds,scores
+
+
+def gold_forms(root,output):
+    task,arm="niah_multikey_3","snap_gold"
+    prov={r["run_id"]:r for r in json.loads((ROOT/"results/matched_development/provenance.json").read_bytes())["runs"]}
+    _,_,source,preds,scores=loaded(task,arm,root,prov)
+    forms=[]
+    for pos,pred in preds.items():
+        if scores[pos]!=0:
+            continue
+        values=evidence(task,source[pos])["donors"]
+        text=pred.casefold()
+        forms.append(dict(task=task,length=131072,subset_position=pos,
+                          any_distractor_value=any(v in text for v in values),
+                          any_distractor_key=any(v in text for v in set(values.values())),
+                          any_well_formed_uuid=bool(UUID.search(text))))
+    assert len(forms)==43
+    write_table(output/"e5-output-forms.csv",forms)
 
 
 def run_analysis(root,output):
@@ -208,6 +228,7 @@ def run_analysis(root,output):
                       ("e3-paired-items",pairs),("e3-associations",associations)):
         write_table(output/(name+".csv"),rows)
     (output/"provenance.json").write_text(json.dumps(list(by_run.values()),indent=2)+"\n")
+    gold_forms(root,output)
 
 
 if __name__=="__main__":

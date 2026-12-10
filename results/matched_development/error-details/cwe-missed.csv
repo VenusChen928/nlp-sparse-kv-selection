@@ -1,0 +1,798 @@
+task,length,subset_position,input_sha256,arm,missed_word,first_step,any_step
+cwe,131072,0,d26198289df01ff5a52d42767c93e08bf1b3ecbec2b204bc6305efc4c600068e,snap_correct,pants,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,0,d26198289df01ff5a52d42767c93e08bf1b3ecbec2b204bc6305efc4c600068e,snap_correct,runaway,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,0,d26198289df01ff5a52d42767c93e08bf1b3ecbec2b204bc6305efc4c600068e,snap_correct,organic,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,0,d26198289df01ff5a52d42767c93e08bf1b3ecbec2b204bc6305efc4c600068e,snap_correct,cloudy,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,0,d26198289df01ff5a52d42767c93e08bf1b3ecbec2b204bc6305efc4c600068e,snap_correct,heartbeat,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,0,d26198289df01ff5a52d42767c93e08bf1b3ecbec2b204bc6305efc4c600068e,snap_correct,toast,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,0,d26198289df01ff5a52d42767c93e08bf1b3ecbec2b204bc6305efc4c600068e,snap_correct,unique,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,0,d26198289df01ff5a52d42767c93e08bf1b3ecbec2b204bc6305efc4c600068e,snap_correct,shoulder,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,0,d26198289df01ff5a52d42767c93e08bf1b3ecbec2b204bc6305efc4c600068e,snap_correct,caviar,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,snap_correct,stimulus,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,snap_correct,handgun,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,snap_correct,many,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,snap_correct,restriction,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,snap_correct,irate,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,snap_correct,linguist,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,snap_correct,trash,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,snap_correct,bower,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,snap_correct,gigantism,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,snap_correct,veal,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,2,9e404808e23963a295d9160508b964e6206823dfb6d048d7deb8c2a23db43157,snap_correct,faculty,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,2,9e404808e23963a295d9160508b964e6206823dfb6d048d7deb8c2a23db43157,snap_correct,clothe,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,2,9e404808e23963a295d9160508b964e6206823dfb6d048d7deb8c2a23db43157,snap_correct,counselor,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,2,9e404808e23963a295d9160508b964e6206823dfb6d048d7deb8c2a23db43157,snap_correct,inhibition,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,2,9e404808e23963a295d9160508b964e6206823dfb6d048d7deb8c2a23db43157,snap_correct,bee,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,2,9e404808e23963a295d9160508b964e6206823dfb6d048d7deb8c2a23db43157,snap_correct,invader,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,2,9e404808e23963a295d9160508b964e6206823dfb6d048d7deb8c2a23db43157,snap_correct,cygnet,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,2,9e404808e23963a295d9160508b964e6206823dfb6d048d7deb8c2a23db43157,snap_correct,maybe,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,3,2792cc1e4c8d0054b1b1cd48faf3531fb1851edb35f0d54777e9b3b53ba45ae3,snap_correct,procedure,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,3,2792cc1e4c8d0054b1b1cd48faf3531fb1851edb35f0d54777e9b3b53ba45ae3,snap_correct,payment,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,3,2792cc1e4c8d0054b1b1cd48faf3531fb1851edb35f0d54777e9b3b53ba45ae3,snap_correct,tan,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,3,2792cc1e4c8d0054b1b1cd48faf3531fb1851edb35f0d54777e9b3b53ba45ae3,snap_correct,ideal,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,3,2792cc1e4c8d0054b1b1cd48faf3531fb1851edb35f0d54777e9b3b53ba45ae3,snap_correct,alternative,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,3,2792cc1e4c8d0054b1b1cd48faf3531fb1851edb35f0d54777e9b3b53ba45ae3,snap_correct,encourage,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,3,2792cc1e4c8d0054b1b1cd48faf3531fb1851edb35f0d54777e9b3b53ba45ae3,snap_correct,slope,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,3,2792cc1e4c8d0054b1b1cd48faf3531fb1851edb35f0d54777e9b3b53ba45ae3,snap_correct,rosemary,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,3,2792cc1e4c8d0054b1b1cd48faf3531fb1851edb35f0d54777e9b3b53ba45ae3,snap_correct,bombing,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,3,2792cc1e4c8d0054b1b1cd48faf3531fb1851edb35f0d54777e9b3b53ba45ae3,snap_correct,raincoat,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,4,55a2414e90497fe515e1e5ed59ca1685bc88dabb753e901465516a6067e05d65,snap_correct,infancy,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,4,55a2414e90497fe515e1e5ed59ca1685bc88dabb753e901465516a6067e05d65,snap_correct,reception,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,4,55a2414e90497fe515e1e5ed59ca1685bc88dabb753e901465516a6067e05d65,snap_correct,gas,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,4,55a2414e90497fe515e1e5ed59ca1685bc88dabb753e901465516a6067e05d65,snap_correct,whirlpool,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,4,55a2414e90497fe515e1e5ed59ca1685bc88dabb753e901465516a6067e05d65,snap_correct,voice,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,4,55a2414e90497fe515e1e5ed59ca1685bc88dabb753e901465516a6067e05d65,snap_correct,printer,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,4,55a2414e90497fe515e1e5ed59ca1685bc88dabb753e901465516a6067e05d65,snap_correct,swimsuit,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,4,55a2414e90497fe515e1e5ed59ca1685bc88dabb753e901465516a6067e05d65,snap_correct,efficacious,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,5,d8a7e43bfb362b9def5181b5f297f42bdc7f11cc2cef278a39270bfc13be0b5c,snap_correct,curd,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,5,d8a7e43bfb362b9def5181b5f297f42bdc7f11cc2cef278a39270bfc13be0b5c,snap_correct,nymph,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,5,d8a7e43bfb362b9def5181b5f297f42bdc7f11cc2cef278a39270bfc13be0b5c,snap_correct,stimulus,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,5,d8a7e43bfb362b9def5181b5f297f42bdc7f11cc2cef278a39270bfc13be0b5c,snap_correct,technique,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,5,d8a7e43bfb362b9def5181b5f297f42bdc7f11cc2cef278a39270bfc13be0b5c,snap_correct,dulcimer,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,5,d8a7e43bfb362b9def5181b5f297f42bdc7f11cc2cef278a39270bfc13be0b5c,snap_correct,organ,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,5,d8a7e43bfb362b9def5181b5f297f42bdc7f11cc2cef278a39270bfc13be0b5c,snap_correct,defendant,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,5,d8a7e43bfb362b9def5181b5f297f42bdc7f11cc2cef278a39270bfc13be0b5c,snap_correct,catastrophe,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,6,a5ac14bdf9d8261b288498401e5e6bddec3a88f4a1bc1aefe9b5b0ec485de3a8,snap_correct,proud,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,6,a5ac14bdf9d8261b288498401e5e6bddec3a88f4a1bc1aefe9b5b0ec485de3a8,snap_correct,owner,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,6,a5ac14bdf9d8261b288498401e5e6bddec3a88f4a1bc1aefe9b5b0ec485de3a8,snap_correct,patrimony,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,6,a5ac14bdf9d8261b288498401e5e6bddec3a88f4a1bc1aefe9b5b0ec485de3a8,snap_correct,aback,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,6,a5ac14bdf9d8261b288498401e5e6bddec3a88f4a1bc1aefe9b5b0ec485de3a8,snap_correct,ludicrous,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,6,a5ac14bdf9d8261b288498401e5e6bddec3a88f4a1bc1aefe9b5b0ec485de3a8,snap_correct,interior,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,6,a5ac14bdf9d8261b288498401e5e6bddec3a88f4a1bc1aefe9b5b0ec485de3a8,snap_correct,aunt,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,6,a5ac14bdf9d8261b288498401e5e6bddec3a88f4a1bc1aefe9b5b0ec485de3a8,snap_correct,kick-off,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,6,a5ac14bdf9d8261b288498401e5e6bddec3a88f4a1bc1aefe9b5b0ec485de3a8,snap_correct,drink,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,snap_correct,essay,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,snap_correct,crewman,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,snap_correct,brink,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,snap_correct,interval,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,snap_correct,spume,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,snap_correct,negotiation,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,snap_correct,truth,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,snap_correct,antechamber,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,snap_correct,base,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,snap_correct,orient,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,8,00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e,snap_correct,construct,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,8,00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e,snap_correct,currency,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,8,00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e,snap_correct,regulation,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,8,00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e,snap_correct,weed,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,8,00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e,snap_correct,crewman,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,8,00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e,snap_correct,flock,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,8,00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e,snap_correct,playroom,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,8,00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e,snap_correct,sail,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,8,00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e,snap_correct,depression,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,8,00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e,snap_correct,guinea,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,9,eee63f1c6074a2a39e5352d670fabc56cd4fc0193f2ded0a38881cc635e59414,snap_correct,culvert,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,9,eee63f1c6074a2a39e5352d670fabc56cd4fc0193f2ded0a38881cc635e59414,snap_correct,praised,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,9,eee63f1c6074a2a39e5352d670fabc56cd4fc0193f2ded0a38881cc635e59414,snap_correct,temporariness,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,9,eee63f1c6074a2a39e5352d670fabc56cd4fc0193f2ded0a38881cc635e59414,snap_correct,air,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,9,eee63f1c6074a2a39e5352d670fabc56cd4fc0193f2ded0a38881cc635e59414,snap_correct,developing,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,9,eee63f1c6074a2a39e5352d670fabc56cd4fc0193f2ded0a38881cc635e59414,snap_correct,trap,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,9,eee63f1c6074a2a39e5352d670fabc56cd4fc0193f2ded0a38881cc635e59414,snap_correct,mosquito,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,9,eee63f1c6074a2a39e5352d670fabc56cd4fc0193f2ded0a38881cc635e59414,snap_correct,thrush,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,9,eee63f1c6074a2a39e5352d670fabc56cd4fc0193f2ded0a38881cc635e59414,snap_correct,splendor,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,10,9fb2bda02057990cf50e83edbd755d144a44877199e1c624970324c6758bd31e,snap_correct,destination,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,10,9fb2bda02057990cf50e83edbd755d144a44877199e1c624970324c6758bd31e,snap_correct,addiction,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,10,9fb2bda02057990cf50e83edbd755d144a44877199e1c624970324c6758bd31e,snap_correct,predict,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,10,9fb2bda02057990cf50e83edbd755d144a44877199e1c624970324c6758bd31e,snap_correct,correspondence,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,10,9fb2bda02057990cf50e83edbd755d144a44877199e1c624970324c6758bd31e,snap_correct,dolor,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,10,9fb2bda02057990cf50e83edbd755d144a44877199e1c624970324c6758bd31e,snap_correct,dimension,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,10,9fb2bda02057990cf50e83edbd755d144a44877199e1c624970324c6758bd31e,snap_correct,step-daughter,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,10,9fb2bda02057990cf50e83edbd755d144a44877199e1c624970324c6758bd31e,snap_correct,cuff-link,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,10,9fb2bda02057990cf50e83edbd755d144a44877199e1c624970324c6758bd31e,snap_correct,coverall,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,10,9fb2bda02057990cf50e83edbd755d144a44877199e1c624970324c6758bd31e,snap_correct,domination,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,11,ea0fc98d327f70e50c0f88473a82204db0649807a945315423a3c50cec37282e,snap_correct,generator,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,11,ea0fc98d327f70e50c0f88473a82204db0649807a945315423a3c50cec37282e,snap_correct,shot,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,11,ea0fc98d327f70e50c0f88473a82204db0649807a945315423a3c50cec37282e,snap_correct,van,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,11,ea0fc98d327f70e50c0f88473a82204db0649807a945315423a3c50cec37282e,snap_correct,crisis,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,11,ea0fc98d327f70e50c0f88473a82204db0649807a945315423a3c50cec37282e,snap_correct,scotch,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,11,ea0fc98d327f70e50c0f88473a82204db0649807a945315423a3c50cec37282e,snap_correct,foregoing,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,11,ea0fc98d327f70e50c0f88473a82204db0649807a945315423a3c50cec37282e,snap_correct,illegal,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,12,c9478d6f6fac8fa227fbc968ab2ad921253d708c279827611601eebab495a546,snap_correct,season,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,12,c9478d6f6fac8fa227fbc968ab2ad921253d708c279827611601eebab495a546,snap_correct,law,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,12,c9478d6f6fac8fa227fbc968ab2ad921253d708c279827611601eebab495a546,snap_correct,repeat,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,12,c9478d6f6fac8fa227fbc968ab2ad921253d708c279827611601eebab495a546,snap_correct,comfort,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,12,c9478d6f6fac8fa227fbc968ab2ad921253d708c279827611601eebab495a546,snap_correct,gift,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,12,c9478d6f6fac8fa227fbc968ab2ad921253d708c279827611601eebab495a546,snap_correct,tolerant,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,12,c9478d6f6fac8fa227fbc968ab2ad921253d708c279827611601eebab495a546,snap_correct,ethyl,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,12,c9478d6f6fac8fa227fbc968ab2ad921253d708c279827611601eebab495a546,snap_correct,greenhouse,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,13,7f6c46def6b936b476a639fa6df4be9a7a034ffeb5ded2c63e7d76d3702a972c,snap_correct,imagine,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,13,7f6c46def6b936b476a639fa6df4be9a7a034ffeb5ded2c63e7d76d3702a972c,snap_correct,heaven,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,13,7f6c46def6b936b476a639fa6df4be9a7a034ffeb5ded2c63e7d76d3702a972c,snap_correct,attendance,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,13,7f6c46def6b936b476a639fa6df4be9a7a034ffeb5ded2c63e7d76d3702a972c,snap_correct,littleneck,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,13,7f6c46def6b936b476a639fa6df4be9a7a034ffeb5ded2c63e7d76d3702a972c,snap_correct,dealing,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,13,7f6c46def6b936b476a639fa6df4be9a7a034ffeb5ded2c63e7d76d3702a972c,snap_correct,life,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,13,7f6c46def6b936b476a639fa6df4be9a7a034ffeb5ded2c63e7d76d3702a972c,snap_correct,visual,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,13,7f6c46def6b936b476a639fa6df4be9a7a034ffeb5ded2c63e7d76d3702a972c,snap_correct,shiny,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,13,7f6c46def6b936b476a639fa6df4be9a7a034ffeb5ded2c63e7d76d3702a972c,snap_correct,banjo,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,14,dc11a2af82b03fe460687730e69c23e85b9a3d7016384f16166d27e41cf0937c,snap_correct,luxuriant,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,14,dc11a2af82b03fe460687730e69c23e85b9a3d7016384f16166d27e41cf0937c,snap_correct,delegate,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,14,dc11a2af82b03fe460687730e69c23e85b9a3d7016384f16166d27e41cf0937c,snap_correct,independent,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,14,dc11a2af82b03fe460687730e69c23e85b9a3d7016384f16166d27e41cf0937c,snap_correct,punch,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,14,dc11a2af82b03fe460687730e69c23e85b9a3d7016384f16166d27e41cf0937c,snap_correct,smiling,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,14,dc11a2af82b03fe460687730e69c23e85b9a3d7016384f16166d27e41cf0937c,snap_correct,reservoir,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,14,dc11a2af82b03fe460687730e69c23e85b9a3d7016384f16166d27e41cf0937c,snap_correct,contract,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,14,dc11a2af82b03fe460687730e69c23e85b9a3d7016384f16166d27e41cf0937c,snap_correct,archives,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,14,dc11a2af82b03fe460687730e69c23e85b9a3d7016384f16166d27e41cf0937c,snap_correct,artichoke,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,15,28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264,snap_correct,rocket,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,15,28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264,snap_correct,jumpsuit,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,15,28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264,snap_correct,enlist,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,15,28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264,snap_correct,sail,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,15,28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264,snap_correct,anise,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,15,28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264,snap_correct,hedge,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,15,28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264,snap_correct,dwelling,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,15,28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264,snap_correct,portion,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,15,28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264,snap_correct,home,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,16,194d6ef1351a74094b1c4408fbf95b51183beecefc0aed4e9c13a3aed454af00,snap_correct,cadet,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,16,194d6ef1351a74094b1c4408fbf95b51183beecefc0aed4e9c13a3aed454af00,snap_correct,mistake,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,16,194d6ef1351a74094b1c4408fbf95b51183beecefc0aed4e9c13a3aed454af00,snap_correct,soda,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,16,194d6ef1351a74094b1c4408fbf95b51183beecefc0aed4e9c13a3aed454af00,snap_correct,bloom,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,16,194d6ef1351a74094b1c4408fbf95b51183beecefc0aed4e9c13a3aed454af00,snap_correct,synonym,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,16,194d6ef1351a74094b1c4408fbf95b51183beecefc0aed4e9c13a3aed454af00,snap_correct,cenotaph,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,16,194d6ef1351a74094b1c4408fbf95b51183beecefc0aed4e9c13a3aed454af00,snap_correct,clothe,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,16,194d6ef1351a74094b1c4408fbf95b51183beecefc0aed4e9c13a3aed454af00,snap_correct,appear,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,16,194d6ef1351a74094b1c4408fbf95b51183beecefc0aed4e9c13a3aed454af00,snap_correct,grandmom,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,16,194d6ef1351a74094b1c4408fbf95b51183beecefc0aed4e9c13a3aed454af00,snap_correct,few,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,17,da530d0ac402b7f134e5e05c0980f99bceb8c6d1dd532ae287d235f142786656,snap_correct,fragile,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,17,da530d0ac402b7f134e5e05c0980f99bceb8c6d1dd532ae287d235f142786656,snap_correct,crepe,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,17,da530d0ac402b7f134e5e05c0980f99bceb8c6d1dd532ae287d235f142786656,snap_correct,driveway,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,17,da530d0ac402b7f134e5e05c0980f99bceb8c6d1dd532ae287d235f142786656,snap_correct,pendulum,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,17,da530d0ac402b7f134e5e05c0980f99bceb8c6d1dd532ae287d235f142786656,snap_correct,llama,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,17,da530d0ac402b7f134e5e05c0980f99bceb8c6d1dd532ae287d235f142786656,snap_correct,honey,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,17,da530d0ac402b7f134e5e05c0980f99bceb8c6d1dd532ae287d235f142786656,snap_correct,caviar,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,17,da530d0ac402b7f134e5e05c0980f99bceb8c6d1dd532ae287d235f142786656,snap_correct,restructuring,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,17,da530d0ac402b7f134e5e05c0980f99bceb8c6d1dd532ae287d235f142786656,snap_correct,cut,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,18,ce57e1fe6910a0c722006bb1aa085b61bd662e40aad78822f48c7781e5531b2a,snap_correct,chaos,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,18,ce57e1fe6910a0c722006bb1aa085b61bd662e40aad78822f48c7781e5531b2a,snap_correct,finer,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,18,ce57e1fe6910a0c722006bb1aa085b61bd662e40aad78822f48c7781e5531b2a,snap_correct,tiara,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,18,ce57e1fe6910a0c722006bb1aa085b61bd662e40aad78822f48c7781e5531b2a,snap_correct,complete,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,18,ce57e1fe6910a0c722006bb1aa085b61bd662e40aad78822f48c7781e5531b2a,snap_correct,morsel,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,18,ce57e1fe6910a0c722006bb1aa085b61bd662e40aad78822f48c7781e5531b2a,snap_correct,fraudster,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,18,ce57e1fe6910a0c722006bb1aa085b61bd662e40aad78822f48c7781e5531b2a,snap_correct,gerbil,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,18,ce57e1fe6910a0c722006bb1aa085b61bd662e40aad78822f48c7781e5531b2a,snap_correct,dump,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,18,ce57e1fe6910a0c722006bb1aa085b61bd662e40aad78822f48c7781e5531b2a,snap_correct,naughty,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,19,195c95140d714d0b59496c4ebdeb036fac3b1a4cccc4798147f4c4eb27fbb010,snap_correct,silica,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,19,195c95140d714d0b59496c4ebdeb036fac3b1a4cccc4798147f4c4eb27fbb010,snap_correct,cream,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,19,195c95140d714d0b59496c4ebdeb036fac3b1a4cccc4798147f4c4eb27fbb010,snap_correct,lacquerware,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,19,195c95140d714d0b59496c4ebdeb036fac3b1a4cccc4798147f4c4eb27fbb010,snap_correct,inevitable,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,19,195c95140d714d0b59496c4ebdeb036fac3b1a4cccc4798147f4c4eb27fbb010,snap_correct,suspension,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,19,195c95140d714d0b59496c4ebdeb036fac3b1a4cccc4798147f4c4eb27fbb010,snap_correct,editing,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,19,195c95140d714d0b59496c4ebdeb036fac3b1a4cccc4798147f4c4eb27fbb010,snap_correct,stacking,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,19,195c95140d714d0b59496c4ebdeb036fac3b1a4cccc4798147f4c4eb27fbb010,snap_correct,metabolite,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,19,195c95140d714d0b59496c4ebdeb036fac3b1a4cccc4798147f4c4eb27fbb010,snap_correct,armour,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,snap_correct,generator,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,snap_correct,organisation,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,snap_correct,cofactor,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,snap_correct,baboon,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,snap_correct,lobotomy,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,snap_correct,disprove,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,snap_correct,introduce,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,snap_correct,politics,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,snap_correct,pamphlet,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,21,4c41ea461a5a5aff0c6d05e0832b270b118d69851976fbb456099efc8195b125,snap_correct,politics,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,21,4c41ea461a5a5aff0c6d05e0832b270b118d69851976fbb456099efc8195b125,snap_correct,stealth,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,21,4c41ea461a5a5aff0c6d05e0832b270b118d69851976fbb456099efc8195b125,snap_correct,leptocephalus,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,21,4c41ea461a5a5aff0c6d05e0832b270b118d69851976fbb456099efc8195b125,snap_correct,singular,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,21,4c41ea461a5a5aff0c6d05e0832b270b118d69851976fbb456099efc8195b125,snap_correct,eating,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,21,4c41ea461a5a5aff0c6d05e0832b270b118d69851976fbb456099efc8195b125,snap_correct,pull,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,21,4c41ea461a5a5aff0c6d05e0832b270b118d69851976fbb456099efc8195b125,snap_correct,infection,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,21,4c41ea461a5a5aff0c6d05e0832b270b118d69851976fbb456099efc8195b125,snap_correct,cria,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,22,6e3c3d9c5f774b4c3ec6e22e8340fc7cb27e53337aedc3aaa3b73844cc26b144,snap_correct,expectancy,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,22,6e3c3d9c5f774b4c3ec6e22e8340fc7cb27e53337aedc3aaa3b73844cc26b144,snap_correct,espalier,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,22,6e3c3d9c5f774b4c3ec6e22e8340fc7cb27e53337aedc3aaa3b73844cc26b144,snap_correct,hook,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,22,6e3c3d9c5f774b4c3ec6e22e8340fc7cb27e53337aedc3aaa3b73844cc26b144,snap_correct,chit-chat,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,22,6e3c3d9c5f774b4c3ec6e22e8340fc7cb27e53337aedc3aaa3b73844cc26b144,snap_correct,tortoise,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,22,6e3c3d9c5f774b4c3ec6e22e8340fc7cb27e53337aedc3aaa3b73844cc26b144,snap_correct,dangerous,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,22,6e3c3d9c5f774b4c3ec6e22e8340fc7cb27e53337aedc3aaa3b73844cc26b144,snap_correct,ephemera,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,22,6e3c3d9c5f774b4c3ec6e22e8340fc7cb27e53337aedc3aaa3b73844cc26b144,snap_correct,moan,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,22,6e3c3d9c5f774b4c3ec6e22e8340fc7cb27e53337aedc3aaa3b73844cc26b144,snap_correct,neglect,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,22,6e3c3d9c5f774b4c3ec6e22e8340fc7cb27e53337aedc3aaa3b73844cc26b144,snap_correct,lout,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,snap_correct,complete,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,snap_correct,incandescent,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,snap_correct,absorbed,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,snap_correct,belligerency,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,snap_correct,tin,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,snap_correct,insolence,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,snap_correct,monger,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,snap_correct,agreement,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,snap_correct,elephant,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,snap_correct,cranky,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,24,2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e,snap_correct,shoehorn,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,24,2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e,snap_correct,math,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,24,2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e,snap_correct,tense,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,24,2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e,snap_correct,operate,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,24,2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e,snap_correct,rake,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,24,2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e,snap_correct,product,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,24,2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e,snap_correct,creationist,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,24,2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e,snap_correct,website,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,24,2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e,snap_correct,grove,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,24,2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e,snap_correct,province,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,25,c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03,snap_correct,hammock,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,25,c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03,snap_correct,budget,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,25,c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03,snap_correct,retirement,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,25,c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03,snap_correct,purpose,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,25,c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03,snap_correct,discourse,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,25,c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03,snap_correct,activate,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,25,c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03,snap_correct,jack,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,25,c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03,snap_correct,acetate,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,25,c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03,snap_correct,potty,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,26,03464d6fb0931c4317347c1afc2c1b00e67d95bd6589602f83fff176013698ff,snap_correct,fabulous,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,26,03464d6fb0931c4317347c1afc2c1b00e67d95bd6589602f83fff176013698ff,snap_correct,bubble,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,26,03464d6fb0931c4317347c1afc2c1b00e67d95bd6589602f83fff176013698ff,snap_correct,fillet,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,26,03464d6fb0931c4317347c1afc2c1b00e67d95bd6589602f83fff176013698ff,snap_correct,polyester,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,26,03464d6fb0931c4317347c1afc2c1b00e67d95bd6589602f83fff176013698ff,snap_correct,grumpy,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,26,03464d6fb0931c4317347c1afc2c1b00e67d95bd6589602f83fff176013698ff,snap_correct,battalion,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,26,03464d6fb0931c4317347c1afc2c1b00e67d95bd6589602f83fff176013698ff,snap_correct,armadillo,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,26,03464d6fb0931c4317347c1afc2c1b00e67d95bd6589602f83fff176013698ff,snap_correct,meter,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,26,03464d6fb0931c4317347c1afc2c1b00e67d95bd6589602f83fff176013698ff,snap_correct,energy,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,26,03464d6fb0931c4317347c1afc2c1b00e67d95bd6589602f83fff176013698ff,snap_correct,gaze,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,27,30186cd9813529be20a6d978a1564b37ce90ec2f39eb4cc432a6229fc1926535,snap_correct,alteration,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,27,30186cd9813529be20a6d978a1564b37ce90ec2f39eb4cc432a6229fc1926535,snap_correct,improvise,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,27,30186cd9813529be20a6d978a1564b37ce90ec2f39eb4cc432a6229fc1926535,snap_correct,cotton,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,27,30186cd9813529be20a6d978a1564b37ce90ec2f39eb4cc432a6229fc1926535,snap_correct,homely,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,27,30186cd9813529be20a6d978a1564b37ce90ec2f39eb4cc432a6229fc1926535,snap_correct,pheasant,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,27,30186cd9813529be20a6d978a1564b37ce90ec2f39eb4cc432a6229fc1926535,snap_correct,husband,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,27,30186cd9813529be20a6d978a1564b37ce90ec2f39eb4cc432a6229fc1926535,snap_correct,uttermost,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,27,30186cd9813529be20a6d978a1564b37ce90ec2f39eb4cc432a6229fc1926535,snap_correct,midnight,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,27,30186cd9813529be20a6d978a1564b37ce90ec2f39eb4cc432a6229fc1926535,snap_correct,dance,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,28,4f03266bf22fec03a60adf9d70146454cd57ea0c7a474fc04b9fc1f328835ea3,snap_correct,outlet,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,28,4f03266bf22fec03a60adf9d70146454cd57ea0c7a474fc04b9fc1f328835ea3,snap_correct,ATM,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,28,4f03266bf22fec03a60adf9d70146454cd57ea0c7a474fc04b9fc1f328835ea3,snap_correct,railroad,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,28,4f03266bf22fec03a60adf9d70146454cd57ea0c7a474fc04b9fc1f328835ea3,snap_correct,cupcake,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,28,4f03266bf22fec03a60adf9d70146454cd57ea0c7a474fc04b9fc1f328835ea3,snap_correct,gerbil,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,28,4f03266bf22fec03a60adf9d70146454cd57ea0c7a474fc04b9fc1f328835ea3,snap_correct,mop,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,28,4f03266bf22fec03a60adf9d70146454cd57ea0c7a474fc04b9fc1f328835ea3,snap_correct,fundraising,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,28,4f03266bf22fec03a60adf9d70146454cd57ea0c7a474fc04b9fc1f328835ea3,snap_correct,volume,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,28,4f03266bf22fec03a60adf9d70146454cd57ea0c7a474fc04b9fc1f328835ea3,snap_correct,decadence,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,29,1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa,snap_correct,ubiquitous,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,29,1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa,snap_correct,immortal,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,29,1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa,snap_correct,potential,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,29,1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa,snap_correct,handful,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,29,1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa,snap_correct,whirlwind,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,29,1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa,snap_correct,illusion,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,29,1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa,snap_correct,seaplane,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,29,1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa,snap_correct,driving,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,29,1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa,snap_correct,crucifixion,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,30,a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106,snap_correct,successful,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,30,a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106,snap_correct,counter,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,30,a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106,snap_correct,nightingale,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,30,a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106,snap_correct,impediment,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,30,a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106,snap_correct,strike,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,30,a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106,snap_correct,bull,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,30,a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106,snap_correct,moth,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,30,a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106,snap_correct,mouth,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,30,a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106,snap_correct,wifi,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,30,a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106,snap_correct,caramel,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,31,7b08ad68aab6f850c24e2a044d200f92b9a0f134bfb2b4b1a32dc8f37612fe2b,snap_correct,pawnshop,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,31,7b08ad68aab6f850c24e2a044d200f92b9a0f134bfb2b4b1a32dc8f37612fe2b,snap_correct,pad,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,31,7b08ad68aab6f850c24e2a044d200f92b9a0f134bfb2b4b1a32dc8f37612fe2b,snap_correct,initialize,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,31,7b08ad68aab6f850c24e2a044d200f92b9a0f134bfb2b4b1a32dc8f37612fe2b,snap_correct,exterior,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,31,7b08ad68aab6f850c24e2a044d200f92b9a0f134bfb2b4b1a32dc8f37612fe2b,snap_correct,brawny,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,31,7b08ad68aab6f850c24e2a044d200f92b9a0f134bfb2b4b1a32dc8f37612fe2b,snap_correct,dump,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,31,7b08ad68aab6f850c24e2a044d200f92b9a0f134bfb2b4b1a32dc8f37612fe2b,snap_correct,victorious,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,31,7b08ad68aab6f850c24e2a044d200f92b9a0f134bfb2b4b1a32dc8f37612fe2b,snap_correct,coordinate,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,31,7b08ad68aab6f850c24e2a044d200f92b9a0f134bfb2b4b1a32dc8f37612fe2b,snap_correct,friendly,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,32,c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb,snap_correct,goggles,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,32,c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb,snap_correct,whispering,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,32,c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb,snap_correct,abaft,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,32,c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb,snap_correct,farrow,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,32,c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb,snap_correct,mailman,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,32,c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb,snap_correct,blogger,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,32,c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb,snap_correct,pecan,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,32,c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb,snap_correct,sophomore,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,32,c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb,snap_correct,accomplish,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,32,c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb,snap_correct,analog,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,snap_correct,aspic,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,snap_correct,plate,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,snap_correct,point,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,snap_correct,toast,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,snap_correct,find,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,snap_correct,volatile,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,snap_correct,tornado,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,snap_correct,gymnast,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,snap_correct,apparel,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,snap_correct,icebreaker,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,34,ed5e1f7336870ca50e734f9d21f7728ebde1112cc5066b316f0d292c4ce8d176,snap_correct,macabre,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,34,ed5e1f7336870ca50e734f9d21f7728ebde1112cc5066b316f0d292c4ce8d176,snap_correct,matchmaker,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,34,ed5e1f7336870ca50e734f9d21f7728ebde1112cc5066b316f0d292c4ce8d176,snap_correct,bureau,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,34,ed5e1f7336870ca50e734f9d21f7728ebde1112cc5066b316f0d292c4ce8d176,snap_correct,anarchy,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,34,ed5e1f7336870ca50e734f9d21f7728ebde1112cc5066b316f0d292c4ce8d176,snap_correct,publishing,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,34,ed5e1f7336870ca50e734f9d21f7728ebde1112cc5066b316f0d292c4ce8d176,snap_correct,dilution,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,34,ed5e1f7336870ca50e734f9d21f7728ebde1112cc5066b316f0d292c4ce8d176,snap_correct,break,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,34,ed5e1f7336870ca50e734f9d21f7728ebde1112cc5066b316f0d292c4ce8d176,snap_correct,dashboard,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,34,ed5e1f7336870ca50e734f9d21f7728ebde1112cc5066b316f0d292c4ce8d176,snap_correct,vellum,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,35,808b94a2405fa284c72e898885ceb05287e988e4846f9a182c76c9a6f311e8d4,snap_correct,progression,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,35,808b94a2405fa284c72e898885ceb05287e988e4846f9a182c76c9a6f311e8d4,snap_correct,hate,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,35,808b94a2405fa284c72e898885ceb05287e988e4846f9a182c76c9a6f311e8d4,snap_correct,chart,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,35,808b94a2405fa284c72e898885ceb05287e988e4846f9a182c76c9a6f311e8d4,snap_correct,whirl,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,35,808b94a2405fa284c72e898885ceb05287e988e4846f9a182c76c9a6f311e8d4,snap_correct,normal,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,35,808b94a2405fa284c72e898885ceb05287e988e4846f9a182c76c9a6f311e8d4,snap_correct,numismatist,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,35,808b94a2405fa284c72e898885ceb05287e988e4846f9a182c76c9a6f311e8d4,snap_correct,regulate,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,35,808b94a2405fa284c72e898885ceb05287e988e4846f9a182c76c9a6f311e8d4,snap_correct,honoree,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,35,808b94a2405fa284c72e898885ceb05287e988e4846f9a182c76c9a6f311e8d4,snap_correct,chronograph,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,36,e32e8dac6d2ebca15e9dfba76c8e8a80f855a4c4ce2040a409386f8becec4f18,snap_correct,distance,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,36,e32e8dac6d2ebca15e9dfba76c8e8a80f855a4c4ce2040a409386f8becec4f18,snap_correct,shopping,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,36,e32e8dac6d2ebca15e9dfba76c8e8a80f855a4c4ce2040a409386f8becec4f18,snap_correct,roasted,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,36,e32e8dac6d2ebca15e9dfba76c8e8a80f855a4c4ce2040a409386f8becec4f18,snap_correct,accurate,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,36,e32e8dac6d2ebca15e9dfba76c8e8a80f855a4c4ce2040a409386f8becec4f18,snap_correct,independent,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,36,e32e8dac6d2ebca15e9dfba76c8e8a80f855a4c4ce2040a409386f8becec4f18,snap_correct,foxglove,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,37,9ff6ec20e054c7ce0c396824483f0ea5ca55bb24ff9eee5577e51a27e6ab503a,snap_correct,crook,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,37,9ff6ec20e054c7ce0c396824483f0ea5ca55bb24ff9eee5577e51a27e6ab503a,snap_correct,entertainment,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,37,9ff6ec20e054c7ce0c396824483f0ea5ca55bb24ff9eee5577e51a27e6ab503a,snap_correct,bank,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,37,9ff6ec20e054c7ce0c396824483f0ea5ca55bb24ff9eee5577e51a27e6ab503a,snap_correct,hunt,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,37,9ff6ec20e054c7ce0c396824483f0ea5ca55bb24ff9eee5577e51a27e6ab503a,snap_correct,bull,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,37,9ff6ec20e054c7ce0c396824483f0ea5ca55bb24ff9eee5577e51a27e6ab503a,snap_correct,smoke,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,37,9ff6ec20e054c7ce0c396824483f0ea5ca55bb24ff9eee5577e51a27e6ab503a,snap_correct,happen,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,37,9ff6ec20e054c7ce0c396824483f0ea5ca55bb24ff9eee5577e51a27e6ab503a,snap_correct,zealous,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,37,9ff6ec20e054c7ce0c396824483f0ea5ca55bb24ff9eee5577e51a27e6ab503a,snap_correct,skullcap,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,38,ff5386f11055e8acb22f5165cd42294d41394edaf2a85256711a1846a814954a,snap_correct,flight,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,38,ff5386f11055e8acb22f5165cd42294d41394edaf2a85256711a1846a814954a,snap_correct,enlist,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,38,ff5386f11055e8acb22f5165cd42294d41394edaf2a85256711a1846a814954a,snap_correct,import,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,38,ff5386f11055e8acb22f5165cd42294d41394edaf2a85256711a1846a814954a,snap_correct,cave,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,38,ff5386f11055e8acb22f5165cd42294d41394edaf2a85256711a1846a814954a,snap_correct,wide-eyed,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,38,ff5386f11055e8acb22f5165cd42294d41394edaf2a85256711a1846a814954a,snap_correct,ringworm,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,38,ff5386f11055e8acb22f5165cd42294d41394edaf2a85256711a1846a814954a,snap_correct,blink,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,38,ff5386f11055e8acb22f5165cd42294d41394edaf2a85256711a1846a814954a,snap_correct,belong,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,38,ff5386f11055e8acb22f5165cd42294d41394edaf2a85256711a1846a814954a,snap_correct,octave,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,38,ff5386f11055e8acb22f5165cd42294d41394edaf2a85256711a1846a814954a,snap_correct,glance,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,39,24ae4dab1cbabe31cb426700634514e5bfbfde937662d0f59e7d7218d771ba99,snap_correct,somebody,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,39,24ae4dab1cbabe31cb426700634514e5bfbfde937662d0f59e7d7218d771ba99,snap_correct,sun,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,39,24ae4dab1cbabe31cb426700634514e5bfbfde937662d0f59e7d7218d771ba99,snap_correct,partnership,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,39,24ae4dab1cbabe31cb426700634514e5bfbfde937662d0f59e7d7218d771ba99,snap_correct,mineshaft,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,39,24ae4dab1cbabe31cb426700634514e5bfbfde937662d0f59e7d7218d771ba99,snap_correct,century,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,39,24ae4dab1cbabe31cb426700634514e5bfbfde937662d0f59e7d7218d771ba99,snap_correct,dispensable,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,39,24ae4dab1cbabe31cb426700634514e5bfbfde937662d0f59e7d7218d771ba99,snap_correct,numerous,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,39,24ae4dab1cbabe31cb426700634514e5bfbfde937662d0f59e7d7218d771ba99,snap_correct,whiskey,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,39,24ae4dab1cbabe31cb426700634514e5bfbfde937662d0f59e7d7218d771ba99,snap_correct,wet,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,40,1cf0388ac0e7906a780abe5b23266630e9cbabde416595fe6496785093631221,snap_correct,carnival,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,40,1cf0388ac0e7906a780abe5b23266630e9cbabde416595fe6496785093631221,snap_correct,temple,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,40,1cf0388ac0e7906a780abe5b23266630e9cbabde416595fe6496785093631221,snap_correct,reorganization,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,40,1cf0388ac0e7906a780abe5b23266630e9cbabde416595fe6496785093631221,snap_correct,nucleotide,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,40,1cf0388ac0e7906a780abe5b23266630e9cbabde416595fe6496785093631221,snap_correct,syrup,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,40,1cf0388ac0e7906a780abe5b23266630e9cbabde416595fe6496785093631221,snap_correct,notice,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,40,1cf0388ac0e7906a780abe5b23266630e9cbabde416595fe6496785093631221,snap_correct,rug,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,40,1cf0388ac0e7906a780abe5b23266630e9cbabde416595fe6496785093631221,snap_correct,guilder,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,40,1cf0388ac0e7906a780abe5b23266630e9cbabde416595fe6496785093631221,snap_correct,lantern,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,41,2a8a4292e8d14f07db6ac3c21f72b40b209970400e987a6737d1852d42e33063,snap_correct,density,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,41,2a8a4292e8d14f07db6ac3c21f72b40b209970400e987a6737d1852d42e33063,snap_correct,skill,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,41,2a8a4292e8d14f07db6ac3c21f72b40b209970400e987a6737d1852d42e33063,snap_correct,happening,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,41,2a8a4292e8d14f07db6ac3c21f72b40b209970400e987a6737d1852d42e33063,snap_correct,pneumonia,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,41,2a8a4292e8d14f07db6ac3c21f72b40b209970400e987a6737d1852d42e33063,snap_correct,cross-stitch,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,41,2a8a4292e8d14f07db6ac3c21f72b40b209970400e987a6737d1852d42e33063,snap_correct,car,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,41,2a8a4292e8d14f07db6ac3c21f72b40b209970400e987a6737d1852d42e33063,snap_correct,elevator,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,41,2a8a4292e8d14f07db6ac3c21f72b40b209970400e987a6737d1852d42e33063,snap_correct,speed,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,42,ab4c3deeb6b928e3b731375145a16d5091d8e9bf7f1d441024d2b68d3c63a341,snap_correct,misspell,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,42,ab4c3deeb6b928e3b731375145a16d5091d8e9bf7f1d441024d2b68d3c63a341,snap_correct,omission,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,42,ab4c3deeb6b928e3b731375145a16d5091d8e9bf7f1d441024d2b68d3c63a341,snap_correct,horseradish,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,42,ab4c3deeb6b928e3b731375145a16d5091d8e9bf7f1d441024d2b68d3c63a341,snap_correct,sneeze,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,42,ab4c3deeb6b928e3b731375145a16d5091d8e9bf7f1d441024d2b68d3c63a341,snap_correct,puzzled,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,42,ab4c3deeb6b928e3b731375145a16d5091d8e9bf7f1d441024d2b68d3c63a341,snap_correct,shoelace,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,42,ab4c3deeb6b928e3b731375145a16d5091d8e9bf7f1d441024d2b68d3c63a341,snap_correct,timeline,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,42,ab4c3deeb6b928e3b731375145a16d5091d8e9bf7f1d441024d2b68d3c63a341,snap_correct,vein,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,42,ab4c3deeb6b928e3b731375145a16d5091d8e9bf7f1d441024d2b68d3c63a341,snap_correct,rehabilitate,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,43,cd3736d8d2eebba981c1a18d72cc1c14ad18fcae133ec97aed4d5634da3b2cf6,snap_correct,fraud,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,43,cd3736d8d2eebba981c1a18d72cc1c14ad18fcae133ec97aed4d5634da3b2cf6,snap_correct,urn,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,43,cd3736d8d2eebba981c1a18d72cc1c14ad18fcae133ec97aed4d5634da3b2cf6,snap_correct,rebellion,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,43,cd3736d8d2eebba981c1a18d72cc1c14ad18fcae133ec97aed4d5634da3b2cf6,snap_correct,colonial,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,43,cd3736d8d2eebba981c1a18d72cc1c14ad18fcae133ec97aed4d5634da3b2cf6,snap_correct,beginning,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,43,cd3736d8d2eebba981c1a18d72cc1c14ad18fcae133ec97aed4d5634da3b2cf6,snap_correct,maddening,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,43,cd3736d8d2eebba981c1a18d72cc1c14ad18fcae133ec97aed4d5634da3b2cf6,snap_correct,sunglasses,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,43,cd3736d8d2eebba981c1a18d72cc1c14ad18fcae133ec97aed4d5634da3b2cf6,snap_correct,justify,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,43,cd3736d8d2eebba981c1a18d72cc1c14ad18fcae133ec97aed4d5634da3b2cf6,snap_correct,yarmulke,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,44,ddf8be52376a4ec24ee0323507ce2d9666103ce013d24879fccf152c811a7d40,snap_correct,pocket-watch,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,44,ddf8be52376a4ec24ee0323507ce2d9666103ce013d24879fccf152c811a7d40,snap_correct,yogurt,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,44,ddf8be52376a4ec24ee0323507ce2d9666103ce013d24879fccf152c811a7d40,snap_correct,servant,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,44,ddf8be52376a4ec24ee0323507ce2d9666103ce013d24879fccf152c811a7d40,snap_correct,pajamas,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,44,ddf8be52376a4ec24ee0323507ce2d9666103ce013d24879fccf152c811a7d40,snap_correct,curd,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,44,ddf8be52376a4ec24ee0323507ce2d9666103ce013d24879fccf152c811a7d40,snap_correct,accident,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,44,ddf8be52376a4ec24ee0323507ce2d9666103ce013d24879fccf152c811a7d40,snap_correct,improvement,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,44,ddf8be52376a4ec24ee0323507ce2d9666103ce013d24879fccf152c811a7d40,snap_correct,venti,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,44,ddf8be52376a4ec24ee0323507ce2d9666103ce013d24879fccf152c811a7d40,snap_correct,difficulty,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,44,ddf8be52376a4ec24ee0323507ce2d9666103ce013d24879fccf152c811a7d40,snap_correct,shed,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,45,1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883,snap_correct,son,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,45,1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883,snap_correct,insurance,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,45,1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883,snap_correct,galoshes,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,45,1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883,snap_correct,war,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,45,1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883,snap_correct,clipper,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,45,1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883,snap_correct,shower,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,45,1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883,snap_correct,signature,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,45,1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883,snap_correct,effect,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,45,1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883,snap_correct,strap,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,45,1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883,snap_correct,happy,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,46,5cda28641947b07eecf5b42ef66a3a274cfa4d83e51567775125f6f8eb50929c,snap_correct,trapezium,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,46,5cda28641947b07eecf5b42ef66a3a274cfa4d83e51567775125f6f8eb50929c,snap_correct,assemble,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,46,5cda28641947b07eecf5b42ef66a3a274cfa4d83e51567775125f6f8eb50929c,snap_correct,youthful,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,46,5cda28641947b07eecf5b42ef66a3a274cfa4d83e51567775125f6f8eb50929c,snap_correct,cilantro,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,46,5cda28641947b07eecf5b42ef66a3a274cfa4d83e51567775125f6f8eb50929c,snap_correct,clumsy,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,46,5cda28641947b07eecf5b42ef66a3a274cfa4d83e51567775125f6f8eb50929c,snap_correct,aberrant,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,46,5cda28641947b07eecf5b42ef66a3a274cfa4d83e51567775125f6f8eb50929c,snap_correct,case,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,47,d39130baddc71d5786a302acccd5750c62fa8c4a96fa327722a936acf09e23ec,snap_correct,eligibility,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,47,d39130baddc71d5786a302acccd5750c62fa8c4a96fa327722a936acf09e23ec,snap_correct,cleat,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,47,d39130baddc71d5786a302acccd5750c62fa8c4a96fa327722a936acf09e23ec,snap_correct,saucer,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,47,d39130baddc71d5786a302acccd5750c62fa8c4a96fa327722a936acf09e23ec,snap_correct,graph,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,47,d39130baddc71d5786a302acccd5750c62fa8c4a96fa327722a936acf09e23ec,snap_correct,compromise,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,47,d39130baddc71d5786a302acccd5750c62fa8c4a96fa327722a936acf09e23ec,snap_correct,daily,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,47,d39130baddc71d5786a302acccd5750c62fa8c4a96fa327722a936acf09e23ec,snap_correct,conformation,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,47,d39130baddc71d5786a302acccd5750c62fa8c4a96fa327722a936acf09e23ec,snap_correct,snack,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,47,d39130baddc71d5786a302acccd5750c62fa8c4a96fa327722a936acf09e23ec,snap_correct,proofread,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,48,ba5f754e8b32dce17d3a8762338178e81de7060bf40fbe767e298012284feb48,snap_correct,hurricane,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,48,ba5f754e8b32dce17d3a8762338178e81de7060bf40fbe767e298012284feb48,snap_correct,slider,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,48,ba5f754e8b32dce17d3a8762338178e81de7060bf40fbe767e298012284feb48,snap_correct,safari,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,48,ba5f754e8b32dce17d3a8762338178e81de7060bf40fbe767e298012284feb48,snap_correct,conifer,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,48,ba5f754e8b32dce17d3a8762338178e81de7060bf40fbe767e298012284feb48,snap_correct,rank,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,48,ba5f754e8b32dce17d3a8762338178e81de7060bf40fbe767e298012284feb48,snap_correct,adrenaline,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,49,b0d2bff7bedad90dc5423065cc1719b07013fc8bd2643447770c26ecf952a8aa,snap_correct,editing,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,49,b0d2bff7bedad90dc5423065cc1719b07013fc8bd2643447770c26ecf952a8aa,snap_correct,need,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,49,b0d2bff7bedad90dc5423065cc1719b07013fc8bd2643447770c26ecf952a8aa,snap_correct,evasive,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,49,b0d2bff7bedad90dc5423065cc1719b07013fc8bd2643447770c26ecf952a8aa,snap_correct,crystallography,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,49,b0d2bff7bedad90dc5423065cc1719b07013fc8bd2643447770c26ecf952a8aa,snap_correct,drizzle,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,49,b0d2bff7bedad90dc5423065cc1719b07013fc8bd2643447770c26ecf952a8aa,snap_correct,squeak,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,49,b0d2bff7bedad90dc5423065cc1719b07013fc8bd2643447770c26ecf952a8aa,snap_correct,reactant,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,49,b0d2bff7bedad90dc5423065cc1719b07013fc8bd2643447770c26ecf952a8aa,snap_correct,dealing,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,49,b0d2bff7bedad90dc5423065cc1719b07013fc8bd2643447770c26ecf952a8aa,snap_correct,cascade,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,0,d26198289df01ff5a52d42767c93e08bf1b3ecbec2b204bc6305efc4c600068e,quest8,pants,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,0,d26198289df01ff5a52d42767c93e08bf1b3ecbec2b204bc6305efc4c600068e,quest8,runaway,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,0,d26198289df01ff5a52d42767c93e08bf1b3ecbec2b204bc6305efc4c600068e,quest8,organic,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,0,d26198289df01ff5a52d42767c93e08bf1b3ecbec2b204bc6305efc4c600068e,quest8,cloudy,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,0,d26198289df01ff5a52d42767c93e08bf1b3ecbec2b204bc6305efc4c600068e,quest8,heartbeat,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,0,d26198289df01ff5a52d42767c93e08bf1b3ecbec2b204bc6305efc4c600068e,quest8,toast,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,0,d26198289df01ff5a52d42767c93e08bf1b3ecbec2b204bc6305efc4c600068e,quest8,unique,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,0,d26198289df01ff5a52d42767c93e08bf1b3ecbec2b204bc6305efc4c600068e,quest8,shoulder,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,quest8,stimulus,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,quest8,handgun,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,quest8,many,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,quest8,restriction,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,quest8,irate,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,quest8,trash,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,quest8,bower,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,quest8,gigantism,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,1,a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a,quest8,veal,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,2,9e404808e23963a295d9160508b964e6206823dfb6d048d7deb8c2a23db43157,quest8,proximity,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,2,9e404808e23963a295d9160508b964e6206823dfb6d048d7deb8c2a23db43157,quest8,faculty,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,2,9e404808e23963a295d9160508b964e6206823dfb6d048d7deb8c2a23db43157,quest8,counselor,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,2,9e404808e23963a295d9160508b964e6206823dfb6d048d7deb8c2a23db43157,quest8,bee,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,2,9e404808e23963a295d9160508b964e6206823dfb6d048d7deb8c2a23db43157,quest8,invader,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,2,9e404808e23963a295d9160508b964e6206823dfb6d048d7deb8c2a23db43157,quest8,maybe,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,3,2792cc1e4c8d0054b1b1cd48faf3531fb1851edb35f0d54777e9b3b53ba45ae3,quest8,tan,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,3,2792cc1e4c8d0054b1b1cd48faf3531fb1851edb35f0d54777e9b3b53ba45ae3,quest8,ideal,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,3,2792cc1e4c8d0054b1b1cd48faf3531fb1851edb35f0d54777e9b3b53ba45ae3,quest8,alternative,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,3,2792cc1e4c8d0054b1b1cd48faf3531fb1851edb35f0d54777e9b3b53ba45ae3,quest8,encourage,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,3,2792cc1e4c8d0054b1b1cd48faf3531fb1851edb35f0d54777e9b3b53ba45ae3,quest8,slope,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,3,2792cc1e4c8d0054b1b1cd48faf3531fb1851edb35f0d54777e9b3b53ba45ae3,quest8,bombing,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,3,2792cc1e4c8d0054b1b1cd48faf3531fb1851edb35f0d54777e9b3b53ba45ae3,quest8,raincoat,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,4,55a2414e90497fe515e1e5ed59ca1685bc88dabb753e901465516a6067e05d65,quest8,infancy,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,4,55a2414e90497fe515e1e5ed59ca1685bc88dabb753e901465516a6067e05d65,quest8,gas,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,4,55a2414e90497fe515e1e5ed59ca1685bc88dabb753e901465516a6067e05d65,quest8,whirlpool,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,4,55a2414e90497fe515e1e5ed59ca1685bc88dabb753e901465516a6067e05d65,quest8,voice,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,4,55a2414e90497fe515e1e5ed59ca1685bc88dabb753e901465516a6067e05d65,quest8,printer,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,4,55a2414e90497fe515e1e5ed59ca1685bc88dabb753e901465516a6067e05d65,quest8,swimsuit,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,4,55a2414e90497fe515e1e5ed59ca1685bc88dabb753e901465516a6067e05d65,quest8,efficacious,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,5,d8a7e43bfb362b9def5181b5f297f42bdc7f11cc2cef278a39270bfc13be0b5c,quest8,nymph,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,5,d8a7e43bfb362b9def5181b5f297f42bdc7f11cc2cef278a39270bfc13be0b5c,quest8,stimulus,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,5,d8a7e43bfb362b9def5181b5f297f42bdc7f11cc2cef278a39270bfc13be0b5c,quest8,technique,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,5,d8a7e43bfb362b9def5181b5f297f42bdc7f11cc2cef278a39270bfc13be0b5c,quest8,organ,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,5,d8a7e43bfb362b9def5181b5f297f42bdc7f11cc2cef278a39270bfc13be0b5c,quest8,defendant,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,5,d8a7e43bfb362b9def5181b5f297f42bdc7f11cc2cef278a39270bfc13be0b5c,quest8,catastrophe,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,6,a5ac14bdf9d8261b288498401e5e6bddec3a88f4a1bc1aefe9b5b0ec485de3a8,quest8,proud,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,6,a5ac14bdf9d8261b288498401e5e6bddec3a88f4a1bc1aefe9b5b0ec485de3a8,quest8,owner,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,6,a5ac14bdf9d8261b288498401e5e6bddec3a88f4a1bc1aefe9b5b0ec485de3a8,quest8,aback,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,6,a5ac14bdf9d8261b288498401e5e6bddec3a88f4a1bc1aefe9b5b0ec485de3a8,quest8,ludicrous,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,6,a5ac14bdf9d8261b288498401e5e6bddec3a88f4a1bc1aefe9b5b0ec485de3a8,quest8,interior,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,6,a5ac14bdf9d8261b288498401e5e6bddec3a88f4a1bc1aefe9b5b0ec485de3a8,quest8,drink,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,quest8,essay,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,quest8,crewman,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,quest8,brink,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,quest8,interval,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,quest8,spume,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,quest8,negotiation,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,quest8,truth,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,quest8,antechamber,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,quest8,base,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,7,8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22,quest8,orient,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,8,00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e,quest8,construct,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,8,00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e,quest8,currency,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,8,00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e,quest8,regulation,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,8,00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e,quest8,weed,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,8,00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e,quest8,flock,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,8,00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e,quest8,sail,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,8,00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e,quest8,depression,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,8,00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e,quest8,guinea,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,9,eee63f1c6074a2a39e5352d670fabc56cd4fc0193f2ded0a38881cc635e59414,quest8,praised,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,9,eee63f1c6074a2a39e5352d670fabc56cd4fc0193f2ded0a38881cc635e59414,quest8,air,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,9,eee63f1c6074a2a39e5352d670fabc56cd4fc0193f2ded0a38881cc635e59414,quest8,developing,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,9,eee63f1c6074a2a39e5352d670fabc56cd4fc0193f2ded0a38881cc635e59414,quest8,trap,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,9,eee63f1c6074a2a39e5352d670fabc56cd4fc0193f2ded0a38881cc635e59414,quest8,splendor,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,10,9fb2bda02057990cf50e83edbd755d144a44877199e1c624970324c6758bd31e,quest8,destination,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,10,9fb2bda02057990cf50e83edbd755d144a44877199e1c624970324c6758bd31e,quest8,addiction,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,10,9fb2bda02057990cf50e83edbd755d144a44877199e1c624970324c6758bd31e,quest8,predict,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,10,9fb2bda02057990cf50e83edbd755d144a44877199e1c624970324c6758bd31e,quest8,correspondence,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,10,9fb2bda02057990cf50e83edbd755d144a44877199e1c624970324c6758bd31e,quest8,dolor,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,10,9fb2bda02057990cf50e83edbd755d144a44877199e1c624970324c6758bd31e,quest8,dimension,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,11,ea0fc98d327f70e50c0f88473a82204db0649807a945315423a3c50cec37282e,quest8,generator,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,11,ea0fc98d327f70e50c0f88473a82204db0649807a945315423a3c50cec37282e,quest8,shot,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,11,ea0fc98d327f70e50c0f88473a82204db0649807a945315423a3c50cec37282e,quest8,van,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,11,ea0fc98d327f70e50c0f88473a82204db0649807a945315423a3c50cec37282e,quest8,crisis,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,11,ea0fc98d327f70e50c0f88473a82204db0649807a945315423a3c50cec37282e,quest8,scotch,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,11,ea0fc98d327f70e50c0f88473a82204db0649807a945315423a3c50cec37282e,quest8,foregoing,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,11,ea0fc98d327f70e50c0f88473a82204db0649807a945315423a3c50cec37282e,quest8,greatness,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,11,ea0fc98d327f70e50c0f88473a82204db0649807a945315423a3c50cec37282e,quest8,illegal,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,12,c9478d6f6fac8fa227fbc968ab2ad921253d708c279827611601eebab495a546,quest8,season,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,12,c9478d6f6fac8fa227fbc968ab2ad921253d708c279827611601eebab495a546,quest8,law,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,12,c9478d6f6fac8fa227fbc968ab2ad921253d708c279827611601eebab495a546,quest8,repeat,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,12,c9478d6f6fac8fa227fbc968ab2ad921253d708c279827611601eebab495a546,quest8,comfort,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,12,c9478d6f6fac8fa227fbc968ab2ad921253d708c279827611601eebab495a546,quest8,gift,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,12,c9478d6f6fac8fa227fbc968ab2ad921253d708c279827611601eebab495a546,quest8,tolerant,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,13,7f6c46def6b936b476a639fa6df4be9a7a034ffeb5ded2c63e7d76d3702a972c,quest8,imagine,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,13,7f6c46def6b936b476a639fa6df4be9a7a034ffeb5ded2c63e7d76d3702a972c,quest8,heaven,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,13,7f6c46def6b936b476a639fa6df4be9a7a034ffeb5ded2c63e7d76d3702a972c,quest8,attendance,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,13,7f6c46def6b936b476a639fa6df4be9a7a034ffeb5ded2c63e7d76d3702a972c,quest8,life,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,13,7f6c46def6b936b476a639fa6df4be9a7a034ffeb5ded2c63e7d76d3702a972c,quest8,shiny,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,13,7f6c46def6b936b476a639fa6df4be9a7a034ffeb5ded2c63e7d76d3702a972c,quest8,banjo,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,14,dc11a2af82b03fe460687730e69c23e85b9a3d7016384f16166d27e41cf0937c,quest8,luxuriant,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,14,dc11a2af82b03fe460687730e69c23e85b9a3d7016384f16166d27e41cf0937c,quest8,independent,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,14,dc11a2af82b03fe460687730e69c23e85b9a3d7016384f16166d27e41cf0937c,quest8,punch,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,14,dc11a2af82b03fe460687730e69c23e85b9a3d7016384f16166d27e41cf0937c,quest8,reservoir,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,14,dc11a2af82b03fe460687730e69c23e85b9a3d7016384f16166d27e41cf0937c,quest8,contract,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,14,dc11a2af82b03fe460687730e69c23e85b9a3d7016384f16166d27e41cf0937c,quest8,archives,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,14,dc11a2af82b03fe460687730e69c23e85b9a3d7016384f16166d27e41cf0937c,quest8,artichoke,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,15,28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264,quest8,atmosphere,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,15,28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264,quest8,rocket,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,15,28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264,quest8,enlist,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,15,28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264,quest8,sail,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,15,28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264,quest8,anise,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,15,28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264,quest8,hedge,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,15,28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264,quest8,dwelling,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,15,28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264,quest8,portion,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,15,28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264,quest8,home,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,16,194d6ef1351a74094b1c4408fbf95b51183beecefc0aed4e9c13a3aed454af00,quest8,mistake,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,16,194d6ef1351a74094b1c4408fbf95b51183beecefc0aed4e9c13a3aed454af00,quest8,soda,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,16,194d6ef1351a74094b1c4408fbf95b51183beecefc0aed4e9c13a3aed454af00,quest8,bloom,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,16,194d6ef1351a74094b1c4408fbf95b51183beecefc0aed4e9c13a3aed454af00,quest8,synonym,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,16,194d6ef1351a74094b1c4408fbf95b51183beecefc0aed4e9c13a3aed454af00,quest8,cenotaph,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,16,194d6ef1351a74094b1c4408fbf95b51183beecefc0aed4e9c13a3aed454af00,quest8,appear,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,16,194d6ef1351a74094b1c4408fbf95b51183beecefc0aed4e9c13a3aed454af00,quest8,few,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,17,da530d0ac402b7f134e5e05c0980f99bceb8c6d1dd532ae287d235f142786656,quest8,fragile,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,17,da530d0ac402b7f134e5e05c0980f99bceb8c6d1dd532ae287d235f142786656,quest8,crepe,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,17,da530d0ac402b7f134e5e05c0980f99bceb8c6d1dd532ae287d235f142786656,quest8,driveway,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,17,da530d0ac402b7f134e5e05c0980f99bceb8c6d1dd532ae287d235f142786656,quest8,honey,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,17,da530d0ac402b7f134e5e05c0980f99bceb8c6d1dd532ae287d235f142786656,quest8,restructuring,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,17,da530d0ac402b7f134e5e05c0980f99bceb8c6d1dd532ae287d235f142786656,quest8,cut,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,18,ce57e1fe6910a0c722006bb1aa085b61bd662e40aad78822f48c7781e5531b2a,quest8,finer,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,18,ce57e1fe6910a0c722006bb1aa085b61bd662e40aad78822f48c7781e5531b2a,quest8,tiara,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,18,ce57e1fe6910a0c722006bb1aa085b61bd662e40aad78822f48c7781e5531b2a,quest8,complete,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,18,ce57e1fe6910a0c722006bb1aa085b61bd662e40aad78822f48c7781e5531b2a,quest8,fraudster,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,18,ce57e1fe6910a0c722006bb1aa085b61bd662e40aad78822f48c7781e5531b2a,quest8,dump,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,18,ce57e1fe6910a0c722006bb1aa085b61bd662e40aad78822f48c7781e5531b2a,quest8,naughty,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,19,195c95140d714d0b59496c4ebdeb036fac3b1a4cccc4798147f4c4eb27fbb010,quest8,silica,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,19,195c95140d714d0b59496c4ebdeb036fac3b1a4cccc4798147f4c4eb27fbb010,quest8,cream,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,19,195c95140d714d0b59496c4ebdeb036fac3b1a4cccc4798147f4c4eb27fbb010,quest8,inevitable,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,19,195c95140d714d0b59496c4ebdeb036fac3b1a4cccc4798147f4c4eb27fbb010,quest8,suspension,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,19,195c95140d714d0b59496c4ebdeb036fac3b1a4cccc4798147f4c4eb27fbb010,quest8,editing,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,19,195c95140d714d0b59496c4ebdeb036fac3b1a4cccc4798147f4c4eb27fbb010,quest8,stacking,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,19,195c95140d714d0b59496c4ebdeb036fac3b1a4cccc4798147f4c4eb27fbb010,quest8,armour,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,quest8,generator,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,quest8,chastity,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,quest8,organisation,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,quest8,cofactor,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,quest8,baboon,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,quest8,lobotomy,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,quest8,disprove,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,quest8,introduce,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,quest8,politics,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,20,66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151,quest8,pamphlet,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,21,4c41ea461a5a5aff0c6d05e0832b270b118d69851976fbb456099efc8195b125,quest8,politics,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,21,4c41ea461a5a5aff0c6d05e0832b270b118d69851976fbb456099efc8195b125,quest8,stealth,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,21,4c41ea461a5a5aff0c6d05e0832b270b118d69851976fbb456099efc8195b125,quest8,singular,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,21,4c41ea461a5a5aff0c6d05e0832b270b118d69851976fbb456099efc8195b125,quest8,pull,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,21,4c41ea461a5a5aff0c6d05e0832b270b118d69851976fbb456099efc8195b125,quest8,cria,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,22,6e3c3d9c5f774b4c3ec6e22e8340fc7cb27e53337aedc3aaa3b73844cc26b144,quest8,expectancy,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,22,6e3c3d9c5f774b4c3ec6e22e8340fc7cb27e53337aedc3aaa3b73844cc26b144,quest8,hook,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,22,6e3c3d9c5f774b4c3ec6e22e8340fc7cb27e53337aedc3aaa3b73844cc26b144,quest8,dangerous,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,22,6e3c3d9c5f774b4c3ec6e22e8340fc7cb27e53337aedc3aaa3b73844cc26b144,quest8,ephemera,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,22,6e3c3d9c5f774b4c3ec6e22e8340fc7cb27e53337aedc3aaa3b73844cc26b144,quest8,moan,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,22,6e3c3d9c5f774b4c3ec6e22e8340fc7cb27e53337aedc3aaa3b73844cc26b144,quest8,neglect,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,quest8,complete,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,quest8,incandescent,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,quest8,absorbed,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,quest8,belligerency,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,quest8,tin,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,quest8,insolence,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,quest8,monger,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,quest8,agreement,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,quest8,elephant,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,23,fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c,quest8,cranky,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,24,2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e,quest8,math,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,24,2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e,quest8,tense,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,24,2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e,quest8,operate,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,24,2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e,quest8,rake,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,24,2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e,quest8,product,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,24,2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e,quest8,creationist,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,24,2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e,quest8,website,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,24,2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e,quest8,province,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,25,c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03,quest8,hammock,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,25,c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03,quest8,budget,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,25,c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03,quest8,retirement,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,25,c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03,quest8,purpose,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,25,c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03,quest8,discourse,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,25,c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03,quest8,activate,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,25,c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03,quest8,jack,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,25,c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03,quest8,acetate,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,25,c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03,quest8,potty,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,26,03464d6fb0931c4317347c1afc2c1b00e67d95bd6589602f83fff176013698ff,quest8,fabulous,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,26,03464d6fb0931c4317347c1afc2c1b00e67d95bd6589602f83fff176013698ff,quest8,bubble,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,26,03464d6fb0931c4317347c1afc2c1b00e67d95bd6589602f83fff176013698ff,quest8,meter,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,26,03464d6fb0931c4317347c1afc2c1b00e67d95bd6589602f83fff176013698ff,quest8,energy,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,26,03464d6fb0931c4317347c1afc2c1b00e67d95bd6589602f83fff176013698ff,quest8,gaze,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,27,30186cd9813529be20a6d978a1564b37ce90ec2f39eb4cc432a6229fc1926535,quest8,alteration,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,27,30186cd9813529be20a6d978a1564b37ce90ec2f39eb4cc432a6229fc1926535,quest8,improvise,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,27,30186cd9813529be20a6d978a1564b37ce90ec2f39eb4cc432a6229fc1926535,quest8,cotton,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,27,30186cd9813529be20a6d978a1564b37ce90ec2f39eb4cc432a6229fc1926535,quest8,pheasant,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,27,30186cd9813529be20a6d978a1564b37ce90ec2f39eb4cc432a6229fc1926535,quest8,uttermost,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,27,30186cd9813529be20a6d978a1564b37ce90ec2f39eb4cc432a6229fc1926535,quest8,midnight,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,27,30186cd9813529be20a6d978a1564b37ce90ec2f39eb4cc432a6229fc1926535,quest8,operator,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,27,30186cd9813529be20a6d978a1564b37ce90ec2f39eb4cc432a6229fc1926535,quest8,dance,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,28,4f03266bf22fec03a60adf9d70146454cd57ea0c7a474fc04b9fc1f328835ea3,quest8,ATM,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,28,4f03266bf22fec03a60adf9d70146454cd57ea0c7a474fc04b9fc1f328835ea3,quest8,railroad,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,28,4f03266bf22fec03a60adf9d70146454cd57ea0c7a474fc04b9fc1f328835ea3,quest8,mop,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,29,1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa,quest8,ubiquitous,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,29,1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa,quest8,immortal,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,29,1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa,quest8,potential,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,29,1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa,quest8,handful,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,29,1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa,quest8,castle,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,29,1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa,quest8,whirlwind,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,29,1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa,quest8,illusion,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,29,1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa,quest8,driving,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,29,1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa,quest8,crucifixion,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,30,a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106,quest8,counter,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,30,a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106,quest8,impediment,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,30,a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106,quest8,strike,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,30,a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106,quest8,bull,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,30,a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106,quest8,moth,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,30,a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106,quest8,mouth,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,30,a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106,quest8,wifi,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,30,a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106,quest8,caramel,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,31,7b08ad68aab6f850c24e2a044d200f92b9a0f134bfb2b4b1a32dc8f37612fe2b,quest8,pawnshop,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,31,7b08ad68aab6f850c24e2a044d200f92b9a0f134bfb2b4b1a32dc8f37612fe2b,quest8,pad,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,31,7b08ad68aab6f850c24e2a044d200f92b9a0f134bfb2b4b1a32dc8f37612fe2b,quest8,initialize,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,31,7b08ad68aab6f850c24e2a044d200f92b9a0f134bfb2b4b1a32dc8f37612fe2b,quest8,exterior,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,31,7b08ad68aab6f850c24e2a044d200f92b9a0f134bfb2b4b1a32dc8f37612fe2b,quest8,victorious,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,31,7b08ad68aab6f850c24e2a044d200f92b9a0f134bfb2b4b1a32dc8f37612fe2b,quest8,coordinate,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,31,7b08ad68aab6f850c24e2a044d200f92b9a0f134bfb2b4b1a32dc8f37612fe2b,quest8,friendly,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,32,c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb,quest8,whispering,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,32,c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb,quest8,abaft,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,32,c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb,quest8,farrow,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,32,c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb,quest8,blogger,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,32,c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb,quest8,pecan,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,32,c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb,quest8,sophomore,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,32,c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb,quest8,accomplish,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,32,c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb,quest8,analog,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,quest8,plate,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,quest8,point,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,quest8,toast,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,quest8,find,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,quest8,volatile,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,quest8,tornado,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,quest8,gymnast,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,quest8,apparel,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,33,1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1,quest8,icebreaker,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,34,ed5e1f7336870ca50e734f9d21f7728ebde1112cc5066b316f0d292c4ce8d176,quest8,macabre,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,34,ed5e1f7336870ca50e734f9d21f7728ebde1112cc5066b316f0d292c4ce8d176,quest8,bureau,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,34,ed5e1f7336870ca50e734f9d21f7728ebde1112cc5066b316f0d292c4ce8d176,quest8,anarchy,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,34,ed5e1f7336870ca50e734f9d21f7728ebde1112cc5066b316f0d292c4ce8d176,quest8,publishing,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,34,ed5e1f7336870ca50e734f9d21f7728ebde1112cc5066b316f0d292c4ce8d176,quest8,break,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,34,ed5e1f7336870ca50e734f9d21f7728ebde1112cc5066b316f0d292c4ce8d176,quest8,dashboard,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,35,808b94a2405fa284c72e898885ceb05287e988e4846f9a182c76c9a6f311e8d4,quest8,magical,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,35,808b94a2405fa284c72e898885ceb05287e988e4846f9a182c76c9a6f311e8d4,quest8,progression,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,35,808b94a2405fa284c72e898885ceb05287e988e4846f9a182c76c9a6f311e8d4,quest8,hate,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,35,808b94a2405fa284c72e898885ceb05287e988e4846f9a182c76c9a6f311e8d4,quest8,chart,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,35,808b94a2405fa284c72e898885ceb05287e988e4846f9a182c76c9a6f311e8d4,quest8,whirl,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,35,808b94a2405fa284c72e898885ceb05287e988e4846f9a182c76c9a6f311e8d4,quest8,normal,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,36,e32e8dac6d2ebca15e9dfba76c8e8a80f855a4c4ce2040a409386f8becec4f18,quest8,distance,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,36,e32e8dac6d2ebca15e9dfba76c8e8a80f855a4c4ce2040a409386f8becec4f18,quest8,shopping,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,36,e32e8dac6d2ebca15e9dfba76c8e8a80f855a4c4ce2040a409386f8becec4f18,quest8,roasted,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,36,e32e8dac6d2ebca15e9dfba76c8e8a80f855a4c4ce2040a409386f8becec4f18,quest8,accurate,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,36,e32e8dac6d2ebca15e9dfba76c8e8a80f855a4c4ce2040a409386f8becec4f18,quest8,strength,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,36,e32e8dac6d2ebca15e9dfba76c8e8a80f855a4c4ce2040a409386f8becec4f18,quest8,independent,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,37,9ff6ec20e054c7ce0c396824483f0ea5ca55bb24ff9eee5577e51a27e6ab503a,quest8,crook,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,37,9ff6ec20e054c7ce0c396824483f0ea5ca55bb24ff9eee5577e51a27e6ab503a,quest8,entertainment,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,37,9ff6ec20e054c7ce0c396824483f0ea5ca55bb24ff9eee5577e51a27e6ab503a,quest8,bank,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,37,9ff6ec20e054c7ce0c396824483f0ea5ca55bb24ff9eee5577e51a27e6ab503a,quest8,hunt,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,37,9ff6ec20e054c7ce0c396824483f0ea5ca55bb24ff9eee5577e51a27e6ab503a,quest8,bull,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,37,9ff6ec20e054c7ce0c396824483f0ea5ca55bb24ff9eee5577e51a27e6ab503a,quest8,smoke,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,38,ff5386f11055e8acb22f5165cd42294d41394edaf2a85256711a1846a814954a,quest8,flight,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,38,ff5386f11055e8acb22f5165cd42294d41394edaf2a85256711a1846a814954a,quest8,enlist,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,38,ff5386f11055e8acb22f5165cd42294d41394edaf2a85256711a1846a814954a,quest8,import,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,38,ff5386f11055e8acb22f5165cd42294d41394edaf2a85256711a1846a814954a,quest8,cave,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,38,ff5386f11055e8acb22f5165cd42294d41394edaf2a85256711a1846a814954a,quest8,octave,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,38,ff5386f11055e8acb22f5165cd42294d41394edaf2a85256711a1846a814954a,quest8,glance,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,39,24ae4dab1cbabe31cb426700634514e5bfbfde937662d0f59e7d7218d771ba99,quest8,somebody,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,39,24ae4dab1cbabe31cb426700634514e5bfbfde937662d0f59e7d7218d771ba99,quest8,sun,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,39,24ae4dab1cbabe31cb426700634514e5bfbfde937662d0f59e7d7218d771ba99,quest8,century,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,40,1cf0388ac0e7906a780abe5b23266630e9cbabde416595fe6496785093631221,quest8,carnival,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,40,1cf0388ac0e7906a780abe5b23266630e9cbabde416595fe6496785093631221,quest8,syrup,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,40,1cf0388ac0e7906a780abe5b23266630e9cbabde416595fe6496785093631221,quest8,notice,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,40,1cf0388ac0e7906a780abe5b23266630e9cbabde416595fe6496785093631221,quest8,rug,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,40,1cf0388ac0e7906a780abe5b23266630e9cbabde416595fe6496785093631221,quest8,lantern,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,41,2a8a4292e8d14f07db6ac3c21f72b40b209970400e987a6737d1852d42e33063,quest8,privilege,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,41,2a8a4292e8d14f07db6ac3c21f72b40b209970400e987a6737d1852d42e33063,quest8,density,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,41,2a8a4292e8d14f07db6ac3c21f72b40b209970400e987a6737d1852d42e33063,quest8,skill,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,41,2a8a4292e8d14f07db6ac3c21f72b40b209970400e987a6737d1852d42e33063,quest8,happening,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,41,2a8a4292e8d14f07db6ac3c21f72b40b209970400e987a6737d1852d42e33063,quest8,pneumonia,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,41,2a8a4292e8d14f07db6ac3c21f72b40b209970400e987a6737d1852d42e33063,quest8,village,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,41,2a8a4292e8d14f07db6ac3c21f72b40b209970400e987a6737d1852d42e33063,quest8,car,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,41,2a8a4292e8d14f07db6ac3c21f72b40b209970400e987a6737d1852d42e33063,quest8,elevator,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,41,2a8a4292e8d14f07db6ac3c21f72b40b209970400e987a6737d1852d42e33063,quest8,speed,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,42,ab4c3deeb6b928e3b731375145a16d5091d8e9bf7f1d441024d2b68d3c63a341,quest8,omission,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,42,ab4c3deeb6b928e3b731375145a16d5091d8e9bf7f1d441024d2b68d3c63a341,quest8,puzzled,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,42,ab4c3deeb6b928e3b731375145a16d5091d8e9bf7f1d441024d2b68d3c63a341,quest8,vein,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,43,cd3736d8d2eebba981c1a18d72cc1c14ad18fcae133ec97aed4d5634da3b2cf6,quest8,fraud,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,43,cd3736d8d2eebba981c1a18d72cc1c14ad18fcae133ec97aed4d5634da3b2cf6,quest8,urn,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,43,cd3736d8d2eebba981c1a18d72cc1c14ad18fcae133ec97aed4d5634da3b2cf6,quest8,rebellion,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,43,cd3736d8d2eebba981c1a18d72cc1c14ad18fcae133ec97aed4d5634da3b2cf6,quest8,colonial,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,43,cd3736d8d2eebba981c1a18d72cc1c14ad18fcae133ec97aed4d5634da3b2cf6,quest8,beginning,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,43,cd3736d8d2eebba981c1a18d72cc1c14ad18fcae133ec97aed4d5634da3b2cf6,quest8,sunglasses,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,43,cd3736d8d2eebba981c1a18d72cc1c14ad18fcae133ec97aed4d5634da3b2cf6,quest8,justify,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,44,ddf8be52376a4ec24ee0323507ce2d9666103ce013d24879fccf152c811a7d40,quest8,yogurt,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,44,ddf8be52376a4ec24ee0323507ce2d9666103ce013d24879fccf152c811a7d40,quest8,servant,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,44,ddf8be52376a4ec24ee0323507ce2d9666103ce013d24879fccf152c811a7d40,quest8,pajamas,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,44,ddf8be52376a4ec24ee0323507ce2d9666103ce013d24879fccf152c811a7d40,quest8,accident,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,44,ddf8be52376a4ec24ee0323507ce2d9666103ce013d24879fccf152c811a7d40,quest8,improvement,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,44,ddf8be52376a4ec24ee0323507ce2d9666103ce013d24879fccf152c811a7d40,quest8,difficulty,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,44,ddf8be52376a4ec24ee0323507ce2d9666103ce013d24879fccf152c811a7d40,quest8,shed,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,45,1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883,quest8,insurance,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,45,1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883,quest8,galoshes,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,45,1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883,quest8,war,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,45,1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883,quest8,shower,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,45,1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883,quest8,signature,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,45,1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883,quest8,effect,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,45,1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883,quest8,strap,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,45,1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883,quest8,happy,word-specific visibility unresolved,word-specific visibility unresolved
+cwe,131072,46,5cda28641947b07eecf5b42ef66a3a274cfa4d83e51567775125f6f8eb50929c,quest8,assemble,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,46,5cda28641947b07eecf5b42ef66a3a274cfa4d83e51567775125f6f8eb50929c,quest8,youthful,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,46,5cda28641947b07eecf5b42ef66a3a274cfa4d83e51567775125f6f8eb50929c,quest8,clumsy,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,46,5cda28641947b07eecf5b42ef66a3a274cfa4d83e51567775125f6f8eb50929c,quest8,aberrant,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,46,5cda28641947b07eecf5b42ef66a3a274cfa4d83e51567775125f6f8eb50929c,quest8,opponent,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,46,5cda28641947b07eecf5b42ef66a3a274cfa4d83e51567775125f6f8eb50929c,quest8,used,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,46,5cda28641947b07eecf5b42ef66a3a274cfa4d83e51567775125f6f8eb50929c,quest8,goodwill,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,46,5cda28641947b07eecf5b42ef66a3a274cfa4d83e51567775125f6f8eb50929c,quest8,case,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,47,d39130baddc71d5786a302acccd5750c62fa8c4a96fa327722a936acf09e23ec,quest8,eligibility,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,47,d39130baddc71d5786a302acccd5750c62fa8c4a96fa327722a936acf09e23ec,quest8,graph,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,47,d39130baddc71d5786a302acccd5750c62fa8c4a96fa327722a936acf09e23ec,quest8,compromise,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,47,d39130baddc71d5786a302acccd5750c62fa8c4a96fa327722a936acf09e23ec,quest8,daily,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,47,d39130baddc71d5786a302acccd5750c62fa8c4a96fa327722a936acf09e23ec,quest8,snack,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,47,d39130baddc71d5786a302acccd5750c62fa8c4a96fa327722a936acf09e23ec,quest8,proofread,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,48,ba5f754e8b32dce17d3a8762338178e81de7060bf40fbe767e298012284feb48,quest8,hurricane,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,48,ba5f754e8b32dce17d3a8762338178e81de7060bf40fbe767e298012284feb48,quest8,slider,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,48,ba5f754e8b32dce17d3a8762338178e81de7060bf40fbe767e298012284feb48,quest8,safari,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,48,ba5f754e8b32dce17d3a8762338178e81de7060bf40fbe767e298012284feb48,quest8,comment,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,48,ba5f754e8b32dce17d3a8762338178e81de7060bf40fbe767e298012284feb48,quest8,conifer,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,48,ba5f754e8b32dce17d3a8762338178e81de7060bf40fbe767e298012284feb48,quest8,timeout,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,48,ba5f754e8b32dce17d3a8762338178e81de7060bf40fbe767e298012284feb48,quest8,rank,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,48,ba5f754e8b32dce17d3a8762338178e81de7060bf40fbe767e298012284feb48,quest8,gauntlet,word-specific visibility unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,48,ba5f754e8b32dce17d3a8762338178e81de7060bf40fbe767e298012284feb48,quest8,adrenaline,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,48,ba5f754e8b32dce17d3a8762338178e81de7060bf40fbe767e298012284feb48,quest8,manifestation,word-specific visibility unresolved,at least one complete occurrence in one head
+cwe,131072,49,b0d2bff7bedad90dc5423065cc1719b07013fc8bd2643447770c26ecf952a8aa,quest8,editing,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,49,b0d2bff7bedad90dc5423065cc1719b07013fc8bd2643447770c26ecf952a8aa,quest8,need,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,49,b0d2bff7bedad90dc5423065cc1719b07013fc8bd2643447770c26ecf952a8aa,quest8,drizzle,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,49,b0d2bff7bedad90dc5423065cc1719b07013fc8bd2643447770c26ecf952a8aa,quest8,squeak,complete occurrence in union; individual head unresolved,complete occurrence in union; individual head unresolved
+cwe,131072,49,b0d2bff7bedad90dc5423065cc1719b07013fc8bd2643447770c26ecf952a8aa,quest8,dealing,at least one complete occurrence in one head,at least one complete occurrence in one head
+cwe,131072,49,b0d2bff7bedad90dc5423065cc1719b07013fc8bd2643447770c26ecf952a8aa,quest8,cascade,at least one complete occurrence in one head,at least one complete occurrence in one head

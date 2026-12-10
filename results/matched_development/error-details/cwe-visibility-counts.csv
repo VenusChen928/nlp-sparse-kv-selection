@@ -1,0 +1,13 @@
+task,length,arm,stage,status,missing_word_item_pairs,example_position_words
+cwe,131072,snap_correct,first_step,at least one complete occurrence in one head,298,"0 pants, 0 runaway"
+cwe,131072,snap_correct,first_step,complete occurrence in union; individual head unresolved,142,"0 caviar, 1 irate"
+cwe,131072,snap_correct,first_step,word-specific visibility unresolved,10,"23 complete, 23 incandescent"
+cwe,131072,snap_correct,any_step,at least one complete occurrence in one head,298,"0 pants, 0 runaway"
+cwe,131072,snap_correct,any_step,complete occurrence in union; individual head unresolved,142,"0 caviar, 1 irate"
+cwe,131072,snap_correct,any_step,word-specific visibility unresolved,10,"23 complete, 23 incandescent"
+cwe,131072,quest8,first_step,word-specific visibility unresolved,252,"0 pants, 0 runaway"
+cwe,131072,quest8,first_step,at least one complete occurrence in one head,74,"1 stimulus, 1 handgun"
+cwe,131072,quest8,first_step,complete occurrence in union; individual head unresolved,21,"1 irate, 1 bower"
+cwe,131072,quest8,any_step,at least one complete occurrence in one head,246,"0 pants, 0 runaway"
+cwe,131072,quest8,any_step,complete occurrence in union; individual head unresolved,56,"1 irate, 1 bower"
+cwe,131072,quest8,any_step,word-specific visibility unresolved,45,"4 infancy, 4 gas"
