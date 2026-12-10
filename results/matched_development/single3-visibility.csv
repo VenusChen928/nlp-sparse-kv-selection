@@ -1,0 +1,4 @@
+run_id,evidence_access_at_first_replay,still_wrong,rescued,native_errors
+dev-matched-20261209a-niah_single_3-snap_correct,no_target_token,0,0,0
+dev-matched-20261209a-niah_single_3-snap_correct,fragment_only,0,0,0
+dev-matched-20261209a-niah_single_3-snap_correct,some_head_full,48,0,48
