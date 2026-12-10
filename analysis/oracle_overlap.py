@@ -22,17 +22,36 @@ def lines(path):
         return list(map(json.loads, f))
 
 
-def compare(task, length, method, run_id, reference, ref_run, ref, scores, examples):
+def compare(task, length, method, run_id, reference, ref_run, ref, scores, examples, pairs, hashes):
+    binary=task.startswith("qa_")
     labels=(("both_wrong","method_only_correct"),("method_only_wrong","both_correct"))
-    groups={k:[] for pair in labels for k in pair}
+    categories = ("both_wrong","method_only_correct","method_only_wrong","both_correct","higher","lower","equal")
+    groups = {k:[] for k in (categories[:4] if binary else categories[4:])}
     for p,(a,b) in enumerate(zip(ref,scores,strict=True)):
-        groups[labels[int(a==100)][int(b==100)]].append(p)
+        if binary:
+            assert {a,b} <= {0,100}
+            key=labels[int(a==100)][int(b==100)]
+        else:
+            key="higher" if b>a else "lower" if b<a else "equal"
+        groups[key].append(p)
+        pairs.append(dict(task=task,length=length,subset_position=p,input_sha256=hashes[p],method=method,
+                          reference=reference,category=key,method_score=b,reference_score=a,score_difference=b-a))
     for key,positions in groups.items():
         for p in positions[:2]:
             examples.append(dict(task=task,length=length,method=method,reference=reference,category=key,
                                  subset_position=p,reference_score=ref[p],method_score=scores[p]))
+    delta=np.asarray(scores)-np.asarray(ref)
+    assert len(delta)==50 and sum(map(len,groups.values()))==50
+    lo=hi=""
+    if not binary:
+        draws=np.random.default_rng(42).choice(delta,size=(10000,len(delta)),replace=True).mean(axis=1)
+        lo,hi=np.quantile(draws,[.025,.975])
     return dict(task=task,length=length,method=method,run_id=run_id,reference=reference,reference_run=ref_run,
-                n=50,mean_score=round(float(np.mean(scores)),2),**{k:len(v) for k,v in groups.items()})
+                n=len(delta),mean_score=round(float(np.mean(scores)),2),reference_mean=np.mean(ref),
+                protocol="historical oracle diagnostic" if method.startswith("gold_") else "native sparse access",
+                comparison="binary" if binary else "partial credit",
+                **{k:len(groups[k]) if k in groups else "" for k in categories},
+                mean_difference=np.mean(delta),ci95_low=lo,ci95_high=hi)
 
 
 def analyze(legacy,out):
@@ -57,7 +76,7 @@ def analyze(legacy,out):
     for run in ids.values():
         path=ROOT/"provenance/native_configs"/(run+".config.jsonl")
         paths[str(path)]=sha(path)
-    counts,examples,budgets,items,audit=[],[],[],[],[]
+    counts,examples,budgets,items,audit,pairs=[],[],[],[],[],[]
     for task in ("qa_1","qa_2","cwe","fwe"):
         metric=metrics[spec[task]["task"]]["metric_fn"]
         pred=base/"predictions"/f"{task}.csv"
@@ -79,7 +98,7 @@ def analyze(legacy,out):
             for m,v in values.items():
                 assert abs(np.mean(v)-means[task,length,m])<.012
                 if m!="FullKV":
-                    counts.append(compare(task,length,m,ids[m],name,ref_run,ref,v,examples))
+                    counts.append(compare(task,length,m,ids[m],name,ref_run,ref,v,examples,pairs,hashes))
             if task=="fwe":
                 continue
             if length==131072 and task in ("qa_1","cwe"):
@@ -118,12 +137,12 @@ def analyze(legacy,out):
                         items.append(dict(task=task,length=length,subset_position=p,input_sha256=hashes[p],
                                           visible_prompt_tokens=visible[-1],oracle_score=value,reference=name,fullkv_score=ref[p]))
                 assert abs(np.mean(v)-expected[task,length][m])<.012
-                counts.append(compare(task,length,m,run,name,ref_run,ref,v,examples))
+                counts.append(compare(task,length,m,run,name,ref_run,ref,v,examples,pairs,hashes))
                 if visible:
                     budgets.append(dict(task=task,length=length,n=50,median=np.median(visible),maximum=max(visible),
                                         above_1920=sum(x>1920 for x in visible),max_subset_position=int(np.argmax(visible))))
     out.mkdir(parents=True,exist_ok=False)
-    for file,records in (("paired-counts",counts),("examples",examples),("mask-token-counts",budgets),("mask-items",items),("identity-audit",audit)):
+    for file,records in (("paired-counts",counts),("paired-items",pairs),("examples",examples),("mask-token-counts",budgets),("mask-items",items),("identity-audit",audit)):
         write_table(out/(file+".csv"),records)
     (out/"provenance.json").write_text(json.dumps(dict(split="RULER_50_development",panel=panel["panel_id"],
                        upstream_source_pin=upstream["upstream_commit"],native_run_ids=ids,

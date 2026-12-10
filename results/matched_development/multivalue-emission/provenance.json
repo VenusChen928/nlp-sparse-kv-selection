@@ -1,0 +1,33 @@
+{
+  "split": "RULER_50_development",
+  "protocol": "unified_replay",
+  "step_origin": 0,
+  "runs": [
+    {
+      "run_id": "dev-matched-20261209a-niah_multivalue-quest8",
+      "config_sha256": "d6bcb3d3e840420ed3b159fb6f62fb6a1d8c79938b245f94a155a2d61eb87e82",
+      "code_revision": "0acd9de008e43f429314a327495214b2b2967c47",
+      "split": "RULER_50_development",
+      "manifest_sha256": "f20eba7a498551cb2a12b5b803d3860383cdb5cb541ab4b0f6fd5cbc663141a9",
+      "job_id": "26086068_5",
+      "task": "niah_multivalue",
+      "protocol": "unified_replay",
+      "data_sha256": "854bb0db62c88a87f1384f5d8d3dd0000dbf49277d58862fb9038a1b96f44175",
+      "item_scores_sha256": "63a04c1f5a43311c985b0feb66a561aa09e26a2932eaffc1ebb0a19ed821a19f",
+      "traces_sha256": "49da230d76e6d7cd1511cd757830768707863e94c3293b2cab1dec497e2bdb47"
+    },
+    {
+      "run_id": "dev-matched-20261209a-niah_multivalue-quest_frozen",
+      "config_sha256": "2f2489406af62fa0d1cd7667f1766344dfda0879d3f72f523f14c33f73a67814",
+      "code_revision": "0acd9de008e43f429314a327495214b2b2967c47",
+      "split": "RULER_50_development",
+      "manifest_sha256": "f20eba7a498551cb2a12b5b803d3860383cdb5cb541ab4b0f6fd5cbc663141a9",
+      "job_id": "26086068_20",
+      "task": "niah_multivalue",
+      "protocol": "unified_replay",
+      "data_sha256": "854bb0db62c88a87f1384f5d8d3dd0000dbf49277d58862fb9038a1b96f44175",
+      "item_scores_sha256": "270168b2af87a886b456ccb76901ae9c8a6361552ef263056328af79f48b4db4",
+      "traces_sha256": "b5ec53e32612e58e50d70cb4cb1eddb607a1571a71f7d48fc1cb5e92ea413e54"
+    }
+  ]
+}

@@ -46,3 +46,5 @@ Rebuild with the project container, the development run root and a fresh output 
 export PROJECT_DIR="$PWD/src/native"
 "$PROJECT_DIR/infra/hpc/python.sh" "$PWD/analysis/development_error_details.py" --runs "$PWD/artifacts" --output "$PWD/artifacts/dec10-development-errors-copy"
 ```
+
+The QA-1 Snap Correct and Quest p8 anchors saved document-level span coverage and selection hashes. The retained data do not locate selected IDs within each document, so answer-fragment layer/head coverage by correct and wrong output cannot be reconstructed. Multivalue traces retain one target span per value and support alignment to the first emitted token. [Value-level emission analysis](../multivalue-emission/README.md)

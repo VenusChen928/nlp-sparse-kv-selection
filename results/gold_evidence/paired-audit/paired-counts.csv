@@ -1,59 +1,59 @@
-task,length,method,run_id,reference,reference_run,n,mean_score,both_wrong,method_only_correct,method_only_wrong,both_correct
-qa_1,65536,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,30.0,20,2,15,13
-qa_1,65536,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,32.0,21,1,13,15
-qa_1,65536,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,52.0,22,0,2,26
-qa_1,65536,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,58.0,20,2,1,27
-qa_1,65536,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,64.0,18,4,0,28
-qa_1,65536,gold_answer_only,panel_gold_answer_only_20260818T205924Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,92.0,4,18,0,28
-qa_1,65536,gold_inplace_mask,panel_gold_inplace_mask_20260818T205924Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,80.0,9,13,1,27
-qa_1,65536,gold_token_reprefill,panel_gold_token_reprefill_20260819T104316Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,92.0,4,18,0,28
-qa_1,131072,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,26.0,22,2,15,11
-qa_1,131072,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,22.0,23,1,16,10
-qa_1,131072,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,48.0,24,0,2,24
-qa_1,131072,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,50.0,24,0,1,25
-qa_1,131072,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,52.0,22,2,2,24
-qa_1,131072,gold_answer_only,panel_gold_answer_only_20260818T205924Z,all-visible replay,dev-matched-20261209a-qa_1-all_visible,50,92.0,4,21,0,25
-qa_1,131072,gold_inplace_mask,panel_gold_inplace_mask_20260818T205924Z,all-visible replay,dev-matched-20261209a-qa_1-all_visible,50,72.0,13,12,1,24
-qa_1,131072,gold_token_reprefill,panel_gold_token_reprefill_20260819T104316Z,all-visible replay,dev-matched-20261209a-qa_1-all_visible,50,90.0,4,21,1,24
-qa_2,65536,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,36.0,18,3,14,15
-qa_2,65536,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,34.0,20,1,13,16
-qa_2,65536,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,48.0,21,0,5,24
-qa_2,65536,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,62.0,19,2,0,29
-qa_2,65536,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,56.0,20,1,2,27
-qa_2,65536,gold_answer_only,panel_gold_answer_only_20260818T205924Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,78.0,9,12,2,27
-qa_2,65536,gold_inplace_mask,panel_gold_inplace_mask_20260818T205924Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,60.0,17,4,3,26
-qa_2,65536,gold_token_reprefill,panel_gold_token_reprefill_20260819T104316Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,78.0,10,11,1,28
-qa_2,131072,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,20.0,26,1,14,9
-qa_2,131072,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,30.0,26,1,9,14
-qa_2,131072,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,48.0,24,3,2,21
-qa_2,131072,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,50.0,24,3,1,22
-qa_2,131072,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,40.0,25,2,5,18
-qa_2,131072,gold_answer_only,panel_gold_answer_only_20260818T205924Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,80.0,9,18,1,22
-qa_2,131072,gold_inplace_mask,panel_gold_inplace_mask_20260818T205924Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,60.0,20,7,0,23
-qa_2,131072,gold_token_reprefill,panel_gold_token_reprefill_20260819T104316Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,80.0,9,18,1,22
-cwe,65536,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,15.0,50,0,0,0
-cwe,65536,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,8.4,50,0,0,0
-cwe,65536,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,34.0,50,0,0,0
-cwe,65536,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,54.8,50,0,0,0
-cwe,65536,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,49.0,50,0,0,0
-cwe,65536,gold_answer_only,panel_gold_answer_only_20260818T205924Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,100.0,0,50,0,0
-cwe,65536,gold_inplace_mask,panel_gold_inplace_mask_20260818T205924Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,85.4,44,6,0,0
-cwe,65536,gold_token_reprefill,panel_gold_token_reprefill_20260819T104316Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,100.0,0,50,0,0
-cwe,131072,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,5.4,50,0,0,0
-cwe,131072,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,4.6,50,0,0,0
-cwe,131072,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,10.4,50,0,0,0
-cwe,131072,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,32.8,50,0,0,0
-cwe,131072,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,21.0,50,0,0,0
-cwe,131072,gold_answer_only,panel_gold_answer_only_20260818T205924Z,all-visible replay,dev-matched-20261209a-cwe-all_visible,50,100.0,0,50,0,0
-cwe,131072,gold_inplace_mask,panel_gold_inplace_mask_20260818T205924Z,all-visible replay,dev-matched-20261209a-cwe-all_visible,50,66.6,48,2,0,0
-cwe,131072,gold_token_reprefill,panel_gold_token_reprefill_20260819T104316Z,all-visible replay,dev-matched-20261209a-cwe-all_visible,50,99.8,1,49,0,0
-fwe,65536,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,94.67,1,2,6,41
-fwe,65536,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,94.67,1,2,6,41
-fwe,65536,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,87.33,3,0,16,31
-fwe,65536,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,95.33,3,0,4,43
-fwe,65536,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,96.67,2,1,3,44
-fwe,131072,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,74.67,19,6,17,8
-fwe,131072,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,76.0,22,3,14,11
-fwe,131072,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,62.67,24,1,23,2
-fwe,131072,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,74.0,24,1,14,11
-fwe,131072,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,78.67,22,3,10,15
+task,length,method,run_id,reference,reference_run,n,mean_score,reference_mean,protocol,comparison,both_wrong,method_only_correct,method_only_wrong,both_correct,higher,lower,equal,mean_difference,ci95_low,ci95_high
+qa_1,65536,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,30.0,56.0,native sparse access,binary,20,2,15,13,,,,-26.0,,
+qa_1,65536,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,32.0,56.0,native sparse access,binary,21,1,13,15,,,,-24.0,,
+qa_1,65536,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,52.0,56.0,native sparse access,binary,22,0,2,26,,,,-4.0,,
+qa_1,65536,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,58.0,56.0,native sparse access,binary,20,2,1,27,,,,2.0,,
+qa_1,65536,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,64.0,56.0,native sparse access,binary,18,4,0,28,,,,8.0,,
+qa_1,65536,gold_answer_only,panel_gold_answer_only_20260818T205924Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,92.0,56.0,historical oracle diagnostic,binary,4,18,0,28,,,,36.0,,
+qa_1,65536,gold_inplace_mask,panel_gold_inplace_mask_20260818T205924Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,80.0,56.0,historical oracle diagnostic,binary,9,13,1,27,,,,24.0,,
+qa_1,65536,gold_token_reprefill,panel_gold_token_reprefill_20260819T104316Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,92.0,56.0,historical oracle diagnostic,binary,4,18,0,28,,,,36.0,,
+qa_1,131072,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,26.0,52.0,native sparse access,binary,22,2,15,11,,,,-26.0,,
+qa_1,131072,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,22.0,52.0,native sparse access,binary,23,1,16,10,,,,-30.0,,
+qa_1,131072,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,48.0,52.0,native sparse access,binary,24,0,2,24,,,,-4.0,,
+qa_1,131072,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,50.0,52.0,native sparse access,binary,24,0,1,25,,,,-2.0,,
+qa_1,131072,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,52.0,52.0,native sparse access,binary,22,2,2,24,,,,0.0,,
+qa_1,131072,gold_answer_only,panel_gold_answer_only_20260818T205924Z,all-visible replay,dev-matched-20261209a-qa_1-all_visible,50,92.0,50.0,historical oracle diagnostic,binary,4,21,0,25,,,,42.0,,
+qa_1,131072,gold_inplace_mask,panel_gold_inplace_mask_20260818T205924Z,all-visible replay,dev-matched-20261209a-qa_1-all_visible,50,72.0,50.0,historical oracle diagnostic,binary,13,12,1,24,,,,22.0,,
+qa_1,131072,gold_token_reprefill,panel_gold_token_reprefill_20260819T104316Z,all-visible replay,dev-matched-20261209a-qa_1-all_visible,50,90.0,50.0,historical oracle diagnostic,binary,4,21,1,24,,,,40.0,,
+qa_2,65536,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,36.0,58.0,native sparse access,binary,18,3,14,15,,,,-22.0,,
+qa_2,65536,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,34.0,58.0,native sparse access,binary,20,1,13,16,,,,-24.0,,
+qa_2,65536,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,48.0,58.0,native sparse access,binary,21,0,5,24,,,,-10.0,,
+qa_2,65536,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,62.0,58.0,native sparse access,binary,19,2,0,29,,,,4.0,,
+qa_2,65536,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,56.0,58.0,native sparse access,binary,20,1,2,27,,,,-2.0,,
+qa_2,65536,gold_answer_only,panel_gold_answer_only_20260818T205924Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,78.0,58.0,historical oracle diagnostic,binary,9,12,2,27,,,,20.0,,
+qa_2,65536,gold_inplace_mask,panel_gold_inplace_mask_20260818T205924Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,60.0,58.0,historical oracle diagnostic,binary,17,4,3,26,,,,2.0,,
+qa_2,65536,gold_token_reprefill,panel_gold_token_reprefill_20260819T104316Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,78.0,58.0,historical oracle diagnostic,binary,10,11,1,28,,,,20.0,,
+qa_2,131072,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,20.0,46.0,native sparse access,binary,26,1,14,9,,,,-26.0,,
+qa_2,131072,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,30.0,46.0,native sparse access,binary,26,1,9,14,,,,-16.0,,
+qa_2,131072,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,48.0,46.0,native sparse access,binary,24,3,2,21,,,,2.0,,
+qa_2,131072,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,50.0,46.0,native sparse access,binary,24,3,1,22,,,,4.0,,
+qa_2,131072,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,40.0,46.0,native sparse access,binary,25,2,5,18,,,,-6.0,,
+qa_2,131072,gold_answer_only,panel_gold_answer_only_20260818T205924Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,80.0,46.0,historical oracle diagnostic,binary,9,18,1,22,,,,34.0,,
+qa_2,131072,gold_inplace_mask,panel_gold_inplace_mask_20260818T205924Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,60.0,46.0,historical oracle diagnostic,binary,20,7,0,23,,,,14.0,,
+qa_2,131072,gold_token_reprefill,panel_gold_token_reprefill_20260819T104316Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,80.0,46.0,historical oracle diagnostic,binary,9,18,1,22,,,,34.0,,
+cwe,65536,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,15.0,65.6,native sparse access,partial credit,,,,,0,50,0,-50.6,-55.4,-45.6
+cwe,65536,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,8.4,65.6,native sparse access,partial credit,,,,,0,50,0,-57.2,-61.6,-52.4
+cwe,65536,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,34.0,65.6,native sparse access,partial credit,,,,,3,47,0,-31.6,-37.6,-25.4
+cwe,65536,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,54.8,65.6,native sparse access,partial credit,,,,,8,31,11,-10.8,-15.4,-6.2
+cwe,65536,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,49.0,65.6,native sparse access,partial credit,,,,,5,36,9,-16.6,-22.0,-11.2
+cwe,65536,gold_answer_only,panel_gold_answer_only_20260818T205924Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,100.0,65.6,historical oracle diagnostic,partial credit,,,,,50,0,0,34.4,30.4,38.6
+cwe,65536,gold_inplace_mask,panel_gold_inplace_mask_20260818T205924Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,85.4,65.6,historical oracle diagnostic,partial credit,,,,,39,3,8,19.8,15.2,24.6
+cwe,65536,gold_token_reprefill,panel_gold_token_reprefill_20260819T104316Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,100.0,65.6,historical oracle diagnostic,partial credit,,,,,50,0,0,34.4,30.4,38.6
+cwe,131072,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,5.4,31.0,native sparse access,partial credit,,,,,3,38,9,-25.6,-31.6,-19.6
+cwe,131072,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,4.6,31.0,native sparse access,partial credit,,,,,1,41,8,-26.4,-31.8,-21.0
+cwe,131072,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,10.4,31.0,native sparse access,partial credit,,,,,4,33,13,-20.6,-26.4,-14.6
+cwe,131072,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,32.8,31.0,native sparse access,partial credit,,,,,16,20,14,1.8,-3.4,7.4
+cwe,131072,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,21.0,31.0,native sparse access,partial credit,,,,,9,28,13,-10.0,-15.4,-4.8
+cwe,131072,gold_answer_only,panel_gold_answer_only_20260818T205924Z,all-visible replay,dev-matched-20261209a-cwe-all_visible,50,100.0,31.0,historical oracle diagnostic,partial credit,,,,,50,0,0,69.0,63.2,74.8
+cwe,131072,gold_inplace_mask,panel_gold_inplace_mask_20260818T205924Z,all-visible replay,dev-matched-20261209a-cwe-all_visible,50,66.6,31.0,historical oracle diagnostic,partial credit,,,,,43,4,3,35.6,27.4,43.6
+cwe,131072,gold_token_reprefill,panel_gold_token_reprefill_20260819T104316Z,all-visible replay,dev-matched-20261209a-cwe-all_visible,50,99.8,31.0,historical oracle diagnostic,partial credit,,,,,50,0,0,68.8,63.0,74.6
+fwe,65536,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,94.67,98.0002,native sparse access,partial credit,,,,,2,6,42,-3.3331999999999997,-7.9996,0.6666
+fwe,65536,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,94.67,98.0002,native sparse access,partial credit,,,,,2,6,42,-3.3331999999999997,-7.999599999999999,0.6666
+fwe,65536,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,87.33,98.0002,native sparse access,partial credit,,,,,0,16,34,-10.6656,-15.331799999999998,-6.6659999999999995
+fwe,65536,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,95.33,98.0002,native sparse access,partial credit,,,,,0,4,46,-2.6664,-5.3328,-0.6666
+fwe,65536,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,96.67,98.0002,native sparse access,partial credit,,,,,1,3,46,-1.3332,-3.9995999999999996,1.3332
+fwe,131072,Random KV Drop,qwen3_kvdrop_fixed2048_formal_h100_20260723T160816Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,74.67,83.335,native sparse access,partial credit,,,,,6,18,26,-8.666199999999998,-14.665999999999999,-2.6664
+fwe,131072,StreamingLLM postprefill,qwen3_streamingllm_postprefill_fixed2048_formal_h100_20260723T075700Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,76.0,83.335,native sparse access,partial credit,,,,,3,14,33,-7.3325999999999985,-11.998800000000001,-1.9997999999999998
+fwe,131072,SnapKV,qwen3_snapkv_sim_fixed2048_formal_h100_20260725T172409Z,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,62.67,83.335,native sparse access,partial credit,,,,,1,25,24,-20.6664,-27.3336,-13.999600000000001
+fwe,131072,Quest p8,qwen3_quest_sim_fixed2048_page8_formal_h100_job14797527,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,74.0,83.335,native sparse access,partial credit,,,,,1,14,35,-9.3326,-14.665399999999998,-4.6662
+fwe,131072,Quest p16,qwen3_quest_sim_fixed2048_formal_h100_job14722016,native FullKV,qwen3_fullkv_promptfix_h100_20260715T070124Z,50,78.67,83.335,native sparse access,partial credit,,,,,3,10,37,-4.666199999999999,-9.3324,0.0
