@@ -9,7 +9,7 @@ import subprocess
 import sys
 
 from preflight import NATIVE
-from matrix import DEV
+from matrix import MATCHED
 from summarize import compare
 
 REFERENCES = {"all_visible": "dense_reference", "snap_physical": "snap_correct", "quest_gather": "quest8"}
@@ -71,7 +71,7 @@ def check_budget(cfg, n, record):
 def official_scores(cfg, source, records):
     """Preserve absolute subset positions for the deliberately non-contiguous E0 items."""
     import yaml
-    assert cfg["experiment"] in ("E0 qualification",DEV) and cfg["score"] == "official_per_item"
+    assert cfg["experiment"] in ("E0 qualification",*MATCHED) and cfg["score"] == "official_per_item"
     task = cfg["task"]
     root = Path(cfg["evaluation_root"])
     root.mkdir()

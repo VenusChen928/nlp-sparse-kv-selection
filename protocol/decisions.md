@@ -105,3 +105,9 @@ The effect is the mean within-item difference. For each test, resample paired it
 Skip E4. E3 already includes a primary multikey-3 comparison and the single-3 contrast. E4 would further study a single element of this design. Conclusions on granularity apply to Quest page size under extrema scoring. QA restoration is exploratory and outside the five-test family.
 
 The analysis-freeze commit is `8f0c947db8de3bbb79a918921c0128a88415ea1d`, tagged `analysis-freeze-20261210`. The full commit ID is recorded in this subsequent entry so that the freeze commit can be verified independently.
+
+## 2026-12-10 · Promote QA document restoration to exploratory development
+
+The authors approved Snap Gold and Snap Random on the original 50 QA-1 128K development examples. Reuse the official Snap Correct anchor from array 26086068 index 16. Use the oracle QA gold document spans on the canonical chat token stream. For each item count unique gold positions, positions already protected, and positions within the 1,888 eligible selection slots. The final 32 protected prompt positions remain fixed. If the full document cannot fit, retain existing gold and restore as many missing eligible positions as possible in source-token order. Gold and Random evict the same non-gold slots per head and insert equal numbers. Count partial restoration separately. Stop before any GPU submission if more than ten of 50 items cannot be completely restored. The confirmed budget and mapping are in the workspace matrix.
+
+The prospective 50-item CPU check found 50 full fits, zero partial restorations and 39–404 unique document tokens per item. The recomputed QA prompt hashes match the saved index-16 anchor. The exploratory run meets the fit criterion. [Item-level document fit](../results/gold_evidence/qa1-document-fit.csv)

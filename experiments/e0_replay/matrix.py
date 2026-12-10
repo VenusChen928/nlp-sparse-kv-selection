@@ -9,5 +9,8 @@ EXTRAS = {
 }
 
 DEV = "Matched development"
+CONFIRMATION = "Matched confirmation"
+QA_RESTORATION = "Exploratory QA restoration"
+MATCHED = (DEV, CONFIRMATION, QA_RESTORATION)
 CELLS = ([(task, arm) for task in EXTRAS for arm in ANCHORS]
          + [(task, arm) for task, arms in EXTRAS.items() for arm in arms])

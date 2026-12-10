@@ -13,7 +13,7 @@ import subprocess
 import sys
 import tempfile
 from functools import lru_cache
-from matrix import CELLS, DEV, EXTRAS
+from matrix import CELLS, DEV, EXTRAS, MATCHED
 
 ROOT = Path(__file__).resolve().parents[2]
 NATIVE = ROOT / "src/native"
@@ -69,6 +69,9 @@ def spec(task, experiment="E0 smoke", arm=None):
 
 
 def verify(config):
+    if config["experiment"] in MATCHED[1:]:
+        from followup import verify_followup
+        return verify_followup(config)
     task = config["task"]
     dev = config["experiment"] == DEV
     expected = spec(task, config["experiment"], config["arms"][0] if dev else None)
@@ -156,7 +159,7 @@ def register(c, status, job="-", create=False):
                 raise ValueError("run ID or output directory already exists")
             Path(c["output"]).mkdir()
             (Path(c["output"])/"config.json").write_text(dump(c))
-            arm_label = c["arms"][0]+"-"+c["task"] if c["experiment"]==DEV else "paired-"+c["task"]
+            arm_label = c["arms"][0]+"-"+c["task"] if c["experiment"] in MATCHED else "paired-"+c["task"]
             entry = dict(zip(FIELDS,[c["run_id"],c["experiment"],arm_label,c["split"],
                          sha(Path(c["output"])/"config.json"),c["manifest_sha256"],c["code_revision"],
                          c["seed"],c["output"],status,job]))

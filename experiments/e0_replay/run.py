@@ -6,7 +6,7 @@ import os
 from pathlib import Path
 import sys
 
-from matrix import DEV
+from matrix import MATCHED
 from preflight import ROOT, NATIVE, verify, register, sha
 from qualification import REFERENCES, check_budget, finish, official_scores
 
@@ -15,7 +15,7 @@ sys.path[:0] = [str(ROOT/"src"), str(NATIVE)]
 
 def prepared_items(c, rows, tok):
     from kv_selection.evidence import prepare_item
-    dev = c["experiment"] == DEV
+    dev = c["experiment"] in MATCHED
     suffix = (any(a in ("snap_blind", "snap_mismatched") for a in c["arms"])
               or (c["task"]=="niah_multikey_2" and "snap_correct" in c["arms"]))
     with gzip.open(Path(c["output"])/"decoded_labels.jsonl.gz","xt") as audit:
@@ -42,7 +42,7 @@ def run(c):
     from RULER.pred_pipeline.inference import set_seed
     out = Path(c["output"])
     qualify = c["experiment"] == "E0 qualification"
-    dev = c["experiment"] == DEV
+    dev = c["experiment"] in MATCHED
     set_seed(c["seed"])
     tok = AutoTokenizer.from_pretrained(c["tokenizer_root"],local_files_only=True)
     assert tok.is_fast and c["prompt_mode"] == "chat_with_answer_prefix"
@@ -104,5 +104,6 @@ if __name__=="__main__":
         (Path(c["output"])/"failure.json").write_text(json.dumps(dict(run_id=c["run_id"],reason=str(error)))+"\n")
         register(c,"failed",job)
         raise
-    status = {"E0 smoke":"smoke_completed_unscored", "E0 qualification":"qualification_passed", DEV:"official_scored"}
+    status = {"E0 smoke":"smoke_completed_unscored", "E0 qualification":"qualification_passed",
+              **dict.fromkeys(MATCHED,"official_scored")}
     register(c,status[c["experiment"]],job)

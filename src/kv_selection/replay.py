@@ -59,7 +59,7 @@ def snap_choices(module, hidden, embeddings, keys, cut, n, cfg):
     return torch.cat([voted, tail], -1)
 
 
-def exchange(selection, item, arm, seed):
+def exchange(selection, item, arm, seed, allow_partial=False):
     """Use identical eviction and random donor lists for matched replacement."""
     spans = [(s["start"],s["end"]) for s in item.spans if s["role"] == "target"
              or (arm.startswith("needle") and s["role"] == "target_key")]
@@ -76,7 +76,12 @@ def exchange(selection, item, arm, seed):
             missing = gold
             slots = np.concatenate((np.flatnonzero(is_gold), slots))
         k = len(missing)
-        if len(slots) < k or (gold >= item.cut).any():
+        if allow_partial:
+            # Protected positions stay fixed. Restore missing eligible document tokens
+            # in original prompt order up to the number of removable non-gold slots.
+            missing = missing[missing < item.cut][:len(slots)]
+            k = len(missing)
+        elif len(slots) < k or (gold >= item.cut).any():
             raise ValueError("infeasible smoke replacement")
         if k:
             # Choose only unseen non-gold prompt positions. Rejection samples
@@ -131,7 +136,8 @@ class Replay:
         choices = snap_choices(module, hidden_states, position_embeddings, keys,
                                self.item.cut, self.n, self.cfg)
         if self.arm in ("snap_gold","snap_random","needle_present","needle_removed"):
-            choices = exchange(choices, self.item, self.arm, self.cfg["seed"]+i)
+            choices = exchange(choices, self.item, self.arm, self.cfg["seed"]+i,
+                               allow_partial=self.cfg.get("restoration_policy") == "eligible_document_prefix")
         self.selected[i] = choices
         return out
 
@@ -285,7 +291,7 @@ class Replay:
                                        ref_margin=float(best[0]-best[1]),same_argmax=token==self.reference["tokens"][step]))
                     self.shared_prefix = token == self.reference["tokens"][step]
                 tokens.append(token)
-                diagnostic = self.cfg.get("experiment") != "Matched development"
+                diagnostic = self.cfg.get("experiment") in ("E0 smoke","E0 qualification")
                 if diagnostic and self.arm in ("quest8","snap_correct","dense_reference"):
                     logits.append(scores.detach())
                 if diagnostic and self.arm == "quest8":

@@ -46,6 +46,16 @@ class ApplicationTest(unittest.TestCase):
             self.assertFalse((control-old) & {3,4,5})
             self.assertTrue({9,10,11} <= restored & control)
 
+    def test_partial_document_keeps_original_gold_and_matches_random_evictions(self):
+        selected = torch.tensor([[[1,3,7,20,21]]])
+        item = SimpleNamespace(cut=16,spans=[dict(start=3,end=11,role="target")])
+        restored, control = [set(exchange(selected,item,arm,42,allow_partial=True)[0,0].tolist())
+                             for arm in ("snap_gold","snap_random")]
+        self.assertEqual(restored, {3,4,7,20,21})
+        self.assertEqual(set(selected[0,0].tolist())-restored, {1})
+        self.assertEqual(set(selected[0,0].tolist())-control, {1})
+        self.assertEqual(control & set(range(3,11)), {3,7})
+
     def test_page_sizes_use_equal_real_slots_for_each_tail_length(self):
         cfg = dict(quest_default_page=8,prompt_limit=48)
         for last in range(1,17):

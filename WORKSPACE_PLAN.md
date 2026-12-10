@@ -70,3 +70,16 @@ Choose the experiment directory by the question being tested. Keep compact outpu
 For F3, trace each point through the analysis script to the registered Dynamic and Frozen runs, their split and configuration, the same source example, the observed token sequence, its access statistics and official score. F1 presents the RULER baseline results. Label F2–F5 by development (50) or confirmation (150). Use one table for the five prespecified tests and retain denominators, exclusions, truncated generations and missing labels.
 
 The schedule for the remaining comparisons is December 8 for E0 and runner checks, December 9 for development and quality checks, December 10 for the analysis freeze and the authors’ decision on fresh confirmation, and December 11 for figures and paired error analysis. The authors reserve December 12–14 for writing. Formal mechanism runs depend on E0 qualification. If space is tight, combine F2/F3 or F4/F5 into multi-panel figures and present T2 in the discussion. [Report plan](protocol/FINAL_PROJECT_PLAN.md)
+
+## December 10 approved follow-up matrix
+
+The confirmation cohort uses the fixed-position identities in `manifests/fixed150-128k/`. Three chunks of 50 items per task and arm keep each element within the reviewed 120-minute allocation. Use the original 128K development settings. The exploratory QA restoration comparison uses the original 50 development items and reuses Snap Correct index 16. E4 is closed. The 28-cell development panel above remains the historical run matrix.
+
+| Array indices | Task at 131072 | Arm, one block of three chunks per confirmation arm |
+|---|---|---|
+| 0–8 | multikey-2 | Snap Correct, Blind, Mismatched |
+| 9–14 | multivalue | Quest Dynamic, Frozen |
+| 15–26 | multikey-3 | Quest p8, p16, Snap Gold, Random |
+| 27–28 | QA-1 development | Snap Gold, Random, 50 each |
+
+Nine confirmation cells use 1,350 generations and an estimated 13.31 H100-hours. Scaling the 50-item QA Snap anchor gives another 0.65 H100-hours for two exploratory cells, before variation in output length and exchange cost. The total forecast is 13.95 H100-hours. Submit as one independent array at concurrency ten only after the split, analysis freeze and QA fit checks pass. No other GPU arm is authorized by this decision.
