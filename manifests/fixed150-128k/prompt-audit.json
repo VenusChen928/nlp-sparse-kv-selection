@@ -1,0 +1,118 @@
+{
+  "manifest_sha256": "6e7243fae75ac788327e5e2bc7c810a2c85b43ead2288757175aecaa2e325940",
+  "tokenizer": "/scratch/yc7009/models/Qwen3-4B-Instruct-2507",
+  "mode": "chat_with_answer_prefix",
+  "tasks": {
+    "niah_multikey_2": {
+      "scaffolds": [
+        [
+          "<|im_start|>user\n",
+          "<|im_end|>\n<|im_start|>assistant\n",
+          " The special magic number for <KEY> mentioned in the provided text is"
+        ]
+      ],
+      "development": {
+        "n": 50,
+        "min_q1_median_q3_max": [
+          130185.0,
+          130779.75,
+          130839.0,
+          130872.5,
+          130952.0
+        ],
+        "rendered_minus_declared_range": [
+          -120,
+          -120
+        ]
+      },
+      "confirmation": {
+        "n": 150,
+        "min_q1_median_q3_max": [
+          130192.0,
+          130753.0,
+          130820.0,
+          130890.75,
+          130950.0
+        ],
+        "rendered_minus_declared_range": [
+          -120,
+          -120
+        ]
+      }
+    },
+    "niah_multivalue": {
+      "scaffolds": [
+        [
+          "<|im_start|>user\n",
+          "<|im_end|>\n<|im_start|>assistant\n",
+          " The special magic numbers for <KEY> mentioned in the provided text are"
+        ]
+      ],
+      "development": {
+        "n": 50,
+        "min_q1_median_q3_max": [
+          130335.0,
+          130936.5,
+          130941.0,
+          130947.0,
+          130947.0
+        ],
+        "rendered_minus_declared_range": [
+          -120,
+          -120
+        ]
+      },
+      "confirmation": {
+        "n": 150,
+        "min_q1_median_q3_max": [
+          130335.0,
+          130941.0,
+          130941.0,
+          130947.0,
+          130947.0
+        ],
+        "rendered_minus_declared_range": [
+          -120,
+          -120
+        ]
+      }
+    },
+    "niah_multikey_3": {
+      "scaffolds": [
+        [
+          "<|im_start|>user\n",
+          "<|im_end|>\n<|im_start|>assistant\n",
+          " The special magic uuid for <KEY> mentioned in the provided text is"
+        ]
+      ],
+      "development": {
+        "n": 50,
+        "min_q1_median_q3_max": [
+          128823.0,
+          129068.0,
+          129129.0,
+          130796.5,
+          130950.0
+        ],
+        "rendered_minus_declared_range": [
+          -120,
+          -120
+        ]
+      },
+      "confirmation": {
+        "n": 150,
+        "min_q1_median_q3_max": [
+          128815.0,
+          129045.5,
+          129178.0,
+          130838.75,
+          130952.0
+        ],
+        "rendered_minus_declared_range": [
+          -120,
+          -120
+        ]
+      }
+    }
+  }
+}
