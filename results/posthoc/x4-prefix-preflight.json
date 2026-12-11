@@ -1,0 +1,16 @@
+{
+  "task": "niah_multikey_3",
+  "split": "RULER_50_development",
+  "items": 50,
+  "layer_heads": 57600,
+  "control_hashes_matched": 50,
+  "width": 1920,
+  "prefix_tokens": 30,
+  "prefix_swaps_min_median_max": [
+    0,
+    25.0,
+    30
+  ],
+  "geometry_sha256": "0f28904946d96bee34ab39d8ea6552030e24495f85abee78e9190c7688626c57",
+  "value_archive_manifest_sha256": "ebd821c4fcaca349e93c75cf0319a838780f56f5c9919a7f41812ef17e3f0fdf"
+}
