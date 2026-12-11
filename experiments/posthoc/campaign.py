@@ -1,4 +1,4 @@
-"""Resolve and register the two approved post hoc development arrays."""
+"""Resolve and register the approved post hoc development arrays."""
 import argparse
 import csv
 import hashlib
@@ -14,8 +14,11 @@ from preflight import git, register, sha, model_files
 SINGLE, MK2, MK3 = "niah_single_3", "niah_multikey_2", "niah_multikey_3"
 MAP = {"x1": [(t, "quest_frozen") for t in (SINGLE, MK2, MK3)],
        "x23": [(t, a) for t in ("qa_1", MK3) for a in ("snap_g_only", "snap_g_random")]
-              + [(t, "snap_dense01") for t in (SINGLE, MK2)]}
+              + [(t, "snap_dense01") for t in (SINGLE, MK2)],
+       "x45": [(t, "snap_gold_prefix") for t in ("qa_1", MK3)]
+              + [(t, "snap_correct_prefix") for t in (SINGLE, MK3)]}
 GEOMETRY = ROOT / "results/posthoc/x2-geometry.json"
+SINGLE_PREFIX = ROOT / "results/posthoc/single3-prefix.json"
 
 
 def batch(stage):
@@ -55,18 +58,37 @@ def resolve(stage, i, revision, data):
         if arm in ("snap_g_only","snap_g_random"):
             c["geometry_sha256"] = sha(GEOMETRY)
             c["random_seed"] = 42
+        if stage == "x45":
+            files.update(["experiments/posthoc/prefix_replay.py", "src/kv_selection/prefix_masks.py"])
+            c["geometry_sha256"] = sha(SINGLE_PREFIX if task == SINGLE else GEOMETRY)
+            assert sha(path.parent / "items.jsonl") == meta["traces_sha256"]
+            c["parent_traces_sha256"] = meta["traces_sha256"]
+            if arm == "snap_gold_prefix":
+                name = ("dev-e5qa-20261210a-qa_1-snap_gold-s0" if task == "qa_1"
+                        else "dev-e5needle-20261210a-niah_multikey_3-snap_gold_needle")
+                control = ROOT / "artifacts" / name
+                with (control / "items.jsonl").open() as f:
+                    rows = list(map(json.loads, f))
+                geometry = json.loads(GEOMETRY.read_bytes())[task]
+                for old, row in zip(rows, geometry, strict=True):
+                    assert (old["pos"], old["input_sha256"], old["prompt_sha256"], old["steps"][0]["selection_sha256"]) == (
+                        row["pos"], row["input_sha256"], row["prompt_sha256"], row["snap_selection_sha256"])
+                c.update(control_run_id=name, control_config_sha256=sha(control / "config.json"),
+                         control_traces_sha256=sha(control / "items.jsonl"))
     c.update(run_id=rid, arms=[arm], output=str(out), evaluation_root=str(out/"official"), posthoc_stage=stage,
              code_revision=revision, array_index=i, parent_run_id=parent, parent_config_sha256=meta["config_sha256"],
              code_files={f:sha(ROOT/f) for f in sorted(files)}, plan_sha256=sha(ROOT/"WORKSPACE_PLAN.md"),
-             array_concurrency=9,time_limit="02:00:00",dependency_rule=None, post_hoc_exploratory=True)
+             array_concurrency=4 if stage == "x45" else 9,time_limit="02:00:00",dependency_rule=None, post_hoc_exploratory=True)
     return c
 
 
 def prepare(stage,data,output):
     assert output.resolve() == batch(stage)
     paths = ["experiments/posthoc", "src", "protocol/decisions.md"]
-    if stage == "x23":
+    if stage in ("x23", "x45"):
         paths.append(str(GEOMETRY))
+    if stage == "x45":
+        paths.append(str(SINGLE_PREFIX))
     assert not git("status","--porcelain","--",*paths)
     rev = git("rev-parse","HEAD")
     configs = [resolve(stage,i,rev,data) for i in range(len(MAP[stage]))]

@@ -83,3 +83,14 @@ The confirmation cohort uses the fixed-position identities in `manifests/fixed15
 | 27–28 | QA-1 development | Snap Gold, Random, 50 each |
 
 Nine confirmation cells use 1,350 generations and an estimated 13.31 H100-hours. Scaling the 50-item QA Snap anchor gives another 0.65 H100-hours for two exploratory cells, before variation in output length and exchange cost. The total forecast is 13.95 H100-hours. Submit as one independent array at concurrency ten only after the split, analysis freeze and QA fit checks pass. No other GPU arm is authorized by this decision.
+
+## December 11 final prefix comparisons
+
+All four cells use the 50 RULER_50 development items at 128K under matched replay. The historical control's item runtimes give a forecast of 1.87 H100-hours, before model loading, hash checks and official scoring. Four simultaneous elements have a two-hour limit each. [Dated intervention rules](protocol/decisions.md)
+
+| Array index | Task | New arm | Historical reference for the swap | Reference generation minutes |
+|---:|---|---|---|---:|
+| 0 | qa_1 | G+Snap with complete prefix | Document Gold | 19.3 |
+| 1 | niah_multikey_3 | G+Snap with complete prefix | Whole-needle Gold | 35.9 |
+| 2 | niah_single_3 | Snap Correct with complete prefix | Snap Correct | 21.8 |
+| 3 | niah_multikey_3 | Snap Correct with complete prefix | Snap Correct | 34.9 |

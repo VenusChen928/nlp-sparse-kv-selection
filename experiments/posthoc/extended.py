@@ -7,7 +7,7 @@ import sys
 import numpy as np
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
-from campaign import GEOMETRY, ROOT, sha
+from campaign import GEOMETRY, ROOT, SINGLE, SINGLE_PREFIX, sha
 sys.path[:0] = [str(ROOT/"src"), str(ROOT/"src/native")]
 from kv_selection.posthoc_masks import selection, summarize_prefix
 from kv_selection.replay import Replay, exchange
@@ -98,7 +98,16 @@ def run(c):
         source=dict(enumerate(map(json.loads,f)))
     with (ROOT/"artifacts"/c["parent_run_id"]/"items.jsonl").open() as f:
         anchor={r["pos"]:r for r in map(json.loads,f)}
-    geometry=json.loads(GEOMETRY.read_bytes())[task] if arm!="snap_dense01" else [None]*50
+    replay_type = ExtendedReplay
+    if c["posthoc_stage"] == "x45":
+        from prefix_replay import PrefixReplay
+        replay_type = PrefixReplay
+    if arm == "snap_dense01":
+        geometry = [None] * 50
+    elif task == SINGLE:
+        geometry = json.loads(SINGLE_PREFIX.read_bytes())
+    else:
+        geometry = json.loads(GEOMETRY.read_bytes())[task]
     assert len(source)==len(geometry)==len(anchor)==50
     tok=AutoTokenizer.from_pretrained(c["tokenizer_root"],local_files_only=True)
     model=AutoModelForCausalLM.from_pretrained(c["model_root"],torch_dtype=torch.bfloat16,
@@ -111,7 +120,7 @@ def run(c):
             assert item.audit["generation_prompt_sha256"]==anchor[pos]["prompt_sha256"]
             if row:
                 assert row["pos"]==pos and row["prompt_sha256"]==item.audit["generation_prompt_sha256"] and row["n"]==len(item.ids)
-            replay=ExtendedReplay(model,item,arm,c,row)
+            replay=replay_type(model,item,arm,c,row)
             rec,_=replay.run(tok,c["cap"])
             rec.update(pos=pos,index=item.row["index"],task=task,input_sha256=item.audit["input_sha256"],prompt_tokens=len(item.ids))
             rec["posthoc"]=replay.audit(rec,anchor[pos])

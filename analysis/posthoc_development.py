@@ -29,7 +29,7 @@ def read_csv(path):
 def rid_for(t,a):
     if a=="g_snap":
         return OLD_QA if t=="qa_1" else OLD_MK
-    prefix="dev-posthoc-20261211-" if (t,a) in NEW else "dev-matched-20261209a-"
+    prefix="dev-posthoc-20261211-" if (t,a) in NEW or a in ("snap_gold_prefix", "snap_correct_prefix") else "dev-matched-20261209a-"
     return prefix+t+"-"+a
 
 
@@ -59,7 +59,10 @@ def load_run(root,t,a,registry,geometry):
             assert r["steps"][0]["sparse_layers"]==36-dense
             item=dict(source_index=r["index"],input_sha256=r["input_sha256"],prompt_sha256=r["prompt_sha256"],
                       official_score=score[p],first=v[0],across=float(np.mean(v)),dense=dense,
-                      prediction=pred[p],selection_hash=r["steps"][0]["selection_sha256"],first_token=r["tokens"][0])
+                      prediction=pred[p],selection_hash=r["steps"][0]["selection_sha256"],first_token=r["tokens"][0],
+                      raw_prediction=r["pred"])
+            if a in ("snap_gold_prefix", "snap_correct_prefix"):
+                item["prefix_audit"] = r["posthoc"]
             if a in ("snap_g_only","snap_g_random","g_snap"):
                 row=geometry[t][p]
                 assert row["prompt_sha256"]==r["prompt_sha256"]

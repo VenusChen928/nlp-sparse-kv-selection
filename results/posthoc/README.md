@@ -33,3 +33,16 @@ After the nine new elements reach official scoring, run the pinned CPU reader. I
 export PROJECT_DIR="$PWD/src/native"
 "$PROJECT_DIR/infra/hpc/python.sh" "$PWD/analysis/posthoc_development.py" --runs "$PWD/artifacts" --output "$PWD/artifacts/posthoc-x23-20261211/final"
 ```
+
+## Final prefix comparisons
+
+X4 and X5 use the original 50 development items at 128K. The runner checks each original Snap Correct selection hash and, for X4, the corresponding historical G+Snap hash. On X4 the original gold document or needle sentence stays fully visible. On X5 the selection is label-blind. The audit counts target evictions after constructing the mask. The final 32 positions stay visible throughout. [Intervention definitions](../../protocol/decisions.md) · [Array mapping and cost](../../WORKSPACE_PLAN.md)
+
+Once all four elements have completed official scoring, the CPU reader verifies hashes, pairs official item scores and writes the four-arm RQ3 table, five-task selection table, unadjusted paired tests, error breakdown, and first-step and across-step target visibility. Across-step visibility is averaged within item and then across items. For Quest the sparse-head rates cover the 34 sparse layers. Each of the two dense layers sees the complete target. Independent repetition counts examine the full decoded text of every official miss with the E5 repetition rule. X5 reports both distinct original target positions per item and the number of times those positions were removed across heads. The per-item table links every affected item to its own score and both reference scores.
+
+The original Snap Correct prefix audit measures position zero and the complete rendered prefix on the same 50 items. QA-1, single-3 and multikey-3 reuse these four prefills and must match the historical selection hashes. The other three Snap Correct anchors retained a selection digest and span statistics. These files contain no position IDs or counts for the prefix.
+
+```bash
+export PROJECT_DIR="$PWD/src/native"
+"$PROJECT_DIR/infra/hpc/python.sh" "$PWD/analysis/posthoc_prefix.py" --runs "$PWD/artifacts" --output "$PWD/artifacts/posthoc-x45-20261211/final"
+```
