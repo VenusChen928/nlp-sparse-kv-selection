@@ -1,0 +1,4 @@
+left,right,n,wins,losses,ties,left_mean,right_mean,delta_points,ci95_low,ci95_high,mcnemar_exact_p
+snap_gold,snap_random,50,3,0,47,40.0,34.0,6.0,0.0,14.0,0.25
+snap_gold,snap_correct,50,6,8,36,40.0,44.0,-4.0,-18.0,10.0,0.79052734375
+snap_random,snap_correct,50,5,10,35,34.0,44.0,-10.0,-24.0,4.0,0.3017578125

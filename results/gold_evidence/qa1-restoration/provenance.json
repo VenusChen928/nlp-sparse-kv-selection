@@ -1,0 +1,44 @@
+{
+  "runs": [
+    {
+      "run_id": "dev-matched-20261209a-qa_1-snap_correct",
+      "config_sha256": "1f3479b1325dbd448e83d5a2e9652296ccba4ff579217db9599d107c5cfe7158",
+      "code_revision": "0acd9de008e43f429314a327495214b2b2967c47",
+      "split": "RULER_50_development",
+      "manifest_sha256": "f20eba7a498551cb2a12b5b803d3860383cdb5cb541ab4b0f6fd5cbc663141a9",
+      "job_id": "26086068_16",
+      "task": "qa_1",
+      "protocol": "unified_replay",
+      "data_sha256": "bcee4f2a2f3b975a64a96bc42b6bf408014e1a3b59d09458d4b4a84e05188a99",
+      "item_scores_sha256": "f94bb4381577b8ac135d06875142b3b4fb068ae888d399cedc32ed6e409ab944",
+      "traces_sha256": "8ac595a3bef93e7c7f89be80d82e3ab8f741282300d853bc82c766268e00a895"
+    },
+    {
+      "run_id": "dev-e5qa-20261210a-qa_1-snap_gold-s0",
+      "config_sha256": "a8cf0a235171eb0156b2f8f591aae60f32d2364a5418afe2cc1ea96d438366da",
+      "code_revision": "48370cac186efff3b0a1b4a94e87847ba9857b29",
+      "split": "RULER_50_development",
+      "manifest_sha256": "f20eba7a498551cb2a12b5b803d3860383cdb5cb541ab4b0f6fd5cbc663141a9",
+      "job_id": "26199890_27",
+      "task": "qa_1",
+      "protocol": "unified_replay",
+      "data_sha256": "bcee4f2a2f3b975a64a96bc42b6bf408014e1a3b59d09458d4b4a84e05188a99",
+      "item_scores_sha256": "4b400e2e9df9c40da30f0f15b9d67f078ac7697d9dac00da1de3a9d4b14edc8d",
+      "traces_sha256": "05740335f29c3a678d0d518ae88505900a1813a5f568e6a49ae29aac6559988c"
+    },
+    {
+      "run_id": "dev-e5qa-20261210a-qa_1-snap_random-s0",
+      "config_sha256": "0b472fc74bb0bfbf11c2ee9446d527b691165a5037a8f832dd4bce35cfc85150",
+      "code_revision": "48370cac186efff3b0a1b4a94e87847ba9857b29",
+      "split": "RULER_50_development",
+      "manifest_sha256": "f20eba7a498551cb2a12b5b803d3860383cdb5cb541ab4b0f6fd5cbc663141a9",
+      "job_id": "26199890_28",
+      "task": "qa_1",
+      "protocol": "unified_replay",
+      "data_sha256": "bcee4f2a2f3b975a64a96bc42b6bf408014e1a3b59d09458d4b4a84e05188a99",
+      "item_scores_sha256": "c432fe3ea3239ae84d9fa27051f6bc6067b1023b7190536cc7c7f3f004909d40",
+      "traces_sha256": "484541e7892c0ca0369a86cc2f7db9c59610e1c0e563725eb232dc14828eeab7"
+    }
+  ],
+  "oracle_items_sha256": "05ca203cd6cb181e5436803631b4f05c6917ca53e20539d68274e3f0546dd48c"
+}

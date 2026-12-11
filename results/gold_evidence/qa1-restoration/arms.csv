@@ -1,0 +1,5 @@
+arm,n,score,all_heads_full,full_and_wrong
+snap_correct,50,44.0,0,0
+snap_gold,50,40.0,50,30
+snap_random,50,34.0,0,0
+historical_gold_inplace_mask,50,72.0,,

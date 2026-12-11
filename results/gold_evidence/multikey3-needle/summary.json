@@ -1,0 +1,112 @@
+{
+  "split": "RULER_50_development",
+  "task": "niah_multikey_3",
+  "length": 131072,
+  "n": 50,
+  "repeat_tokens_unequal": 0,
+  "repeat_selection_unequal": 0,
+  "nested_base_unequal": 0,
+  "historical_gold_errors": 43,
+  "repeat_key_full_pct_q1_median_q3": [
+    2.6475694444444446,
+    4.253472222222222,
+    7.161458333333334
+  ],
+  "whole_sentence_full_pct": 100.0,
+  "extra_evictions_median": 43.0,
+  "extra_evictions_max": 48,
+  "whole_score": 16.0,
+  "repeat_score": 14.0,
+  "paired": {
+    "snap_correct": {
+      "wins": 7,
+      "losses": 0,
+      "ties": 43
+    },
+    "snap_random": {
+      "wins": 8,
+      "losses": 0,
+      "ties": 42
+    },
+    "snap_gold": {
+      "wins": 1,
+      "losses": 0,
+      "ties": 49
+    }
+  },
+  "error_types": {
+    "Original": {
+      "distractor UUID": 0,
+      "true value prefix": 7,
+      "repeated output": 38,
+      "other": 4
+    },
+    "Gold": {
+      "distractor UUID": 0,
+      "true value prefix": 6,
+      "repeated output": 36,
+      "other": 1
+    },
+    "Gold-needle": {
+      "distractor UUID": 0,
+      "true value prefix": 6,
+      "repeated output": 36,
+      "other": 0
+    }
+  },
+  "runs": {
+    "dev-e5needle-20261210a-niah_multikey_3-snap_gold": {
+      "revision": "2a3af34d564f978bdbf69fe401285cbd0819b56b",
+      "config_sha256": "9e9cf2ee9a66fee5baea728df369df22b6e36b6079c167a9a86369e38fa8b1cf",
+      "retained_sha256": "ebd821c4fcaca349e93c75cf0319a838780f56f5c9919a7f41812ef17e3f0fdf",
+      "data_sha256": "5f47a0929b92421ec4b48b2ef4980f21120da8e5695507d7d347f147d8fe0c58"
+    },
+    "dev-e5needle-20261210a-niah_multikey_3-snap_gold_needle": {
+      "revision": "2a3af34d564f978bdbf69fe401285cbd0819b56b",
+      "config_sha256": "ce28257063a3def538185b47491cefc9bb13e8772047cc77e5c6659dd2bed3e0",
+      "retained_sha256": "4d03de29737d33aec6fe337b9ee66587cbf1cc24e91874771b130fd5d0ab030e",
+      "data_sha256": "5f47a0929b92421ec4b48b2ef4980f21120da8e5695507d7d347f147d8fe0c58"
+    }
+  },
+  "historical_controls": [
+    {
+      "run_id": "dev-matched-20261209a-niah_multikey_3-snap_correct",
+      "config_sha256": "6764a982dd774c55e4ce9cdeadca6eb481ac102e972ff1d1d8140986fda375d6",
+      "code_revision": "0acd9de008e43f429314a327495214b2b2967c47",
+      "split": "RULER_50_development",
+      "manifest_sha256": "f20eba7a498551cb2a12b5b803d3860383cdb5cb541ab4b0f6fd5cbc663141a9",
+      "job_id": "26086068_7",
+      "task": "niah_multikey_3",
+      "protocol": "unified_replay",
+      "data_sha256": "5f47a0929b92421ec4b48b2ef4980f21120da8e5695507d7d347f147d8fe0c58",
+      "item_scores_sha256": "b0f055c8f64e7f4c420b0b5b375156e5541e65b6977eb64a0ac464767331267d",
+      "traces_sha256": "9fcc3ec0abf4ce421ea38624b757caf7733ca349863e746971a062048b1e64d6"
+    },
+    {
+      "run_id": "dev-matched-20261209a-niah_multikey_3-snap_random",
+      "config_sha256": "e81b3c8b79db1febea57754590fbfbf3e6baec193ea1e697fee6efeba9852799",
+      "code_revision": "0acd9de008e43f429314a327495214b2b2967c47",
+      "split": "RULER_50_development",
+      "manifest_sha256": "f20eba7a498551cb2a12b5b803d3860383cdb5cb541ab4b0f6fd5cbc663141a9",
+      "job_id": "26086068_23",
+      "task": "niah_multikey_3",
+      "protocol": "unified_replay",
+      "data_sha256": "5f47a0929b92421ec4b48b2ef4980f21120da8e5695507d7d347f147d8fe0c58",
+      "item_scores_sha256": "1ead8fce32af68bd8673d71cb7f3250b57cb05d1342c0828fc525003c2687e0a",
+      "traces_sha256": "836d23732438268141c50c322252e52e5ab7c651b447f503789ee9697ee79f10"
+    },
+    {
+      "run_id": "dev-matched-20261209a-niah_multikey_3-snap_gold",
+      "config_sha256": "bdd68070b342fdf027d2bfab4c065404df7ad5cdfab0ff530b97f214b3af4f54",
+      "code_revision": "0acd9de008e43f429314a327495214b2b2967c47",
+      "split": "RULER_50_development",
+      "manifest_sha256": "f20eba7a498551cb2a12b5b803d3860383cdb5cb541ab4b0f6fd5cbc663141a9",
+      "job_id": "26086068_22",
+      "task": "niah_multikey_3",
+      "protocol": "unified_replay",
+      "data_sha256": "5f47a0929b92421ec4b48b2ef4980f21120da8e5695507d7d347f147d8fe0c58",
+      "item_scores_sha256": "6306b22fe69498e2cb9bfb46bce6a0445289759e3132757bd4fd0043f51bf4a5",
+      "traces_sha256": "1566826bf1f0f821c997e608bdeabe1c7c5f3dbf01199e2fcee6108759a87891"
+    }
+  ]
+}

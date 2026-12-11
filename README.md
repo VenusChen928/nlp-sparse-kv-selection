@@ -8,16 +8,16 @@ We compared FullKV, Random KV Drop, post-prefill StreamingLLM, SnapKV and two Qu
 
 ## Evidence for each question
 
-The baseline scores and gold diagnostics below are measured results. The matched comparisons are the experiments still needed to explain those observations.
+All five prespecified 128K comparisons passed Holm correction on the 150-item-per-task confirmation split. The two exploratory E5 development studies measured how often errors remained with a complete target document or needle sentence visible. [Confirmation and development follow-up report](results/matched_confirmation/REPORT.md)
 
-| Research question | Evidence already measured at 128K | Matched comparison planned |
+| Research question | Evidence from native baselines or historical diagnostics at 128K | Matched replay comparison |
 |---|---|---|
 | RQ1a. Does the scoring question help SnapKV find the target? | On multikey-2, SnapKV scored 30 even with the true question present. | Change only the scoring suffix. Track visibility of the target and distractor and which value is output. [SnapKV question conditioning](experiments/snapkv/) |
 | RQ1b. Does Quest need to refresh its pages during generation? | Quest p8 scored 100 on multivalue. The final score leaves open whether the first selection already sufficed. | Freeze or refresh from identical first pages. Check when each initially missed value first becomes visible and whether it is generated. [Quest refresh](experiments/quest/) |
-| RQ2. When does Quest page size matter? | The p8/p16 gap varied across the two UUID tasks above. | Compare p8 and p16 within each task under matched replay. Measure full target coverage, distractor exposure, actual visible budget and score. Exact page ranking is conditional. [Quest page size](experiments/quest/) |
+| RQ2. When does Quest page size matter? | The p8/p16 gap varied across the two UUID tasks above. | Compare p8 and p16 under Quest extrema scoring. Measure full target coverage, distractor exposure, actual visible budget and score. [Quest page size](experiments/quest/) |
 | RQ3. Does restoring missed evidence rescue an answer? | On QA-1, the gold in-place mask scored 72 and FullKV scored 52. This diagnostic changed which evidence was available. [Oracle results](results/gold_evidence/oracle_summary.md) | On multikey-3, compare restoring gold with inserting random tokens into the same SnapKV slots. Count rescues, regressions and errors with the whole target visible. [Evidence replacement](experiments/gold_evidence/) |
 
-Label measured comparisons by protocol. The RULER baselines use their native access policies. E0 qualifies matched replay for E1–E5, so the first answer token can depend on sparse selection. Development uses 50 examples per cell. The authors decide on December 10 whether to run the five prespecified tests on 150 fresh examples per primary cell after the analysis freeze. [Frozen plan](protocol/FINAL_PROJECT_PLAN.md) · [Run matrix and implementation decisions](WORKSPACE_PLAN.md)
+The RULER baselines use their native access policies. E0 qualified matched replay for E1–E5, so the first answer token can depend on sparse selection. Development used 50 examples per cell. Confirmation used the frozen five-test family on 150 fresh examples per primary cell. [Frozen plan](protocol/FINAL_PROJECT_PLAN.md) · [Run matrix and implementation decisions](WORKSPACE_PLAN.md)
 
 ## Find the project materials
 
