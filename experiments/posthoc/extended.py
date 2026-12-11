@@ -32,7 +32,7 @@ class ExtendedReplay(Replay):
             # Audit the reference selection using this new arm's existing dense prefill.
             # The historical mask is only measured and never used during decoding.
             output = super().prefill(module,original,hidden_states,position_embeddings,**kwargs)
-            prior = exchange(self.selected[i],self.item,"snap_gold",self.cfg["seed"]+i,allow_partial=True)
+            prior = exchange(self.selected[i],self.item,"snap_gold",self.cfg["seed"]+i,allow_partial=True,historical=True)
             self.shadow[i] = prior[0].cpu().numpy().astype("<i4")
         else:
             output = original(hidden_states=hidden_states,position_embeddings=position_embeddings,**kwargs)

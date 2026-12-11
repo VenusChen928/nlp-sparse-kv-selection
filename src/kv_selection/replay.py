@@ -59,20 +59,28 @@ def snap_choices(module, hidden, embeddings, keys, cut, n, cfg):
     return torch.cat([voted, tail], -1)
 
 
-def exchange(selection, item, arm, seed, allow_partial=False):
-    """Use identical eviction and random donor lists for matched replacement."""
+def exchange(selection, item, arm, seed, allow_partial=False, *, historical=False):
+    """Exchange positions in pooled-vote rank order with matched donor counts."""
+    changed = exchange_positions(selection.cpu().numpy(), item, arm, seed, allow_partial, historical=historical)
+    return torch.as_tensor(changed, device=selection.device)
+
+
+def exchange_positions(selection, item, arm, seed, allow_partial=False, *, historical=False):
     spans = [(s["start"],s["end"]) for s in item.spans if s["role"] == "target"
              or (arm.startswith("needle") and s["role"] == "target_key")]
     gold = np.unique(np.concatenate([np.arange(a,b) for a,b in spans]))
-    device = selection.device
-    base = selection.cpu().numpy().copy()
+    base = selection.copy()
     rng = np.random.default_rng(seed)
     for head in base[0]:
         missing = np.setdiff1d(gold, head)
         # A fixed seed per layer gives the same random ordering in both arms.
         is_gold = np.isin(head, gold)
         slots = np.flatnonzero((head < item.cut) & ~is_gold)
+        if not historical and not arm.startswith("needle"):
+            # Native top-k returns descending scores. Ties follow the returned slot order.
+            slots = slots[::-1]
         if arm.startswith("needle"):
+            # The E0 sanity control retains its registered paired construction.
             missing = gold
             slots = np.concatenate((np.flatnonzero(is_gold), slots))
         k = len(missing)
@@ -94,7 +102,7 @@ def exchange(selection, item, arm, seed, allow_partial=False):
                     donors.append(candidate)
                     unavailable.add(candidate)
             head[slots[:k]] = donors if arm in ("snap_random","needle_removed") else missing
-    return torch.from_numpy(base).to(device)
+    return base
 
 
 def mask_or_gather(q, keys, values, pos, backend, module):
@@ -135,11 +143,14 @@ class Replay:
         keys = kwargs["past_key_values"].layers[i].keys
         choices = snap_choices(module, hidden_states, position_embeddings, keys,
                                self.item.cut, self.n, self.cfg)
+        self.selected[i] = self.transform_selection(choices, i)
+        return out
+
+    def transform_selection(self, choices, i):
         if self.arm in ("snap_gold","snap_random","needle_present","needle_removed"):
             choices = exchange(choices, self.item, self.arm, self.cfg["seed"]+i,
                                allow_partial=self.cfg.get("restoration_policy") == "eligible_document_prefix")
-        self.selected[i] = choices
-        return out
+        return choices
 
     def select_pages(self, i, query, keys):
         if i not in self.metadata:

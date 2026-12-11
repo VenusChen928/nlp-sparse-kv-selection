@@ -94,3 +94,15 @@ All four cells use the 50 RULER_50 development items at 128K under matched repla
 | 1 | niah_multikey_3 | G+Snap with complete prefix | Whole-needle Gold | 35.9 |
 | 2 | niah_single_3 | Snap Correct with complete prefix | Snap Correct | 21.8 |
 | 3 | niah_multikey_3 | Snap Correct with complete prefix | Snap Correct | 34.9 |
+
+## December 11 registered E5 correction
+
+| Index | Task at 128K | Split | Arm | Subset positions |
+|---:|---|---|---|---|
+| 0–1 | niah_multikey_3 | RULER_50 development | value Gold, Random | 0–49 each |
+| 2–4 | niah_multikey_3 | sealed fixed150 confirmation | value Gold | 0–49, 50–99, 100–149 |
+| 5–7 | niah_multikey_3 | sealed fixed150 confirmation | Random | 0–49, 50–99, 100–149 |
+| 8 | niah_multikey_3 | RULER_50 development | whole-needle Gold, nested | 0–49 |
+| 9 | qa_1 | RULER_50 development | document Gold | 0–49 |
+
+The ten parent allocations took 2,184, 2,202, 2,335, 2,205, 2,182, 2,998, 2,287, 2,289, 2,236 and 1,228 seconds. The estimate is 6.15 H100-hours and about 50 minutes with immediate ten-GPU availability, before changes in output length or additional instrumentation. Each element requests one H100 for up to two hours. The array cap is ten with no dependencies. [Decision](protocol/decisions.md) · [Runner](experiments/gold_evidence/correction/worker.py)

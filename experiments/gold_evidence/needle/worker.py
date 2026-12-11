@@ -53,12 +53,17 @@ class NeedleReplay(Replay):
         self.extra={}
         self.restored={}
 
+    def transform_selection(self, choices, layer):
+        if self.arm == "snap_gold":
+            return exchange(choices, self.item, self.arm, self.cfg["seed"]+layer, historical=True)
+        return super().transform_selection(choices, layer)
+
     def prefill(self,module,original,hidden_states,position_embeddings,**kwargs):
         out=super().prefill(module,original,hidden_states,position_embeddings,**kwargs)
         if self.arm=="snap_gold_needle":
             layer=module.layer_idx
             base=self.selected[layer]
-            old=exchange(base,self.item,"snap_gold",self.cfg["seed"]+layer)
+            old=exchange(base,self.item,"snap_gold",self.cfg["seed"]+layer,historical=True)
             gold=old[0].cpu().numpy()
             self.historical_positions[layer]=gold.astype("<i4")
             final,extra,restored=nested(base[0].cpu().numpy(),gold,*self.bounds["sentence"],self.item.cut)

@@ -31,7 +31,7 @@ class Item:
     audit: dict
 
 
-def prepare_item(row, tokenizer, qa_root, need_suffix):
+def prepare_item(row, tokenizer, qa_root, need_suffix, *, measure_prefix=False):
     task = row["task"]
     prompt, _ = build_ruler_prompt(tokenizer, row, MODE)
     encoded = tokenizer(prompt, add_special_tokens=False, return_offsets_mapping=True)
@@ -142,4 +142,7 @@ def prepare_item(row, tokenizer, qa_root, need_suffix):
                  donor_key=donor_key,
                  donor_values=sorted({s["expected"] for s in spans if s["role"]=="distractor_value" and s["group"]==donor_key}),
                  flags=warnings)
+    if measure_prefix:
+        context_start = bundle.context_span[0] if task == "qa_1" else row["input"].index("\n") + 1
+        audit["prefix_end"] = bisect_left(starts, offset + context_start)
     return Item(row, ids, cut, boundary, spans, branches, audit)

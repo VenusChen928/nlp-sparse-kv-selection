@@ -20,7 +20,8 @@ def prepared_items(c, rows, tok):
               or (c["task"]=="niah_multikey_2" and "snap_correct" in c["arms"]))
     with gzip.open(Path(c["output"])/"decoded_labels.jsonl.gz","xt") as audit:
         for pos,row in rows.items():
-            item = prepare_item(row,tok,Path(c["qa_root"]),suffix and pos in c["item_positions"])
+            item = prepare_item(row,tok,Path(c["qa_root"]),suffix and pos in c["item_positions"],
+                                measure_prefix=c.get("eviction_policy") == "lowest_eligible_pooled_vote")
             if item.audit["flags"]:
                 raise ValueError(f"{c['task']} row {pos} label audit: {item.audit['flags']}")
             if c["input_identities"][str(pos)] != [row["index"], item.audit["input_sha256"]]:
@@ -35,7 +36,7 @@ def prepared_items(c, rows, tok):
                 yield pos,item
 
 
-def run(c):
+def run(c, replay_factory=None):
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer
     from kv_selection.replay import Replay
@@ -61,7 +62,7 @@ def run(c):
             references = {}
             for arm in c["arms"]:
                 try:
-                    replay = Replay(model,item,arm,c,references.get(refs.get(arm)))
+                    replay = (replay_factory or Replay)(model,item,arm,c,references.get(refs.get(arm)))
                     rec, trace = replay.run(tok,c["cap"])
                     if not dev and arm in refs.values():
                         references[arm] = trace

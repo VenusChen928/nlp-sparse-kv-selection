@@ -2,6 +2,8 @@
 
 All exhibits have a vector PDF and a PNG. The CSV files retain full precision. D denotes RULER_50 development and C denotes fixed-position confirmation. The matched experiments use 128K context. [Number ledger](numbers.csv) · [Source files, revisions and SHA-256 digests](data/source-digests.csv)
 
+**E5 correction in progress (December 11).** The E5 primary row, earlier RQ3 Gold comparisons and F5 below archive the reversed eviction rule and its prefix follow-up. Use the correction record when citing these exhibits. [Decision](../protocol/decisions.md) · [Historical eviction audit](../results/gold_evidence/eviction-audit/README.md)
+
 ## Figures
 
 | Figure | Contents | PDF | PNG |

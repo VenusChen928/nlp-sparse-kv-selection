@@ -39,7 +39,7 @@ class PrefixReplay(Replay):
             spans = self.row["gold_spans"]
             qa = self.cfg["task"] == "qa_1"
             assert cut == self.row["cut"]
-            value = exchange(base, self.item, "snap_gold", self.cfg["seed"] + layer, allow_partial=qa)
+            value = exchange(base, self.item, "snap_gold", self.cfg["seed"] + layer, allow_partial=qa, historical=True)
             prior = value[0].cpu().numpy()
             if not qa:
                 prior = whole_from_value(prior, *spans[0], cut)

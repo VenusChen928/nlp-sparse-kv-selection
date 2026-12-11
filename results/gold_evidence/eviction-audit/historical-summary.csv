@@ -1,0 +1,5 @@
+task,measure,unit,n,median,maximum,total
+qa_1,high_rank_evictions,position occurrences summed over 1152 heads per item,50,109354.0,440659,6113650
+qa_1,non_gold_document_tokens,position occurrences summed over 1152 heads per item,50,91764.5,413411,5182010
+niah_multikey_3,high_rank_evictions,position occurrences summed over 1152 heads per item,50,34412.0,38203,1703577
+niah_multikey_3,distractor_key_or_value,position occurrences summed over 1152 heads per item,50,8005.0,9418,398968
