@@ -24,3 +24,7 @@ The stdout and stderr paths are `artifacts/posthoc-x45-20261211/slurm_log/<array
 ```bash
 sacct -X --array -j 26291972 --format=JobID,State,Elapsed,ExitCode,Reason
 ```
+
+## Completion on December 11
+
+At the 07:06 EST accounting check, all four elements were COMPLETED with exit code 0:0 and each had 50 official scores. The elapsed allocations by index were 20:15, 36:54, 30:48 and 36:04, totaling 2.07 H100-hours. The registered reader paired all ten planned arm/reference comparisons by original item and prompt identity. It reproduced the original Snap selectors, checked complete X4 gold and prefix visibility, and reconciled the X5 head-loss counts with the original and modified target coverage. [Final report](../../results/posthoc/prefix/REPORT.md) · [Run and result hashes](../../results/posthoc/prefix/provenance.json)

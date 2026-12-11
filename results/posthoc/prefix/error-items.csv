@@ -1,0 +1,408 @@
+task,arm,subset_position,category,repeated_raw_output
+qa_1,snap_gold_prefix,1,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,3,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,4,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,7,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,10,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,12,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,13,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_gold_prefix,17,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,18,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,19,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,21,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,22,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,24,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_gold_prefix,25,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,26,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,30,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,31,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,32,standalone QA phrase absent verbatim after normalization,0
+qa_1,snap_gold_prefix,35,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_gold_prefix,36,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,39,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,41,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,43,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_prefix,46,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,1,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,3,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,4,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,7,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,10,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_correct,12,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,13,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_correct,17,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,18,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,19,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,21,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,22,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,24,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_correct,25,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,26,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,29,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,30,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,31,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,32,standalone QA phrase absent verbatim after normalization,0
+qa_1,snap_correct,35,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_correct,36,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,37,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,38,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,39,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,40,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_correct,41,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,43,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_correct,46,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,0,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,1,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,2,standalone QA phrase absent verbatim after normalization,0
+qa_1,g_snap,3,free text misses the official QA references; no unique extractive value assigned,1
+qa_1,g_snap,4,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,7,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,10,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,11,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,12,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,13,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,15,standalone QA phrase absent verbatim after normalization,0
+qa_1,g_snap,16,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,18,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,19,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,22,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,23,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,24,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,25,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,26,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,30,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,31,explicit non-answer,0
+qa_1,g_snap,32,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,33,free text misses the official QA references; no unique extractive value assigned,1
+qa_1,g_snap,35,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,36,free text misses the official QA references; no unique extractive value assigned,1
+qa_1,g_snap,40,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,41,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,43,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,g_snap,44,standalone QA phrase absent verbatim after normalization,0
+qa_1,g_snap,46,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_only,4,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_only,7,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_only,13,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_g_only,17,standalone QA phrase absent verbatim after normalization,0
+qa_1,snap_g_only,18,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_only,19,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_only,24,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_g_only,25,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_only,26,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_only,30,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_only,31,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_only,35,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_g_only,36,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_only,43,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_random,4,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_random,7,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_random,13,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_g_random,17,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_random,18,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_random,19,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_random,22,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_random,24,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_g_random,26,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_random,30,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_random,31,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_random,35,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_g_random,36,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_g_random,43,free text misses the official QA references; no unique extractive value assigned,0
+niah_multikey_3,snap_gold_prefix,1,repeated output,1
+niah_multikey_3,snap_gold_prefix,7,repeated output,1
+niah_multikey_3,snap_gold_prefix,8,repeated output,1
+niah_multikey_3,snap_gold_prefix,12,repeated output,1
+niah_multikey_3,snap_gold_prefix,14,repeated output,1
+niah_multikey_3,snap_gold_prefix,16,repeated output,1
+niah_multikey_3,snap_gold_prefix,17,repeated output,1
+niah_multikey_3,snap_gold_prefix,18,repeated output,1
+niah_multikey_3,snap_gold_prefix,23,repeated output,1
+niah_multikey_3,snap_gold_prefix,24,repeated output,1
+niah_multikey_3,snap_gold_prefix,25,repeated output,1
+niah_multikey_3,snap_gold_prefix,27,other,0
+niah_multikey_3,snap_gold_prefix,30,repeated output,1
+niah_multikey_3,snap_gold_prefix,39,repeated output,1
+niah_multikey_3,snap_gold_prefix,45,other,0
+niah_multikey_3,snap_gold_prefix,46,repeated output,1
+niah_multikey_3,snap_gold_prefix,47,other,0
+niah_multikey_3,snap_correct,0,repeated output,1
+niah_multikey_3,snap_correct,1,repeated output,1
+niah_multikey_3,snap_correct,2,true value prefix,1
+niah_multikey_3,snap_correct,3,repeated output,1
+niah_multikey_3,snap_correct,4,repeated output,1
+niah_multikey_3,snap_correct,5,repeated output,1
+niah_multikey_3,snap_correct,6,true value prefix,1
+niah_multikey_3,snap_correct,7,repeated output,1
+niah_multikey_3,snap_correct,8,repeated output,1
+niah_multikey_3,snap_correct,9,repeated output,1
+niah_multikey_3,snap_correct,10,repeated output,1
+niah_multikey_3,snap_correct,11,true value prefix,0
+niah_multikey_3,snap_correct,12,other,0
+niah_multikey_3,snap_correct,14,repeated output,1
+niah_multikey_3,snap_correct,15,repeated output,1
+niah_multikey_3,snap_correct,16,repeated output,1
+niah_multikey_3,snap_correct,17,repeated output,1
+niah_multikey_3,snap_correct,18,repeated output,1
+niah_multikey_3,snap_correct,19,repeated output,1
+niah_multikey_3,snap_correct,20,repeated output,1
+niah_multikey_3,snap_correct,21,repeated output,1
+niah_multikey_3,snap_correct,22,repeated output,1
+niah_multikey_3,snap_correct,23,repeated output,1
+niah_multikey_3,snap_correct,24,repeated output,1
+niah_multikey_3,snap_correct,25,repeated output,1
+niah_multikey_3,snap_correct,26,repeated output,1
+niah_multikey_3,snap_correct,27,other,0
+niah_multikey_3,snap_correct,28,repeated output,1
+niah_multikey_3,snap_correct,29,repeated output,1
+niah_multikey_3,snap_correct,30,repeated output,1
+niah_multikey_3,snap_correct,31,true value prefix,1
+niah_multikey_3,snap_correct,32,repeated output,1
+niah_multikey_3,snap_correct,33,repeated output,1
+niah_multikey_3,snap_correct,34,repeated output,1
+niah_multikey_3,snap_correct,35,repeated output,1
+niah_multikey_3,snap_correct,36,true value prefix,1
+niah_multikey_3,snap_correct,37,repeated output,1
+niah_multikey_3,snap_correct,38,repeated output,1
+niah_multikey_3,snap_correct,39,repeated output,1
+niah_multikey_3,snap_correct,40,true value prefix,1
+niah_multikey_3,snap_correct,41,repeated output,1
+niah_multikey_3,snap_correct,42,true value prefix,1
+niah_multikey_3,snap_correct,43,repeated output,1
+niah_multikey_3,snap_correct,44,repeated output,1
+niah_multikey_3,snap_correct,45,repeated output,1
+niah_multikey_3,snap_correct,46,repeated output,1
+niah_multikey_3,snap_correct,47,other,0
+niah_multikey_3,snap_correct,48,other,0
+niah_multikey_3,snap_correct,49,repeated output,1
+niah_multikey_3,g_snap,0,true value prefix,1
+niah_multikey_3,g_snap,1,repeated output,1
+niah_multikey_3,g_snap,2,repeated output,1
+niah_multikey_3,g_snap,5,repeated output,1
+niah_multikey_3,g_snap,6,repeated output,1
+niah_multikey_3,g_snap,7,repeated output,1
+niah_multikey_3,g_snap,8,repeated output,1
+niah_multikey_3,g_snap,9,repeated output,1
+niah_multikey_3,g_snap,10,true value prefix,1
+niah_multikey_3,g_snap,11,repeated output,1
+niah_multikey_3,g_snap,12,repeated output,1
+niah_multikey_3,g_snap,14,repeated output,1
+niah_multikey_3,g_snap,15,repeated output,1
+niah_multikey_3,g_snap,16,repeated output,1
+niah_multikey_3,g_snap,17,repeated output,1
+niah_multikey_3,g_snap,18,repeated output,1
+niah_multikey_3,g_snap,19,repeated output,1
+niah_multikey_3,g_snap,20,true value prefix,1
+niah_multikey_3,g_snap,21,repeated output,1
+niah_multikey_3,g_snap,22,repeated output,1
+niah_multikey_3,g_snap,23,repeated output,1
+niah_multikey_3,g_snap,24,repeated output,1
+niah_multikey_3,g_snap,25,repeated output,1
+niah_multikey_3,g_snap,26,repeated output,1
+niah_multikey_3,g_snap,27,repeated output,1
+niah_multikey_3,g_snap,29,true value prefix,1
+niah_multikey_3,g_snap,30,repeated output,1
+niah_multikey_3,g_snap,31,repeated output,1
+niah_multikey_3,g_snap,32,repeated output,1
+niah_multikey_3,g_snap,34,repeated output,1
+niah_multikey_3,g_snap,35,repeated output,1
+niah_multikey_3,g_snap,37,true value prefix,1
+niah_multikey_3,g_snap,38,repeated output,1
+niah_multikey_3,g_snap,39,repeated output,1
+niah_multikey_3,g_snap,40,repeated output,1
+niah_multikey_3,g_snap,41,repeated output,1
+niah_multikey_3,g_snap,43,repeated output,1
+niah_multikey_3,g_snap,44,true value prefix,1
+niah_multikey_3,g_snap,45,repeated output,1
+niah_multikey_3,g_snap,46,repeated output,1
+niah_multikey_3,g_snap,47,repeated output,1
+niah_multikey_3,g_snap,49,repeated output,1
+niah_multikey_3,snap_g_only,7,other,0
+niah_multikey_3,snap_g_only,9,other,0
+niah_multikey_3,snap_g_only,10,other,0
+niah_multikey_3,snap_g_only,14,other,0
+niah_multikey_3,snap_g_only,17,true value prefix,0
+niah_multikey_3,snap_g_only,29,other,0
+niah_multikey_3,snap_g_only,30,other,0
+niah_multikey_3,snap_g_only,34,other,0
+niah_multikey_3,snap_g_only,37,other,0
+niah_multikey_3,snap_g_only,44,other,0
+niah_multikey_3,snap_g_random,9,other,0
+niah_multikey_3,snap_g_random,10,repeated output,1
+niah_multikey_3,snap_g_random,14,repeated output,1
+niah_multikey_3,snap_g_random,17,other,0
+niah_multikey_3,snap_g_random,30,other,0
+niah_single_3,snap_correct_prefix,0,true value prefix,1
+niah_single_3,snap_correct_prefix,1,true value prefix,0
+niah_single_3,snap_correct_prefix,2,true value prefix,0
+niah_single_3,snap_correct_prefix,3,true value prefix,0
+niah_single_3,snap_correct_prefix,4,true value prefix,0
+niah_single_3,snap_correct_prefix,5,true value prefix,0
+niah_single_3,snap_correct_prefix,6,true value prefix,0
+niah_single_3,snap_correct_prefix,7,true value prefix,0
+niah_single_3,snap_correct_prefix,8,true value prefix,0
+niah_single_3,snap_correct_prefix,9,true value prefix,0
+niah_single_3,snap_correct_prefix,10,true value prefix,1
+niah_single_3,snap_correct_prefix,11,true value prefix,0
+niah_single_3,snap_correct_prefix,12,true value prefix,1
+niah_single_3,snap_correct_prefix,13,true value prefix,0
+niah_single_3,snap_correct_prefix,14,true value prefix,0
+niah_single_3,snap_correct_prefix,16,true value prefix,0
+niah_single_3,snap_correct_prefix,17,true value prefix,0
+niah_single_3,snap_correct_prefix,18,true value prefix,1
+niah_single_3,snap_correct_prefix,19,true value prefix,0
+niah_single_3,snap_correct_prefix,20,true value prefix,1
+niah_single_3,snap_correct_prefix,21,true value prefix,0
+niah_single_3,snap_correct_prefix,22,true value prefix,0
+niah_single_3,snap_correct_prefix,23,true value prefix,1
+niah_single_3,snap_correct_prefix,24,true value prefix,1
+niah_single_3,snap_correct_prefix,25,true value prefix,0
+niah_single_3,snap_correct_prefix,26,true value prefix,0
+niah_single_3,snap_correct_prefix,27,true value prefix,0
+niah_single_3,snap_correct_prefix,28,true value prefix,0
+niah_single_3,snap_correct_prefix,29,true value prefix,0
+niah_single_3,snap_correct_prefix,30,true value prefix,1
+niah_single_3,snap_correct_prefix,31,true value prefix,0
+niah_single_3,snap_correct_prefix,32,true value prefix,0
+niah_single_3,snap_correct_prefix,33,true value prefix,0
+niah_single_3,snap_correct_prefix,34,true value prefix,0
+niah_single_3,snap_correct_prefix,35,true value prefix,0
+niah_single_3,snap_correct_prefix,36,true value prefix,0
+niah_single_3,snap_correct_prefix,37,true value prefix,0
+niah_single_3,snap_correct_prefix,38,true value prefix,0
+niah_single_3,snap_correct_prefix,39,true value prefix,1
+niah_single_3,snap_correct_prefix,40,true value prefix,0
+niah_single_3,snap_correct_prefix,41,true value prefix,0
+niah_single_3,snap_correct_prefix,42,true value prefix,0
+niah_single_3,snap_correct_prefix,43,true value prefix,0
+niah_single_3,snap_correct_prefix,44,true value prefix,1
+niah_single_3,snap_correct_prefix,45,true value prefix,0
+niah_single_3,snap_correct_prefix,46,true value prefix,0
+niah_single_3,snap_correct_prefix,47,true value prefix,0
+niah_single_3,snap_correct_prefix,48,true value prefix,0
+niah_single_3,snap_correct_prefix,49,true value prefix,0
+niah_single_3,snap_correct,0,true value prefix,1
+niah_single_3,snap_correct,1,true value prefix,0
+niah_single_3,snap_correct,2,true value prefix,0
+niah_single_3,snap_correct,3,true value prefix,0
+niah_single_3,snap_correct,4,true value prefix,0
+niah_single_3,snap_correct,5,true value prefix,0
+niah_single_3,snap_correct,6,true value prefix,0
+niah_single_3,snap_correct,7,true value prefix,0
+niah_single_3,snap_correct,8,true value prefix,0
+niah_single_3,snap_correct,9,true value prefix,0
+niah_single_3,snap_correct,10,true value prefix,1
+niah_single_3,snap_correct,11,true value prefix,0
+niah_single_3,snap_correct,12,true value prefix,1
+niah_single_3,snap_correct,13,true value prefix,0
+niah_single_3,snap_correct,14,true value prefix,0
+niah_single_3,snap_correct,16,true value prefix,0
+niah_single_3,snap_correct,17,true value prefix,0
+niah_single_3,snap_correct,18,true value prefix,1
+niah_single_3,snap_correct,19,true value prefix,0
+niah_single_3,snap_correct,20,true value prefix,1
+niah_single_3,snap_correct,21,true value prefix,0
+niah_single_3,snap_correct,22,true value prefix,0
+niah_single_3,snap_correct,23,true value prefix,1
+niah_single_3,snap_correct,24,true value prefix,1
+niah_single_3,snap_correct,25,true value prefix,0
+niah_single_3,snap_correct,26,true value prefix,0
+niah_single_3,snap_correct,27,true value prefix,0
+niah_single_3,snap_correct,28,true value prefix,0
+niah_single_3,snap_correct,29,true value prefix,0
+niah_single_3,snap_correct,30,true value prefix,1
+niah_single_3,snap_correct,31,true value prefix,0
+niah_single_3,snap_correct,32,true value prefix,0
+niah_single_3,snap_correct,33,true value prefix,0
+niah_single_3,snap_correct,34,true value prefix,0
+niah_single_3,snap_correct,35,true value prefix,0
+niah_single_3,snap_correct,36,true value prefix,0
+niah_single_3,snap_correct,37,true value prefix,0
+niah_single_3,snap_correct,38,true value prefix,0
+niah_single_3,snap_correct,39,true value prefix,0
+niah_single_3,snap_correct,40,true value prefix,0
+niah_single_3,snap_correct,41,true value prefix,0
+niah_single_3,snap_correct,42,true value prefix,0
+niah_single_3,snap_correct,43,true value prefix,0
+niah_single_3,snap_correct,44,true value prefix,1
+niah_single_3,snap_correct,45,true value prefix,0
+niah_single_3,snap_correct,46,true value prefix,0
+niah_single_3,snap_correct,47,true value prefix,0
+niah_single_3,snap_correct,48,true value prefix,0
+niah_single_3,snap_correct,49,true value prefix,0
+niah_multikey_3,snap_correct_prefix,0,repeated output,1
+niah_multikey_3,snap_correct_prefix,1,repeated output,1
+niah_multikey_3,snap_correct_prefix,2,true value prefix,1
+niah_multikey_3,snap_correct_prefix,3,repeated output,1
+niah_multikey_3,snap_correct_prefix,4,repeated output,1
+niah_multikey_3,snap_correct_prefix,5,repeated output,1
+niah_multikey_3,snap_correct_prefix,6,true value prefix,1
+niah_multikey_3,snap_correct_prefix,7,repeated output,1
+niah_multikey_3,snap_correct_prefix,8,repeated output,1
+niah_multikey_3,snap_correct_prefix,9,repeated output,1
+niah_multikey_3,snap_correct_prefix,10,repeated output,1
+niah_multikey_3,snap_correct_prefix,11,true value prefix,0
+niah_multikey_3,snap_correct_prefix,12,repeated output,1
+niah_multikey_3,snap_correct_prefix,14,repeated output,1
+niah_multikey_3,snap_correct_prefix,15,repeated output,1
+niah_multikey_3,snap_correct_prefix,16,repeated output,1
+niah_multikey_3,snap_correct_prefix,17,other,0
+niah_multikey_3,snap_correct_prefix,18,repeated output,1
+niah_multikey_3,snap_correct_prefix,19,repeated output,1
+niah_multikey_3,snap_correct_prefix,20,other,0
+niah_multikey_3,snap_correct_prefix,21,repeated output,1
+niah_multikey_3,snap_correct_prefix,22,repeated output,1
+niah_multikey_3,snap_correct_prefix,23,repeated output,1
+niah_multikey_3,snap_correct_prefix,24,repeated output,1
+niah_multikey_3,snap_correct_prefix,25,repeated output,1
+niah_multikey_3,snap_correct_prefix,26,repeated output,1
+niah_multikey_3,snap_correct_prefix,27,repeated output,1
+niah_multikey_3,snap_correct_prefix,28,repeated output,1
+niah_multikey_3,snap_correct_prefix,29,repeated output,1
+niah_multikey_3,snap_correct_prefix,30,repeated output,1
+niah_multikey_3,snap_correct_prefix,31,true value prefix,1
+niah_multikey_3,snap_correct_prefix,32,repeated output,1
+niah_multikey_3,snap_correct_prefix,33,repeated output,1
+niah_multikey_3,snap_correct_prefix,34,repeated output,1
+niah_multikey_3,snap_correct_prefix,35,repeated output,1
+niah_multikey_3,snap_correct_prefix,36,repeated output,1
+niah_multikey_3,snap_correct_prefix,37,repeated output,1
+niah_multikey_3,snap_correct_prefix,38,repeated output,1
+niah_multikey_3,snap_correct_prefix,39,repeated output,1
+niah_multikey_3,snap_correct_prefix,40,true value prefix,1
+niah_multikey_3,snap_correct_prefix,41,repeated output,1
+niah_multikey_3,snap_correct_prefix,42,true value prefix,1
+niah_multikey_3,snap_correct_prefix,43,repeated output,1
+niah_multikey_3,snap_correct_prefix,44,repeated output,1
+niah_multikey_3,snap_correct_prefix,45,repeated output,1
+niah_multikey_3,snap_correct_prefix,46,repeated output,1
+niah_multikey_3,snap_correct_prefix,47,other,0
+niah_multikey_3,snap_correct_prefix,48,repeated output,1
+niah_multikey_3,snap_correct_prefix,49,repeated output,1
+niah_multikey_3,quest8,1,true value prefix,1
+niah_multikey_3,quest8,2,true value prefix,0
+niah_multikey_3,quest8,4,true value prefix,0
+niah_multikey_3,quest8,5,true value prefix,0
+niah_multikey_3,quest8,7,true value prefix,0
+niah_multikey_3,quest8,8,true value prefix,0
+niah_multikey_3,quest8,9,repeated output,1
+niah_multikey_3,quest8,14,true value prefix,0
+niah_multikey_3,quest8,16,true value prefix,0
+niah_multikey_3,quest8,17,true value prefix,1
+niah_multikey_3,quest8,20,true value prefix,0
+niah_multikey_3,quest8,21,true value prefix,0
+niah_multikey_3,quest8,22,true value prefix,0
+niah_multikey_3,quest8,23,true value prefix,0
+niah_multikey_3,quest8,24,true value prefix,0
+niah_multikey_3,quest8,25,true value prefix,0
+niah_multikey_3,quest8,27,true value prefix,0
+niah_multikey_3,quest8,28,true value prefix,0
+niah_multikey_3,quest8,29,true value prefix,0
+niah_multikey_3,quest8,32,other,0
+niah_multikey_3,quest8,34,true value prefix,1
+niah_multikey_3,quest8,35,true value prefix,1
+niah_multikey_3,quest8,36,true value prefix,0
+niah_multikey_3,quest8,39,true value prefix,0
+niah_multikey_3,quest8,41,true value prefix,0
+niah_multikey_3,quest8,44,true value prefix,1
+niah_multikey_3,quest8,46,true value prefix,1

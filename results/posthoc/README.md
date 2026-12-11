@@ -1,6 +1,6 @@
 # Final post hoc exploratory development experiments at 128K
 
-All nine elements completed official scoring. Freezing Quest reduced scores on each new retrieval cell. Giving Snap full access in layers 0 and 1 rescued one item across the two tested tasks. [Final results, paired tests, visibility and error types](REPORT.md)
+All nine X1–X3 elements and all four X4–X5 prefix elements completed official scoring. Freezing Quest reduced scores on each new retrieval cell. Giving Snap full access in layers 0 and 1 rescued one item across the two tested tasks. [Combined score tables](REPORT.md) · [Final prefix results, paired tests and error types](prefix/REPORT.md)
 
 Each new cell uses the same 50 RULER_50 items as its task-specific matched-replay anchors. The nine new cells add 450 generations. They were chosen after reviewing confirmation results and use exploratory, unadjusted exact McNemar p-values on the binary tasks. [Dated approval and scope](../../protocol/decisions.md) · [Per-item X2 geometry](x2-geometry.json) · [CPU mask checks](x2-audit.json)
 

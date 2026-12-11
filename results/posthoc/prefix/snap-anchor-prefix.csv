@@ -1,0 +1,7 @@
+task,verified_items,layer_heads,position_zero_pct,entire_prefix_pct,source
+niah_single_3,50,57600,93.20659722222223,30.82638888888889,Hash-matched Snap Correct prefill.
+niah_multikey_2,0,,,,Selection hashes only. No reusable per-head IDs or new prefill.
+niah_multikey_3,50,57600,93.27083333333333,20.838541666666668,Hash-matched Snap Correct prefill.
+niah_multivalue,0,,,,Selection hashes only. No reusable per-head IDs or new prefill.
+qa_1,50,57600,93.25868055555556,30.984375,Hash-matched Snap Correct prefill.
+cwe,0,,,,Selection hashes only. No reusable per-head IDs or new prefill.

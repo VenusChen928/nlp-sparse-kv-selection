@@ -1,0 +1,34 @@
+task,arm,category,count
+niah_multikey_3,g_snap,repeated output,36
+niah_multikey_3,g_snap,true value prefix,6
+niah_multikey_3,quest8,other,1
+niah_multikey_3,quest8,repeated output,1
+niah_multikey_3,quest8,true value prefix,25
+niah_multikey_3,snap_correct,other,4
+niah_multikey_3,snap_correct,repeated output,38
+niah_multikey_3,snap_correct,true value prefix,7
+niah_multikey_3,snap_correct_prefix,other,3
+niah_multikey_3,snap_correct_prefix,repeated output,40
+niah_multikey_3,snap_correct_prefix,true value prefix,6
+niah_multikey_3,snap_g_only,other,9
+niah_multikey_3,snap_g_only,true value prefix,1
+niah_multikey_3,snap_g_random,other,3
+niah_multikey_3,snap_g_random,repeated output,2
+niah_multikey_3,snap_gold_prefix,other,3
+niah_multikey_3,snap_gold_prefix,repeated output,14
+niah_single_3,snap_correct,true value prefix,49
+niah_single_3,snap_correct_prefix,true value prefix,49
+qa_1,g_snap,explicit non-answer,1
+qa_1,g_snap,free text misses the official QA references; no unique extractive value assigned,26
+qa_1,g_snap,standalone QA phrase absent verbatim after normalization,3
+qa_1,snap_correct,free text misses the official QA references; no unique extractive value assigned,22
+qa_1,snap_correct,standalone QA phrase absent verbatim after normalization,1
+qa_1,snap_correct,standalone phrase occurs in a document but misses accepted references,5
+qa_1,snap_g_only,free text misses the official QA references; no unique extractive value assigned,10
+qa_1,snap_g_only,standalone QA phrase absent verbatim after normalization,1
+qa_1,snap_g_only,standalone phrase occurs in a document but misses accepted references,3
+qa_1,snap_g_random,free text misses the official QA references; no unique extractive value assigned,11
+qa_1,snap_g_random,standalone phrase occurs in a document but misses accepted references,3
+qa_1,snap_gold_prefix,free text misses the official QA references; no unique extractive value assigned,20
+qa_1,snap_gold_prefix,standalone QA phrase absent verbatim after normalization,1
+qa_1,snap_gold_prefix,standalone phrase occurs in a document but misses accepted references,3

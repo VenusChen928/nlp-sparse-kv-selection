@@ -1,5 +1,7 @@
 # Final exploratory results on RULER_50 at 128K
 
+The four additional X4/X5 cells completed official scoring. Restoring the common prefix with the whole target sentence visible raised multikey-3 G+Snap from 16 to 66. Equal-budget G+Random scored 90. Restoring the prefix on ordinary Snap Correct preserved every official outcome on both retrieval tasks. [X4 and X5 scores, exact tests and affected items](prefix/REPORT.md)
+
 Fixing Quest p8's first selection reduced its scores on all three new retrieval tasks. On single-3, Dynamic answered all 50 items correctly and Frozen answered two. Giving Snap Correct full access in its first two layers changed the official outcome of just one item across the two tested tasks. When complete gold evidence was visible, changing the remaining prompt positions had task-dependent effects. QA-1 scored 72 with both G-only and G+Random. On multikey-3 the corresponding scores were 80 and 90.
 
 ## Completion and protocol
@@ -33,19 +35,26 @@ For X1 and X3, visibility is the mean percentage of sparse layer/head pairs that
 
 ## X1 · One selection versus repeated selection
 
-| Development task | Snap Correct, one selection | Quest p8 Frozen, one selection | Quest p8 Dynamic, reselect each step |
-|---|---:|---:|---:|
-| single-3 | 2 | 4 | 100 |
-| multikey-2 | 28 | 38 | 94 |
-| multikey-3 | 2 | 0 | 46 |
-| multivalue | 77.5 | 37 | 100 |
-| QA-1 | 44 | 48 | 48 |
+| Development task | Snap Correct, one selection | Snap Correct+prefix, one selection | Quest p8 Frozen, one selection | Quest p8 Dynamic, reselect each step |
+|---|---:|---:|---:|---:|
+| single-3 | 2 | 2 | 4 | 100 |
+| multikey-2 | 28 | — | 38 | 94 |
+| multikey-3 | 2 | 2 | 0 | 46 |
+| multivalue | 77.5 | — | 37 | 100 |
+| QA-1 | 44 | — | 48 | 48 |
 
-The first three Frozen cells are new. Their first-step selection hashes and first generated tokens matched the corresponding Dynamic anchors on all 150 pairs. Freezing cost 96, 56 and 46 points on these tasks. Frozen ended close to Snap Correct on the two UUID tasks. This supports a contribution from reselection under Quest. A causal estimate of refresh within Snap would require a matched Snap refresh intervention. [Five-task table](static-versus-refresh.csv)
+The first three Frozen cells came from X1. Their first-step selection hashes and first generated tokens matched the corresponding Dynamic anchors on all 150 pairs. Freezing cost 96, 56 and 46 points on these tasks. Frozen ended close to Snap Correct on the two UUID tasks. X5 tested the prefix swap on those two tasks. The dashes mark the other three tasks. The refresh effect here is measured within Quest. [Updated five-task table](prefix/static-versus-refresh.csv)
 
 Dynamic's sparse-head complete-target percentages at first replay and across steps were 2.392% / 7.524% on single-3, 2.252% / 5.822% on multikey-2 and 0.059% / 1.266% on multikey-3. The corresponding Snap Correct percentages were static at 2.828%, 2.510% and 1.377%. The earlier E2 development results supply the last two rows. Multivalue favors refresh by 63 points, whereas the QA-1 aggregate tie includes two wins and two losses. [Existing anchor measurements](../matched_development/arms.csv) · [E2 development pairings](../matched_development/REPORT.md)
 
 ## X2 · Changing the context around fully visible evidence
+
+| RQ3 development task | G-only | G+Random | G+Snap | G+Snap+prefix (X4) |
+|---|---:|---:|---:|---:|
+| QA-1 | 72 | 72 | 40 | 52 |
+| multikey-3 | 80 | 90 | 16 | 66 |
+
+With the common prefix and complete gold aligned, G+Snap+prefix trailed equal-budget G+Random by 20 points on QA-1 and 24 on multikey-3. The original X2 measurements below document the initial prefix difference. [Updated RQ3 table](prefix/rq3.csv) · [Paired tests and raw repetition counts](prefix/REPORT.md)
 
 All 50 items in each arm had the entire requested gold unit in every layer and head. Historical G+Snap scored 40 on QA-1 and 16 on multikey-3. Like G+Random, it used 1,920 prompt positions per head, including on average 1,800.18 and 1,844.28 non-gold tokens, respectively. G-only used 102–467 total positions on QA-1 and 130–143 on multikey-3. Uniform random padding with a single recorded seed added two offsetting answer changes on QA-1. It rescued five answers on multikey-3 with no losses, giving a two-sided exact p-value of 0.0625.
 

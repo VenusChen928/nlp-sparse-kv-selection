@@ -1,0 +1,11 @@
+task,arm,reference,n,wins,losses,ties,left_mean,right_mean,delta_points,ci95_low,ci95_high,mcnemar_exact_p,first_target_full_pct,across_target_full_pct,reference_first_sparse_pct,reference_across_sparse_pct,reference_dense_layers,arm_repeated_misses,reference_repeated_misses
+qa_1,snap_gold_prefix,g_snap,50,9,3,38,52.0,40.0,12.0,0.0,26.0,0.14599609375,100.0,100.0,100.0,100.0,0,0,3
+qa_1,snap_gold_prefix,snap_g_only,50,0,10,40,52.0,72.0,-20.0,-32.0,-10.0,0.001953125,100.0,100.0,100.0,100.0,0,0,0
+qa_1,snap_gold_prefix,snap_g_random,50,0,10,40,52.0,72.0,-20.0,-32.0,-10.0,0.001953125,100.0,100.0,100.0,100.0,0,0,0
+niah_multikey_3,snap_gold_prefix,g_snap,50,25,0,25,66.0,16.0,50.0,36.0,64.0,5.960464477539063e-08,100.0,100.0,100.0,100.0,0,14,42
+niah_multikey_3,snap_gold_prefix,snap_g_only,50,6,13,31,66.0,80.0,-14.0,-30.0,2.0,0.1670684814453125,100.0,100.0,100.0,100.0,0,14,0
+niah_multikey_3,snap_gold_prefix,snap_g_random,50,2,14,34,66.0,90.0,-24.0,-38.0,-10.0,0.004180908203125,100.0,100.0,100.0,100.0,0,14,2
+niah_single_3,snap_correct_prefix,snap_correct,50,0,0,50,2.0,2.0,0.0,0.0,0.0,1.0,2.8229166666666665,2.8229166666666665,2.828125,2.828125,0,10,9
+niah_single_3,snap_correct_prefix,quest8,50,0,49,1,2.0,100.0,-98.0,-100.0,-94.0,3.552713678800501e-15,2.8229166666666665,2.8229166666666665,2.391544117647059,7.524146605006229,2,10,0
+niah_multikey_3,snap_correct_prefix,snap_correct,50,0,0,50,2.0,2.0,0.0,0.0,0.0,1.0,1.3697916666666667,1.3697916666666667,1.3767361111111112,1.3767361111111112,0,45,44
+niah_multikey_3,snap_correct_prefix,quest8,50,0,22,28,2.0,46.0,-44.0,-58.0,-30.0,4.76837158203125e-07,1.3697916666666667,1.3697916666666667,0.0588235294117647,1.266392618581214,2,45,7

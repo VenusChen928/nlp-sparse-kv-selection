@@ -1,0 +1,3 @@
+task,n,removed_distinct_item_positions,removed_target_layer_head_slots,lost_full_heads,items_with_any_eviction,items_losing_full_heads
+niah_single_3,50,291,383,3,49,3
+niah_multikey_3,50,199,239,4,45,3
