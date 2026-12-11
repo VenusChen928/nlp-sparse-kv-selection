@@ -1,0 +1,33 @@
+Method or arm,Protocol,Prompt KV GiB,Visible / head / step,Dense layers,Extrema GiB,ID MiB¹,Frequency
+FullKV,native,18.0,T + g,36,0,0,Dense
+Random KV Drop,native,0.28125,B + g,0,0,0,Once; compact GQA
+StreamingLLM,native,0.28125,≤ B,0,0,0,Rolling sink + recent
+SnapKV,native,1.125,B + g,0,0,17.71875,Once; expanded heads
+Quest p8,native,18.0,≤ B on sparse layers,2,2.125,2.125,Per step; gather
+Quest p16,native,18.0,≤ B on sparse layers,2,1.0625,1.0625,Per step; gather
+All-visible,matched replay,18.0,T + g,36,0,0,Dense
+Correct / Original,matched replay,18.0,M + g,0,0,16.875,Once; static mask
+Blind,matched replay,18.0,M + g,0,0,16.875,Once; static mask
+Mismatched,matched replay,18.0,M + g,0,0,16.875,Once; static mask
+Value Gold / repeat,matched replay,18.0,M + g,0,0,16.875,Once; static mask
+Matched Random,matched replay,18.0,M + g,0,0,16.875,Once; static mask
+Document Gold / Random,matched replay,18.0,M + g,0,0,16.875,Once; static mask
+Whole-needle Gold,matched replay,18.0,M + g,0,0,16.875,Once; static mask
+Gold + Random context,matched replay,18.0,M + g,0,0,16.875,Once; static mask
+Gold + Snap + prefix,matched replay,18.0,M + g,0,0,16.875,Once; static mask
+Correct + prefix,matched replay,18.0,M + g,0,0,16.875,Once; static mask
+"Correct, layers 0–1 dense",matched replay,18.0,M + g,2,0,16.875,Once; static mask
+Gold only / qa_1 min,matched replay,18.0,102 + g,0,0,0.896484375,Once; annotated mask
+Gold only / qa_1 max,matched replay,18.0,467 + g,0,0,4.1044921875,Once; annotated mask
+Gold only / multikey-3 min,matched replay,18.0,130 + g,0,0,1.142578125,Once; annotated mask
+Gold only / multikey-3 max,matched replay,18.0,143 + g,0,0,1.2568359375,Once; annotated mask
+Quest p8 Dynamic,matched replay,18.0,M − underfill + g,2,2.1247406005859375,1.9755859375,Per step
+Quest p8 Frozen,matched replay,18.0,M − underfill + g,2,2.1247406005859375,1.9755859375,Once; frozen
+Quest p16 Dynamic,matched replay,18.0,M − underfill + g,2,1.0623703002929688,0.98779296875,Per step
+Physical Snap,E0 diagnostic,1.0546875,M + g,0,0,16.875,Once; compact expanded
+Quest p8 gather,E0 diagnostic,18.0,M − underfill + g,2,2.1247406005859375,1.9755859375,Per step; gather
+Dense reference,E0 diagnostic,18.0,T + g,36,0,0,Dense
+Needle present / removed,E0 smoke,18.0,M + g,0,0,16.875,Once; static mask
+Gold in-place,Oracle,18.0,V + g,0,0,0,Shared static bias
+Gold token reprefill,Oracle,18 × V/T,V + g,36,0,0,Once; dense on reduced prompt
+Gold answer only,Oracle,18 × R/T,R + g,36,0,0,Once; rebuild and retokenize

@@ -1,0 +1,6 @@
+Check,Quantity,Value,n,Finding or limit
+X3 · dense layers,New wins over Original,1,100,Opening the first two layers rescued one answer across the tested tasks.
+X5 · prefix only,Changed binary outcomes,0,100,Prefix-only swaps preserved single-3 and multikey-3 outcomes. QA-1 was untested.
+Gold-needle,Official score,16.0,50,Full sentence visible. Inherited prefix loss limits attribution. X4 supersedes this interpretation.
+E5-QA Gold,Wrong despite full document,30,50,Document visible in all heads. Prefix-depleted surroundings confound remaining misses. Superseded by X4.
+3a · Gold repeat,Token-sequence mismatches,0,50,Value-only repeat reproduced the original outputs and selector hashes.

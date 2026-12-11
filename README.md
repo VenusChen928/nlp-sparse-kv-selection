@@ -8,6 +8,8 @@ We compared FullKV, Random KV Drop, post-prefill StreamingLLM, SnapKV and two Qu
 
 ## Evidence for each question
 
+The English figure and table packet includes the five figures, primary and exploratory comparisons, appendices, three item-level cases and the checked numerical ledger. [PDF and PNG index](report/README.md) · [Numbers and sources](report/numbers.csv)
+
 All five prespecified 128K comparisons passed Holm correction on the 150-item-per-task confirmation split. The two exploratory E5 development studies measured how often errors remained with a complete target document or needle sentence visible. [Confirmation and development follow-up report](results/matched_confirmation/REPORT.md)
 
 The post hoc development rounds compared fixed and refreshed selections, the context surrounding restored evidence, and full attention in the first two layers. Restoring the opening prefix raised whole-needle G+Snap from 16 to 66 on multikey-3. With ordinary Snap Correct, the same prefix swap preserved all 100 binary outcomes across two tasks. [Exploratory score tables](results/posthoc/REPORT.md) · [Final prefix comparisons, paired tests and affected items](results/posthoc/prefix/REPORT.md)

@@ -1,0 +1,12 @@
+Geometry,Value
+Prompt positions,131072
+Native quota,2048
+Replay prompt quota,1920
+Decoder layers,36
+Oracle shared BF16 bias MiB,0.25
+Query heads,32
+GQA KV heads,8
+Head dimension,128
+BF16 bytes/element,2
+Replay generated reserve,128
+Protected Snap tail,32

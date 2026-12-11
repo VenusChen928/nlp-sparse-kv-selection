@@ -1,0 +1,41 @@
+Task,Method,FullKV,Method score,Sparse-only wrong,Higher,Lower,Tied,Mean Δ,Oracle
+multikey-1,Random KV Drop,100.0,2.0,49,,,,-98.0,—
+multikey-1,StreamingLLM postprefill,100.0,4.0,48,,,,-96.0,—
+multikey-1,SnapKV,100.0,100.0,0,,,,0.0,—
+multikey-1,Quest p8,100.0,100.0,0,,,,0.0,—
+multikey-1,Quest p16,100.0,100.0,0,,,,0.0,—
+multikey-2,Random KV Drop,98.0,2.0,48,,,,-96.0,—
+multikey-2,StreamingLLM postprefill,98.0,4.0,47,,,,-94.0,—
+multikey-2,SnapKV,98.0,54.0,22,,,,-44.0,—
+multikey-2,Quest p8,98.0,98.0,0,,,,0.0,—
+multikey-2,Quest p16,98.0,98.0,0,,,,0.0,—
+multikey-3,Random KV Drop,100.0,4.0,48,,,,-96.0,—
+multikey-3,StreamingLLM postprefill,100.0,6.0,47,,,,-94.0,—
+multikey-3,SnapKV,100.0,8.0,46,,,,-92.0,—
+multikey-3,Quest p8,100.0,96.0,2,,,,-4.0,—
+multikey-3,Quest p16,100.0,50.0,25,,,,-50.0,—
+multiquery,Random KV Drop,99.5,4.0,,0,50,0,-95.5,—
+multiquery,StreamingLLM postprefill,99.5,3.0,,0,50,0,-96.5,—
+multiquery,SnapKV,99.5,99.0,,0,1,49,-0.5,—
+multiquery,Quest p8,99.5,98.5,,0,2,48,-1.0,—
+multiquery,Quest p16,99.5,99.0,,0,1,49,-0.5,—
+multivalue,Random KV Drop,99.5,4.0,,0,50,0,-95.5,—
+multivalue,StreamingLLM postprefill,99.5,2.0,,0,50,0,-97.5,—
+multivalue,SnapKV,99.5,94.5,,0,10,40,-5.0,—
+multivalue,Quest p8,99.5,99.5,,1,1,48,0.0,—
+multivalue,Quest p16,99.5,99.0,,1,2,47,-0.5,—
+single-1,Random KV Drop,100.0,2.0,49,,,,-98.0,—
+single-1,StreamingLLM postprefill,100.0,6.0,47,,,,-94.0,—
+single-1,SnapKV,100.0,100.0,0,,,,0.0,—
+single-1,Quest p8,100.0,100.0,0,,,,0.0,—
+single-1,Quest p16,100.0,100.0,0,,,,0.0,—
+single-2,Random KV Drop,100.0,4.0,48,,,,-96.0,—
+single-2,StreamingLLM postprefill,100.0,6.0,47,,,,-94.0,—
+single-2,SnapKV,100.0,100.0,0,,,,0.0,—
+single-2,Quest p8,100.0,100.0,0,,,,0.0,—
+single-2,Quest p16,100.0,100.0,0,,,,0.0,—
+single-3,Random KV Drop,100.0,0.0,50,,,,-100.0,—
+single-3,StreamingLLM postprefill,100.0,0.0,50,,,,-100.0,—
+single-3,SnapKV,100.0,20.0,40,,,,-80.0,—
+single-3,Quest p8,100.0,100.0,0,,,,0.0,—
+single-3,Quest p16,100.0,100.0,0,,,,0.0,—

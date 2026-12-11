@@ -1,0 +1,340 @@
+asset,panel,category,series,id,value
+F1,Length profile,4K,FullKV,M00001,92.9208
+F1,Length profile,8K,FullKV,M00002,92.49
+F1,Length profile,16K,FullKV,M00003,93.0308
+F1,Length profile,32K,FullKV,M00004,91.3715
+F1,Length profile,64K,FullKV,M00005,90.3231
+F1,Length profile,128K,FullKV,M00006,84.4254
+F1,Length profile,4K,Random KV Drop,M00007,60.6308
+F1,Length profile,8K,Random KV Drop,M00008,37.4177
+F1,Length profile,16K,Random KV Drop,M00009,26.7485
+F1,Length profile,32K,Random KV Drop,M00010,17.2438
+F1,Length profile,64K,Random KV Drop,M00011,15.39
+F1,Length profile,128K,Random KV Drop,M00012,10.5054
+F1,Length profile,4K,StreamingLLM postprefill,M00013,64.8208
+F1,Length profile,8K,StreamingLLM postprefill,M00014,39.2792
+F1,Length profile,16K,StreamingLLM postprefill,M00015,27.2869
+F1,Length profile,32K,StreamingLLM postprefill,M00016,21.1
+F1,Length profile,64K,StreamingLLM postprefill,M00017,15.6977
+F1,Length profile,128K,StreamingLLM postprefill,M00018,11.3077
+F1,Length profile,4K,SnapKV,M00019,92.6462
+F1,Length profile,8K,SnapKV,M00020,87.9792
+F1,Length profile,16K,SnapKV,M00021,83.0977
+F1,Length profile,32K,SnapKV,M00022,77.2923
+F1,Length profile,64K,SnapKV,M00023,68.9254
+F1,Length profile,128K,SnapKV,M00024,59.3285
+F1,Length profile,4K,Quest p8,M00025,92.8177
+F1,Length profile,8K,Quest p8,M00026,92.1254
+F1,Length profile,16K,Quest p8,M00027,92.8254
+F1,Length profile,32K,Quest p8,M00028,90.2485
+F1,Length profile,64K,Quest p8,M00029,89.3331
+F1,Length profile,128K,Quest p8,M00030,79.9462
+F1,Length profile,4K,Quest p16,M00031,92.7823
+F1,Length profile,8K,Quest p16,M00032,91.9562
+F1,Length profile,16K,Quest p16,M00033,92.5923
+F1,Length profile,32K,Quest p16,M00034,89.9562
+F1,Length profile,64K,Quest p16,M00035,85.4823
+F1,Length profile,128K,Quest p16,M00036,75.1054
+F1,128K task grid,single-1,FullKV,M00037,100.0
+F1,128K task grid,single-2,FullKV,M00038,100.0
+F1,128K task grid,single-3,FullKV,M00039,100.0
+F1,128K task grid,multikey-1,FullKV,M00040,98.0
+F1,128K task grid,multikey-2,FullKV,M00041,96.0
+F1,128K task grid,multikey-3,FullKV,M00042,100.0
+F1,128K task grid,multivalue,FullKV,M00043,100.0
+F1,128K task grid,multiquery,FullKV,M00044,98.0
+F1,128K task grid,vt,FullKV,M00045,93.2
+F1,128K task grid,cwe,FullKV,M00046,31.0
+F1,128K task grid,fwe,FullKV,M00047,83.33
+F1,128K task grid,qa_1,FullKV,M00048,52.0
+F1,128K task grid,qa_2,FullKV,M00049,46.0
+F1,128K task grid,single-1,Random KV Drop,M00050,0.0
+F1,128K task grid,single-2,Random KV Drop,M00051,0.0
+F1,128K task grid,single-3,Random KV Drop,M00052,4.0
+F1,128K task grid,multikey-1,Random KV Drop,M00053,0.0
+F1,128K task grid,multikey-2,Random KV Drop,M00054,0.0
+F1,128K task grid,multikey-3,Random KV Drop,M00055,2.0
+F1,128K task grid,multivalue,Random KV Drop,M00056,1.5
+F1,128K task grid,multiquery,Random KV Drop,M00057,1.0
+F1,128K task grid,vt,Random KV Drop,M00058,2.0
+F1,128K task grid,cwe,Random KV Drop,M00059,5.4
+F1,128K task grid,fwe,Random KV Drop,M00060,74.67
+F1,128K task grid,qa_1,Random KV Drop,M00061,26.0
+F1,128K task grid,qa_2,Random KV Drop,M00062,20.0
+F1,128K task grid,single-1,StreamingLLM postprefill,M00063,2.0
+F1,128K task grid,single-2,StreamingLLM postprefill,M00064,4.0
+F1,128K task grid,single-3,StreamingLLM postprefill,M00065,0.0
+F1,128K task grid,multikey-1,StreamingLLM postprefill,M00066,2.0
+F1,128K task grid,multikey-2,StreamingLLM postprefill,M00067,0.0
+F1,128K task grid,multikey-3,StreamingLLM postprefill,M00068,0.0
+F1,128K task grid,multivalue,StreamingLLM postprefill,M00069,1.5
+F1,128K task grid,multiquery,StreamingLLM postprefill,M00070,2.5
+F1,128K task grid,vt,StreamingLLM postprefill,M00071,2.4
+F1,128K task grid,cwe,StreamingLLM postprefill,M00072,4.6
+F1,128K task grid,fwe,StreamingLLM postprefill,M00073,76.0
+F1,128K task grid,qa_1,StreamingLLM postprefill,M00074,22.0
+F1,128K task grid,qa_2,StreamingLLM postprefill,M00075,30.0
+F1,128K task grid,single-1,SnapKV,M00076,100.0
+F1,128K task grid,single-2,SnapKV,M00077,98.0
+F1,128K task grid,single-3,SnapKV,M00078,4.0
+F1,128K task grid,multikey-1,SnapKV,M00079,98.0
+F1,128K task grid,multikey-2,SnapKV,M00080,30.0
+F1,128K task grid,multikey-3,SnapKV,M00081,4.0
+F1,128K task grid,multivalue,SnapKV,M00082,77.0
+F1,128K task grid,multiquery,SnapKV,M00083,96.0
+F1,128K task grid,vt,SnapKV,M00084,95.2
+F1,128K task grid,cwe,SnapKV,M00085,10.4
+F1,128K task grid,fwe,SnapKV,M00086,62.67
+F1,128K task grid,qa_1,SnapKV,M00087,48.0
+F1,128K task grid,qa_2,SnapKV,M00088,48.0
+F1,128K task grid,single-1,Quest p8,M00089,100.0
+F1,128K task grid,single-2,Quest p8,M00090,100.0
+F1,128K task grid,single-3,Quest p8,M00091,100.0
+F1,128K task grid,multikey-1,Quest p8,M00092,98.0
+F1,128K task grid,multikey-2,Quest p8,M00093,94.0
+F1,128K task grid,multikey-3,Quest p8,M00094,48.0
+F1,128K task grid,multivalue,Quest p8,M00095,100.0
+F1,128K task grid,multiquery,Quest p8,M00096,98.5
+F1,128K task grid,vt,Quest p8,M00097,94.0
+F1,128K task grid,cwe,Quest p8,M00098,32.8
+F1,128K task grid,fwe,Quest p8,M00099,74.0
+F1,128K task grid,qa_1,Quest p8,M00100,50.0
+F1,128K task grid,qa_2,Quest p8,M00101,50.0
+F1,128K task grid,single-1,Quest p16,M00102,100.0
+F1,128K task grid,single-2,Quest p16,M00103,100.0
+F1,128K task grid,single-3,Quest p16,M00104,100.0
+F1,128K task grid,multikey-1,Quest p16,M00105,98.0
+F1,128K task grid,multikey-2,Quest p16,M00106,92.0
+F1,128K task grid,multikey-3,Quest p16,M00107,8.0
+F1,128K task grid,multivalue,Quest p16,M00108,97.0
+F1,128K task grid,multiquery,Quest p16,M00109,96.5
+F1,128K task grid,vt,Quest p16,M00110,93.2
+F1,128K task grid,cwe,Quest p16,M00111,21.0
+F1,128K task grid,fwe,Quest p16,M00112,78.67
+F1,128K task grid,qa_1,Quest p16,M00113,52.0
+F1,128K task grid,qa_2,Quest p16,M00114,40.0
+F2,Multikey-2 score,Correct,Dev,M00115,28.0
+F2,Error composition,Dev Correct,Assigned donor,M00116,0
+F2,Error composition,Dev Correct,Other needle,M00117,0
+F2,Error composition,Dev Correct,Absent number,M00118,31
+F2,Error composition,Dev Correct,No full number,M00119,5
+F2,Multikey-2 score,Blind,Dev,M00120,0.0
+F2,Error composition,Dev Blind,Assigned donor,M00121,1
+F2,Error composition,Dev Blind,Other needle,M00122,3
+F2,Error composition,Dev Blind,Absent number,M00123,45
+F2,Error composition,Dev Blind,No full number,M00124,1
+F2,Multikey-2 score,Mismatched,Dev,M00125,0.0
+F2,Error composition,Dev Mismatched,Assigned donor,M00126,2
+F2,Error composition,Dev Mismatched,Other needle,M00127,2
+F2,Error composition,Dev Mismatched,Absent number,M00128,43
+F2,Error composition,Dev Mismatched,No full number,M00129,3
+F2,Multikey-2 score,Correct,Conf,M00130,26.0
+F2,Error composition,Conf Correct,Assigned donor,M00131,0
+F2,Error composition,Conf Correct,Other needle,M00132,1
+F2,Error composition,Conf Correct,Absent number,M00133,93
+F2,Error composition,Conf Correct,No full number,M00134,17
+F2,Multikey-2 score,Blind,Conf,M00135,0.0
+F2,Error composition,Conf Blind,Assigned donor,M00136,2
+F2,Error composition,Conf Blind,Other needle,M00137,6
+F2,Error composition,Conf Blind,Absent number,M00138,128
+F2,Error composition,Conf Blind,No full number,M00139,14
+F2,Multikey-2 score,Mismatched,Conf,M00140,0.0
+F2,Error composition,Conf Mismatched,Assigned donor,M00141,4
+F2,Error composition,Conf Mismatched,Other needle,M00142,3
+F2,Error composition,Conf Mismatched,Absent number,M00143,137
+F2,Error composition,Conf Mismatched,No full number,M00144,6
+F2,Transfer and contrast,cwe,Correct,M00145,10.0
+F2,Transfer and contrast,qa_1,Correct,M00146,44.0
+F2,Transfer and contrast,cwe,Blind,M00147,4.2
+F2,Transfer and contrast,qa_1,Blind,M00148,28.0
+F3,Selection frequency,single-3,Snap Correct,M00149,2.0
+F3,single-3 visibility,Snap Correct,First,M00150,2.828125
+F3,single-3 visibility,Snap Correct,Across,M00151,2.828124999999999
+F3,Selection frequency,single-3,Quest frozen,M00152,4.0
+F3,single-3 visibility,Quest frozen,First,M00153,2.391544117647059
+F3,single-3 visibility,Quest frozen,Across,M00154,2.391544117647059
+F3,Selection frequency,single-3,Quest dynamic,M00155,100.0
+F3,single-3 visibility,Quest dynamic,First,M00156,2.391544117647059
+F3,single-3 visibility,Quest dynamic,Across,M00157,7.524146605006229
+F3,Selection frequency,multikey-2,Snap Correct,M00158,28.0
+F3,Selection frequency,multikey-2,Quest frozen,M00159,38.0
+F3,Selection frequency,multikey-2,Quest dynamic,M00160,94.0
+F3,Selection frequency,multikey-3,Snap Correct,M00161,2.0
+F3,Selection frequency,multikey-3,Quest frozen,M00162,0.0
+F3,Selection frequency,multikey-3,Quest dynamic,M00163,46.0
+F3,Selection frequency,multivalue,Snap Correct,M00164,77.5
+F3,multivalue visibility,Snap Correct,First,M00165,22.423177083333336
+F3,multivalue visibility,Snap Correct,Across,M00166,22.423177083333336
+F3,Selection frequency,multivalue,Quest frozen,M00167,38.833333333333336
+F3,multivalue visibility,Quest frozen,First,M00168,15.395833333333334
+F3,multivalue visibility,Quest frozen,Across,M00169,15.395833333333334
+F3,Selection frequency,multivalue,Quest dynamic,M00170,99.66666666666667
+F3,multivalue visibility,Quest dynamic,First,M00171,15.395833333333334
+F3,multivalue visibility,Quest dynamic,Across,M00172,16.964817321401142
+F3,Selection frequency,qa_1,Snap Correct,M00173,44.0
+F3,Selection frequency,qa_1,Quest frozen,M00174,48.0
+F3,Selection frequency,qa_1,Quest dynamic,M00175,48.0
+F4,Official score,multikey-3 / dev,p8,M00176,46.0
+F4,Distractor exposure,multikey-3 / dev,p8,M00177,40.188900545471355
+F4,Official score,multikey-3 / dev,p16,M00178,10.0
+F4,Distractor exposure,multikey-3 / dev,p16,M00179,51.13062194117888
+F4,Official score,multikey-3 / conf,p8,M00180,51.333333333333336
+F4,Distractor exposure,multikey-3 / conf,p8,M00181,40.340764850624836
+F4,Official score,multikey-3 / conf,p16,M00182,6.0
+F4,Distractor exposure,multikey-3 / conf,p16,M00183,51.16335993104774
+F4,Official score,single-3 / dev,p8,M00184,100.0
+F4,Distractor exposure,single-3 / dev,p8,M00185,0.0
+F4,Official score,single-3 / dev,p16,M00186,100.0
+F4,Distractor exposure,single-3 / dev,p16,M00187,0.0
+F5,Official score,qa_1,Original,M00188,44.0
+F5,qa_1 errors,Original,Free text,M00189,22
+F5,qa_1 errors,Original,Phrase in docs,M00190,5
+F5,qa_1 errors,Original,Absent phrase,M00191,1
+F5,qa_1 errors,Original,Non-answer,M00192,0
+F5,Official score,qa_1,Gold + Snap + prefix,M00193,52.0
+F5,qa_1 errors,Gold + Snap + prefix,Free text,M00194,20
+F5,qa_1 errors,Gold + Snap + prefix,Phrase in docs,M00195,3
+F5,qa_1 errors,Gold + Snap + prefix,Absent phrase,M00196,1
+F5,qa_1 errors,Gold + Snap + prefix,Non-answer,M00197,0
+F5,Official score,qa_1,Gold + Random,M00198,72.0
+F5,qa_1 errors,Gold + Random,Free text,M00199,11
+F5,qa_1 errors,Gold + Random,Phrase in docs,M00200,3
+F5,qa_1 errors,Gold + Random,Absent phrase,M00201,0
+F5,qa_1 errors,Gold + Random,Non-answer,M00202,0
+F5,Official score,qa_1,Gold only,M00203,72.0
+F5,qa_1 errors,Gold only,Free text,M00204,10
+F5,qa_1 errors,Gold only,Phrase in docs,M00205,3
+F5,qa_1 errors,Gold only,Absent phrase,M00206,1
+F5,qa_1 errors,Gold only,Non-answer,M00207,0
+F5,Official score,multikey-3,Original,M00208,2.0
+F5,multikey-3 errors,Original,Distractor UUID,M00209,0
+F5,multikey-3 errors,Original,True prefix,M00210,7
+F5,multikey-3 errors,Original,Repetition,M00211,38
+F5,multikey-3 errors,Original,Other,M00212,4
+F5,Official score,multikey-3,Gold + Snap + prefix,M00213,66.0
+F5,multikey-3 errors,Gold + Snap + prefix,Distractor UUID,M00214,0
+F5,multikey-3 errors,Gold + Snap + prefix,True prefix,M00215,0
+F5,multikey-3 errors,Gold + Snap + prefix,Repetition,M00216,14
+F5,multikey-3 errors,Gold + Snap + prefix,Other,M00217,3
+F5,Official score,multikey-3,Gold + Random,M00218,90.0
+F5,multikey-3 errors,Gold + Random,Distractor UUID,M00219,0
+F5,multikey-3 errors,Gold + Random,True prefix,M00220,0
+F5,multikey-3 errors,Gold + Random,Repetition,M00221,2
+F5,multikey-3 errors,Gold + Random,Other,M00222,3
+F5,Official score,multikey-3,Gold only,M00223,80.0
+F5,multikey-3 errors,Gold only,Distractor UUID,M00224,0
+F5,multikey-3 errors,Gold only,True prefix,M00225,1
+F5,multikey-3 errors,Gold only,Repetition,M00226,0
+F5,multikey-3 errors,Gold only,Other,M00227,9
+case-A-steps,Complete target,0,Original,M01663,1.5625
+case-A-steps,Complete target,1,Original,M01664,1.5625
+case-A-steps,Complete target,2,Original,M01665,1.5625
+case-A-steps,Complete target,3,Original,M01666,1.5625
+case-A-steps,Complete target,4,Original,M01667,1.5625
+case-A-steps,Complete target,5,Original,M01668,1.5625
+case-A-steps,Complete target,6,Original,M01669,1.5625
+case-A-steps,Complete target,7,Original,M01670,1.5625
+case-A-steps,Complete target,8,Original,M01671,1.5625
+case-A-steps,Complete target,9,Original,M01672,1.5625
+case-A-steps,Complete target,10,Original,M01673,1.5625
+case-A-steps,Complete target,11,Original,M01674,1.5625
+case-A-steps,Complete target,12,Original,M01675,1.5625
+case-A-steps,Complete target,13,Original,M01676,1.5625
+case-A-steps,Complete target,14,Original,M01677,1.5625
+case-A-steps,Complete target,15,Original,M01678,1.5625
+case-A-steps,Complete target,16,Original,M01679,1.5625
+case-A-steps,Complete target,17,Original,M01680,1.5625
+case-A-steps,Complete target,18,Original,M01681,1.5625
+case-A-steps,Complete target,19,Original,M01682,1.5625
+case-A-steps,Complete target,20,Original,M01683,1.5625
+case-A-steps,Complete target,21,Original,M01684,1.5625
+case-A-steps,Complete target,22,Original,M01685,1.5625
+case-A-steps,Complete target,23,Original,M01686,1.5625
+case-A-steps,Complete target,24,Original,M01687,1.5625
+case-A-steps,Complete target,25,Original,M01688,1.5625
+case-A-steps,Complete target,26,Original,M01689,1.5625
+case-A-steps,Complete target,27,Original,M01690,1.5625
+case-A-steps,Complete target,28,Original,M01691,1.5625
+case-A-steps,Complete target,29,Original,M01692,1.5625
+case-A-steps,Complete target,30,Original,M01693,1.5625
+case-A-steps,Complete target,31,Original,M01694,1.5625
+case-A-steps,Complete target,32,Original,M01695,1.5625
+case-A-steps,Complete target,33,Original,M01696,1.5625
+case-A-steps,Complete target,34,Original,M01697,1.5625
+case-A-steps,Complete target,35,Original,M01698,1.5625
+case-A-steps,Complete target,36,Original,M01699,1.5625
+case-A-steps,Complete target,37,Original,M01700,1.5625
+case-A-steps,Complete target,38,Original,M01701,1.5625
+case-A-steps,Complete target,0,Quest frozen,M01702,3.5845588235294117
+case-A-steps,Complete target,1,Quest frozen,M01703,3.5845588235294117
+case-A-steps,Complete target,2,Quest frozen,M01704,3.5845588235294117
+case-A-steps,Complete target,3,Quest frozen,M01705,3.5845588235294117
+case-A-steps,Complete target,4,Quest frozen,M01706,3.5845588235294117
+case-A-steps,Complete target,5,Quest frozen,M01707,3.5845588235294117
+case-A-steps,Complete target,6,Quest frozen,M01708,3.5845588235294117
+case-A-steps,Complete target,7,Quest frozen,M01709,3.5845588235294117
+case-A-steps,Complete target,8,Quest frozen,M01710,3.5845588235294117
+case-A-steps,Complete target,9,Quest frozen,M01711,3.5845588235294117
+case-A-steps,Complete target,10,Quest frozen,M01712,3.5845588235294117
+case-A-steps,Complete target,11,Quest frozen,M01713,3.5845588235294117
+case-A-steps,Complete target,12,Quest frozen,M01714,3.5845588235294117
+case-A-steps,Complete target,13,Quest frozen,M01715,3.5845588235294117
+case-A-steps,Complete target,14,Quest frozen,M01716,3.5845588235294117
+case-A-steps,Complete target,15,Quest frozen,M01717,3.5845588235294117
+case-A-steps,Complete target,16,Quest frozen,M01718,3.5845588235294117
+case-A-steps,Complete target,17,Quest frozen,M01719,3.5845588235294117
+case-A-steps,Complete target,18,Quest frozen,M01720,3.5845588235294117
+case-A-steps,Complete target,19,Quest frozen,M01721,3.5845588235294117
+case-A-steps,Complete target,20,Quest frozen,M01722,3.5845588235294117
+case-A-steps,Complete target,21,Quest frozen,M01723,3.5845588235294117
+case-A-steps,Complete target,22,Quest frozen,M01724,3.5845588235294117
+case-A-steps,Complete target,23,Quest frozen,M01725,3.5845588235294117
+case-A-steps,Complete target,24,Quest frozen,M01726,3.5845588235294117
+case-A-steps,Complete target,25,Quest frozen,M01727,3.5845588235294117
+case-A-steps,Complete target,26,Quest frozen,M01728,3.5845588235294117
+case-A-steps,Complete target,27,Quest frozen,M01729,3.5845588235294117
+case-A-steps,Complete target,28,Quest frozen,M01730,3.5845588235294117
+case-A-steps,Complete target,29,Quest frozen,M01731,3.5845588235294117
+case-A-steps,Complete target,30,Quest frozen,M01732,3.5845588235294117
+case-A-steps,Complete target,31,Quest frozen,M01733,3.5845588235294117
+case-A-steps,Complete target,32,Quest frozen,M01734,3.5845588235294117
+case-A-steps,Complete target,33,Quest frozen,M01735,3.5845588235294117
+case-A-steps,Complete target,34,Quest frozen,M01736,3.5845588235294117
+case-A-steps,Complete target,35,Quest frozen,M01737,3.5845588235294117
+case-A-steps,Complete target,36,Quest frozen,M01738,3.5845588235294117
+case-A-steps,Complete target,0,Quest dynamic,M01739,3.5845588235294117
+case-A-steps,Complete target,1,Quest dynamic,M01740,8.272058823529411
+case-A-steps,Complete target,2,Quest dynamic,M01741,12.040441176470589
+case-A-steps,Complete target,3,Quest dynamic,M01742,12.959558823529413
+case-A-steps,Complete target,4,Quest dynamic,M01743,9.099264705882353
+case-A-steps,Complete target,5,Quest dynamic,M01744,17.463235294117645
+case-A-steps,Complete target,6,Quest dynamic,M01745,13.511029411764705
+case-A-steps,Complete target,7,Quest dynamic,M01746,19.11764705882353
+case-A-steps,Complete target,8,Quest dynamic,M01747,14.154411764705882
+case-A-steps,Complete target,9,Quest dynamic,M01748,19.11764705882353
+case-A-steps,Complete target,10,Quest dynamic,M01749,17.1875
+case-A-steps,Complete target,11,Quest dynamic,M01750,14.246323529411764
+case-A-steps,Complete target,12,Quest dynamic,M01751,8.180147058823529
+case-A-steps,Complete target,13,Quest dynamic,M01752,10.018382352941178
+case-A-steps,Complete target,14,Quest dynamic,M01753,9.099264705882353
+case-A-steps,Complete target,15,Quest dynamic,M01754,9.283088235294118
+case-A-steps,Complete target,16,Quest dynamic,M01755,10.569852941176471
+case-A-steps,Complete target,17,Quest dynamic,M01756,12.132352941176471
+case-A-steps,Complete target,18,Quest dynamic,M01757,14.246323529411764
+case-A-steps,Complete target,19,Quest dynamic,M01758,14.154411764705882
+case-A-steps,Complete target,20,Quest dynamic,M01759,14.522058823529413
+case-A-steps,Complete target,21,Quest dynamic,M01760,10.386029411764707
+case-A-steps,Complete target,22,Quest dynamic,M01761,15.441176470588236
+case-A-steps,Complete target,23,Quest dynamic,M01762,13.32720588235294
+case-A-steps,Complete target,24,Quest dynamic,M01763,7.6286764705882355
+case-A-steps,Complete target,25,Quest dynamic,M01764,12.867647058823529
+case-A-steps,Complete target,26,Quest dynamic,M01765,11.029411764705882
+case-A-steps,Complete target,27,Quest dynamic,M01766,13.051470588235295
+case-A-steps,Complete target,28,Quest dynamic,M01767,7.352941176470589
+case-A-steps,Complete target,29,Quest dynamic,M01768,12.591911764705882
+case-A-steps,Complete target,30,Quest dynamic,M01769,11.67279411764706
+case-A-steps,Complete target,31,Quest dynamic,M01770,11.856617647058822
+case-A-steps,Complete target,32,Quest dynamic,M01771,10.294117647058822
+case-A-steps,Complete target,33,Quest dynamic,M01772,4.136029411764706
+case-A-steps,Complete target,34,Quest dynamic,M01773,1.2867647058823528
+case-A-steps,Complete target,35,Quest dynamic,M01774,0.09191176470588235

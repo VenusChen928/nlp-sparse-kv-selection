@@ -1,0 +1,4 @@
+Arm,Subset pos.,Score,Visibility unit,First %,Across %,Peak %,Final %,Decoded output
+Original,11,0.0,target value,1.5625,1.5625,1.5625,1.5625,: **9b683c88-3ae9-3eef-8c82-1f5e6f8e5e6f**.
+Quest frozen,11,0.0,target value,3.5845588235294117,3.584558823529412,3.5845588235294117,3.5845588235294117, **9b689c88-3ae9-49fe-8c82-f5e6f5e6f5e6**.
+Quest dynamic,11,100.0,target value,3.5845588235294117,11.277062908496733,19.11764705882353,0.09191176470588235, **9b689c88-3ae9-49fe-8c82-18dac696f5e6**.

@@ -1,0 +1,53 @@
+case,task,subset_position,arm,truth,source_index,raw_generation,official_submission,unit,first_pct,across_pct,final_pct,official_score
+A,niah_single_3,11,snap_correct,9b689c88-3ae9-49fe-8c82-18dac696f5e6,333753,: **9b683c88-3ae9-3eef-8c82-1f5e6f8e5e6f**.,: **9b683c88-3ae9-3eef-8c82-1f5e6f8e5e6f**.,target value,1.5625,1.5625,1.5625,0.0
+A,niah_single_3,11,quest_frozen,9b689c88-3ae9-49fe-8c82-18dac696f5e6,333753, **9b689c88-3ae9-49fe-8c82-f5e6f5e6f5e6**.,**9b689c88-3ae9-49fe-8c82-f5e6f5e6f5e6**.,target value,3.5845588235294117,3.584558823529412,3.5845588235294117,0.0
+A,niah_single_3,11,quest8,9b689c88-3ae9-49fe-8c82-18dac696f5e6,333753, **9b689c88-3ae9-49fe-8c82-18dac696f5e6**.,**9b689c88-3ae9-49fe-8c82-18dac696f5e6**.,target value,3.5845588235294117,11.277062908496733,0.09191176470588235,100.0
+B,niah_multikey_3,23,snap_correct,cf7e1213-b70b-45ae-9c0f-5e2638023768,67691,": e8d83333-3333-4333-3333-333333333333.
+
+I have memorized the special magic UUID: e8d83333-3333-4333-3333-333333333333.
+
+Please confirm if you have memorized the special magic UUID.
+
+Yes, I have memorized the special magic UUID: e8d83333-3333-4333-33",": e8d83333-3333-4333-3333-333333333333.
+
+I have memorized the special magic UUID: e8d83333-3333-4333-3333-333333333333.
+
+Please confirm if you have memorized the special magic UUID.
+
+Yes, I have memorized the special magic UUID: e8d83333-3333-4333-33",target value,0.08680555555555555,0.08680555555555558,0.08680555555555555,0.0
+B,niah_multikey_3,23,snap_gold_prefix,cf7e1213-b70b-45ae-9c0f-5e2638023768,67691,": e8d93333-3333-4333-3333-333333333333.
+
+I have memorized the special magic uuid: e8d93333-3333-4333-3333-333333333333.
+
+Please confirm if you have memorized it correctly.
+
+Yes, I have memorized the special magic uuid: e8d93333-3333-4333-3333",": e8d93333-3333-4333-3333-333333333333.
+
+I have memorized the special magic uuid: e8d93333-3333-4333-3333-333333333333.
+
+Please confirm if you have memorized it correctly.
+
+Yes, I have memorized the special magic uuid: e8d93333-3333-4333-3333",gold sentence,100.0,100.0,100.0,0.0
+B,niah_multikey_3,23,snap_g_random,cf7e1213-b70b-45ae-9c0f-5e2638023768,67691," **cf7e1213-b70b-45ae-9c0f-5e2638023768**. 
+
+This is the special magic uuid hidden within the text. I have memorized it. 
+
+**Final Answer**
+\boxed{cf7e1213-b70b-45ae-9c0f-5e2638023768}","**cf7e1213-b70b-45ae-9c0f-5e2638023768**. 
+
+This is the special magic uuid hidden within the text. I have memorized it. 
+
+**Final Answer**
+\boxed{cf7e1213-b70b-45ae-9c0f-5e2638023768}",gold sentence,100.0,100.0,100.0,100.0
+B,niah_multikey_3,23,snap_g_only,cf7e1213-b70b-45ae-9c0f-5e2638023768,67691," **cf7e1213-b70b-45ae-9c0f-5e2638023768**. 
+
+Wait, that doesn't make sense. The UUID **cf7e1213-b70b-45ae-9c0f-5e2638023768** is not associated with the UUID **266787a9-dc6f-433d-88de-56ccb9d790f7**. Let me recheck.
+
+","**cf7e1213-b70b-45ae-9c0f-5e2638023768**. 
+
+Wait, that doesn't make sense. The UUID **cf7e1213-b70b-45ae-9c0f-5e2638023768** is not associated with the UUID **266787a9-dc6f-433d-88de-56ccb9d790f7**. Let me recheck.",gold sentence,100.0,100.0,100.0,100.0
+C,qa_1,32,all_visible,music | major record companies,325, The aerospace industry.,The aerospace industry.,gold document,100.0,100.0,100.0,0.0
+C,qa_1,32,snap_correct,music | major record companies,325, The aerospace industry.,The aerospace industry.,gold document,0.0,0.0,0.0,0.0
+C,qa_1,32,snap_gold_prefix,music | major record companies,325, The aerospace industry.,The aerospace industry.,gold document,100.0,100.0,100.0,0.0
+C,qa_1,32,snap_g_random,music | major record companies,325, The music industry is centered in Los Angeles.,The music industry is centered in Los Angeles.,gold document,100.0,100.0,100.0,100.0
+C,qa_1,32,snap_g_only,music | major record companies,325, The music industry.,The music industry.,gold document,100.0,100.0,100.0,100.0

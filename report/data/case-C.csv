@@ -1,0 +1,6 @@
+Arm,Subset pos.,Score,Visibility unit,First %,Across %,Peak %,Final %,Decoded output
+FullKV,32,0.0,gold document,100.0,100.0,100.0,100.0, The aerospace industry.
+Original,32,0.0,gold document,0.0,0.0,0.0,0.0, The aerospace industry.
+Gold + Snap + prefix,32,0.0,gold document,100.0,100.0,100.0,100.0, The aerospace industry.
+Gold + Random,32,100.0,gold document,100.0,100.0,100.0,100.0, The music industry is centered in Los Angeles.
+Gold only,32,100.0,gold document,100.0,100.0,100.0,100.0, The music industry.

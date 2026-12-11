@@ -1,0 +1,30 @@
+Task,Method or oracle,FullKV protocol,FullKV,Method score,Method-only wrong,Higher,Lower,Tied,Mean Δ
+qa_1,Random KV Drop,native FullKV,52.0,26.0,15,,,,-26.0
+qa_1,StreamingLLM postprefill,native FullKV,52.0,22.0,16,,,,-30.0
+qa_1,SnapKV,native FullKV,52.0,48.0,2,,,,-4.0
+qa_1,Quest p8,native FullKV,52.0,50.0,1,,,,-2.0
+qa_1,Quest p16,native FullKV,52.0,52.0,2,,,,0.0
+qa_1,gold answer only,all-visible replay,50.0,92.0,0,,,,42.0
+qa_1,gold inplace mask,all-visible replay,50.0,72.0,1,,,,22.0
+qa_1,gold token reprefill,all-visible replay,50.0,90.0,1,,,,40.0
+qa_2,Random KV Drop,native FullKV,46.0,20.0,14,,,,-26.0
+qa_2,StreamingLLM postprefill,native FullKV,46.0,30.0,9,,,,-16.0
+qa_2,SnapKV,native FullKV,46.0,48.0,2,,,,2.0
+qa_2,Quest p8,native FullKV,46.0,50.0,1,,,,4.0
+qa_2,Quest p16,native FullKV,46.0,40.0,5,,,,-6.0
+qa_2,gold answer only,native FullKV,46.0,80.0,1,,,,34.0
+qa_2,gold inplace mask,native FullKV,46.0,60.0,0,,,,14.0
+qa_2,gold token reprefill,native FullKV,46.0,80.0,1,,,,34.0
+cwe,Random KV Drop,native FullKV,31.0,5.4,,3,38,9,-25.6
+cwe,StreamingLLM postprefill,native FullKV,31.0,4.6,,1,41,8,-26.4
+cwe,SnapKV,native FullKV,31.0,10.4,,4,33,13,-20.6
+cwe,Quest p8,native FullKV,31.0,32.8,,16,20,14,1.8
+cwe,Quest p16,native FullKV,31.0,21.0,,9,28,13,-10.0
+cwe,gold answer only,all-visible replay,31.0,100.0,,50,0,0,69.0
+cwe,gold inplace mask,all-visible replay,31.0,66.6,,43,4,3,35.6
+cwe,gold token reprefill,all-visible replay,31.0,99.8,,50,0,0,68.8
+fwe,Random KV Drop,native FullKV,83.335,74.67,,6,18,26,-8.666199999999998
+fwe,StreamingLLM postprefill,native FullKV,83.335,76.0,,3,14,33,-7.3325999999999985
+fwe,SnapKV,native FullKV,83.335,62.67,,1,25,24,-20.6664
+fwe,Quest p8,native FullKV,83.335,74.0,,1,14,35,-9.3326
+fwe,Quest p16,native FullKV,83.335,78.67,,3,10,37,-4.666199999999999
