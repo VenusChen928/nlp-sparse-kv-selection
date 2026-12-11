@@ -1,0 +1,15 @@
+task,arm,category,count
+niah_multikey_3,g_snap,repeated output,36
+niah_multikey_3,g_snap,true value prefix,6
+niah_multikey_3,snap_g_only,other,9
+niah_multikey_3,snap_g_only,true value prefix,1
+niah_multikey_3,snap_g_random,other,3
+niah_multikey_3,snap_g_random,repeated output,2
+qa_1,g_snap,explicit non-answer,1
+qa_1,g_snap,free text misses the official QA references; no unique extractive value assigned,26
+qa_1,g_snap,standalone QA phrase absent verbatim after normalization,3
+qa_1,snap_g_only,free text misses the official QA references; no unique extractive value assigned,10
+qa_1,snap_g_only,standalone QA phrase absent verbatim after normalization,1
+qa_1,snap_g_only,standalone phrase occurs in a document but misses accepted references,3
+qa_1,snap_g_random,free text misses the official QA references; no unique extractive value assigned,11
+qa_1,snap_g_random,standalone phrase occurs in a document but misses accepted references,3

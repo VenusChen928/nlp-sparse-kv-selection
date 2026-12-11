@@ -10,7 +10,7 @@ We compared FullKV, Random KV Drop, post-prefill StreamingLLM, SnapKV and two Qu
 
 All five prespecified 128K comparisons passed Holm correction on the 150-item-per-task confirmation split. The two exploratory E5 development studies measured how often errors remained with a complete target document or needle sentence visible. [Confirmation and development follow-up report](results/matched_confirmation/REPORT.md)
 
-The final post hoc round uses development data to compare fixed and refreshed selections, the context surrounding restored evidence, and full attention in the first two layers. [Experiment matrix and CPU visibility audit](results/posthoc/README.md)
+The final post hoc round compared fixed and refreshed selections, the context surrounding restored evidence, and full attention in the first two layers on development data. [Exploratory results and paired tests](results/posthoc/REPORT.md) · [Experiment matrix and CPU visibility audit](results/posthoc/README.md)
 
 | Research question | Evidence from native baselines or historical diagnostics at 128K | Matched replay comparison |
 |---|---|---|

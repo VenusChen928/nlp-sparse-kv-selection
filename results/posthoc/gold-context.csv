@@ -1,0 +1,7 @@
+task,arm,score,first_full_sparse_pct,step_mean_full_sparse_pct,first_full_all_pct,step_mean_full_all_pct,mean_non_gold_prompt_tokens
+qa_1,snap_g_only,72.0,100.0,100.0,100.0,100.0,63.0
+qa_1,snap_g_random,72.0,100.0,100.0,100.0,100.0,1800.18
+qa_1,g_snap,40.0,100.0,100.0,100.0,100.0,1800.18
+niah_multikey_3,snap_g_only,80.0,100.0,100.0,100.0,100.0,62.0
+niah_multikey_3,snap_g_random,90.0,100.0,100.0,100.0,100.0,1844.28
+niah_multikey_3,g_snap,16.0,100.0,100.0,100.0,100.0,1844.28
