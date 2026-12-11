@@ -1,0 +1,41 @@
+[
+  {
+    "task": "niah_multikey_3",
+    "split": "RULER_50_development",
+    "n": 50,
+    "original_prompt_hashes_matched": 50,
+    "prefix_lengths": [
+      30
+    ],
+    "target_tokens_min": 26,
+    "target_tokens_max": 35,
+    "items_with_distractor_overlap": 0,
+    "max_addable_distractor_ids": 0,
+    "upper_bound_on_reintroduced_distractor_slots": 0
+  },
+  {
+    "task": "qa_1",
+    "split": "RULER_50_development",
+    "n": 50,
+    "original_prompt_hashes_matched": 50,
+    "prefix_lengths": [
+      31
+    ],
+    "target_tokens_min": 39,
+    "target_tokens_max": 404,
+    "items_with_distractor_overlap": 50,
+    "max_addable_distractor_ids": 1,
+    "upper_bound_on_reintroduced_distractor_slots": 57600
+  },
+  {
+    "task": "niah_multikey_3",
+    "split": "RULER_fixed150_confirmation",
+    "n": 150,
+    "original_prompt_hashes_matched": 150,
+    "prefix_lengths": [
+      30
+    ],
+    "target_tokens_min": 26,
+    "target_tokens_max": 36
+  }
+]
