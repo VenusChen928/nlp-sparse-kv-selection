@@ -1,6 +1,12 @@
 figure,panel,row,series,role,value,id
 design,quota,Replay prompt quota,positions,value,1920.0,M00600
 design,quota,Replay generated reserve,positions,value,128.0,M00607
+primary_effects,sample,split,D,value,50.0,M00228
+primary_effects,sample,split,C,value,150.0,M00237
+rq1_signal,sample,split,D,value,50.0,M00228
+rq1_signal,sample,split,C,value,150.0,M00237
+rq3_evidence,sample,split,D,value,50.0,M00228
+rq3_evidence,sample,split,C,value,150.0,M00237
 native,macro,4K,FullKV,value,92.9208,M00001
 native,macro,4K,FullKV,low,91.49767615384616,Pa8dd9818c10b
 native,macro,4K,FullKV,high,94.28248384615385,P94d6e34d27a8

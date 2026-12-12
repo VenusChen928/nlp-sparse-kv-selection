@@ -1,4 +1,6 @@
 figure,panel,row,series,role,value,id
+rq1_signal,sample,split,D,value,50.0,M00228
+rq1_signal,sample,split,C,value,150.0,M00237
 rq1_signal,score,Correct,Dev,value,28.0,M00115
 rq1_signal,score,Correct,Dev,low,17.47401435768036,P37805fb0ca82
 rq1_signal,score,Correct,Dev,high,41.66538714598967,Pc3ea105b82c2

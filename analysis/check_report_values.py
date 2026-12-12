@@ -53,3 +53,21 @@ def check(book):
             disp="Snap Correct" if a=="snap_correct" else label(a)
             equal(("F3","Selection frequency",task(r["task"]),disp),r[a])
     assert len([r for r in book.plots if r["asset"]=="F1"])==36+78
+
+
+if __name__ == "__main__":
+    import argparse
+    from pathlib import Path
+    from types import SimpleNamespace
+    from report_inputs import ROOT, csvread
+    from report_book import Book
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--report",type=Path,default=ROOT/"report")
+    report=p.parse_args().report.resolve()
+    numbers=csvread(report/"numbers.csv")
+    check(SimpleNamespace(plots=csvread(report/"data/figure-data.csv"),numbers=[
+        dict(r,n=int(r["n"]) if r["n"].isdigit() else r["n"]) for r in numbers],data=report/"data"))
+    book=Book(report,None)
+    book.tables=csvread(book.data/"tables.csv")
+    book.verify()
+    print(f"Verified matched comparisons and {len(numbers)} ledger entries.")

@@ -8,7 +8,6 @@ from report_inputs import DEV, CONF, REPLAY, NATIVE, CORRECTION, QA_CERTIFICATES
 from report_panels import panels, pair_tables, cases
 from report_tables import appendices, resources, family_tables
 from check_report_values import check
-from build_claims import write as write_claims
 from verify_ruler_baselines import verify as verify_native
 
 
@@ -16,6 +15,8 @@ def main():
     p=argparse.ArgumentParser()
     p.add_argument("--runs",type=Path,required=True)
     p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--defer-paper-bindings",action="store_true",
+                   help="Let the audit renderer verify its original ledger before adding the paper exhibits.")
     a=p.parse_args()
     verify_native()
     data=Inputs(a.runs.resolve())
@@ -60,9 +61,9 @@ def main():
             book.reference(f"QA-1 filler pool / {pool} / {endpoint}",value,50,DEV,REPLAY,QA_CERTIFICATES,"eligible positions")
     check(book)
     book.finish()
-    from paper_ledger import extend
-    extend(book.out)
-    print(f"Bound {write_claims(book.out)} factual claims to the verified ledger.", flush=True)
+    if not a.defer_paper_bindings:
+        from paper_ledger import publish
+        publish(book.out)
     print(f"Verified {len(book.numbers)} ledger entries across displays and reference lookups.",flush=True)
 
 

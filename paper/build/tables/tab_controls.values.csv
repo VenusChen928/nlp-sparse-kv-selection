@@ -1,4 +1,8 @@
 id,value,meaning
+Pa559eb1de3ff,2.0,rq2_timing | score | single-3 | Snap dense | value
+M00228,50,E1a Correct − Blind / multikey-2 | D n
+Pdf5e934738bc,30.0,rq2_timing | score | multikey-2 | Snap dense | value
+M00228,50,E1a Correct − Blind / multikey-2 | D n
 M01825,1,Control / X3 · dense layers / New wins over Original / Opening the first two layers rescued one answer across the tested tasks. | Value
 M01826,100,Control / X3 · dense layers / New wins over Original / Opening the first two layers rescued one answer across the tested tasks. | n
 M01827,0,Superseded / X5 · prefix only / Changed binary outcomes / Prefix-only swaps preserved single-3 and multikey-3 outcomes. QA-1 was untested. | Value

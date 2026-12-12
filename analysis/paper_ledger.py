@@ -7,7 +7,8 @@ ROOT=Path(__file__).resolve().parents[1]
 
 def supplement():
     rows=[]
-    for path in sorted((ROOT/"results/paper").glob("*numbers.csv")):
+    for name in ("claim-numbers.csv","numbers.csv","table-numbers.csv"):
+        path=ROOT/"results/paper"/name
         with path.open(newline="") as stream:
             rows.extend(csv.DictReader(stream))
     return rows
@@ -27,3 +28,22 @@ def extend(report):
         w=csv.DictWriter(stream,fields,lineterminator="\n")
         w.writeheader()
         w.writerows(base+extra)
+
+
+def publish(report):
+    from build_claims import write
+    from report_book import Book
+    from report_inputs import csvread
+
+    extend(report)
+    book=Book(report,None)
+    book.tables=csvread(book.data/"tables.csv")
+    book.verify()
+    print(f"Bound {write(report)} claims to {len(csvread(report/'numbers.csv'))} verified entries.")
+
+
+if __name__=="__main__":
+    import argparse
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--report",type=Path,required=True)
+    publish(parser.parse_args().report)

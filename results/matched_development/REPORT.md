@@ -1,6 +1,6 @@
 # 128K sparse KV selection on the RULER_50 development set
 
-**Development results · December 10, 2026.** All 28 cells completed and received official scores. The largest paired effect was on four-value retrieval. Refreshing Quest's selection raised the score from 37 to 100. On multikey-2, giving SnapKV the true question raised its score from 0 to 28 against either alternative. On multikey-3, changing Quest from 16-token to 8-token pages gained 36 points. Restoring the true UUID in every SnapKV head gained 14 points over random replacement, yet 43 of 50 answers still failed. All results below use the prepared development items.
+**Development results · December 10, 2026 · archived defective E5 execution.** [Corrected E5 and the original Holm family](../gold_evidence/correction/primary/primary-versions.csv) All 28 cells completed and received official scores. The largest paired effect was on four-value retrieval. Refreshing Quest's selection raised the score from 37 to 100. On multikey-2, giving SnapKV the true question raised its score from 0 to 28 against either alternative. On multikey-3, changing Quest from 16-token to 8-token pages gained 36 points. Restoring the true UUID in every SnapKV head gained 14 points over random replacement, yet 43 of 50 answers still failed. All results below use the prepared development items.
 
 ## Five primary comparisons
 
@@ -12,7 +12,7 @@ Scores and differences use the official 0–100 scale. Each row pairs the same 5
 | E1 | multikey-2 | Correct vs Mismatched | 28 / 0 | +28 [16, 40] | 14 / 0 / 36 |
 | E2 | multivalue | Dynamic vs Frozen | 100 / 37 | +63 [55, 71] | 47 / 0 / 3 |
 | E3 | multikey-3 | Quest p8 vs p16 | 46 / 10 | +36 [22, 50] | 19 / 1 / 30 |
-| E5 | multikey-3 | Gold vs Random replacement | 14 / 0 | +14 [6, 24] | 7 / 0 / 43 |
+| E5 (archived defective) | multikey-3 | Gold vs Random replacement | 14 / 0 | +14 [6, 24] | 7 / 0 / 43 |
 
 ![Five paired development score differences and their 95% bootstrap intervals](primary-contrasts.png)
 
@@ -24,7 +24,7 @@ Every arm used unified replay, 131072 context-length files and 50 examples. Of 1
 |---|---:|---:|---:|---|
 | niah_multikey_2 | 96 | 28 | 94 | Snap Blind 0, Snap Mismatched 0 |
 | niah_multivalue | 100 | 77.5 | 100 | Quest Frozen 37 |
-| niah_multikey_3 | 100 | 2 | 46 | Quest p16 10, Snap Gold 14, Snap Random replacement 0 |
+| niah_multikey_3 | 100 | 2 | 46 | Quest p16 10, archived defective Snap Gold 14, Snap Random replacement 0 |
 | niah_single_3 | 100 | 2 | 100 | Quest p16 100 |
 | cwe | 31 | 10 | 30.6 | Snap Blind 4.2 |
 | qa_1 | 50 | 44 | 48 | Snap Blind 28, Quest Frozen 48 |
@@ -54,7 +54,7 @@ The pinned NVIDIA/RULER evaluator scores the postprocessed continuation. Multiva
 
 Two paired examples show how task averages relate to individual answers. On multivalue position 3 (source index 478475), Dynamic returned all four values and Frozen returned none. On multikey-3 position 2 (105425), p16 returned the correct UUID and p8 failed. This was the single p16-only win.
 
-**E5. How many failures does replacing missing evidence repair?** Original SnapKV answered 1/50 correctly, Random replacement 0/50 and Gold 7/50. Gold rescued 6 of the 49 Original errors (12.2%), retained the original success and introduced zero regressions. Random rescued zero Original errors and lost the original success. Gold restored the entire target UUID in every sparse head on all 50 items, yet 43 still earned zero. Each of the three Snap arms hit the 128-token cap on all 50 items. These conclusions concern official credit under that cap. At subset position 3 (source index 190811) only Gold among the three answered correctly. At position 0 (118763), Gold began with the correct UUID prefix and repeatedly emitted the middle groups before reaching the cap. [Rescue and residual-error positions](mechanisms.json)
+**E5 (archived defective execution). How many failures does replacing missing evidence repair?** Original SnapKV answered 1/50 correctly, Random replacement 0/50 and Gold 7/50. Gold rescued 6 of the 49 Original errors (12.2%), retained the original success and introduced zero regressions. Random rescued zero Original errors and lost the original success. Gold restored the entire target UUID in every sparse head on all 50 items, yet 43 still earned zero. Each of the three Snap arms hit the 128-token cap on all 50 items. These conclusions concern official credit under that cap. At subset position 3 (source index 190811) only Gold among the three answered correctly. At position 0 (118763), Gold began with the correct UUID prefix and repeatedly emitted the middle groups before reaching the cap. [Rescue and residual-error positions](mechanisms.json)
 
 ## The 48 historical SnapKV errors on single-3
 

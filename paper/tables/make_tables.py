@@ -97,12 +97,12 @@ def elements(t):
     snap="snapkv/common/"
     quest="quest/common/"
     methods=[
-        ("FullKV",["All positions","Every step","All tokens","Retained","All"],[base]*5),
+        ("FullKV",["Dense query--key attention","Every step","All tokens","Retained","All"],[base]*5),
         ("Random KV Drop",["Seeded random windows","After prefill","Shared window mask","Evicted","None"],
          [kv,"kvdrop/common/kvdrop_utils.py:run_kv_drop_generation_case",kv,prune,prune]),
         ("StreamingLLM",["Sink and recency","After prefill and during decode","Token position","Evicted","None"],
          [stream+"start_recent_indices","streamingLLM/common/generation.py:run_streaming_case",stream+"start_recent_indices",stream+"compact_start_recent_cache",stream+"compact_start_recent_cache"]),
-        ("SnapKV",["Pooled final-query attention","After prefill","Token per head","Evicted","None"],
+        ("SnapKV",["Pooled attention of final queries","After prefill","Token per head","Evicted","None"],
          [snap+"policy.py:snapkv_attention_votes, pooled_votes",snap+"qwen3_snapkv.py:_compress_prefill_cache",snap+"policy.py:select_snapkv_indices",snap+"policy.py:compress_prompt_kv",snap+"qwen3_snapkv.py:enable_qwen3_snapkv_attention"]),
         ("Quest",["Query and page extrema","Every step","Page per head","Retained","First two"],
          [quest+"metadata.py:grouped_quest_page_scores",quest+"qwen3_quest.py:_quest_qwen3_forward",quest+"metadata.py:select_quest_pages",quest+"qwen3_quest.py:_metadata_gather_attention",quest+"qwen3_quest.py:enable_qwen3_quest_attention"])]
@@ -129,7 +129,7 @@ def experiments(t):
         ("RQ2 — timing and unit",[
             ("E2","Timing","Quest","Per-step / frozen","Multi-value",both,H,"Timing"),
             ("E2","Timing","Quest","Per-step / frozen","QA-1",dev,D,"Timing"),
-            ("X1","Timing","Quest, SnapKV","Frozen / per-step / SnapKV","Single-3, MK-2, MK-3",dev,P,"Timing"),
+            ("X1","Timing","Quest, SnapKV","Frozen / per-step / SnapKV","Single-3, MK-2, MK-3, multi-value (E2 reuse)",dev,P,"Timing"),
             ("X3","Access","SnapKV","Original / dense early layers","Single-3, MK-2",dev,P,"Timing"),
             ("E3","Unit","Quest","8- / 16-token pages","MK-3",both,H,"Unit"),
             ("E3","Unit","Quest","8- / 16-token pages","Single-3",dev,D,"Unit")]),
@@ -231,6 +231,9 @@ def appendices(t):
     t.save("tab_oracle_budget","app:oracle-budget","Realized visible prompt tokens on the historical annotated oracle, versus the matched prompt cap. Include excess and number above cap.",
            ["Task","Length","$n$","Median","Maximum","Above cap","Max. excess"],"lrrrrrr",body)
     sheet="A-controls";body=[]
+    for raw,label in (("single-3","single-3"),("multikey-2","MK-2")):
+        body.append(line("Control","X3 / "+label,"Dense early layers: official score",
+                         t.val("rq2_timing","score",raw,"Snap dense"),t.cell("T-primary",1,"D n")))
     for i,r in t.data_rows(sheet):
         body.append(line(r["Status"],r["Check"].replace("qa_1","QA-1"),text(r["Quantity"]),t.cell(sheet,i,"Value"),t.cell(sheet,i,"n")))
     t.save("tab_controls","app:controls","X3 dense-layer control. X4 and X5 are superseded after the corrected eviction and prefix controls. 3a is a reproduction of the archived defective implementation.",

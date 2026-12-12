@@ -65,3 +65,5 @@ rq3_evidence,composition,distractor_fraction,paired,high,-0.301964121667912,A1-p
 rq3_evidence,composition,complete_sentences,paired,value,0.3220486111111111,A1-p0102-3
 rq3_evidence,composition,complete_sentences,paired,low,0.3177083333333333,A1-p0102-4
 rq3_evidence,composition,complete_sentences,paired,high,0.3302951388888889,A1-p0102-5
+rq3_evidence,sample,split,D,value,50.0,M00228
+rq3_evidence,sample,split,C,value,150.0,M00237

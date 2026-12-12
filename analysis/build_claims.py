@@ -138,7 +138,7 @@ def claims(report):
         add(f"The corrected Gold arm on {t} retained position zero in more heads than the complete opening prefix.","RQ3 prefix audit",
             table("A-sink",{"Task":t,"Arm":arm,"Split":"dev"},"Original pos 0 %","Defective pos 0 %","Corrected pos 0 %","Corrected prefix %"),
             "Descriptive head counts",t+" development at 128K.","Each item contributes 36 layers and 32 query heads; heads are repeated measurements.")
-    add("Corrected value Gold still missed answers with the full target visible in every head on confirmation.","E5 coverage",
+    add("Corrected E5 value Gold had 58 wrong confirmation answers, all 58 with the complete target visible in every head.","E5 coverage",
         table("A-E5-coverage",{"Task":"multikey-3","Arm":"snap_gold","Split":"confirm"},
               "Wrong","Fully visible and wrong","Full coverage %"),"Descriptive confirmation diagnostic",
         "Multikey-3 at 128K.","Value coverage alone does not establish coverage of the whole needle.")
@@ -163,6 +163,8 @@ def claims(report):
                                       for t in ("multikey-2","multivalue","multikey-3")),[]),
         "Sampling audit","Three primary tasks drawn from their official pools before scoring.",
         "Disjoint fixed positions do not represent a random sample of tasks.")
+    from paper_claims import add_diagnostics
+    add_diagnostics(add,fig,ledger)
     assert len({r["claim"] for r in output}) == len(output)
     return output
 

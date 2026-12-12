@@ -25,7 +25,11 @@ def check(repo,build):
     assert Counter(map(key,actual))==Counter(map(key,expected)),"Missing, extra or altered plotted quantities"
     for r in actual:
         assert float(r["value"])==values[r["id"]],r
-    for path in sorted((build/"tables").glob("*.values.csv")):
+    tables=sorted((build/"tables").glob("*.values.csv"))
+    names={"elements","experiments","primary","rq3","design","native_full","anchors","e5_versions",
+           "oracle_budget","resources","controls","confirmation_sampling"}
+    assert {p.name for p in tables}=={"tab_"+name+".values.csv" for name in names}
+    for path in tables:
         for r in read(path):
             assert float(r["value"])==values[r["id"]],(path,r)
     print(f"Verified {len(actual)} plotted quantities in {len(set(r['figure'] for r in actual))} figures.")

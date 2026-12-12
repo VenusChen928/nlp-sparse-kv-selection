@@ -44,3 +44,5 @@ primary_effects,effect,E1a,C,high,33.333333333333336,M00240
 primary_effects,counts,E1a,W,value,39.0,M00243
 primary_effects,counts,E1a,L,value,0.0,M00244
 primary_effects,counts,E1a,T,value,111.0,M00245
+primary_effects,sample,split,D,value,50.0,M00228
+primary_effects,sample,split,C,value,150.0,M00237

@@ -19,7 +19,7 @@ All new arms used Qwen3-4B-Instruct-2507 at 131,072 context length. The common s
 
 The analysis freeze was `8f0c947`. The primary script, paired analysis, QA reader and development reference table matched the freeze at analysis time. The frozen primary reader checked the 27 registered config hashes, manifest and source identities, complete disjoint 50-item chunks, output hashes, official item and aggregate scores, and prompt hashes across paired arms. The confirmation and QA inference revision was `48370ca`. The needle audit used `2a3af34`. Each provenance export ties run IDs, revisions and hashes to its split. [Confirmation provenance](provenance.json) · [QA provenance](../gold_evidence/qa1-restoration/provenance.json) · [Needle provenance and summary](../gold_evidence/multikey3-needle/summary.json)
 
-## Five primary comparisons
+## Five primary comparisons (archived E5 execution)
 
 Scores are official per-item means on a 0–100 scale. The effect is the left arm minus the right arm. Each 95% interval uses 10,000 paired bootstrap draws. E1, E3 and E5 use two-sided exact McNemar tests. E2 uses a two-sided 10,000-draw paired sign permutation test on fractional item scores. Holm correction covers the five tests within each split. Development and confirmation have separate estimates. [Frozen analysis](../../analysis/primary_tests.py) · [Development output](../matched_development/primary-frozen.csv) · [Confirmation output with unrounded values](primary.csv)
 
@@ -41,7 +41,7 @@ Scores are official per-item means on a 0–100 scale. The effect is the left ar
 
 The two E1 tests share the same Correct arm. Both controls scored zero throughout confirmation. Dynamic improved partial credit on 137 of 150 multivalue cases and lost on none. The E3 page-size result applies to the Quest extrema estimator tested here. E4 was skipped by prior decision. Gold beat Random on 20 multikey-3 items, while 130 remained wrong with value replacement.
 
-## E5-QA document restoration on development
+## Archived defective E5-QA document restoration on development
 
 All three Snap arms use the same 50 QA-1 items and matched replay. Original reuses the Snap Correct anchor. Each sparse layer and query head received the entire gold document for each Gold item at first replay. All 50 documents fit the replaceable budget, with zero partial restorations. The historical in-place mask uses annotations to expose the same prompt tokens in every head and layer. On these cases its visible token count had median 189 and maximum 478. [Official arm scores](../gold_evidence/qa1-restoration/arms.csv) · [Paired comparisons](../gold_evidence/qa1-restoration/paired.csv) · [Oracle identity, scoring and budget audit](../gold_evidence/paired-audit/README.md)
 
@@ -60,7 +60,7 @@ All three Snap arms use the same 50 QA-1 items and matched replay. Original reus
 
 Gold restored six Original errors and lost eight previously correct answers. It gained three over Random. The Gold–Random interval includes zero. For context, the same 50-item historical QA panel also scored 92 with the answer-only diagnostic and 90 with gold-token reprefill. Those diagnostic protocols change the input or the visible context.
 
-## E5 key and whole-sentence restoration on development
+## Archived defective E5 key and whole-sentence restoration on development
 
 The value-only Gold repeat reproduced all 50 generated sequences token by token and all 50 first-replay selection hashes. Gold-needle reproduced the same starting Gold selection on all 50. Across the 43 historical Gold errors, the median fraction of layer/head pairs seeing the entire key was **4.25% [Q1 2.65%, Q3 7.16%]**. Every error had at least one such pair. The value was complete in every pair, so joint key-and-value completeness equaled key completeness. Snap's prompt selection was fixed across generation steps. Each item used 36 layers × 32 query heads. [Item-level coverage, evictions and scores](../gold_evidence/multikey3-needle/items.csv)
 

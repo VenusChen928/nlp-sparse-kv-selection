@@ -8,7 +8,10 @@ p=argparse.ArgumentParser()
 p.add_argument("--figures",required=True,type=Path)
 p.add_argument("--log",action="append",default=[],type=Path)
 a=p.parse_args()
-for path in sorted(a.figures.glob("*.pdf")):
+expected_names={"design","native","primary_effects","rq1_signal","rq2_timing","rq2_unit","rq3_evidence"}
+paths=sorted(a.figures.glob("*.pdf"))
+assert {p.stem for p in paths}=={"fig_"+s for s in expected_names},"Missing or unexpected figure PDF"
+for path in paths:
     info=subprocess.check_output(["pdfinfo",str(path)],text=True)
     width=float(re.search(r"Page size:\s*([\d.]+) x",info)[1])/72
     expected=2.65 if path.stem=="fig_rq2_unit" else 5.5

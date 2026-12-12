@@ -1,0 +1,7 @@
+id,meaning,value,n,dataset,protocol,unit,source_file,source_commit,asset
+N-random-distractor_key_value,Random KV Drop multikey-2 | distractor_key_value,47,50,RULER_50 development,native,items,results/failure_analysis/counts.csv,650760265178aab4b4ecd80d94469aa7d8a1606f,Paper diagnostics
+N-random-errors,Random KV Drop multikey-2 | errors,50,50,RULER_50 development,native,items,results/failure_analysis/counts.csv,650760265178aab4b4ecd80d94469aa7d8a1606f,Paper diagnostics
+N-streaming-distractor_key_value,StreamingLLM postprefill multikey-2 | distractor_key_value,46,50,RULER_50 development,native,items,results/failure_analysis/counts.csv,650760265178aab4b4ecd80d94469aa7d8a1606f,Paper diagnostics
+N-streaming-errors,StreamingLLM postprefill multikey-2 | errors,50,50,RULER_50 development,native,items,results/failure_analysis/counts.csv,650760265178aab4b4ecd80d94469aa7d8a1606f,Paper diagnostics
+N-e3-wins,E3 p8-only wins,19,50,RULER_50 development,matched replay,items,results/matched_development/error-details/e3-paired-items.csv,1a898167adfb7126d100b9eb54cc09c205c970f0,Paper diagnostics
+N-e3-lower,E3 lower first-replay distractor exposure in p8-only wins,19,19,RULER_50 development,matched replay,items,results/matched_development/error-details/e3-associations.csv,1a898167adfb7126d100b9eb54cc09c205c970f0,Paper diagnostics

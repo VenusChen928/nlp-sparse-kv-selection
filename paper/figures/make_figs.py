@@ -105,19 +105,27 @@ def native(v):
 
 
 def primary_effects(v):
-    fig,ax=plt.subplots(figsize=(style.TEXT_WIDTH,2.12))
-    fig.subplots_adjust(left=.37,right=.84,bottom=.21,top=.82)
+    fig,ax=plt.subplots(figsize=(style.TEXT_WIDTH,2.42))
+    fig.subplots_adjust(left=.40,right=.84,bottom=.18,top=.84)
     keys=["E1a","E1b","E2","E3","E5*"]
-    labels=["True − blind question","True − mismatched question","Per-step − frozen selection","8- vs 16-token pages","Gold − random replacement"]
+    labels=["SnapKV: true − blind question","SnapKV: true − mismatched question","Quest: per-step − frozen selection",
+            "Quest: 8- vs 16-token pages","SnapKV: gold − random replacement"]
+    scope=["multikey-2 · RQ1 signal","multikey-2 · RQ1 signal","multivalue · RQ2 timing",
+           "multikey-3 · RQ2 unit","multikey-3 · RQ3 evidence"]
     for i,k in enumerate(keys[::-1]):
         for split,dy,mk in (("D",.15,"o"),("C",-.15,"s")):
             point(ax,i+dy,v.interval("effect",k,split),"black",mk,split=="D")
         counts=[int(v.get("counts",k,c)) for c in ("W","L","T")]
         ax.text(1.04,i,"/".join(map(str,counts)),transform=ax.get_yaxis_transform(),va="center")
-    ax.text(1.04,1.03,"W/L/T",transform=ax.transAxes)
+    ax.text(1.04,1.03,"W/L/T (conf.)",transform=ax.transAxes,fontsize=7)
     ax.axvline(0,color="#999",lw=.6)
-    axis(ax,range(5),[f"{k}   {l}" for k,l in zip(keys,labels)][::-1],"Paired difference (RULER points)")
-    fig.legend(handles=[handle("Development","black",hollow=True),handle("Confirmation","black","s")],
+    axis(ax,[],[],"Paired difference (RULER points)")
+    ax.set_ylim(-.55,4.55)
+    for yi,label,sub in zip(range(5),labels[::-1],scope[::-1]):
+        ax.text(-.025,yi+.16,label,transform=ax.get_yaxis_transform(),ha="right",va="center")
+        ax.text(-.025,yi-.18,sub,transform=ax.get_yaxis_transform(),ha="right",va="center",color="#6B6B6B",fontsize=7)
+    dn,cn=[int(v.get("sample","split",k)) for k in ("D","C")]
+    fig.legend(handles=[handle(f"Development, n={dn}","black",hollow=True),handle(f"Confirmation, n={cn}","black","s")],
                loc="upper center",ncol=2)
     v.save(fig)
 
@@ -125,6 +133,7 @@ def primary_effects(v):
 def rq1_signal(v):
     fig,(a,b,c)=plt.subplots(1,3,figsize=(style.TEXT_WIDTH,2.18),gridspec_kw={"width_ratios":[1,.95,1.12]})
     fig.subplots_adjust(left=.095,right=.975,top=.88,bottom=.36,wspace=.99)
+    dn,cn=[int(v.get("sample","split",k)) for k in ("D","C")]
     arms=["Correct","Blind","Mismatched"]
     for i,arm in enumerate(arms):
         col=C["snap" if i==0 else "snap_alt"]
@@ -133,7 +142,7 @@ def rq1_signal(v):
             a.bar(i+dx,value,.35,color=col if split=="Dev" else "white",edgecolor=col)
             a.errorbar(i+dx,value,yerr=[[max(0,value-lo)],[max(0,hi-value)]],fmt="none",ecolor="black",lw=.7)
     a.set(xticks=range(3),xticklabels=["True","Blind","Mism."],ylim=(0,100),ylabel="Accuracy (%)")
-    a.legend(handles=[Patch(fc=C["snap"],label="Dev"),Patch(fc="white",ec=C["snap"],label="Conf")],loc="upper right",borderpad=.1,handlelength=.7)
+    a.legend(handles=[Patch(fc=C["snap"],label=f"Dev, n={dn}"),Patch(fc="white",ec=C["snap"],label=f"Conf, n={cn}")],loc="upper right",borderpad=.1,handlelength=.7)
     keys=[("cwe","Dev"),("qa_1","Dev"),("niah_multikey_2","Dev"),("niah_multikey_2","Conf")]
     for i,(t,s) in enumerate(keys):
         point(b,i,v.interval("effects",t,s),"black","s" if s=="Conf" else "o",s=="Dev")
@@ -147,7 +156,7 @@ def rq1_signal(v):
             c.barh(i,n,left=left,height=.6,color=col,edgecolor="white",lw=.4)
             left+=n
     c.set_xlim(0,150)
-    axis(c,range(3),["Mism.","Blind","True"],"Wrong answers")
+    axis(c,range(3),["Mism.","Blind","True"],"Conf. wrong answers")
     for ax,l in zip((a,b,c),"abc"): tag(ax,l)
     fig.legend(handles=[Patch(fc=col,label=lab) for col,lab in zip(cols,["Assigned donor’s value","Other needle’s value","Absent number","No complete number"])],
                ncol=2,loc="lower center")
@@ -193,8 +202,9 @@ def rq2_unit(v):
             for k,split in enumerate(("dev","conf")):
                 point(b,i+.30-.39*j-.15*k,v.interval(clock,"multikey-3 / "+split,page),
                       C["quest" if j==0 else "quest_alt"],"D" if k else "o",bool(k))
-    axis(b,range(2),["Across","First"],"Visible distractor slots (%)")
-    b.text(1,-.54,"Single-3: no labeled distractors",transform=b.transAxes,ha="right",fontsize=7.5)
+    axis(b,[-1,0,1],["Single-3","MK-3 across","MK-3 first"],"Visible distractor slots (%)")
+    b.set_ylim(-1.33,1.52)
+    b.text(.03,-1,"no labeled distractors",transform=b.get_yaxis_transform(),ha="left",va="center",fontsize=7.5)
     fig.legend(handles=[handle("8-token pages",C["quest"]),handle("16-token pages",C["quest_alt"])],loc="upper center",ncol=2)
     tag(a,"a"); tag(b,"b")
     v.save(fig)
@@ -240,7 +250,8 @@ def rq3_evidence(v):
         ax.locator_params(axis="x",nbins=3)
         style.xgrid(ax)
     for ax,l in zip((a,b,c,d),"abcd"): tag(ax,l)
-    fig.legend(handles=[handle("Confirmation","black","D",True),handle("Restored prefix","black","v"),
+    dn,cn=[int(v.get("sample","split",k)) for k in ("D","C")]
+    fig.legend(handles=[Patch(fc=C["snap"],label=f"Development, n={dn}"),handle(f"Confirmation, n={cn}","black","D",True),handle("Restored prefix","black","v"),
                *[Patch(fc=ERR[k],label=l) for k,l in zip(("repetition","prefix","other"),cats)]],
                loc="lower center",ncol=3)
     v.save(fig)
