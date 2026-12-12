@@ -191,58 +191,116 @@ T-exploratory,12,W,M00416
 T-exploratory,12,L,M00417
 T-exploratory,12,T,M00418
 T-exploratory,12,Exact p,M00419
-T-exploratory,13,Left score,M00420
-T-exploratory,13,Right score,M00421
-T-exploratory,13,Δ,M00422
-T-exploratory,13,W,M00423
-T-exploratory,13,L,M00424
-T-exploratory,13,T,M00425
-T-exploratory,13,Exact p,M00426
-T-exploratory,14,Left score,M00427
-T-exploratory,14,Right score,M00428
-T-exploratory,14,Δ,M00429
-T-exploratory,14,W,M00430
-T-exploratory,14,L,M00431
-T-exploratory,14,T,M00432
-T-exploratory,14,Exact p,M00433
-T-exploratory,15,Left score,M00434
-T-exploratory,15,Right score,M00435
-T-exploratory,15,Δ,M00436
-T-exploratory,15,W,M00437
-T-exploratory,15,L,M00438
-T-exploratory,15,T,M00439
-T-exploratory,15,Exact p,M00440
-T-exploratory,16,Left score,M00441
-T-exploratory,16,Right score,M00442
-T-exploratory,16,Δ,M00443
-T-exploratory,16,W,M00444
-T-exploratory,16,L,M00445
-T-exploratory,16,T,M00446
-T-exploratory,16,Exact p,M00447
-T-exploratory,17,Left score,M00448
-T-exploratory,17,Right score,M00449
-T-exploratory,17,Δ,M00450
-T-exploratory,17,W,M00451
-T-exploratory,17,L,M00452
-T-exploratory,17,T,M00453
-T-exploratory,17,Exact p,M00454
-T-exploratory,18,Left score,M00455
-T-exploratory,18,Right score,M00456
-T-exploratory,18,Δ,M00457
-T-exploratory,18,W,M00458
-T-exploratory,18,L,M00459
-T-exploratory,18,T,M00460
-T-exploratory,18,Exact p,M00461
+T-exploratory,13,Left score,M02525
+T-exploratory,13,Right score,M02526
+T-exploratory,13,Δ,M02527
+T-exploratory,13,W,M02528
+T-exploratory,13,L,M02529
+T-exploratory,13,T,M02530
+T-exploratory,13,Exact p,M02531
+T-exploratory,14,Left score,M02532
+T-exploratory,14,Right score,M02533
+T-exploratory,14,Δ,M02534
+T-exploratory,14,W,M02535
+T-exploratory,14,L,M02536
+T-exploratory,14,T,M02537
+T-exploratory,14,Exact p,M02538
+T-exploratory,15,Left score,M02539
+T-exploratory,15,Right score,M02540
+T-exploratory,15,Δ,M02541
+T-exploratory,15,W,M02542
+T-exploratory,15,L,M02543
+T-exploratory,15,T,M02544
+T-exploratory,15,Exact p,M02545
+T-exploratory,16,Left score,M02546
+T-exploratory,16,Right score,M02547
+T-exploratory,16,Δ,M02548
+T-exploratory,16,W,M02549
+T-exploratory,16,L,M02550
+T-exploratory,16,T,M02551
+T-exploratory,16,Exact p,M02552
+T-exploratory,17,Left score,M00420
+T-exploratory,17,Right score,M00421
+T-exploratory,17,Δ,M00422
+T-exploratory,17,W,M00423
+T-exploratory,17,L,M00424
+T-exploratory,17,T,M00425
+T-exploratory,17,Exact p,M00426
+T-exploratory,18,Left score,M00427
+T-exploratory,18,Right score,M00428
+T-exploratory,18,Δ,M00429
+T-exploratory,18,W,M00430
+T-exploratory,18,L,M00431
+T-exploratory,18,T,M00432
+T-exploratory,18,Exact p,M00433
+T-exploratory,19,Left score,M00434
+T-exploratory,19,Right score,M00435
+T-exploratory,19,Δ,M00436
+T-exploratory,19,W,M00437
+T-exploratory,19,L,M00438
+T-exploratory,19,T,M00439
+T-exploratory,19,Exact p,M00440
+T-exploratory,20,Left score,M00441
+T-exploratory,20,Right score,M00442
+T-exploratory,20,Δ,M00443
+T-exploratory,20,W,M00444
+T-exploratory,20,L,M00445
+T-exploratory,20,T,M00446
+T-exploratory,20,Exact p,M00447
+T-exploratory,21,Left score,M00448
+T-exploratory,21,Right score,M00449
+T-exploratory,21,Δ,M00450
+T-exploratory,21,W,M00451
+T-exploratory,21,L,M00452
+T-exploratory,21,T,M00453
+T-exploratory,21,Exact p,M00454
+T-exploratory,22,Left score,M00455
+T-exploratory,22,Right score,M00456
+T-exploratory,22,Δ,M00457
+T-exploratory,22,W,M00458
+T-exploratory,22,L,M00459
+T-exploratory,22,T,M00460
+T-exploratory,22,Exact p,M00461
+T-exploratory,23,Left score,M02553
+T-exploratory,23,Right score,M02554
+T-exploratory,23,Δ,M02555
+T-exploratory,23,W,M02556
+T-exploratory,23,L,M02557
+T-exploratory,23,T,M02558
+T-exploratory,23,Exact p,M02559
+T-exploratory,24,Left score,M02560
+T-exploratory,24,Right score,M02561
+T-exploratory,24,Δ,M02562
+T-exploratory,24,W,M02563
+T-exploratory,24,L,M02564
+T-exploratory,24,T,M02565
+T-exploratory,24,Exact p,M02566
+T-exploratory,25,Left score,M02567
+T-exploratory,25,Right score,M02568
+T-exploratory,25,Δ,M02569
+T-exploratory,25,W,M02570
+T-exploratory,25,L,M02571
+T-exploratory,25,T,M02572
+T-exploratory,25,Exact p,M02573
+T-exploratory,26,Left score,M02574
+T-exploratory,26,Right score,M02575
+T-exploratory,26,Δ,M02576
+T-exploratory,26,W,M02577
+T-exploratory,26,L,M02578
+T-exploratory,26,T,M02579
+T-exploratory,26,Exact p,M02580
 T-RQ3,1,n,M00462
 T-RQ3,1,Original,M00463
 T-RQ3,1,Snap + Gold (corrected),M00464
 T-RQ3,1,Gold + Random,M00465
 T-RQ3,1,Gold only,M00466
+T-RQ3,1,Snap + Gold + prefix,M02581
 T-RQ3,2,n,M00467
 T-RQ3,2,Original,M00468
 T-RQ3,2,Snap + Gold (corrected),M00469
 T-RQ3,2,Gold + Random,M00470
 T-RQ3,2,Gold only,M00471
+T-RQ3,2,Snap + Gold + prefix,M02582
 T1-resources,1,Prompt KV GiB,M00472
 T1-resources,1,Dense layers,M00473
 T1-resources,1,Extrema GiB,M00474

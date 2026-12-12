@@ -49,7 +49,7 @@ def check_primary(groups):
 
 def check_exploratory(groups):
     labels = {"Original":"snap_correct","Quest frozen":"quest_frozen","Quest dynamic":"quest8",
-              "Gold + Random":"snap_g_random","Gold only":"snap_g_only"}
+              "Gold + Random":"snap_g_random","Gold only":"snap_g_only","Snap + Gold + prefix":"snap_gold_corrected_prefix"}
     names = {"single-3":"niah_single_3","multikey-2":"niah_multikey_2","multikey-3":"niah_multikey_3","qa_1":"qa_1"}
     rows = csvread(ROOT/"report/data/T-exploratory.csv")
     for r in rows:

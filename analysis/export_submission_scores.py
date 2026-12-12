@@ -14,6 +14,11 @@ PRIMARY_DIR = ROOT/"results/gold_evidence/correction/primary"
 
 def export(runs, output):
     sources = {r["source_file"]:r["sha256"] for r in csvread(ROOT/"report/data/source-digests.csv")}
+    for r in json.loads((ROOT/"results/gold_evidence/final-prefix/run-sources.json").read_bytes()):
+        for filename, sha in r["retained_files"].items():
+            path = f"artifacts/{r['run_id']}/{filename}"
+            assert path not in sources or sources[path] == sha
+            sources[path] = sha
     with (ROOT/"runs/registry.tsv").open() as registry:
         for record in csv.DictReader(registry,delimiter="\t"):
             sources[f"artifacts/{record['run_id']}/config.json"] = record["config_sha256"]

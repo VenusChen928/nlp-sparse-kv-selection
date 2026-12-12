@@ -11,9 +11,17 @@ RQ3,qa_1,Gold + Random,Snap + Gold (corrected),72.0,46.0,26.0,13,0,37,0.00024414
 RQ3,qa_1,Gold only,Original,72.0,44.0,28.0,14,0,36,0.0001220703125
 RQ3,qa_1,Gold only,Snap + Gold (corrected),72.0,46.0,26.0,13,0,37,0.000244140625
 RQ3,qa_1,Gold only,Gold + Random,72.0,72.0,0.0,1,1,48,1.0
+RQ3,qa_1,Snap + Gold + prefix,Original,46.0,44.0,2.0,1,0,49,1.0
+RQ3,qa_1,Snap + Gold + prefix,Snap + Gold (corrected),46.0,46.0,0.0,0,0,50,1.0
+RQ3,qa_1,Snap + Gold + prefix,Gold + Random,46.0,72.0,-26.0,0,13,37,0.000244140625
+RQ3,qa_1,Snap + Gold + prefix,Gold only,46.0,72.0,-26.0,0,13,37,0.000244140625
 RQ3,multikey-3,Snap + Gold (corrected),Original,68.0,2.0,66.0,33,0,17,2.3283064365386963e-10
 RQ3,multikey-3,Gold + Random,Original,90.0,2.0,88.0,44,0,6,1.1368683772161603e-13
 RQ3,multikey-3,Gold + Random,Snap + Gold (corrected),90.0,68.0,22.0,13,2,35,0.00738525390625
 RQ3,multikey-3,Gold only,Original,80.0,2.0,78.0,39,0,11,3.637978807091713e-12
 RQ3,multikey-3,Gold only,Snap + Gold (corrected),80.0,68.0,12.0,12,6,32,0.237884521484375
 RQ3,multikey-3,Gold only,Gold + Random,80.0,90.0,-10.0,0,5,45,0.0625
+RQ3,multikey-3,Snap + Gold + prefix,Original,68.0,2.0,66.0,33,0,17,2.3283064365386963e-10
+RQ3,multikey-3,Snap + Gold + prefix,Snap + Gold (corrected),68.0,68.0,0.0,1,1,48,1.0
+RQ3,multikey-3,Snap + Gold + prefix,Gold + Random,68.0,90.0,-22.0,2,13,35,0.00738525390625
+RQ3,multikey-3,Snap + Gold + prefix,Gold only,68.0,80.0,-12.0,6,12,32,0.237884521484375

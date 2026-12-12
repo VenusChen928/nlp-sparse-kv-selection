@@ -1,3 +1,3 @@
-Task,Gold unit,n,Original,Snap + Gold (corrected),Gold + Random,Gold only
-qa_1,Document,50,44.0,46.0,72.0,72.0
-multikey-3,Whole needle,50,2.0,68.0,90.0,80.0
+Task,Gold unit,n,Original,Snap + Gold (corrected),Gold + Random,Gold only,Snap + Gold + prefix
+qa_1,Document,50,44.0,46.0,72.0,72.0,46.0
+multikey-3,Whole needle,50,2.0,68.0,90.0,80.0,68.0

@@ -2,6 +2,9 @@
 import hashlib
 import math
 import subprocess
+from collections import defaultdict, deque
+import csv
+import io
 from numbers import Real
 
 from report_inputs import ROOT, BASE, dumpcsv, csvread, digest
@@ -14,6 +17,15 @@ class Book:
         self.data.mkdir(parents=True, exist_ok=True)
         self.numbers, self.plots, self.tables, self.bindings, self.references = [], [], [], [], []
         self.sources = {}
+        self.published_ids = defaultdict(deque)
+        self.last_id = 0
+        if inputs is not None:
+            # The four-arm release is already used as a citation index in the writing packet.
+            baseline = subprocess.check_output(["git","-C",str(ROOT),"show","52b957a:report/numbers.csv"],text=True)
+            for row in csv.DictReader(io.StringIO(baseline)):
+                ident = tuple(row[k] for k in ("asset","meaning","n","dataset","protocol","unit"))
+                self.published_ids[ident].append(row["id"])
+                self.last_id = max(self.last_id,int(row["id"][1:]))
 
     def source(self, names):
         revisions=[]
@@ -44,7 +56,12 @@ class Book:
 
     def number(self,asset,meaning,value,n,split,protocol,source,unit):
         assert isinstance(value,Real) and math.isfinite(value)
-        key=f"M{len(self.numbers)+1:05d}"
+        ident = (asset,meaning,str(n),split,protocol,unit)
+        if self.published_ids[ident]:
+            key = self.published_ids[ident].popleft()
+        else:
+            self.last_id += 1
+            key = f"M{self.last_id:05d}"
         self.numbers.append(dict(id=key,meaning=meaning,value=value,n=n,dataset=split,protocol=protocol,
                                  unit=unit,source_file=source,source_commit=self.source(source),asset=asset))
         return key
@@ -81,7 +98,7 @@ class Book:
         self.tables.append(dict(asset=asset,title=title,subtitle=subtitle,note=note))
 
     def finish(self):
-        dumpcsv(self.out/"numbers.csv",self.numbers)
+        dumpcsv(self.out/"numbers.csv",sorted(self.numbers,key=lambda r:r["id"]))
         dumpcsv(self.data/"figure-data.csv",self.plots)
         dumpcsv(self.data/"reference-values.csv",self.references)
         dumpcsv(self.data/"table-bindings.csv",self.bindings)

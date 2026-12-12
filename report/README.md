@@ -12,7 +12,7 @@ All exhibits have a vector PDF and a PNG. The CSV files retain full precision. D
 | F2 | Multikey-2 question conditioning, error composition and the QA-1/CWE Blind comparisons | [PDF](figures/F2-question.pdf) | [PNG](figures/F2-question.png) |
 | F3 | Static Snap and frozen/dynamic Quest scores plus first-step and across-step complete-target visibility | [PDF](figures/F3-refresh.pdf) | [PNG](figures/F3-refresh.png) |
 | F4 | Quest p8/p16 scores and step-averaged annotated distractor exposure | [PDF](figures/F4-granularity.pdf) | [PNG](figures/F4-granularity.png) |
-| F5 | Original, corrected Snap + Gold, Gold + Random and Gold only, with mutually exclusive error types | [PDF](figures/F5-restoration.pdf) | [PNG](figures/F5-restoration.png) |
+| F5 | Five RQ3 arms including corrected Snap + Gold with the complete prefix, with mutually exclusive error types | [PDF](figures/F5-restoration.pdf) | [PNG](figures/F5-restoration.png) |
 
 F3 uses RULER_50 development for every score and visibility panel. The confirmation contrast for multivalue appears in the primary table. F4 counts labeled distractor key/value slots on multikey-3. Single-3 has no labeled non-target needles under this definition. F5 counts a complete distractor UUID before a true prefix, a true prefix before repetition, and remaining errors as other. QA categories describe the form of an official miss.
 
@@ -21,8 +21,8 @@ F3 uses RULER_50 development for every score and visibility panel. The confirmat
 | Exhibit | PDF | PNG | Data |
 |---|---|---|---|
 | Five primary tests, development and confirmation side by side | [PDF](tables/T-primary.pdf) | [PNG](tables/T-primary.png) | [CSV](data/T-primary.csv) |
-| Four RQ3 scores per task after correction | [PDF](tables/T-RQ3.pdf) | [PNG](tables/T-RQ3.png) | [CSV](data/T-RQ3.csv) |
-| Post hoc X1 and all pairings among the four RQ3 arms | [PDF](tables/T-exploratory.pdf) | [PNG](tables/T-exploratory.png) | [CSV](data/T-exploratory.csv) |
+| Five RQ3 scores per task after correction and prefix matching | [PDF](tables/T-RQ3.pdf) | [PNG](tables/T-RQ3.png) | [CSV](data/T-RQ3.csv) |
+| Post hoc X1 and all ten pairings among the five RQ3 arms per task | [PDF](tables/T-exploratory.pdf) | [PNG](tables/T-exploratory.png) | [CSV](data/T-exploratory.csv) |
 | NIAH versus native FullKV, 64K | [PDF](tables/T-family-NIAH-64K.pdf) | [PNG](tables/T-family-NIAH-64K.png) | [CSV](data/T-family-NIAH-64K.csv) |
 | NIAH versus native FullKV, 128K | [PDF](tables/T-family-NIAH-128K.pdf) | [PNG](tables/T-family-NIAH-128K.png) | [CSV](data/T-family-NIAH-128K.csv) |
 | QA, CWE and FWE with available historical oracles, 64K | [PDF](tables/T-family-QA-CWE-64K.pdf) | [PNG](tables/T-family-QA-CWE-64K.png) | [CSV](data/T-family-QA-CWE-64K.csv) |
@@ -61,7 +61,7 @@ F3 uses RULER_50 development for every score and visibility panel. The confirmat
 ## Measurement and reproduction
 
 - **E5.** The official row compares value Gold with equal-count random non-gold insertions after identical low-rank evictions. The original four raw contrasts and intervals are unchanged. Holm was recomputed over all five tests separately for development and confirmation. The appendix records both E5 versions and hash-verified prefix coverage. [Run record](../runs/notes/e5-correction-20261211.md)
-- **RQ3.** Corrected Snap + Gold retains the full gold unit and uses the native prefix ranks. G+Random matches all per-head widths and forces the full prefix, as does G-only. Differences can involve both prefix coverage and the remaining context. Archived X4 restores the prefix after high-rank context loss. [All paired comparisons](../results/gold_evidence/correction/diagnostics/rq3-paired.csv) · [Historical prefix-matched case](https://github.com/VenusChen928/nlp-sparse-kv-selection/blob/8c166ad/report/cases/case-B.pdf)
+- **RQ3.** Corrected Snap + Gold uses the native prefix ranks. The final control extends that mask to the complete prefix, matching G+Random on gold, prefix, final 32 positions and prompt width. QA-1 and multikey-3 scored 46 and 68 with the extension, versus 72 and 90 with random surrounding context. G-only has a smaller mask. [All paired comparisons](data/T-exploratory.csv) · [Full-prefix mask audit](../results/gold_evidence/final-prefix/arm-scores.csv)
 - **Resource units.** T1 uses nominal BF16 tensor geometry at 131,072 positions after dense prefill. Native Snap compresses expanded heads. Matched mask replay keeps the full GQA cache. Page extrema and one selector-ID list are counted separately. Allocator overhead, auxiliary logging copies, weights, latency and throughput are outside these logical counts.
 - **Ledger.** Every numeric result plotted or printed in a table has a ledger binding. Display rounding occurs after the renderer checks full precision. The ledger also includes all native task-by-length scores and primary arm means. Identifiers, accepted answer strings, axis ticks and verbatim model output are labels. SHA-256 for the visibility archive wildcard is the digest of the sorted member-file digests. [Figure bindings](data/figure-data.csv) · [Table bindings](data/table-bindings.csv) · [Additional numerical references](data/reference-values.csv)
 - **Checks.** The builder re-scores native predictions with the pinned official metric, joins item identities for new pairs, checks retained-file hashes, and reconciles panel values with the frozen and historical score summaries. The renderer checks all figure and table cells against the ledger before drawing.
@@ -72,4 +72,4 @@ From the repository root on the HPC login node, use the pinned Python environmen
 analysis/build_report_assets.sh "$PWD/artifacts" "$PWD/report"
 ```
 
-[Claim-to-evidence index](claims.csv) links each factual statement to ledger IDs, its statistical status and its limits. The final full-prefix development control was submitted separately. The RQ3 displays here contain the four previously scored arms. [Submission record](../runs/notes/rq3-prefix-20261212.md)
+[Claim-to-evidence index](claims.csv) links each factual statement to ledger IDs, its statistical status and its limits. The full-prefix control completed on both development tasks. The RQ3 displays include all five arms. [Verified run record](../runs/notes/rq3-prefix-20261212.md)

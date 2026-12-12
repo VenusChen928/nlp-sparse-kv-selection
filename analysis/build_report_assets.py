@@ -45,6 +45,16 @@ def main():
                                       ("Allocated GPU time",seconds,"H100-seconds",accounting),
                                       ("Allocated GPU time",seconds/3600,"H100-hours",accounting)):
         book.reference("E5 correction / "+meaning,value,n,DEV+" + "+CONF,REPLAY,rel(source),unit)
+    final = "gold_evidence/final-prefix/"
+    for r in result(final+"arm-scores.csv"):
+        for field,unit in (("head_observations","item/layer/head observations"),("full_gold_heads","complete gold heads"),
+                           ("full_prefix_heads","complete prefix heads"),("prompt_tokens_per_head","prompt tokens"),
+                           ("full_gold_and_wrong","wrong items")):
+            book.reference(f"Final prefix / {r['task']} / {field}",int(r[field]),int(r["n"]),DEV,REPLAY,
+                           rel(final+"arm-scores.csv"),unit)
+    accounting = final+"slurm-accounting.csv"
+    seconds = sum(int(r["elapsed_seconds"]) for r in result(accounting))
+    book.reference("Final prefix / allocated H100-hours",seconds/3600,100,DEV,REPLAY,rel(accounting),"H100-hours")
     check(book)
     book.finish()
     print(f"Bound {write_claims(book.out)} factual claims to the verified ledger.", flush=True)

@@ -2,7 +2,7 @@
 import math
 from report_panels import MK,MV,SINGLE,ARMS,label,task
 from report_book import result
-from report_inputs import CORRECTION
+from report_inputs import CORRECTION, FINAL_PREFIX
 
 
 def check(book):
@@ -42,6 +42,12 @@ def check(book):
         entry,=(v for v in display if (v["Task"],v["Left"],v["Right"])==(t,b,a))
         for src,col in (("wins","L"),("losses","W"),("ties","T"),("mcnemar_exact_p","Exact p")):
             assert float(entry[col])==float(r[src])
+    for r in result("gold_evidence/final-prefix/paired.csv"):
+        t, a, b = task(r["task"]), label(FINAL_PREFIX), label(r["right"])
+        equal(("F5","Official score",t,a),r["left_mean"])
+        entry, = [v for v in display if (v["Task"],v["Left"],v["Right"]) == (t,a,b)]
+        for field,col in (("wins","W"),("losses","L"),("ties","T"),("mcnemar_exact_p","Exact p")):
+            assert float(entry[col])==float(r[field])
     for r in result("posthoc/prefix/static-versus-refresh.csv"):
         for a in ("snap_correct","quest_frozen","quest8"):
             disp="Snap Correct" if a=="snap_correct" else label(a)

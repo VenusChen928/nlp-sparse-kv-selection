@@ -12,7 +12,7 @@ Native Phase 1 covers six methods, 13 tasks and six lengths (50 items per cell).
 | RQ1 · Question available to the selector | E1 Correct / Blind / Mismatched | Multikey-2 primary. QA-1 and CWE development contrasts. [F2](report/figures/F2-question.pdf) |
 | RQ2 · Selection timing | E2 Dynamic / Frozen and X1 timing extension | Multivalue primary. QA-1 and three NIAH development contrasts. [F3](report/figures/F3-refresh.pdf) |
 | RQ2 · Page size | E3 p8 / p16 | Multikey-3 primary, single-3 development control. E4 skipped because E3 already measures the contrast and its control. Interpretation is limited to Quest extrema scoring. [F4](report/figures/F4-granularity.pdf) |
-| RQ3 · Evidence sufficiency | E5 value Gold / Random, corrected | Same audited low-rank evictions, both splits. Four-arm document/sentence comparison on development. [F5](report/figures/F5-restoration.pdf) · [RQ3](report/tables/T-RQ3.pdf) |
+| RQ3 · Evidence sufficiency | E5 value Gold / Random, corrected | Same audited low-rank evictions, both splits. Five-arm document/sentence comparison on development. [F5](report/figures/F5-restoration.pdf) · [RQ3](report/tables/T-RQ3.pdf) |
 | RQ3 · Oracle diagnostic | Gold in-place mask | QA-1, QA-2 and CWE at 64K and 128K. CWE exceeds the sparse budget at 128K and uses FullKV as its comparator. [Budget audit](report/tables/A-oracle.pdf) |
 
 ## December 10 approved follow-up matrix
@@ -29,7 +29,7 @@ All ten correction elements completed. Corrected E5 uses the existing frozen sco
 
 ## Final full-prefix control
 
-Slurm accepted array 26369564 for two post hoc development cells, QA-1 document and multikey-3 whole needle. Both start from corrected Snap + Gold and match G+Random on prefix, gold, tail and per-head width. [Run record](runs/notes/rq3-prefix-20261212.md)
+Both elements of array 26369564 completed official scoring on development (QA-1 document and multikey-3 whole needle). Both start from corrected Snap + Gold and match G+Random on prefix, gold, tail and per-head width. [Run record](runs/notes/rq3-prefix-20261212.md)
 
 ## Repository layout
 

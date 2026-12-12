@@ -91,6 +91,14 @@ def claims(report):
             table("T-exploratory",{"Task":t,"Left":"Snap + Gold (corrected)","Right":"Original"},
                   "Left score","Right score","W","L","T","Exact p"),POST,
             t+" at 128K.","Gold restoration also displaces the lowest-ranked eligible context positions.")
+        new = "Snap + Gold + prefix"
+        for right,claim,limit in (
+            ("Snap + Gold (corrected)",f"Forcing the full prefix preserved the aggregate corrected Gold score on {t}.",
+             "A zero observed difference on this panel does not establish equivalence."),
+            ("Gold + Random",f"Random surrounding context outscored Snap-selected context with the complete prefix visible in both arms on {t}.",
+             "The two arms match gold, prefix, protected tail and prompt width. Their remaining positions follow different selection rules.")):
+            add(claim,"RQ3 final prefix control",table("T-exploratory",{"Task":t,"Left":new,"Right":right},
+                "Left score","Right score","W","L","T","Exact p"),POST,t+" at 128K, RULER_50 development.",limit)
     add("The QA-1 in-place oracle scored higher than the all-visible replay anchor.","RQ3 oracle",
         table("T-family-QA-CWE-128K",{"Task":"qa_1","Method or oracle":"gold inplace mask"},"FullKV","Method score","Mean Δ"),
         "Descriptive annotated diagnostic","Same QA-1 development items at 128K.",

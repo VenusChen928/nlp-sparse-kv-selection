@@ -146,12 +146,12 @@ save2("figures/F4-granularity",12.5,5.6,function(){
  panel(.53,.13,.435,.66,function() bars(subsetp("F4","Distractor exposure"),"Distractor exposure (%)",left=.31,scaled=TRUE))
  txt(.035,.05,"Exposure = fraction of visible prompt slots occupied by annotated distractors. Average across decode steps within each item, then across items.",9,muted)
 })
-save2("figures/F5-restoration",12.5,7.3,function(){
+save2("figures/F5-restoration",13.5,8.5,function(){
  headpg("Gold evidence and the surrounding context","F5   /   RULER_50 development   /   128K matched replay   /   n = 50 per arm and task   /   Post hoc")
  panel(.035,.475,.93,.345,function() bars(subsetp("F5","Official score"),"Official score",left=.15))
  panel(.035,.085,.455,.345,function() stacked(subsetp("F5","qa_1 errors"),"QA-1  /  error counts",left=.34))
  panel(.525,.085,.44,.345,function() stacked(subsetp("F5","multikey-3 errors"),"Multikey-3  /  error counts",left=.34))
- txt(.035,.035,"Corrected Snap + Gold evicts the lowest eligible ranks. Gold is the QA-1 document or the full multikey-3 needle. Only Gold + Random and Gold only force the full prefix.",9,muted)
+ txt(.035,.035,"Gold is the full document or needle. Snap + Gold + prefix and Gold + Random share full gold, full prefix, the protected tail and 1,920 prompt tokens per head.",9,muted)
 })
 save2("cases/case-A-steps",9.7,4.8,function(){
   d<-subsetp("case-A-steps","Complete target")

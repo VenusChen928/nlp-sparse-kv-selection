@@ -55,6 +55,10 @@ def analyze(runs, output):
                 assert row["corrected_gold_sha256"] == audit["corrected_gold_sha256"] == parent[p]["sha"]
                 assert row["final_sha256"] == audit["final_sha256"] == item["sha"]
                 assert (audit["prefix_complete_heads"],audit["gold_complete_heads"],audit["width"]) == (1152,1152,1920)
+                random_audit = random[p]["audit"]
+                assert random_audit["prefix_full"] == random_audit["gold_full"] == 1
+                assert random_audit["gold_tokens"] == sum(hi-lo for lo,hi in row["gold_spans"])
+                assert random_audit["gold_tokens"] + random_audit["other_prompt_tokens"] == audit["width"]
                 assert all(s["prompt_per_layer_head"]==1920 and s["generated_per_layer_head"]==j
                            for j,s in enumerate(r["steps"]))
                 assert all(v==1 for v in item["full"])

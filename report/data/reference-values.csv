@@ -499,3 +499,14 @@ M02511,E5 correction / Completed elements,10
 M02512,E5 correction / Scored generations,500
 M02513,E5 correction / Allocated GPU time,21387
 M02514,E5 correction / Allocated GPU time,5.940833333333333
+M02583,Final prefix / qa_1 / head_observations,57600
+M02584,Final prefix / qa_1 / full_gold_heads,57600
+M02585,Final prefix / qa_1 / full_prefix_heads,57600
+M02586,Final prefix / qa_1 / prompt_tokens_per_head,1920
+M02587,Final prefix / qa_1 / full_gold_and_wrong,27
+M02588,Final prefix / niah_multikey_3 / head_observations,57600
+M02589,Final prefix / niah_multikey_3 / full_gold_heads,57600
+M02590,Final prefix / niah_multikey_3 / full_prefix_heads,57600
+M02591,Final prefix / niah_multikey_3 / prompt_tokens_per_head,1920
+M02592,Final prefix / niah_multikey_3 / full_gold_and_wrong,16
+M02593,Final prefix / allocated H100-hours,0.9302777777777778

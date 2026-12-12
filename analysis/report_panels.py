@@ -7,13 +7,15 @@ import numpy as np
 
 from classify_native_failures import evidence, NUMBER
 from matched_development import paired
-from report_inputs import DEV, CONF, REPLAY, NATIVE, SINGLE, MK, RESTORED, CORRECTION, name, dumpcsv
+from report_inputs import DEV, CONF, REPLAY, NATIVE, SINGLE, MK, RESTORED, FINAL_PREFIX, CORRECTION, name, dumpcsv
 from report_book import result, rel
 
 M2="niah_multikey_2"
 MV="niah_multivalue"
 ARMS=["snap_correct", RESTORED, "snap_g_random", "snap_g_only"]
+RQ3_ARMS=[*ARMS, FINAL_PREFIX]
 LABELS={"snap_correct":"Original",RESTORED:"Snap + Gold (corrected)","snap_g_only":"Gold only",
+        FINAL_PREFIX:"Snap + Gold + prefix",
         "snap_g_random":"Gold + Random","quest8":"Quest dynamic","quest_frozen":"Quest frozen",
         "quest16":"Quest p16","snap_blind":"Blind","snap_mismatched":"Mismatched","all_visible":"FullKV"}
 LABELS.update({"g_snap":"Legacy Gold + Snap","snap_dense01":"Snap dense 0–1"})
@@ -85,8 +87,10 @@ def panels(b,inp):
                 b.point("F4",panel,desc,lbl,factor*np.mean([r[field] for r in g.values()]),len(g),split,REPLAY,
                         inp.origin(t,a,split,file),"score" if factor==1 else "percent of visible prompt slots")
     for t in ("qa_1",MK):
-        for a in ARMS:
+        for a in RQ3_ARMS:
             errsrc=(CORRECTION+"diagnostics/error-counts.csv" if a==RESTORED else "posthoc/prefix/error-counts.csv")
+            if a == FINAL_PREFIX:
+                errsrc = "gold_evidence/final-prefix/error-counts.csv"
             error_arm=("snap_gold_needle" if t==MK else "snap_gold") if a==RESTORED else a
             g=inp.items(t,a); n=len(g)
             b.point("F5","Official score",task(t),label(a),np.mean([r["official_score"] for r in g.values()]),n,DEV,
@@ -132,19 +136,19 @@ def pair_tables(b,inp):
         for other in ("snap_correct","quest8"):
             rows.append(pairrow(inp,"X1",t,"quest_frozen",other))
     for t in ("qa_1",MK):
-        for i,a in enumerate(ARMS):
-            for other in ARMS[:i]: rows.append(pairrow(inp,"RQ3",t,a,other))
+        for i,a in enumerate(RQ3_ARMS):
+            for other in RQ3_ARMS[:i]: rows.append(pairrow(inp,"RQ3",t,a,other))
     b.table("T-exploratory","Exploratory paired comparisons","Post hoc  /  RULER_50 development  /  128K  /  Matched replay  /  n = 50",
             ["Set","Task","Left","Right","Left score","Right score","Δ","W","L","T","Exact p"],rows,
-            "Two-sided exact McNemar, unadjusted. RQ3 includes all six pairs per task. Corrected Snap + Gold exchanges the lowest eligible ranks. G+Random matches its prompt width at every head. Only G+Random and G-only force the entire prefix.")
+            "Two-sided exact McNemar, unadjusted. RQ3 includes all ten pairs per task. Snap + Gold + prefix and Gold + Random match on full evidence, opening prefix, protected tail and 1,920 prompt tokens per head.")
     rows=[]
     for t in ("qa_1",MK):
-        scores=[np.mean([r["official_score"] for r in inp.items(t,a).values()]) for a in ARMS]
-        source=both(*[inp.origin(t,a,DEV,"official/item_scores.csv") for a in ARMS])
+        scores=[np.mean([r["official_score"] for r in inp.items(t,a).values()]) for a in RQ3_ARMS]
+        source=both(*[inp.origin(t,a,DEV,"official/item_scores.csv") for a in RQ3_ARMS])
         rows.append(([task(t),"Document" if t=="qa_1" else "Whole needle",50,*scores],50,DEV,REPLAY,source))
     b.table("T-RQ3","RQ3   /   evidence and surrounding content","Post hoc  /  development  /  128K matched replay  /  official scores",
-            ["Task","Gold unit","n",*[label(a) for a in ARMS]],rows,
-            "All six unadjusted pairings per task appear in T-exploratory. The corrected arm restores gold within Snap's original head width. G+Random and G-only force the full opening prefix.")
+            ["Task","Gold unit","n",*[label(a) for a in RQ3_ARMS]],rows,
+            "Snap + Gold + prefix restores the complete opening after corrected Gold. Gold + Random and Gold only also include the complete prefix. All ten pairings per task appear in T-exploratory.")
 
 
 def pairrow(inp,group,t,a,other):

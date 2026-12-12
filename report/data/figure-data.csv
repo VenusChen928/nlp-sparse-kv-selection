@@ -206,6 +206,11 @@ F5,qa_1 errors,Gold only,Free text,M00204,10
 F5,qa_1 errors,Gold only,Phrase in docs,M00205,3
 F5,qa_1 errors,Gold only,Absent phrase,M00206,1
 F5,qa_1 errors,Gold only,Non-answer,M00207,0
+F5,Official score,qa_1,Snap + Gold + prefix,M02515,46.0
+F5,qa_1 errors,Snap + Gold + prefix,Free text,M02516,21
+F5,qa_1 errors,Snap + Gold + prefix,Phrase in docs,M02517,5
+F5,qa_1 errors,Snap + Gold + prefix,Absent phrase,M02518,1
+F5,qa_1 errors,Snap + Gold + prefix,Non-answer,M02519,0
 F5,Official score,multikey-3,Original,M00208,2.0
 F5,multikey-3 errors,Original,Distractor UUID,M00209,0
 F5,multikey-3 errors,Original,True prefix,M00210,7
@@ -226,6 +231,11 @@ F5,multikey-3 errors,Gold only,Distractor UUID,M00224,0
 F5,multikey-3 errors,Gold only,True prefix,M00225,1
 F5,multikey-3 errors,Gold only,Repetition,M00226,0
 F5,multikey-3 errors,Gold only,Other,M00227,9
+F5,Official score,multikey-3,Snap + Gold + prefix,M02520,68.0
+F5,multikey-3 errors,Snap + Gold + prefix,Distractor UUID,M02521,0
+F5,multikey-3 errors,Snap + Gold + prefix,True prefix,M02522,0
+F5,multikey-3 errors,Snap + Gold + prefix,Repetition,M02523,14
+F5,multikey-3 errors,Snap + Gold + prefix,Other,M02524,2
 case-A-steps,Complete target,0,Original,M01839,1.5625
 case-A-steps,Complete target,1,Original,M01840,1.5625
 case-A-steps,Complete target,2,Original,M01841,1.5625
