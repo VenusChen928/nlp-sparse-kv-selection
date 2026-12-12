@@ -1,28 +1,26 @@
-\begin{table}[htbp]\centering
 \begingroup\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.08}
-% TODO authors — 128K matched replay except the historical gold in-place diagnostic. D = development, C = confirmation. Holm-5 is confirmatory on confirmation, Dev. expl. means development exploratory, Post hoc means post hoc exploratory. The published five-arm panel reuses earlier arms.
-\caption{\textit{TODO authors}}\label{tab:experiments}
-\begin{tabularx}{\linewidth}{@{}XXXXXXX@{}}
+% TODO authors — Matched replay comparisons and gold in-place diagnostic. Identify the registered confirmation tests and the exploratory comparisons.
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.65in}>{\raggedright\arraybackslash}p{0.89in}>{\raggedright\arraybackslash}p{0.47in}>{\raggedright\arraybackslash}p{0.79in}>{\raggedright\arraybackslash}p{0.61in}>{\raggedright\arraybackslash}p{0.7in}>{\raggedright\arraybackslash}p{0.58in}>{\raggedright\arraybackslash}p{0.4in}@{}}
+\caption{\textit{TODO authors}}\label{tab:experiments} \\
 \toprule
-ID / element & Host & Arms & Tasks & Split / $n$ & Status & Exhibit \\
-\midrule
-\midrule \multicolumn{7}{@{}l}{\textit{RQ1 — scoring signal}} \\
-E1a / Signal & SnapKV & True / blind & MK-2 & D 50 / C 150 & Holm-5 & Fig.~\ref{fig:rq1} \\
-E1b / Signal & SnapKV & True / mismatched & MK-2 & D 50 / C 150 & Holm-5 & Fig.~\ref{fig:rq1} \\
-E1 / Signal & SnapKV & True / blind & CWE, QA-1 & D 50 & Dev. expl. & Fig.~\ref{fig:rq1} \\
-\midrule \multicolumn{7}{@{}l}{\textit{RQ2 — timing and unit}} \\
-E2 / Timing & Quest & Per-step / frozen & Multi-value & D 50 / C 150 & Holm-5 & Fig.~\ref{fig:rq2-timing} \\
-E2 / Timing & Quest & Per-step / frozen & QA-1 & D 50 & Dev. expl. & Fig.~\ref{fig:rq2-timing} \\
-X1 / Timing & Quest, SnapKV & Frozen / per-step / SnapKV & Single-3, MK-2, MK-3, multi-value (E2 reuse) & D 50 & Post hoc & Fig.~\ref{fig:rq2-timing} \\
-X3 / Access & SnapKV & Original / dense early layers & Single-3, MK-2 & D 50 & Post hoc & Fig.~\ref{fig:rq2-timing} \\
-E3 / Unit & Quest & 8- / 16-token pages & MK-3 & D 50 / C 150 & Holm-5 & Fig.~\ref{fig:rq2-unit} \\
-E3 / Unit & Quest & 8- / 16-token pages & Single-3 & D 50 & Dev. expl. & Fig.~\ref{fig:rq2-unit} \\
-\midrule \multicolumn{7}{@{}l}{\textit{RQ3 — evidence and surrounding context}} \\
-E5* / Evidence & SnapKV & + gold value / + random tokens & MK-3 & D 50 / C 150 & Holm-5 & Fig.~\ref{fig:rq3} \\
-Five-arm / Context & SnapKV & Original, gold, prefix, random, gold only & MK-3, QA-1 & D 50 & Post hoc & Fig.~\ref{fig:rq3} \\
-Prefix / Prefix & SnapKV & Gold + prefix / random context & MK-3, QA-1 & D 50 & Post hoc & Fig.~\ref{fig:rq3} \\
-In-place / Access & Oracle & Annotated mask / replay reference & QA-1 & D 50 & Post hoc & Fig.~\ref{fig:rq3} \\
-\bottomrule
-\end{tabularx}
+Element & Comparison & Host & Conditions & Tasks & Split & Status & Exhibit \\
+\midrule\endfirsthead
+\toprule
+Element & Comparison & Host & Conditions & Tasks & Split & Status & Exhibit \\
+\midrule\endhead
+\bottomrule\endfoot
+Scoring signal & \QuestionComparison & SnapKV & true / blind question & multikey-2 & development set ($n = 50$); confirmation set ($n = 150$) & registered test & Fig.~\ref{fig:rq1} \\
+Scoring signal & \QuestionComparison & SnapKV & true / mismatched question & multikey-2 & development set ($n = 50$); confirmation set ($n = 150$) & registered test & Fig.~\ref{fig:rq1} \\
+Scoring signal & \QuestionComparison & SnapKV & true / blind question & CWE, QA-1 & development set ($n = 50$) & exploratory & Fig.~\ref{fig:rq1} \\
+Timing & \RefreshComparison & Quest & per-step / frozen selection & multivalue & development set ($n = 50$); confirmation set ($n = 150$) & registered test & Fig.~\ref{fig:rq2-timing} \\
+Timing & \RefreshComparison & Quest & per-step / frozen selection & QA-1 & development set ($n = 50$) & exploratory & Fig.~\ref{fig:rq2-timing} \\
+Timing & \RefreshComparison & Quest, SnapKV & per-step / frozen selection / SnapKV & single-3, multikey-2, multikey-3, multivalue & development set ($n = 50$) & exploratory & Fig.~\ref{fig:rq2-timing} \\
+Control & \DenseEarlyControl & SnapKV & SnapKV with / without dense layers 0--1 & single-3, multikey-2 & development set ($n = 50$) & exploratory & Fig.~\ref{fig:rq2-timing} \\
+Unit & \PageComparison & Quest & 8- / 16-token pages & multikey-3 & development set ($n = 50$); confirmation set ($n = 150$) & registered test & Fig.~\ref{fig:rq2-unit} \\
+Unit & \PageComparison & Quest & 8- / 16-token pages & single-3 & development set ($n = 50$) & exploratory & Fig.~\ref{fig:rq2-unit} \\
+Evidence & \EvidenceRestoration & SnapKV & gold vs. random replacement & multikey-3 & development set ($n = 50$); confirmation set ($n = 150$) & registered test & Fig.~\ref{fig:rq3} \\
+Surrounding context & \ContextComparison & SnapKV & SnapKV; gold inside SnapKV's selection with / without full prefix; gold only; gold + random context & multikey-3, QA-1 & development set ($n = 50$) & exploratory & Table~\ref{tab:rq3} \\
+Surrounding context & \ContextComparison & SnapKV & gold inside SnapKV's selection with full prefix / gold + random context & multikey-3, QA-1 & development set ($n = 50$) & exploratory & Table~\ref{app:composition} \\
+Control & Gold in-place diagnostic & Oracle & gold in-place / FullKV & QA-1 & development set ($n = 50$) & exploratory & Fig.~\ref{fig:rq3} \\
+\end{longtable}
 \endgroup
-\end{table}

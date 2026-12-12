@@ -4,6 +4,7 @@ M01705,0.0,Defective · highest / development | Random
 M01706,14.0,Defective · highest / development | Δ
 M01707,6.0,Defective · highest / development | Low
 M01708,24.0,Defective · highest / development | High
+M01703,50,Defective · highest / development | n
 M01710,0.015625,Defective · highest / development | Holm p
 M01711,7,Defective · highest / development | W
 M01712,0,Defective · highest / development | L
@@ -22,6 +23,7 @@ M01727,0.0,Defective · highest / confirmation | Random
 M01728,13.333333333333334,Defective · highest / confirmation | Δ
 M01729,8.0,Defective · highest / confirmation | Low
 M01730,18.666666666666668,Defective · highest / confirmation | High
+M01725,150,Defective · highest / confirmation | n
 M01732,3.814697265625e-06,Defective · highest / confirmation | Holm p
 M01733,20,Defective · highest / confirmation | W
 M01734,0,Defective · highest / confirmation | L

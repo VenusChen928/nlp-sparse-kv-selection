@@ -19,4 +19,14 @@
 | Gold + random context | G+Random |
 | In-place oracle | Historical variable-width annotated mask |
 | SnapKV + dense layers 0–1 | X3 |
-| MK-2 / MK-3 | multikey-2 / multikey-3 in space-limited panels |
+| question-conditioning comparison | true / blind / mismatched question |
+| refresh comparison | per-step vs. frozen selection |
+| page-size comparison | 8- vs. 16-token pages |
+| evidence restoration | gold vs. random replacement |
+| surrounding-context comparison | gold only / gold + random context / gold inside SnapKV's selection |
+| dense-early-layer control | SnapKV + dense layers 0–1 |
+| replay qualification check | Native access and matched replay diagnostics |
+| development set (n = 50) | Development items per task |
+| confirmation set (n = 150) | Confirmation items per task |
+| registered test / exploratory | Statistical status |
+| multikey-2, multikey-3, multivalue, single-3, QA-1, CWE | Matched task names |

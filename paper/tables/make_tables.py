@@ -117,35 +117,38 @@ def elements(t):
 
 
 def experiments(t):
-    H="Holm-5"; D="Dev. expl."; P="Post hoc"
-    # Split sizes from the registered split ledger. Each listed task uses this sample size.
-    n=t.cell("T-primary",1,"D n"); m=t.cell("T-primary",1,"C n")
-    both="D "+n+" / C "+m; dev="D "+n
-    groups=[
-        ("RQ1 — scoring signal",[
-            ("E1a","Signal","SnapKV","True / blind","MK-2",both,H,"Fig. RQ1"),
-            ("E1b","Signal","SnapKV","True / mismatched","MK-2",both,H,"Fig. RQ1"),
-            ("E1","Signal","SnapKV","True / blind","CWE, QA-1",dev,D,"Fig. RQ1")]),
-        ("RQ2 — timing and unit",[
-            ("E2","Timing","Quest","Per-step / frozen","Multi-value",both,H,"Timing"),
-            ("E2","Timing","Quest","Per-step / frozen","QA-1",dev,D,"Timing"),
-            ("X1","Timing","Quest, SnapKV","Frozen / per-step / SnapKV","Single-3, MK-2, MK-3, multi-value (E2 reuse)",dev,P,"Timing"),
-            ("X3","Access","SnapKV","Original / dense early layers","Single-3, MK-2",dev,P,"Timing"),
-            ("E3","Unit","Quest","8- / 16-token pages","MK-3",both,H,"Unit"),
-            ("E3","Unit","Quest","8- / 16-token pages","Single-3",dev,D,"Unit")]),
-        ("RQ3 — evidence and surrounding context",[
-            ("E5*","Evidence","SnapKV","+ gold value / + random tokens","MK-3",both,H,"RQ3"),
-            ("Five-arm","Context","SnapKV","Original, gold, prefix, random, gold only","MK-3, QA-1",dev,P,"RQ3"),
-            ("Prefix","Prefix","SnapKV","Gold + prefix / random context","MK-3, QA-1",dev,P,"RQ3"),
-            ("In-place","Access","Oracle","Annotated mask / replay reference","QA-1",dev,P,"RQ3")])]
+    n = t.cell("T-primary",1,"D n")
+    m = t.cell("T-primary",1,"C n")
+    dev = "development set ($n = "+n+"$)"
+    both = dev+"; confirmation set ($n = "+m+"$)"
+    question = r"\QuestionComparison"
+    refresh = r"\RefreshComparison"
+    pages = r"\PageComparison"
+    context = r"\ContextComparison"
+    table = [
+        ("Scoring signal",question,"SnapKV","true / blind question","multikey-2",both,"registered test","fig:rq1"),
+        ("Scoring signal",question,"SnapKV","true / mismatched question","multikey-2",both,"registered test","fig:rq1"),
+        ("Scoring signal",question,"SnapKV","true / blind question","CWE, QA-1",dev,"exploratory","fig:rq1"),
+        ("Timing",refresh,"Quest","per-step / frozen selection","multivalue",both,"registered test","fig:rq2-timing"),
+        ("Timing",refresh,"Quest","per-step / frozen selection","QA-1",dev,"exploratory","fig:rq2-timing"),
+        ("Timing",refresh,"Quest, SnapKV","per-step / frozen selection / SnapKV","single-3, multikey-2, multikey-3, multivalue",dev,"exploratory","fig:rq2-timing"),
+        ("Control",r"\DenseEarlyControl","SnapKV","SnapKV with / without dense layers 0--1","single-3, multikey-2",dev,"exploratory","fig:rq2-timing"),
+        ("Unit",pages,"Quest","8- / 16-token pages","multikey-3",both,"registered test","fig:rq2-unit"),
+        ("Unit",pages,"Quest","8- / 16-token pages","single-3",dev,"exploratory","fig:rq2-unit"),
+        ("Evidence",r"\EvidenceRestoration","SnapKV","gold vs. random replacement","multikey-3",both,"registered test","fig:rq3"),
+        ("Surrounding context",context,"SnapKV","SnapKV; gold inside SnapKV's selection with / without full prefix; gold only; gold + random context","multikey-3, QA-1",dev,"exploratory","tab:rq3"),
+        ("Surrounding context",context,"SnapKV","gold inside SnapKV's selection with full prefix / gold + random context","multikey-3, QA-1",dev,"exploratory","app:composition"),
+        ("Control","Gold in-place diagnostic","Oracle","gold in-place / FullKV","QA-1",dev,"exploratory","fig:rq3"),
+    ]
     body=[]
-    for title,rows in groups:
-        body.append(group(title,7))
-        for key,el,host,arms,tasks,split,status,exhibit in rows:
-            tag={"Fig. RQ1":"fig:rq1","Timing":"fig:rq2-timing","Unit":"fig:rq2-unit","RQ3":"fig:rq3"}[exhibit]
-            body.append(line(key+" / "+el,host,arms,tasks,split,status,r"Fig.~\ref{"+tag+"}"))
-    t.save("tab_experiments","tab:experiments","128K matched replay except the historical gold in-place diagnostic. D = development, C = confirmation. Holm-5 is confirmatory on confirmation, Dev. expl. means development exploratory, Post hoc means post hoc exploratory. The published five-arm panel reuses earlier arms.",
-           ["ID / element","Host","Arms","Tasks","Split / $n$","Status","Exhibit"],"XXXXXXX",body)
+    for element,comparison,host,conditions,tasks,split,status,exhibit in table:
+        kind="Fig." if exhibit.startswith("fig:") else "Table"
+        body.append(line(element,comparison,host,conditions,tasks,split,status,kind+r"~\ref{"+exhibit+"}"))
+    widths=(.65,.89,.47,.79,.61,.70,.58,.40)
+    spec="".join(r">{\raggedright\arraybackslash}p{"+str(w)+"in}" for w in widths)
+    t.save("tab_experiments","tab:experiments","Matched replay comparisons and gold in-place diagnostic. "
+           "Identify the registered confirmation tests and the exploratory comparisons.",
+           ["Element","Comparison","Host","Conditions","Tasks","Split","Status","Exhibit"],spec,body,True)
 
 
 def primary(t):
@@ -160,22 +163,30 @@ def primary(t):
         cells.append("/".join(t.cell(sheet,i,"C "+c) for c in ("W","L","T")))
         body.append(line(*cells))
     dn=t.cell(sheet,1,"D n"); cn=t.cell(sheet,1,"C n")
+    body.insert(0,line("Contrast","Task",r"$\Delta$ [95\% CI]",r"$p_{\rm Holm}$",r"$\Delta$ [95\% CI]",r"$p_{\rm Holm}$","W/L/T"))
     t.save("tab_primary","tab:primary","Five registered pairs, matched replay. Development and confirmation have separate Holm families. Report paired percentile 95% intervals, W/L/T orientation, exact McNemar or paired sign permutation for partial credit, and corrected E5 identity reuse.",
-           ["Contrast","Task",rf"\shortstack{{Dev. ($n={dn}$)\\$\Delta$ [95\% CI]}}",r"$p_{\rm Holm}$",rf"\shortstack{{Conf. ($n={cn}$)\\$\Delta$ [95\% CI]}}",r"$p_{\rm Holm}$","W/L/T"],"llrrrrr",body)
+           [r"\multicolumn{2}{l}{}",r"\multicolumn{2}{c}{development set ($n = "+dn+r"$)}",
+            r"\multicolumn{3}{c}{confirmation set ($n = "+cn+r"$)}"],"llrrrrr",body)
 
 
 def rq3(t):
-    sheet="T-RQ3"; body=[group("RQ3 — development",8)]
     cols=["Original","Snap + Gold (corrected)","Snap + Gold + prefix","Gold + Random","Gold only"]
-    for i,r in t.data_rows(sheet):
-        pairs=[]
-        for left,right in ((cols[1],cols[0]),(cols[2],cols[3])):
+    body=[]
+    for i,r in t.data_rows("T-RQ3"):
+        body.append(line(task(r["Task"]),*[t.cell("T-RQ3",i,c,".0f") for c in cols]))
+    for title,left,right in (("SnapKV + gold versus SnapKV",cols[1],cols[0]),
+                             ("SnapKV + gold + prefix versus gold + random context",cols[2],cols[3])):
+        body.append(group(title,6))
+        body.append(line("Task",r"\multicolumn{3}{r}{Wins / losses / ties}",r"\multicolumn{2}{r}{Exact $p$}"))
+        for _,r in t.data_rows("T-RQ3"):
             j,=[j for j,v in t.data_rows("T-exploratory") if (v["Task"],v["Left"],v["Right"])==(r["Task"],left,right)]
-            wlt="/".join(t.cell("T-exploratory",j,c) for c in "WLT")
-            pairs.append(r"\shortstack{"+wlt+r"\\"+t.cell("T-exploratory",j,"Exact p","p")+"}")
-        body.append(line(task(r["Task"]),*[t.cell(sheet,i,c,".0f") for c in cols],*pairs))
-    t.save("tab_rq3","tab:rq3","Official percentages on the same development items. Gold is the entire sentence or document. A = corrected Snap+Gold minus Original. B = Snap+Gold+prefix minus Gold + random context. Each contrast cell gives W/L/T over exact unadjusted p.",
-           ["Task","SnapKV",r"\shortstack{+ gold}",r"\shortstack{+ gold\\+ prefix}",r"\shortstack{Gold +\\random context}","Gold only",r"\shortstack{A: W/L/T\\$p$}",r"\shortstack{B: W/L/T\\$p$}"],"lrrrrrrr",body)
+            counts="/".join(t.cell("T-exploratory",j,c) for c in "WLT")
+            body.append(line(task(r["Task"]),r"\multicolumn{3}{r}{\mbox{"+counts+"}}",
+                             r"\multicolumn{2}{r}{\mbox{"+t.cell("T-exploratory",j,"Exact p","p")+"}}"))
+    t.save("tab_rq3","tab:rq3","Scores on the development set. Gold is the complete sentence or document. "
+           "Paired counts follow the order in each comparison heading; exact p is unadjusted.",
+           ["Task","SnapKV","SnapKV + gold",r"\shortstack{SnapKV + gold\\+ prefix}",
+            r"\shortstack{Gold +\\random context}","Gold only"],"lrrrrr",body)
 
 
 def design(t):
@@ -183,10 +194,10 @@ def design(t):
     size=t.cell("T-primary",1,"C n")
     g=t.number(next(k for k,r in t.ledger.items() if r["meaning"]=="niah_multikey_3 / distractor_fraction / summary | median"),".3f")
     a=t.cell("T-RQ3",1,"Snap + Gold + prefix"); b=t.cell("T-RQ3",1,"Gold + Random")
-    body=[line("Signal","True minus blind and mismatched: +"+effect(1)+" and +"+effect(2)+" points.","MK-2, confirmation ($n="+size+"$).",""),
-          line("Timing","Per-step minus frozen: +"+effect(3)+" points.","Multivalue, confirmation ($n="+size+"$).",""),
-          line("Unit","8- minus 16-token pages: +"+effect(4)+" points.","MK-3, confirmation ($n="+size+"$).",""),
-          line("Filler","Snap + gold + prefix: "+a+" vs "+b+" for Gold + random context on QA-1. MK-3 distractor fraction difference: "+g+".","Paired development, $n="+t.cell("T-RQ3",1,"n")+"$ per task. Access only.","")]
+    body=[line("Signal","True minus blind and mismatched: +"+effect(1)+" and +"+effect(2)+" points.","multikey-2, confirmation set ($n = "+size+"$).",""),
+          line("Timing","Per-step minus frozen: +"+effect(3)+" points.","multivalue, confirmation set ($n = "+size+"$).",""),
+          line("Unit","8- minus 16-token pages: +"+effect(4)+" points.","multikey-3, confirmation set ($n = "+size+"$).",""),
+          line("Filler","Snap + gold + prefix: "+a+" vs "+b+" for Gold + random context on QA-1. multikey-3 distractor fraction difference: "+g+".","development set ($n = "+t.cell("T-RQ3",1,"n")+"$) per task. Access only.","")]
     t.save("tab_design","tab:design","T2 evidence and scope. Authors fill the design implication. The composition contrast is post hoc and descriptive.",
            ["Element","Evidence","Scope","Design implication"],"lXXX",body)
 
@@ -236,20 +247,19 @@ def composition(t):
 
 
 def native(t):
-    lengths=[4096,8192,16384,32768,65536,131072]
     methods=["FullKV","Random KV Drop","StreamingLLM postprefill","SnapKV","Quest p8","Quest p16"]
     src=read(t.root/"results/ruler_baselines/scores_by_task_length.csv")
-    tasks=list(dict.fromkeys(r["task"] for r in src))
-    body=[]
-    for length in lengths:
-        body.append(group(f"Native access — {length//1024}K",7))
-        for raw in tasks:
-            partial=raw in ("niah_multivalue","niah_multiquery","cwe","fwe","vt")
-            vals=[t.number(t.means[f"{raw} / {length} / {m} / official score"],".1f" if partial else ".0f") for m in methods]
-            body.append(line(task(raw),*vals))
-        body.append(line(r"\textit{Macro-average}",*[t.val("native","macro",f"{length//1024}K",m,fmt=".1f") for m in methods]))
-    t.save("tab_native_full","app:native","Official native RULER_50 scores, all thirteen tasks at six context lengths and equal-task macro-averages. Partial credit shown to one decimal.",
-           ["Task","FullKV","Random drop","StreamingLLM","SnapKV","Quest p8","Quest p16"],"lrrrrrr",body,True)
+    body=[group("Native access at 128K",7)]
+    for raw in dict.fromkeys(r["task"] for r in src):
+        partial=raw in ("niah_multivalue","niah_multiquery","cwe","fwe","vt")
+        vals=[t.number(t.means[f"{raw} / 131072 / {m} / official score"],".1f" if partial else ".0f") for m in methods]
+        body.append(line(task(raw),*vals))
+    body.append(group("Macro-average across all tasks by context length",7))
+    for length in ("4K","8K","16K","32K","64K","128K"):
+        body.append(line(length,*[t.val("native","macro",length,m,fmt=".1f") for m in methods]))
+    t.save("tab_native_full","app:native","Official native scores at 128K and equal-task macro-averages at six lengths. "
+           "The full 468 cells are in results/ruler_baselines/scores_by_task_length.csv.",
+           ["Task / length","FullKV","Random KV Drop","StreamingLLM","SnapKV","Quest p8","Quest p16"],"lrrrrrr",body)
 
 
 def appendices(t):
@@ -264,46 +274,55 @@ def appendices(t):
     for i,r in t.data_rows(sheet):
         fmt=".0f" if r["Split"]=="development" else ".1f"
         vals=[t.cell(sheet,i,c,fmt) for c in ("Gold","Random","Δ","Low","High")]
-        body.append(line(r["Evicted ranks"].replace(" · "," / "),r["Split"].title(),vals[0],vals[1],
-                         f"{vals[2]} [{vals[3]}, {vals[4]}]",t.cell(sheet,i,"Holm p","p"),
-                         "/".join(t.cell(sheet,i,c) for c in "WLT")))
-    t.save("tab_e5_versions","app:e5-versions","Archived defective high-rank eviction and corrected low-rank eviction on reused identities. Gold value versus matched random replacement. Each version has its own recomputed five-test family.",
-           ["Eviction","Split","Gold","Random",r"$\Delta$ [95\% CI]",r"$p_{\rm Holm}$","W/L/T"],"llrrrrr",body)
+        if i in (1,3):
+            body.append(group(r["Split"]+" set ($n = "+t.cell(sheet,i,"n")+"$)",6))
+        order=("original order (highest ranks evicted)" if r["Evicted ranks"].endswith("highest")
+               else "corrected order (lowest ranks evicted)")
+        body.append(line(order,vals[0],vals[1],f"{vals[2]} [{vals[3]}, {vals[4]}]",
+                         t.cell(sheet,i,"Holm p","p"),"/".join(t.cell(sheet,i,c) for c in "WLT")))
+    t.save("tab_e5_versions","app:e5-versions","The correction followed inspection of the original results "
+           "and reused the same confirmation items. Report gold value versus random replacement and both five-test families.",
+           ["Eviction order","Gold","Random",r"$\Delta$ [95\% CI]",r"$p_{\rm Holm}$","W/L/T"],"lrrrrr",body)
     sheet="A-oracle";body=[]
     for i,r in t.data_rows(sheet):
         body.append(line(task(r["Task"]),*[t.cell(sheet,i,c) for c in ("Length","n","Median tokens","Max tokens","Above 1,920","Max excess")]))
     t.save("tab_oracle_budget","app:oracle-budget","Realized visible prompt tokens on the historical annotated oracle, versus the matched prompt cap. Include excess and number above cap.",
            ["Task","Length","$n$","Median","Maximum","Above cap","Max. excess"],"lrrrrrr",body)
-    sheet="A-controls";body=[]
-    for raw,label in (("single-3","single-3"),("multikey-2","MK-2")):
-        body.append(line("Control","X3 / "+label,"Dense early layers: official score",
-                         t.val("rq2_timing","score",raw,"Snap dense"),t.cell("T-primary",1,"D n")))
-    for i,r in t.data_rows(sheet):
-        body.append(line(r["Status"],r["Check"].replace("qa_1","QA-1"),text(r["Quantity"]),t.cell(sheet,i,"Value"),t.cell(sheet,i,"n")))
-    t.save("tab_controls","app:controls","X3 dense-layer control. X4 and X5 are superseded after the corrected eviction and prefix controls. 3a is a reproduction of the archived defective implementation.",
-           ["Status","Control","Measure","Value","$n$"],"lXXrr",body)
     sheet="A-split";body=[]
     for i,r in t.data_rows(sheet):
         body.append(line(r["Task"],*[t.cell(sheet,i,k) for k in ("Pool","Accepted","Replacements","Missing")],
                          t.terms(sheet,i,0,r["Desired offsets"]),t.terms(sheet,i,1,r["Fallback order"])))
     t.save("tab_confirmation_sampling","app:confirmation-sampling","Fixed150 selection from the registered 500-item pool per task. Include systematic offsets, deterministic fallback and multivalue replacements. Corrected E5 reuses sealed identities.",
            ["Task","Pool","Accepted","Replaced","Missing","Offsets","Fallback order"],"lrrrrll",body)
+    conditions={
+        "All-visible":"FullKV", "Correct / Original":"SnapKV, true question", "Blind":"SnapKV, blind question",
+        "Mismatched":"SnapKV, mismatched question", "Value Gold / repeat":"SnapKV + gold value",
+        "Matched Random":"SnapKV + random tokens", "Document Gold / Random":"SnapKV + gold document / random tokens",
+        "Whole-needle Gold":"SnapKV + gold sentence", "Gold + Random context":"Gold + random context",
+        "Gold + Snap + prefix":"SnapKV + gold + prefix", "Correct + prefix":"SnapKV + prefix",
+        "Correct, layers 0–1 dense":"SnapKV + dense layers 0--1",
+        "Quest p8 Dynamic":"Quest, 8-token pages, per-step selection",
+        "Quest p8 Frozen":"Quest, 8-token pages, frozen selection",
+        "Quest p16 Dynamic":"Quest, 16-token pages, per-step selection",
+        "Physical Snap":"SnapKV, compact cache", "Quest p8 gather":"Quest, 8-token pages, gathered cache",
+        "Dense reference":"FullKV", "Needle present / removed":"Target sentence present / removed"}
     sheet="T1-resources";body=[];last=None
     for i,r in t.data_rows(sheet):
         protocol=r["Protocol"]
         if last!=protocol:
-            body.append(group(protocol,7));last=protocol
+            body.append(group("Replay qualification check" if protocol.startswith("E0") else protocol,7));last=protocol
         def resource(col):
             if (sheet,i,col) in t.bind:
                 return t.cell(sheet,i,col,".4g")
             return text(t.terms(sheet,i,1,r[col]) if col=="Prompt KV GiB" else r[col])
-        body.append(line(text(r["Method or arm"]),resource("Prompt KV GiB"),text(t.terms(sheet,i,0,r["Visible / head / step"])),
-                         resource("Dense layers"),resource("Extrema GiB"),resource("ID MiB¹"),text(r["Frequency"])))
+        name=r["Method or arm"]
+        body.append(line(text(conditions.get(name,name.replace("qa_1","QA-1"))),resource("Prompt KV GiB"),text(t.terms(sheet,i,0,r["Visible / head / step"])),
+                         resource("Dense layers"),resource("Extrema GiB"),resource("ID MiB¹"),text(r["Frequency"].replace("; ",", "))))
     body.append(group("Nominal geometry",7))
     for i,r in t.data_rows("T1-geometry"):
         body.append(r"\multicolumn{4}{l}{"+text(r["Geometry"])+"} & "+r"\multicolumn{3}{l}{"+t.cell("T1-geometry",i,"Value")+"}"+END)
     t.save("tab_resources","app:resources","T1 nominal physical KV GiB, per-head visible slots, dense layers, extrema GiB, index MiB and refresh frequency. Define T, B, M, g, V and R. No runtime measurements.",
-           ["Method / arm","KV GiB","Visible","Dense","Extrema","ID MiB","Frequency"],"p{1.16in}rp{.90in}rrrp{.97in}",body,True)
+           ["Condition","KV GiB","Visible","Dense","Extrema","ID MiB","Frequency"],"p{1.16in}rp{.90in}rrrp{.97in}",body,True)
 
 
 if __name__=="__main__":
