@@ -260,7 +260,7 @@ def main():
         r["source_commit"]=revision(r["source_file"])
         d.extra[r["id"]]=r
     primary_row=read(d.data/"T-primary.csv")[0]
-    for figure in ("primary_effects","rq1_signal","rq3_evidence"):
+    for figure in ("primary_effects","rq1_signal","rq2_unit","rq3_evidence"):
         for split in ("D","C"):
             ident=d.table("T-primary",{"Contrast":primary_row["Contrast"]},split+" n")
             d.linked(figure,"sample","split",split,ident)

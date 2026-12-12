@@ -453,3 +453,5 @@ rq3_evidence,error shares,Gold + Random,wrong answers,n,5,P29dde5d4d644
 rq3_evidence,error shares,Gold + Random,Repetition,value,40.0,Pffa92331394c
 rq3_evidence,error shares,Gold + Random,True prefix,value,0.0,P6fbc32afa57c
 rq3_evidence,error shares,Gold + Random,Other,value,60.0,Pc274f66afd1a
+rq2_unit,sample,split,D,value,50.0,M00228
+rq2_unit,sample,split,C,value,150.0,M00237

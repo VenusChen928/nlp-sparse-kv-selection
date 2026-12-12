@@ -111,7 +111,7 @@ def primary_effects(v):
             point(ax,i+dy,v.interval("effect",k,split),"black",mk,split=="D")
         counts=[int(v.get("counts",k,c)) for c in ("W","L","T")]
         ax.text(1.04,i,"/".join(map(str,counts)),transform=ax.get_yaxis_transform(),va="center")
-    ax.text(1.04,1.03,"W/L/T (conf.)",transform=ax.transAxes,fontsize=7)
+    ax.text(1.04,1.03,"Confirmation\nW/L/T",transform=ax.transAxes,fontsize=7)
     ax.axvline(0,color="#999",lw=.6)
     axis(ax,[],[],"Paired difference (RULER points)")
     ax.set_ylim(-.55,4.55)
@@ -119,7 +119,7 @@ def primary_effects(v):
         ax.text(-.025,yi+.16,label,transform=ax.get_yaxis_transform(),ha="right",va="center")
         ax.text(-.025,yi-.18,sub,transform=ax.get_yaxis_transform(),ha="right",va="center",color="#6B6B6B",fontsize=7)
     dn,cn=[int(v.get("sample","split",k)) for k in ("D","C")]
-    fig.legend(handles=[handle(f"Development, n={dn}","black",hollow=True),handle(f"Confirmation, n={cn}","black","s")],
+    fig.legend(handles=[handle(f"development set (n = {dn})","black",hollow=True),handle(f"confirmation set (n = {cn})","black","s")],
                loc="upper center",ncol=2)
     v.save(fig)
 
@@ -192,23 +192,29 @@ def rq2_timing(v):
 
 
 def rq2_unit(v):
-    fig,(a,b)=plt.subplots(2,1,figsize=(style.HALF_WIDTH,3.65))
-    fig.subplots_adjust(left=.33,right=.965,top=.87,bottom=.15,hspace=.87)
+    fig,(a,b)=plt.subplots(2,1,figsize=(style.HALF_WIDTH,3.70))
+    fig.subplots_adjust(left=.35,right=.955,top=.85,bottom=.25,hspace=.92)
     cells=["single-3 / dev","multikey-3 / conf","multikey-3 / dev"]
-    for i,cell in enumerate(cells):
+    for cell in cells:
+        task,split=cell.split(" / ")
         for j,page in enumerate(("p8","p16")):
-            point(a,i+.13-.26*j,v.interval("score",cell,page),C["quest" if j==0 else "quest_alt"],
-                  "D" if cell.endswith("conf") else "o",cell.endswith("conf"))
-    axis(a,range(3),["Single-3 dev","MK-3 conf","MK-3 dev"],"Accuracy (%)",True)
+            y=int(task=="multikey-3")+.27-.36*j-.15*(split=="conf")
+            point(a,y,v.interval("score",cell,page),C["quest" if j==0 else "quest_alt"],
+                  "D" if split=="conf" else "o",split=="conf")
+    axis(a,[0,1],["single-3","multikey-3"],"Accuracy (%)",True)
+    a.set_ylim(-.43,1.5)
     for i,clock in enumerate(("Across","First")):
         for j,page in enumerate(("p8","p16")):
             for k,split in enumerate(("dev","conf")):
                 point(b,i+.30-.39*j-.15*k,v.interval(clock,"multikey-3 / "+split,page),
                       C["quest" if j==0 else "quest_alt"],"D" if k else "o",bool(k))
-    axis(b,[-1,0,1],["Single-3","MK-3 across","MK-3 first"],"Visible distractor slots (%)")
+    axis(b,[-1,0,1],["single-3","multikey-3, across","multikey-3, first"],"Visible distractor slots (%)")
     b.set_ylim(-1.33,1.52)
     b.text(.03,-1,"no labeled distractors",transform=b.get_yaxis_transform(),ha="left",va="center",fontsize=7.5)
     fig.legend(handles=[handle("8-token pages",C["quest"]),handle("16-token pages",C["quest_alt"])],loc="upper center",ncol=2)
+    dn,cn=[int(v.get("sample","split",k)) for k in ("D","C")]
+    fig.legend(handles=[handle(f"development set (n = {dn})","black"),
+                        handle(f"confirmation set (n = {cn})","black","D",True)],loc="lower center")
     tag(a,"a"); tag(b,"b")
     v.save(fig)
 

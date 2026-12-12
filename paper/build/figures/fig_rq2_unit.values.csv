@@ -41,3 +41,5 @@ rq2_unit,First,multikey-3 / dev,p16,high,47.029926677361125,P7aab4ffffc69
 rq2_unit,First,multikey-3 / conf,p16,value,46.99914319770409,P7236465642ef
 rq2_unit,First,multikey-3 / conf,p16,low,46.93681197914723,Pe6dba22d2699
 rq2_unit,First,multikey-3 / conf,p16,high,47.06076314151103,P0c0eb349e518
+rq2_unit,sample,split,D,value,50.0,M00228
+rq2_unit,sample,split,C,value,150.0,M00237
