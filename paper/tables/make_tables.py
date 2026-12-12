@@ -181,7 +181,7 @@ def rq3(t):
 def design(t):
     def effect(i): return t.cell("T-primary",i,"C Δ",".1f")
     size=t.cell("T-primary",1,"C n")
-    g=t.val("rq3_evidence","composition","distractor_fraction","paired",fmt=".3f")
+    g=t.number(next(k for k,r in t.ledger.items() if r["meaning"]=="niah_multikey_3 / distractor_fraction / summary | median"),".3f")
     a=t.cell("T-RQ3",1,"Snap + Gold + prefix"); b=t.cell("T-RQ3",1,"Gold + Random")
     body=[line("Signal","True minus blind and mismatched: +"+effect(1)+" and +"+effect(2)+" points.","MK-2, confirmation ($n="+size+"$).",""),
           line("Timing","Per-step minus frozen: +"+effect(3)+" points.","Multivalue, confirmation ($n="+size+"$).",""),

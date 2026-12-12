@@ -204,11 +204,11 @@ def rq2_unit(v):
 
 
 def rq3_evidence(v):
-    fig=plt.figure(figsize=(style.TEXT_WIDTH,4.35))
-    g=fig.add_gridspec(2,2,left=.226,right=.978,top=.94,bottom=.19,wspace=1.24,hspace=.75,height_ratios=[1.42,1])
+    fig=plt.figure(figsize=(style.TEXT_WIDTH,3.80))
+    g=fig.add_gridspec(2,2,left=.226,right=.978,top=.94,bottom=.13,wspace=1.24,hspace=.78,height_ratios=[1.42,1])
     a,b,c=fig.add_subplot(g[0,0]),fig.add_subplot(g[0,1]),fig.add_subplot(g[1,0])
-    sub=g[1,1].subgridspec(2,1,hspace=1.58)
-    d,e=fig.add_subplot(sub[0]),fig.add_subplot(sub[1])
+    legend=fig.add_subplot(g[1,1])
+    legend.axis("off")
     for ax,t in ((a,"multikey-3"),(b,"qa_1")):
         mk=t=="multikey-3"
         rows=([("Original","SnapKV","snap"),("Random development","+ random tokens","random"),("Gold development","+ gold value","gold")] if mk
@@ -224,29 +224,25 @@ def rq3_evidence(v):
             point(ax,yi,ci,"black",ms=1.3)
             if k.endswith(" development"):
                 point(ax,yi+.16,v.interval("score",t,k.replace("development","confirmation")),"black","D",True)
-            if k=="Snap + Gold (corrected)":
-                point(ax,yi+.38,v.interval("score",t,"Snap + Gold + prefix"),"black","v",ms=3)
-        axis(ax,range(len(rows)),[r[1] for r in rows[::-1]],"Accuracy (%), "+("MK-3" if mk else "QA-1"),True)
-    labels=["+ gold value (conf.)","+ gold sentence","Gold only","Gold + random context"]
+        axis(ax,range(len(rows)),[r[1] for r in rows[::-1]],"Accuracy (%), "+("multikey-3" if mk else "QA-1"),True)
+    labels=["+ gold value\n(confirmation)","+ gold sentence","Gold only","Gold + random context"]
     arms=["Gold value (conf.)","Snap + Gold (corrected)","Gold only","Gold + Random"]
     cats=["Repetition","True prefix","Other"]
     for i,k in enumerate(arms[::-1]):
         left=0
         for cat,col in zip(cats,[ERR["repetition"],ERR["prefix"],ERR["other"]]):
-            n=v.get("errors",k,cat)
-            c.barh(i,n,left=left,height=.55,color=col,edgecolor="white",lw=.4)
-            left+=n
-    axis(c,range(4),labels[::-1],"Wrong answers")
-    for ax,measure,label in ((d,"distractor_fraction","Distractor fraction (Δ)"),(e,"complete_sentences","Complete sentences / head (Δ)")):
-        point(ax,0,v.interval("composition",measure,"paired"),C["gold"])
-        ax.set(yticks=[],xlabel=label)
-        ax.locator_params(axis="x",nbins=3)
-        style.xgrid(ax)
-    for ax,l in zip((a,b,c,d),"abcd"): tag(ax,l)
+            share=v.get("error shares",k,cat)
+            c.barh(i,share,left=left,height=.55,color=col,edgecolor="white",lw=.4)
+            left+=share
+        total=int(v.get("error shares",k,"wrong answers","n"))
+        c.text(1.04,i,f"n = {total}",transform=c.get_yaxis_transform(),va="center")
+    axis(c,range(4),labels[::-1],"Share of wrong answers (%)",True)
+    for ax,l in zip((a,b,c),"abc"): tag(ax,l)
     dn,cn=[int(v.get("sample","split",k)) for k in ("D","C")]
-    fig.legend(handles=[Patch(fc=C["snap"],label=f"Development, n={dn}"),handle(f"Confirmation, n={cn}","black","D",True),handle("Restored prefix","black","v"),
-               *[Patch(fc=ERR[k],label=l) for k,l in zip(("repetition","prefix","other"),cats)]],
-               loc="lower center",ncol=3)
+    legend.legend(handles=[Patch(fc=C["random"],label=f"development set (n = {dn})"),
+                          handle(f"confirmation set (n = {cn})","black","D",True),
+                          *[Patch(fc=ERR[k],label=l) for k,l in zip(("repetition","prefix","other"),cats)]],
+                  loc="center right",borderaxespad=0)
     v.save(fig)
 
 

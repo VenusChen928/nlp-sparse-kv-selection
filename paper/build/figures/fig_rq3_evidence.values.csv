@@ -8,9 +8,6 @@ rq3_evidence,score,multikey-3,Gold only,high,88.75637005402612,Pdb1721e2892c
 rq3_evidence,score,multikey-3,Snap + Gold (corrected),value,68.0,M00469
 rq3_evidence,score,multikey-3,Snap + Gold (corrected),low,54.18944286372393,Pd882c7a55c20
 rq3_evidence,score,multikey-3,Snap + Gold (corrected),high,79.24195590600061,P6370aaad2ee6
-rq3_evidence,score,multikey-3,Snap + Gold + prefix,value,68.0,M02582
-rq3_evidence,score,multikey-3,Snap + Gold + prefix,low,54.18944286372393,P70c1d896fc0c
-rq3_evidence,score,multikey-3,Snap + Gold + prefix,high,79.24195590600061,Pb73e9861cfc7
 rq3_evidence,score,multikey-3,Gold development,value,70.0,M01715
 rq3_evidence,score,multikey-3,Gold development,low,56.2493877226366,P732fd41e095e
 rq3_evidence,score,multikey-3,Gold development,high,80.89661091039063,P40638f2c0d0a
@@ -38,32 +35,27 @@ rq3_evidence,score,qa_1,Gold only,high,82.52598564231963,P0c5f0ff1e3ca
 rq3_evidence,score,qa_1,Snap + Gold (corrected),value,46.0,M00464
 rq3_evidence,score,qa_1,Snap + Gold (corrected),low,32.96943460178263,P1d0ea0db6451
 rq3_evidence,score,qa_1,Snap + Gold (corrected),high,59.601365671611916,P3f9c3c1a5cad
-rq3_evidence,score,qa_1,Snap + Gold + prefix,value,46.0,M02581
-rq3_evidence,score,qa_1,Snap + Gold + prefix,low,32.96943460178263,P8b9a629c38e6
-rq3_evidence,score,qa_1,Snap + Gold + prefix,high,59.601365671611916,P7d1117f1728c
 rq3_evidence,score,qa_1,Original,value,44.0,M00463
 rq3_evidence,score,qa_1,Original,low,31.161987210235342,Pbd74eb8aa28f
 rq3_evidence,score,qa_1,Original,high,57.69421319985648,Paffb3d1b6a28
 rq3_evidence,score,qa_1,FullKV,value,50.0,P094383593a4f
 rq3_evidence,score,qa_1,FullKV,low,36.64428641233285,P8ecd994d2135
 rq3_evidence,score,qa_1,FullKV,high,63.35571358766714,P614004f7c5ed
-rq3_evidence,errors,Gold + Random,Repetition,value,2.0,M00221
-rq3_evidence,errors,Gold + Random,True prefix,value,0.0,M00220
-rq3_evidence,errors,Gold + Random,Other,value,3.0,M00222
-rq3_evidence,errors,Gold only,Repetition,value,0.0,M00226
-rq3_evidence,errors,Gold only,True prefix,value,1.0,M00225
-rq3_evidence,errors,Gold only,Other,value,9.0,M00227
-rq3_evidence,errors,Snap + Gold (corrected),Repetition,value,14.0,M00216
-rq3_evidence,errors,Snap + Gold (corrected),True prefix,value,0.0,M00215
-rq3_evidence,errors,Snap + Gold (corrected),Other,value,2.0,M00217
-rq3_evidence,errors,Gold value (conf.),Repetition,value,51,P55577dd35bfa
-rq3_evidence,errors,Gold value (conf.),True prefix,value,0,Pacece93357c0
-rq3_evidence,errors,Gold value (conf.),Other,value,7,P4d1003da8adb
-rq3_evidence,composition,distractor_fraction,paired,value,-0.30655543228324317,A1-p0051-3
-rq3_evidence,composition,distractor_fraction,paired,low,-0.308654849816165,A1-p0051-4
-rq3_evidence,composition,distractor_fraction,paired,high,-0.301964121667912,A1-p0051-5
-rq3_evidence,composition,complete_sentences,paired,value,0.3220486111111111,A1-p0102-3
-rq3_evidence,composition,complete_sentences,paired,low,0.3177083333333333,A1-p0102-4
-rq3_evidence,composition,complete_sentences,paired,high,0.3302951388888889,A1-p0102-5
+rq3_evidence,error shares,Gold + Random,Repetition,value,40.0,Pffa92331394c
+rq3_evidence,error shares,Gold + Random,True prefix,value,0.0,P6fbc32afa57c
+rq3_evidence,error shares,Gold + Random,Other,value,60.0,Pc274f66afd1a
+rq3_evidence,error shares,Gold + Random,wrong answers,n,5,P29dde5d4d644
+rq3_evidence,error shares,Gold only,Repetition,value,0.0,P10024b1a13cb
+rq3_evidence,error shares,Gold only,True prefix,value,10.0,P5d62b746bf9f
+rq3_evidence,error shares,Gold only,Other,value,90.0,Pcbc97a5c0cb2
+rq3_evidence,error shares,Gold only,wrong answers,n,10,P2b05705d572b
+rq3_evidence,error shares,Snap + Gold (corrected),Repetition,value,87.5,P4d028127165d
+rq3_evidence,error shares,Snap + Gold (corrected),True prefix,value,0.0,P3ea282d82476
+rq3_evidence,error shares,Snap + Gold (corrected),Other,value,12.5,P360c581a2abd
+rq3_evidence,error shares,Snap + Gold (corrected),wrong answers,n,16,P6a4615c10ff8
+rq3_evidence,error shares,Gold value (conf.),Repetition,value,87.93103448275862,Pf4837f9f7d52
+rq3_evidence,error shares,Gold value (conf.),True prefix,value,0.0,Pb6ff93c6b48e
+rq3_evidence,error shares,Gold value (conf.),Other,value,12.068965517241379,Pf927b296883f
+rq3_evidence,error shares,Gold value (conf.),wrong answers,n,58,P53f4df0fc8c3
 rq3_evidence,sample,split,D,value,50.0,M00228
 rq3_evidence,sample,split,C,value,150.0,M00237

@@ -232,11 +232,19 @@ def rq3(d):
         d.point(fig,"errors","Gold value (conf.)",c,errs.get(raw,0),src,n=150,split=CONF,unit="items")
         for arm in ("Snap + Gold (corrected)","Gold only","Gold + Random"):
             d.linked(fig,"errors",arm,c,d.fig["F5","multikey-3 errors",arm,c])
-    src="results/gold_evidence/composition/paired.csv"
-    for measure in ("distractor_fraction","complete_sentences"):
-        row,=[r for r in read(d.repo/src) if (r["task"],r["measure"],r["stat"])==("niah_multikey_3",measure,"summary")]
-        ids=[next(k for k,v in d.extra.items() if v["source_file"]==src and v["meaning"]==f"niah_multikey_3 / {measure} / summary | {c}") for c in ("median","ci_low","ci_high")]
-        d.point(fig,"composition",measure,"paired",float(row["median"]),src,interval=[float(row[k]) for k in ("ci_low","ci_high")],ids=ids)
+    counts=[r for r in d.points if r["figure"]==fig and r["panel"]=="errors"]
+    for arm in dict.fromkeys(r["row"] for r in counts):
+        forms=[r for r in counts if r["row"]==arm]
+        total=sum(int(r["value"]) for r in forms)
+        split=CONF if arm=="Gold value (conf.)" else DEV
+        source=src if split==CONF else "report/data/figure-data.csv"
+        d.emit(fig,"error shares",arm,"wrong answers","n",total,source,n=total,split=split,unit="items")
+        for r in forms:
+            d.point(fig,"error shares",arm,r["series"],100*r["value"]/total,source,
+                    n=total,split=split,unit="percent of wrong answers")
+    # Keep historical count and interval IDs in the ledger. Export only rendered fields.
+    d.points=[r for r in d.points if r["figure"]!=fig or
+              (r["panel"]!="errors" and r["series"]!="Snap + Gold + prefix")]
 
 
 def main():
