@@ -1,6 +1,6 @@
 # Paper exhibits
 
-From paper/, run `make REPO=..` for the preview and `make overleaf REPO=..` for the upload archive. The HPC wrapper enters the pinned container with CPU access. It searches ../artifacts/paper/site for Matplotlib (3.9.4 used for this build) and ../artifacts/paper/poppler/usr for Poppler command-line tools. The container supplies Liberation Sans, pdfLaTeX and LuaLaTeX. The editable design figure uses LuaLaTeX. The manuscript uses pdfLaTeX.
+From paper/, run `make REPO=..` for the preview and `make overleaf REPO=..` for the upload archive. The HPC wrapper enters the pinned container with CPU access. It searches ../artifacts/paper/site for Matplotlib (3.9.4 used for this build) and ../artifacts/paper/poppler/usr for Poppler command-line tools. The container supplies Liberation Sans, pdfLaTeX and the required TeX packages. The manuscript uses pdfLaTeX.
 
 The renderer consumes results/paper/figure-values.csv. Every symbol, error-bar endpoint, empirical count and cohort size in that file carries an entry in report/numbers.csv. Figures export the values consumed during rendering in build/figures/*.values.csv. Run `make check` to compare the exhibits to the ledger. The table generator binds numeric cells before applying display formatting.
 

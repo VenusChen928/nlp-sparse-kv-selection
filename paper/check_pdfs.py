@@ -8,7 +8,7 @@ p=argparse.ArgumentParser()
 p.add_argument("--figures",required=True,type=Path)
 p.add_argument("--log",action="append",default=[],type=Path)
 a=p.parse_args()
-expected_names={"design","native","primary_effects","rq1_signal","rq2_timing","rq2_unit","rq3_evidence"}
+expected_names={"native","primary_effects","rq1_signal","rq2_timing","rq2_unit","rq3_evidence"}
 paths=sorted(a.figures.glob("*.pdf"))
 assert {p.stem for p in paths}=={"fig_"+s for s in expected_names},"Missing or unexpected figure PDF"
 for path in paths:

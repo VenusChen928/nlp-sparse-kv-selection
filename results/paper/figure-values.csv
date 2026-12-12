@@ -1,6 +1,4 @@
 figure,panel,row,series,role,value,id
-design,quota,Replay prompt quota,positions,value,1920.0,M00600
-design,quota,Replay generated reserve,positions,value,128.0,M00607
 primary_effects,sample,split,D,value,50.0,M00228
 primary_effects,sample,split,C,value,150.0,M00237
 rq1_signal,sample,split,D,value,50.0,M00228

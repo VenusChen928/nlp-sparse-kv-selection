@@ -248,8 +248,6 @@ def main():
     for r in measurements(d.repo):
         r["source_commit"]=revision(r["source_file"])
         d.extra[r["id"]]=r
-    for metric in ("Replay prompt quota","Replay generated reserve"):
-        d.linked("design","quota",metric,"positions",d.table("T1-geometry",{"Geometry":metric},"Value"),n=1)
     primary_row=read(d.data/"T-primary.csv")[0]
     for figure in ("primary_effects","rq1_signal","rq3_evidence"):
         for split in ("D","C"):

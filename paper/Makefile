@@ -12,18 +12,9 @@ else
 all: preview check
 NAMES := native primary_effects rq1_signal rq2_timing rq2_unit rq3_evidence
 PLOTS := $(foreach n,$(NAMES),$(foreach ext,pdf png values.csv,$(BUILD)/figures/fig_$(n).$(ext)))
-DESIGN := $(BUILD)/figures/fig_design
-QUOTA := $(BUILD)/figures/design-quota.tex
-figures: $(PLOTS) $(DESIGN).values.csv $(DESIGN).pdf $(DESIGN).png
-$(PLOTS) $(QUOTA) $(DESIGN).values.csv &: figures/make_figs.py figures/style.py $(REPO_ROOT)/results/paper/figure-values.csv
+figures: $(PLOTS)
+$(PLOTS) &: figures/make_figs.py figures/style.py $(REPO_ROOT)/results/paper/figure-values.csv
 	python figures/make_figs.py --repo "$(REPO_ROOT)" --out "$(BUILD)/figures"
-$(DESIGN).pdf: figures/fig_design.tex $(QUOTA)
-	mkdir -p "$(WORK)/design"
-	cp "$(BUILD)/figures/design-quota.tex" "$(WORK)/design/"
-	cd "$(WORK)/design" && TEXMFHOME="$${PAPER_LUA_TREE:-$${TEXMFHOME:-~/texmf}}" TEXINPUTS="$(BUILD)/figures:" lualatex -halt-on-error -interaction=batchmode "$(CURDIR)/figures/fig_design.tex"
-	cp "$(WORK)/design/fig_design.pdf" "$(BUILD)/figures/"
-$(DESIGN).png: $(DESIGN).pdf
-	pdftoppm -singlefile -png -r 300 "$(BUILD)/figures/fig_design.pdf" "$(BUILD)/figures/fig_design"
 tables:
 	python tables/make_tables.py --repo "$(REPO_ROOT)" --out "$(BUILD)/tables"
 preview: figures tables

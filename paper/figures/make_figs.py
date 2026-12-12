@@ -75,13 +75,6 @@ def tag(ax,s):
     ax.text(0,1.04,"("+s+")",transform=ax.transAxes,ha="left",va="bottom",weight="bold",fontsize=8)
 
 
-def design(v):
-    quota=v.get("quota","Replay prompt quota","positions")
-    reserve=v.get("quota","Replay generated reserve","positions")
-    v.save()
-    (v.out/"design-quota.tex").write_text(r"\def\PromptQuota{"+f"{quota:,.0f}"+r"}\def\GeneratedReserve{"+f"{reserve:.0f}"+"}\n")
-
-
 def native(v):
     fig,(a,b)=plt.subplots(1,2,figsize=(style.TEXT_WIDTH,3.65))
     fig.subplots_adjust(left=.09,right=.975,top=.93,bottom=.27,wspace=.77)
@@ -263,5 +256,5 @@ if __name__=="__main__":
     parser.add_argument("--out",required=True,type=Path)
     a=parser.parse_args()
     style.setup()
-    for function in (design,native,rq1_signal,rq2_timing,rq2_unit,rq3_evidence,primary_effects):
+    for function in (native,rq1_signal,rq2_timing,rq2_unit,rq3_evidence,primary_effects):
         function(Values(a.repo,a.out,function.__name__))
