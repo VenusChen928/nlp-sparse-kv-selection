@@ -1,5 +1,3 @@
-# SnapKV question conditioning
+# RQ1 · Does the selector need the question?
 
-On 128K multikey-2, SnapKV scored 30 and FullKV scored 96. The native SnapKV scorer had access to the true question. That result leaves open how much the question helped it locate the target among competing keys. [Task and length scores](../../results/ruler_baselines/scores_by_task_length.csv)
-
-**RQ1a · E1, planned.** Change the suffix used to score the same context. Compare the true question with a neutral suffix and with a question about another key present in that context. Keep protected positions and generation under the true question identical. Check which key's evidence stays visible, whether the model outputs the distractor value, and which answers change on paired examples. CWE and QA-1 provide exploratory checks. [Frozen E1 design](../../protocol/FINAL_PROJECT_PLAN.md#rq1a-question-conditioning) · [Native SnapKV implementation](../../src/native/snapkv/common/)
+**Completed.** E1 changed the scoring suffix while generation used the true question. Multikey-2 compared Correct, Blind and Mismatched on RULER_50 development (50 items) and fixed150 confirmation (150 items). CWE and QA-1 compared Correct with Blind on development. Every cell used matched replay at 128K. [F2](../../report/figures/F2-question.pdf) · [Paired primary tests](../../report/tables/T-primary.pdf) · [Native SnapKV](../../src/native/snapkv/)

@@ -1,8 +1,10 @@
-# Quest refresh and page size
+# RQ2 · Selection timing and page size
 
-| Question | Observation at 128K under the native protocol | Planned matched comparison |
+| Status | Comparison | Evidence |
 |---|---|---|
-| RQ1b. Does refreshing pages during decoding help? | Quest p8 scored 100 on multivalue. The answer contains multiple values, and the final score cannot tell us when their evidence was accessed. | E2 gives Frozen and Dynamic the same first selection. Track whether a value missed initially becomes visible before it is output, and whether the paired answer score changes. QA-1 is the short-answer contrast. |
-| RQ2. When does page size matter? | On multikey-3, Quest p8 scored 48 and p16 scored 8. On single-3, both scored 100. | E3 compares p8 and p16 within each task at the same nominal budget and with the extrema estimator. Measure full UUID-span visibility, distractor exposure and actual visible tokens. E4 requires a development advantage of at least 10 RULER points for p8 on multikey-3 and explicit author approval. |
+| Completed | E2 matched the first Quest selection and compared freezing with per-step refresh. Multivalue used development n=50 and confirmation n=150. QA-1 used development n=50. | [F3 development](../../report/figures/F3-refresh.pdf) · [Primary tests](../../report/tables/T-primary.pdf) |
+| Completed, post hoc | X1 applied the same Frozen rule to single-3, multikey-2 and multikey-3 (development n=50 per cell). | [Exploratory pairs](../../report/tables/T-exploratory.pdf) |
+| Completed | E3 compared p8 with p16 on multikey-3 on both splits and single-3 on development. The estimator was Quest extrema. | [F4](../../report/figures/F4-granularity.pdf) |
+| Skipped | E4 would have deepened one element after E3 already supplied the primary contrast and its control. | [Decision record](../../protocol/decisions.md) |
 
-The first comparison changes refresh policy. The second estimates the page-size effect under a particular ranking rule. The native gap motivates both measuring the answer and examining which spans each page set contains. [Task and length scores](../../results/ruler_baselines/scores_by_task_length.csv) · [Frozen E2 design](../../protocol/FINAL_PROJECT_PLAN.md#rq1b-refresh-during-generation) · [Frozen E3 and E4 design](../../protocol/FINAL_PROJECT_PLAN.md#rq2-selection-granularity) · [Native Quest implementation](../../src/native/quest/common/)
+All comparisons used 128K matched replay. [Native Quest implementation](../../src/native/quest/)
