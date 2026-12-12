@@ -50,6 +50,7 @@ rq2_timing,score,single-3,Quest dynamic,high,100,P379523cda912
 rq2_timing,score,single-3,Snap dense,value,2.0,Pa559eb1de3ff
 rq2_timing,score,single-3,Snap dense,low,0.35391680889764604,P367adda225b3
 rq2_timing,score,single-3,Snap dense,high,10.495686471836953,P9da385394174
+rq2_timing,sample,split,D,value,50.0,M00228
 rq2_timing,emission,Frozen · missed,IQR,value,11.580882352941178,Pd098cd15c086
 rq2_timing,emission,Frozen · missed,IQR,low,8.915441176470589,Pcad8f3f9d90e
 rq2_timing,emission,Frozen · missed,IQR,high,15.716911764705882,P6ee52c05b3be

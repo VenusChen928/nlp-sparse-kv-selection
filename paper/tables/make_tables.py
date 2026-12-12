@@ -197,7 +197,7 @@ def design(t):
     body=[line("Signal","True minus blind and mismatched: +"+effect(1)+" and +"+effect(2)+" points.","multikey-2, confirmation set ($n = "+size+"$).",""),
           line("Timing","Per-step minus frozen: +"+effect(3)+" points.","multivalue, confirmation set ($n = "+size+"$).",""),
           line("Unit","8- minus 16-token pages: +"+effect(4)+" points.","multikey-3, confirmation set ($n = "+size+"$).",""),
-          line("Filler","Snap + gold + prefix: "+a+" vs "+b+" for Gold + random context on QA-1. multikey-3 distractor fraction difference: "+g+".","development set ($n = "+t.cell("T-RQ3",1,"n")+"$) per task. Access only.","")]
+          line("Filler","SnapKV + gold + prefix: "+a+" vs "+b+" for Gold + random context on QA-1. multikey-3 distractor fraction difference: "+g+".","development set ($n = "+t.cell("T-RQ3",1,"n")+"$) per task. Access only.","")]
     t.save("tab_design","tab:design","T2 evidence and scope. Authors fill the design implication. The composition contrast is post hoc and descriptive.",
            ["Element","Evidence","Scope","Design implication"],"lXXX",body)
 
@@ -229,7 +229,8 @@ def composition(t):
             body.append(group(task(raw)+" --- "+label, 4)+"*")
             for condition, display in conditions:
                 key = f"{raw} / {condition} / {metric}"
-                quartiles = interval(key, ("median", "q1", "q3")) if key+" | median" in ids else "—"
+                empty = condition == "G-only" and (fraction or metric == "mean_run")
+                quartiles = "—" if empty else interval(key, ("median", "q1", "q3"))
                 delta = p = ""
                 if condition == "Snap+Gold+prefix":
                     pair = f"{raw} / {metric} / summary"
@@ -270,7 +271,7 @@ def appendices(t):
                          "/".join(t.cell(sheet,i,c) for c in ("Higher","Lower","Tied"))))
     t.save("tab_anchors","app:anchors","Official native versus matched replay scores on paired development items. Delta and H/L/T are replay relative to native. FullKV maps to all-visible, SnapKV to Original and Quest to per-step.",
            ["Task","Method","Native","Replay",r"$\Delta$","H/L/T"],"llrrrr",body)
-    sheet="A-E5-versions";body=[]
+    sheet="A-E5-versions";body=[group("Original vs. corrected eviction order",6)]
     for i,r in t.data_rows(sheet):
         fmt=".0f" if r["Split"]=="development" else ".1f"
         vals=[t.cell(sheet,i,c,fmt) for c in ("Gold","Random","Δ","Low","High")]
@@ -320,7 +321,7 @@ def appendices(t):
                          resource("Dense layers"),resource("Extrema GiB"),resource("ID MiB¹"),text(r["Frequency"].replace("; ",", "))))
     body.append(group("Nominal geometry",7))
     for i,r in t.data_rows("T1-geometry"):
-        body.append(r"\multicolumn{4}{l}{"+text(r["Geometry"])+"} & "+r"\multicolumn{3}{l}{"+t.cell("T1-geometry",i,"Value")+"}"+END)
+        body.append(r"\multicolumn{4}{l}{"+text(r["Geometry"].replace("Snap tail","SnapKV tail"))+"} & "+r"\multicolumn{3}{l}{"+t.cell("T1-geometry",i,"Value")+"}"+END)
     t.save("tab_resources","app:resources","T1 nominal physical KV GiB, per-head visible slots, dense layers, extrema GiB, index MiB and refresh frequency. Define T, B, M, g, V and R. No runtime measurements.",
            ["Condition","KV GiB","Visible","Dense","Extrema","ID MiB","Frequency"],"p{1.16in}rp{.90in}rrrp{.97in}",body,True)
 

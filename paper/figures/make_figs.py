@@ -175,7 +175,8 @@ def rq2_timing(v):
         for j,(key,_,col,mk) in enumerate(specs):
             if key=="Snap dense" and t not in tasks[:2]: continue
             point(a,yi+.31-j*.19,v.interval("score",t,key),col,mk,key=="Snap dense")
-    axis(a,range(5),["QA-1","multivalue","multikey-3","multikey-2","single-3"],"Development score (%)",True)
+    n=int(v.get("sample","split","D"))
+    axis(a,range(5),["QA-1","multivalue","multikey-3","multikey-2","single-3"],f"Score (%), development set (n = {n})",True)
     names=["Frozen · missed","Frozen · both emitted","Per-step"]
     for i,k in enumerate(names):
         point(b,i,v.interval("emission",k,"IQR"),C["quest" if i==2 else "quest_alt"])

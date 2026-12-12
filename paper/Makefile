@@ -21,15 +21,18 @@ preview: figures tables
 	mkdir -p "$(WORK)/preview"
 	pdflatex -halt-on-error -interaction=batchmode -output-directory="$(WORK)/preview" preview.tex
 	pdflatex -halt-on-error -interaction=batchmode -output-directory="$(WORK)/preview" preview.tex
-	python check_pdfs.py --figures "$(BUILD)/figures" --log "$(WORK)/preview/preview.log"
+	python check_pdfs.py --figures "$(BUILD)/figures" --document "$(WORK)/preview/preview.pdf" --log "$(WORK)/preview/preview.log"
 	cp "$(WORK)/preview/preview.pdf" preview.pdf
-check: figures tables
+check: preview
 	python check_values.py --repo "$(REPO_ROOT)" --build "$(BUILD)"
-	python check_pdfs.py --figures "$(BUILD)/figures"
 overleaf: all
 	python package_overleaf.py --paper "$(CURDIR)" --build "$(BUILD)" --out "$(CURDIR)/overleaf.zip"
-	mkdir -p "$(WORK)/upload"
-	unzip -oq overleaf.zip -d "$(WORK)/upload"
-	cd "$(WORK)/upload" && pdflatex -halt-on-error -interaction=batchmode main.tex && pdflatex -halt-on-error -interaction=batchmode main.tex
-	python check_pdfs.py --figures "$(WORK)/upload/figures" --log "$(WORK)/upload/main.log"
+	@set -eu; upload=$$(mktemp -d "$(WORK)/upload.XXXXXXXX"); \
+	  unzip -q overleaf.zip -d "$$upload"; \
+	  cd "$$upload"; \
+	  pdflatex -halt-on-error -interaction=batchmode main.tex; \
+	  pdflatex -halt-on-error -interaction=batchmode main.tex; \
+	  python "$(CURDIR)/check_pdfs.py" --figures "$$upload/figures" --document "$$upload/main.pdf" --log "$$upload/main.log"; \
+	  python "$(CURDIR)/render_table_pngs.py" --upload "$$upload" --work "$$upload/table-previews" --output "$(BUILD)/tables"; \
+	  echo "Verified upload: $$upload"
 endif

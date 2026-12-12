@@ -264,6 +264,8 @@ def main():
         for split in ("D","C"):
             ident=d.table("T-primary",{"Contrast":primary_row["Contrast"]},split+" n")
             d.linked(figure,"sample","split",split,ident)
+            if figure=="rq1_signal" and split=="D":
+                d.linked("rq2_timing","sample","split",split,ident)
     native(d)
     primary_signal(d)
     rq2(d)
