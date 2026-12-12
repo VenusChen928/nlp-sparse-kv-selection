@@ -8,6 +8,7 @@ from report_inputs import DEV, CONF, REPLAY, NATIVE, CORRECTION
 from report_panels import panels, pair_tables, cases
 from report_tables import appendices, resources, family_tables
 from check_report_values import check
+from build_claims import write as write_claims
 from verify_ruler_baselines import verify as verify_native
 
 
@@ -46,6 +47,7 @@ def main():
         book.reference("E5 correction / "+meaning,value,n,DEV+" + "+CONF,REPLAY,rel(source),unit)
     check(book)
     book.finish()
+    print(f"Bound {write_claims(book.out)} factual claims to the verified ledger.", flush=True)
     print(f"Verified {len(book.numbers)} ledger entries across displays and reference lookups.",flush=True)
 
 

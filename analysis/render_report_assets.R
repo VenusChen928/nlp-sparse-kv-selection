@@ -134,11 +134,11 @@ save2("figures/F2-question",12.2,7.4,function(){
  txt(.035,.035,"Assigned donor = value belonging to the key used for Mismatched. The other arms use the same donor label for classification.",9,muted)
 })
 save2("figures/F3-refresh",13,7.2,function(){
- headpg("Selecting context once or at every answer step","F3   /   128K matched replay   /   Development n = 50, except multivalue Quest Frozen and Dynamic from confirmation n = 150")
+ headpg("Selecting context once or at every answer step","F3   /   128K matched replay   /   RULER_50 development  /  n = 50 per task and arm")
  panel(.035,.12,.50,.69,function() bars(subsetp("F3","Selection frequency"),"Official score",left=.22))
  panel(.56,.47,.40,.34,function() bars(subsetp("F3","single-3 visibility"),"Single-3  /  complete value coverage (%)",limit=10,left=.31,scaled=TRUE))
  panel(.56,.09,.40,.34,function() bars(subsetp("F3","multivalue visibility"),"Multivalue  /  complete value coverage (%)",left=.31,scaled=TRUE))
- txt(.035,.04,"Visibility averages sparse layer/head pairs, then targets and items. Across-step means weight each item equally. Snap multivalue uses development.",9,muted)
+ txt(.035,.04,"Visibility averages sparse layer/head pairs, then targets and items. Across-step means weight each item equally. See the primary table for the confirmation contrast.",9,muted)
 })
 save2("figures/F4-granularity",12.5,5.6,function(){
  headpg("Quest page size under extrema scoring","F4   /   128K matched replay   /   Dev = RULER_50, n = 50   /   Conf = fixed-position confirmation, n = 150")

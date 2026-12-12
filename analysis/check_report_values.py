@@ -7,6 +7,8 @@ from report_inputs import CORRECTION
 
 def check(book):
     p={(r["asset"],r["panel"],r["category"],r["series"]):float(r["value"]) for r in book.plots}
+    f3 = [r for r in book.numbers if r["asset"] == "F3"]
+    assert len(f3) == 27 and all((r["n"],r["dataset"],r["protocol"]) == (50,"RULER_50 development","matched replay") for r in f3)
     def equal(key,x): assert math.isclose(p[key],float(x),abs_tol=1e-8),(key,p[key],x)
     for stage,src in (("Dev",CORRECTION+"primary/development/primary.csv"),("Conf",CORRECTION+"primary/confirmation/primary.csv")):
         for r in result(src):
@@ -16,7 +18,7 @@ def check(book):
                     equal(("F2","Multikey-2 score",a.removeprefix("snap_").capitalize(),stage),v)
                 if r["experiment"]=="E3":
                     equal(("F4","Official score","multikey-3 / "+stage.lower(),"p8" if a=="quest8" else "p16"),v)
-                if r["experiment"]=="E2" and stage=="Conf":
+                if r["experiment"]=="E2" and stage=="Dev":
                     equal(("F3","Selection frequency","multivalue",label(a)),v)
     for arm in ("Correct","Blind","Mismatched"):
         for stage,n in (("Dev",50),("Conf",150)):
@@ -42,7 +44,6 @@ def check(book):
             assert float(entry[col])==float(r[src])
     for r in result("posthoc/prefix/static-versus-refresh.csv"):
         for a in ("snap_correct","quest_frozen","quest8"):
-            if r["task"]==MV and a!="snap_correct": continue
             disp="Snap Correct" if a=="snap_correct" else label(a)
             equal(("F3","Selection frequency",task(r["task"]),disp),r[a])
     assert len([r for r in book.plots if r["asset"]=="F1"])==36+78

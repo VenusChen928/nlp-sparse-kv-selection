@@ -68,7 +68,7 @@ def panels(b,inp):
                     float(r["official_score"]),50,DEV,REPLAY,rel("matched_development/arms.csv"),"official score")
     for t in (SINGLE,M2,MK,MV,"qa_1"):
         for a in ("snap_correct","quest_frozen","quest8"):
-            split=CONF if t==MV and a!="snap_correct" else DEV
+            split=DEV
             g=inp.items(t,a,split); n=len(g)
             arm="Snap Correct" if a=="snap_correct" else label(a)
             b.point("F3","Selection frequency",task(t),arm,np.mean([r["official_score"] for r in g.values()]),n,split,

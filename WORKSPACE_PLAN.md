@@ -29,7 +29,7 @@ All ten correction elements completed. Corrected E5 uses the existing frozen sco
 
 ## Final full-prefix control
 
-The authors approved two post hoc development cells, QA-1 document and multikey-3 whole needle. Both start from corrected Snap + Gold and match G+Random on prefix, gold, tail and per-head width. [Run record](runs/notes/rq3-prefix-20261212.md)
+Slurm accepted array 26369564 for two post hoc development cells, QA-1 document and multikey-3 whole needle. Both start from corrected Snap + Gold and match G+Random on prefix, gold, tail and per-head width. [Run record](runs/notes/rq3-prefix-20261212.md)
 
 ## Repository layout
 

@@ -14,7 +14,7 @@ All exhibits have a vector PDF and a PNG. The CSV files retain full precision. D
 | F4 | Quest p8/p16 scores and step-averaged annotated distractor exposure | [PDF](figures/F4-granularity.pdf) | [PNG](figures/F4-granularity.png) |
 | F5 | Original, corrected Snap + Gold, Gold + Random and Gold only, with mutually exclusive error types | [PDF](figures/F5-restoration.pdf) | [PNG](figures/F5-restoration.png) |
 
-F3 uses confirmation for the two multivalue Quest cells and development for all other cells, including multivalue Snap. Between-split bar heights are descriptive. F4 counts labeled distractor key/value slots on multikey-3. Single-3 has no labeled non-target needles under this definition. F5 counts a complete distractor UUID before a true prefix, a true prefix before repetition, and remaining errors as other. QA categories describe the form of an official miss.
+F3 uses RULER_50 development for every score and visibility panel. The confirmation contrast for multivalue appears in the primary table. F4 counts labeled distractor key/value slots on multikey-3. Single-3 has no labeled non-target needles under this definition. F5 counts a complete distractor UUID before a true prefix, a true prefix before repetition, and remaining errors as other. QA categories describe the form of an official miss.
 
 ## Tables
 
@@ -71,3 +71,5 @@ From the repository root on the HPC login node, use the pinned Python environmen
 ```bash
 analysis/build_report_assets.sh "$PWD/artifacts" "$PWD/report"
 ```
+
+[Claim-to-evidence index](claims.csv) links each factual statement to ledger IDs, its statistical status and its limits. The final full-prefix development control was submitted separately. The RQ3 displays here contain the four previously scored arms. [Submission record](../runs/notes/rq3-prefix-20261212.md)
