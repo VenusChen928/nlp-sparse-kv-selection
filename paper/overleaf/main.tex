@@ -1,0 +1,112 @@
+\documentclass[10pt]{article}
+\ifdefined\PaperPreview
+  \usepackage[letterpaper,textwidth=5.5in,textheight=9in,top=1in]{geometry}
+  \usepackage{times}
+  \def\AssetRoot{build}
+  \input{overleaf/macros}
+\else
+  \usepackage[preprint]{neurips_2026}
+  \IfFileExists{tables/tab_elements.tex}{\def\AssetRoot{.}}{\def\AssetRoot{../build}}
+  \input{macros}
+\fi
+\usepackage{amsmath,booktabs,graphicx,tabularx,array,longtable,placeins}
+\usepackage[font=small,labelfont=bf]{caption}
+\renewcommand{\tabularxcolumn}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\exhibit}[2]{%
+  \begin{figure}[htbp]\centering
+    \includegraphics{\AssetRoot/figures/#1.pdf}
+    \caption{\textit{TODO authors}}\label{#2}
+  \end{figure}}
+\newcommand{\papertable}[1]{\input{\AssetRoot/tables/#1.tex}}
+\title{What Makes Sparse KV Selection Effective in Long-Context LLMs?}
+\author{\textit{TODO authors}}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+% TODO authors
+\end{abstract}
+\section{Introduction}
+% TODO authors
+\section{Related Work}
+% TODO authors
+\section{Selection Elements and Intervention Design}
+% TODO authors
+% Caption TODO — scoring signal, timing and unit; per-head prompt quota plus generated reserve;
+% distinguish native hosts and the post-selection gold/context exchange.
+\exhibit{fig_design}{fig:design}
+\papertable{tab_elements}
+\FloatBarrier
+\section{Setup}
+% TODO authors — describe the completed native RULER_50 reproductions and matched replay;
+% name the split, task identities, selection protocol and Holm family.
+\papertable{tab_experiments}
+\FloatBarrier
+\section{Results}
+% TODO authors
+\subsection{Native baselines}
+% TODO authors
+% Caption TODO — six native methods, thirteen-task macro at each length and six matched tasks
+% at 128K; native access protocols; item-stratified macro bootstrap, Wilson and partial-credit intervals.
+\exhibit{fig_native}{fig:native}
+\FloatBarrier
+\subsection{RQ1: Scoring signal}
+% TODO authors
+% Caption TODO — true, blind and mismatched question; development filled and confirmation hollow;
+% paired true-minus-blind bootstrap; confirmation error counts by generated answer form.
+\exhibit{fig_rq1_signal}{fig:rq1}
+\papertable{tab_primary}
+\FloatBarrier
+\subsection{RQ2: Selection timing and unit}
+% TODO authors
+% Caption TODO — SnapKV, frozen and per-step Quest; X3 open markers; official partial-credit
+% intervals; emission medians and quartiles on the 200/74/125 value cohorts and their clocks;
+% single-3 sparse-head first-step and within-item across-step means.
+\exhibit{fig_rq2_timing}{fig:rq2-timing}
+% Caption TODO — development circles, confirmation hollow diamonds; matched 8-/16-token pages;
+% first-replay and across-step distractor share; single-3 has no labeled distractors.
+\exhibit{fig_rq2_unit}{fig:rq2-unit}
+\FloatBarrier
+\subsection{RQ3: Evidence and surrounding context}
+% TODO authors
+% Caption TODO — corrected low-rank value/sentence/document restoration, full-prefix triangles,
+% Wilson intervals; gold only has variable width; oracle budget; error forms; panel (d) shows
+% the two predeclared filler differences, Snap+Gold+prefix minus G+Random, paired median and CI.
+\exhibit{fig_rq3_evidence}{fig:rq3}
+\papertable{tab_rq3}
+\FloatBarrier
+\section{Discussion and Limitations}
+% TODO authors
+\papertable{tab_design}
+\FloatBarrier
+\section{Conclusion}
+% TODO authors
+% TODO authors — add citations and enable the bibliography when references.bib is populated.
+% \bibliographystyle{plainnat}
+% \bibliography{references}
+\clearpage
+\appendix
+\section{Registered effects}
+% TODO authors
+% Caption TODO — five registered contrasts; development circles and confirmation squares;
+% within-item paired bootstrap 95% intervals and confirmation W/L/T.
+\exhibit{fig_primary_effects}{app:primary-effects}
+\FloatBarrier
+\section{Native reproduction and replay anchors}
+% TODO authors
+\papertable{tab_native_full}
+\papertable{tab_anchors}
+\FloatBarrier
+\section{Evidence controls and budgets}
+% TODO authors
+\papertable{tab_e5_versions}
+\papertable{tab_oracle_budget}
+\papertable{tab_controls}
+\FloatBarrier
+\section{Resource accounting}
+% TODO authors
+\papertable{tab_resources}
+\section{Confirmation sampling}
+% TODO authors
+\papertable{tab_confirmation_sampling}
+\end{document}

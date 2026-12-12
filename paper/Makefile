@@ -20,7 +20,7 @@ $(PLOTS) $(QUOTA) $(DESIGN).values.csv &: figures/make_figs.py figures/style.py 
 $(DESIGN).pdf: figures/fig_design.tex $(QUOTA)
 	mkdir -p "$(WORK)/design"
 	cp "$(BUILD)/figures/design-quota.tex" "$(WORK)/design/"
-	cd "$(WORK)/design" && TEXINPUTS="$(BUILD)/figures:" lualatex -halt-on-error -interaction=batchmode "$(CURDIR)/figures/fig_design.tex"
+	cd "$(WORK)/design" && TEXMFHOME="$${PAPER_LUA_TREE:-$${TEXMFHOME:-~/texmf}}" TEXINPUTS="$(BUILD)/figures:" lualatex -halt-on-error -interaction=batchmode "$(CURDIR)/figures/fig_design.tex"
 	cp "$(WORK)/design/fig_design.pdf" "$(BUILD)/figures/"
 $(DESIGN).png: $(DESIGN).pdf
 	pdftoppm -singlefile -png -r 300 "$(BUILD)/figures/fig_design.pdf" "$(BUILD)/figures/fig_design"
@@ -29,8 +29,16 @@ tables:
 preview: figures tables
 	mkdir -p "$(WORK)/preview"
 	pdflatex -halt-on-error -interaction=batchmode -output-directory="$(WORK)/preview" preview.tex
+	pdflatex -halt-on-error -interaction=batchmode -output-directory="$(WORK)/preview" preview.tex
+	python check_pdfs.py --figures "$(BUILD)/figures" --log "$(WORK)/preview/preview.log"
 	cp "$(WORK)/preview/preview.pdf" preview.pdf
 check: figures tables
 	python check_values.py --repo "$(REPO_ROOT)" --build "$(BUILD)"
 	python check_pdfs.py --figures "$(BUILD)/figures"
+overleaf: all
+	python package_overleaf.py --paper "$(CURDIR)" --build "$(BUILD)" --out "$(CURDIR)/overleaf.zip"
+	mkdir -p "$(WORK)/upload"
+	unzip -oq overleaf.zip -d "$(WORK)/upload"
+	cd "$(WORK)/upload" && pdflatex -halt-on-error -interaction=batchmode main.tex && pdflatex -halt-on-error -interaction=batchmode main.tex
+	python check_pdfs.py --figures "$(WORK)/upload/figures" --log "$(WORK)/upload/main.log"
 endif
