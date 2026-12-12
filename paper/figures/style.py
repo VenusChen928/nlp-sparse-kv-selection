@@ -42,7 +42,7 @@ C = {
 ERR = {                        # error-form colours (categorical, separate family)
     "repetition": "#E69F00",
     "prefix": "#56B4E9",
-    "absent": "#0072B2",
+    "absent": "#4C6A85",
     "distractor": "#D55E00",
     "other_needle": "#F4C08A",   # other labeled needle, as in the approved RQ1 template
     "nofull": "#999999",

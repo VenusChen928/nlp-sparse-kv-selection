@@ -49,6 +49,7 @@ class Tables:
         self.ledger={r["id"]:r for r in read(root/"report/numbers.csv")}
         self.bind={(r["asset"],int(r["row"]),r["column"]):r["id"] for r in read(self.data/"table-bindings.csv")}
         self.means={r["meaning"]:k for k,r in self.ledger.items() if r["asset"]=="Reference"}
+        self.composition_ids={r["meaning"]:k for k,r in self.ledger.items() if r["asset"]=="A1 composition"}
         self.points={(r["figure"],r["panel"],r["row"],r["series"],r["role"]):r["id"] for r in read(root/"results/paper/figure-values.csv")}
         self.used=[]
         out.mkdir(parents=True,exist_ok=True)
@@ -192,14 +193,31 @@ def rq3(t):
 def design(t):
     def effect(i): return t.cell("T-primary",i,"C Δ",".1f")
     size=t.cell("T-primary",1,"C n")
-    g=t.number(next(k for k,r in t.ledger.items() if r["meaning"]=="niah_multikey_3 / distractor_fraction / summary | median"),".3f")
-    a=t.cell("T-RQ3",1,"Snap + Gold + prefix"); b=t.cell("T-RQ3",1,"Gold + Random")
+    def filler_pair(measure, fmt):
+        return " vs ".join(
+            t.number(t.composition_ids[f"niah_multikey_3 / {condition} / {measure} | median"], fmt)
+            for condition in ("Snap+Gold+prefix", "G+Random"))
+
+    rq3_rows = {row["Task"]: i for i, row in t.data_rows("T-RQ3")}
+    def accuracy_pair(task_name):
+        return " vs ".join(t.cell("T-RQ3", rq3_rows[task_name], condition) + r"\%"
+                           for condition in ("Snap + Gold + prefix", "Gold + Random"))
+
+    evidence = (r"\textit{multikey-3}\newline "
+                f"Mean contiguous filler run, {filler_pair('mean_run', '.1f')} tokens. "
+                f"Complete competing values per head, {filler_pair('complete_values', '.3g')}. "
+                f"Accuracy, {accuracy_pair('multikey-3')}."
+                r"\newline \textit{QA-1}\newline "
+                f"Accuracy, {accuracy_pair('qa_1')}.")
+    scope = ("SnapKV + gold + prefix vs gold + random context. "
+             "Development set ($n = "+t.cell("T-RQ3",rq3_rows["qa_1"],"n")+"$) per task.")
     body=[line("Signal","True minus blind and mismatched: +"+effect(1)+" and +"+effect(2)+" points.","multikey-2, confirmation set ($n = "+size+"$).",""),
           line("Timing","Per-step minus frozen: +"+effect(3)+" points.","multivalue, confirmation set ($n = "+size+"$).",""),
           line("Unit","8- minus 16-token pages: +"+effect(4)+" points.","multikey-3, confirmation set ($n = "+size+"$).",""),
-          line("Filler","SnapKV + gold + prefix: "+a+" vs "+b+" for Gold + random context on QA-1. multikey-3 distractor fraction difference: "+g+".","development set ($n = "+t.cell("T-RQ3",1,"n")+"$) per task. Access only.","")]
-    t.save("tab_design","tab:design","T2 evidence and scope. Authors fill the design implication. The composition contrast is post hoc and descriptive.",
-           ["Element","Evidence","Scope","Design implication"],"lXXX",body)
+          line("Surrounding context",evidence,scope,"")]
+    t.save("tab_design","tab:design","T2 evidence and scope. Authors fill the design implication. Filler measures summarize access using medians of item means on the development set.",
+           ["Element","Evidence","Scope",r"Design\newline implication"],
+           r">{\raggedright\arraybackslash}p{.74in}X>{\raggedright\arraybackslash}p{1.24in}p{.85in}",body)
 
 
 def composition(t):
@@ -218,7 +236,7 @@ def composition(t):
         ("Original", "SnapKV"), ("Snap+Gold", "SnapKV + gold"),
         ("Snap+Gold+prefix", "SnapKV + gold + prefix"),
         ("G+Random", "Gold + random context"), ("G-only", "Gold only")]
-    ids = {r["meaning"]: k for k, r in t.ledger.items() if r["asset"] == "A1 composition"}
+    ids = t.composition_ids
     def interval(key, fields):
         values = [t.number(ids[key+" | "+field], ".4f" if fraction else ".3f") for field in fields]
         return f"{values[0]} [{values[1]}, {values[2]}]"

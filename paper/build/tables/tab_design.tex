@@ -1,15 +1,15 @@
 \begin{table}[htbp]\centering
 \begingroup\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.08}
-% TODO authors — T2 evidence and scope. Authors fill the design implication. The composition contrast is post hoc and descriptive.
+% TODO authors — T2 evidence and scope. Authors fill the design implication. Filler measures summarize access using medians of item means on the development set.
 \caption{\textit{TODO authors}}\label{tab:design}
-\begin{tabularx}{\linewidth}{@{}lXXX@{}}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.74in}X>{\raggedright\arraybackslash}p{1.24in}p{.85in}@{}}
 \toprule
-Element & Evidence & Scope & Design implication \\
+Element & Evidence & Scope & Design\newline implication \\
 \midrule
 Signal & True minus blind and mismatched: +26.0 and +26.0 points. & multikey-2, confirmation set ($n = 150$). &  \\
 Timing & Per-step minus frozen: +60.8 points. & multivalue, confirmation set ($n = 150$). &  \\
 Unit & 8- minus 16-token pages: +45.3 points. & multikey-3, confirmation set ($n = 150$). &  \\
-Filler & SnapKV + gold + prefix: 46 vs 72 for Gold + random context on QA-1. multikey-3 distractor fraction difference: -0.307. & development set ($n = 50$) per task. Access only. &  \\
+Surrounding context & \textit{multikey-3}\newline Mean contiguous filler run, 6.6 vs 1.0 tokens. Complete competing values per head, 1.36 vs 0. Accuracy, 68\% vs 90\%.\newline \textit{QA-1}\newline Accuracy, 46\% vs 72\%. & SnapKV + gold + prefix vs gold + random context. Development set ($n = 50$) per task. &  \\
 \bottomrule
 \end{tabularx}
 \endgroup

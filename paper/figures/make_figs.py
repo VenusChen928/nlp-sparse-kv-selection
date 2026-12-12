@@ -180,7 +180,8 @@ def rq2_timing(v):
     names=["Frozen · missed","Frozen · both emitted","Per-step"]
     for i,k in enumerate(names):
         point(b,i,v.interval("emission",k,"IQR"),C["quest" if i==2 else "quest_alt"])
-    axis(b,range(3),[f"{s} ({int(v.get('emission',k,'IQR','n'))})" for s,k in zip(["Frozen, missed","Frozen, both emitted","Per-step, all emitted"],names)],"Visible at emission (%)")
+    axis(b,range(3),[f"{s} ({int(v.get('emission',k,'IQR','n'))})" for s,k in zip(["Frozen, missed","Frozen, both emitted","Per-step, all emitted"],names)],"Heads with complete value at emission (%), multivalue")
+    b.xaxis.label.set(x=1, horizontalalignment="right")
     for i,(arm,label,col,mk) in enumerate(specs[:3]):
         for j,clock in enumerate(("First","Across")):
             point(c,1-j+.19*(1-i),v.interval("visibility",arm,clock),col,mk)
