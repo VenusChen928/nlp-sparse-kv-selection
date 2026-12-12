@@ -4,7 +4,7 @@ from pathlib import Path
 
 from report_inputs import ROOT, Inputs, audit_exchange
 from report_book import Book, rel, result
-from report_inputs import DEV, CONF, REPLAY, NATIVE
+from report_inputs import DEV, CONF, REPLAY, NATIVE, CORRECTION
 from report_panels import panels, pair_tables, cases
 from report_tables import appendices, resources, family_tables
 from check_report_values import check
@@ -28,11 +28,22 @@ def main():
     for r in result(native):
         book.reference(f"{r['task']} / {r['context_length']} / {r['method']} / official score",float(r["ruler_score"]),
                        int(r["n"]),DEV,NATIVE,rel(native),"official score")
-    for split,src in ((DEV,"matched_development/primary-frozen.csv"),(CONF,"matched_confirmation/primary.csv")):
+    for split,stage in ((DEV,"development"),(CONF,"confirmation")):
+        src=CORRECTION+"primary/"+stage+"/primary.csv"
         for r in result(src):
             for side in ("left","right"):
                 book.reference(f"{r['experiment']} / {r['task']} / {r[side]} / official score",float(r[side+"_mean"]),
                                int(r["n"]),split,REPLAY,rel(src),"official score")
+    accounting=CORRECTION+"slurm-accounting.csv"
+    jobs=result(accounting)
+    seconds=sum(int(r["elapsed_seconds"]) for r in jobs)
+    scores=CORRECTION+"diagnostics/arm-scores.csv"
+    n=sum(int(r["n"]) for r in result(scores))
+    for meaning,value,unit,source in (("Completed elements",len(jobs),"H100 elements",accounting),
+                                      ("Scored generations",n,"generations",scores),
+                                      ("Allocated GPU time",seconds,"H100-seconds",accounting),
+                                      ("Allocated GPU time",seconds/3600,"H100-hours",accounting)):
+        book.reference("E5 correction / "+meaning,value,n,DEV+" + "+CONF,REPLAY,rel(source),unit)
     check(book)
     book.finish()
     print(f"Verified {len(book.numbers)} ledger entries across displays and reference lookups.",flush=True)

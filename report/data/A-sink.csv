@@ -1,9 +1,7 @@
-Task,Arm,Split,n,Layer/head pairs,Position 0 %,Full prefix %,Evidence
-multikey-3,snap_correct,dev,50,57600,93.27083333333333,20.838541666666668,Historical selection SHA-256 verified by X4
-multikey-3,whole-needle Gold,dev,50,57600,12.694444444444445,1.8333333333333333,Historical selection SHA-256 verified by X4
-qa_1,snap_correct,dev,50,57600,93.25868055555556,30.984375,Historical selection SHA-256 verified by X4
-qa_1,document Gold,dev,50,57600,7.802083333333333,0.3645833333333333,Historical selection SHA-256 verified by X4
-multikey-3,value Gold,dev,50,57600,12.70486111111111,1.8611111111111112,Saved original IDs matched all 50 legacy hashes
-multikey-3,snap_random,dev,50,57600,,,"No retained original IDs, vote tensors or prefix counters"
-multikey-3,snap_gold,confirm,150,172800,,,"No retained original IDs, vote tensors or prefix counters"
-multikey-3,snap_random,confirm,150,172800,,,"No retained original IDs, vote tensors or prefix counters"
+Task,Arm,Split,n,Head pairs,Original pos 0 %,Original prefix %,Defective pos 0 %,Defective prefix %,Corrected pos 0 %,Corrected prefix %
+multikey-3,Value Gold,dev,50,57600,93.27083333333334,20.838541666666664,12.70486111111111,1.861111111111111,93.26215277777777,20.703125
+multikey-3,Random,dev,50,57600,93.27083333333334,20.838541666666664,12.70486111111111,1.861111111111111,93.26215277777777,20.70659722222222
+multikey-3,Value Gold,confirm,150,172800,93.25578703703704,20.919560185185183,13.55613425925926,2.052083333333333,93.25347222222223,20.789930555555554
+multikey-3,Random,confirm,150,172800,93.25578703703704,20.919560185185183,13.55613425925926,2.052083333333333,93.25347222222223,20.794560185185183
+multikey-3,Whole-needle Gold,dev,50,57600,93.27083333333334,20.838541666666664,12.694444444444445,1.8333333333333333,93.25694444444444,20.569444444444446
+qa_1,Document Gold,dev,50,57600,93.25868055555556,30.984374999999996,7.802083333333333,0.3645833333333333,93.24652777777777,30.51215277777778

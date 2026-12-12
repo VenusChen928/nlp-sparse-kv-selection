@@ -7,13 +7,13 @@ import numpy as np
 
 from classify_native_failures import evidence, NUMBER
 from matched_development import paired
-from report_inputs import DEV, CONF, REPLAY, NATIVE, SINGLE, MK, GOLD, name, dumpcsv
+from report_inputs import DEV, CONF, REPLAY, NATIVE, SINGLE, MK, RESTORED, CORRECTION, name, dumpcsv
 from report_book import result, rel
 
 M2="niah_multikey_2"
 MV="niah_multivalue"
-ARMS=["snap_correct", GOLD, "snap_g_random", "snap_g_only"]
-LABELS={"snap_correct":"Original",GOLD:"Gold + Snap + prefix","snap_g_only":"Gold only",
+ARMS=["snap_correct", RESTORED, "snap_g_random", "snap_g_only"]
+LABELS={"snap_correct":"Original",RESTORED:"Snap + Gold (corrected)","snap_g_only":"Gold only",
         "snap_g_random":"Gold + Random","quest8":"Quest dynamic","quest_frozen":"Quest frozen",
         "quest16":"Quest p16","snap_blind":"Blind","snap_mismatched":"Mismatched","all_visible":"FullKV"}
 LABELS.update({"g_snap":"Legacy Gold + Snap","snap_dense01":"Snap dense 0–1"})
@@ -84,15 +84,16 @@ def panels(b,inp):
                                             ("Distractor exposure","exposure",100,"items.jsonl")):
                 b.point("F4",panel,desc,lbl,factor*np.mean([r[field] for r in g.values()]),len(g),split,REPLAY,
                         inp.origin(t,a,split,file),"score" if factor==1 else "percent of visible prompt slots")
-    errors=result("posthoc/prefix/error-counts.csv")
     for t in ("qa_1",MK):
         for a in ARMS:
+            errsrc=(CORRECTION+"diagnostics/error-counts.csv" if a==RESTORED else "posthoc/prefix/error-counts.csv")
+            error_arm=("snap_gold_needle" if t==MK else "snap_gold") if a==RESTORED else a
             g=inp.items(t,a); n=len(g)
             b.point("F5","Official score",task(t),label(a),np.mean([r["official_score"] for r in g.values()]),n,DEV,
                     REPLAY,inp.origin(t,a,DEV,"official/item_scores.csv"),"official score")
             cats=Counter()
-            for row in errors:
-                if (row["task"],row["arm"])!=(t,a):continue
+            for row in result(errsrc):
+                if (row["task"],row["arm"])!=(t,error_arm) or row.get("split","RULER_50_development")!="RULER_50_development":continue
                 k=row["category"]
                 if t=="qa_1":
                     k=("Free text" if k.startswith("free text") else "Phrase in docs" if k.startswith("standalone phrase occurs")
@@ -102,11 +103,11 @@ def panels(b,inp):
             assert sum(cats.values())==sum(x["official_score"]==0 for x in g.values())
             for k in (("Free text","Phrase in docs","Absent phrase","Non-answer") if t=="qa_1" else
                       ("Distractor UUID","True prefix","Repetition","Other")):
-                b.point("F5",task(t)+" errors",label(a),k,cats[k],50,DEV,REPLAY,rel("posthoc/prefix/error-counts.csv"),"wrong items")
+                b.point("F5",task(t)+" errors",label(a),k,cats[k],50,DEV,REPLAY,rel(errsrc),"wrong items")
 
 
 def pair_tables(b,inp):
-    devsrc="matched_development/primary-frozen.csv"; confsrc="matched_confirmation/primary.csv"
+    devsrc=CORRECTION+"primary/development/primary.csv"; confsrc=CORRECTION+"primary/confirmation/primary.csv"
     rows=[]
     for i,(d,c) in enumerate(zip(result(devsrc),result(confsrc),strict=True)):
         assert all(d[k]==c[k] for k in ("experiment","task","left","right"))
@@ -116,9 +117,16 @@ def pair_tables(b,inp):
             vals.extend([int(r["n"]),float(r["delta_points"]),float(r["ci95_low"]),float(r["ci95_high"]),
                          float(r["p"]),float(r["p_holm"]),int(r["wins"]),int(r["losses"]),int(r["ties"])])
         rows.append((vals,"50 dev / 150 conf",DEV+" + "+CONF,REPLAY,both(rel(devsrc),rel(confsrc))))
+    historical=["E5 deviation · high ranks",task(MK)]
+    originals=["matched_development/primary-frozen.csv","matched_confirmation/primary.csv"]
+    for oldsrc in originals:
+        r,=(v for v in result(oldsrc) if v["experiment"]=="E5")
+        historical.extend([int(r["n"]),*[float(r[k]) for k in ("delta_points","ci95_low","ci95_high","p","p_holm")],
+                           *[int(r[k]) for k in ("wins","losses","ties")]])
+    rows.append((historical,"50 dev / 150 conf",DEV+" + "+CONF,REPLAY,both(*map(rel,originals))))
     b.table("T-primary","Five prespecified paired contrasts","128K  /  Matched replay  /  Each family corrected separately",
         ["Contrast","Task"]+[prefix+" "+k for prefix in ("D","C") for k in ("n","Δ","Low","High","p","Holm p","W","L","T")],rows,
-        "D = development. C = confirmation. Low/high = paired bootstrap 95% interval. E2 uses paired sign permutation. Other tests use exact McNemar. *E5 applies only to the shared, prefix-depleting eviction rule. Exact confirmation prefix coverage is unavailable.")
+        "D = development. C = confirmation. Low/high = paired bootstrap 95% interval. E2 uses paired sign permutation. Other tests use exact McNemar. *Corrected E5 evicts the lowest eligible ranks. The last row shows the original five-test family's E5 on the same items.")
     rows=[]
     for t in (SINGLE,M2,MK):
         for other in ("snap_correct","quest8"):
@@ -128,7 +136,15 @@ def pair_tables(b,inp):
             for other in ARMS[:i]: rows.append(pairrow(inp,"RQ3",t,a,other))
     b.table("T-exploratory","Exploratory paired comparisons","Post hoc  /  RULER_50 development  /  128K  /  Matched replay  /  n = 50",
             ["Set","Task","Left","Right","Left score","Right score","Δ","W","L","T","Exact p"],rows,
-            "Two-sided exact McNemar, unadjusted. RQ3 includes all six pairs per task. Gold + Snap + prefix also removes lower-ranked positions. QA-1 has no prefix-only Original comparison.")
+            "Two-sided exact McNemar, unadjusted. RQ3 includes all six pairs per task. Corrected Snap + Gold exchanges the lowest eligible ranks. G+Random matches its prompt width at every head. Only G+Random and G-only force the entire prefix.")
+    rows=[]
+    for t in ("qa_1",MK):
+        scores=[np.mean([r["official_score"] for r in inp.items(t,a).values()]) for a in ARMS]
+        source=both(*[inp.origin(t,a,DEV,"official/item_scores.csv") for a in ARMS])
+        rows.append(([task(t),"Document" if t=="qa_1" else "Whole needle",50,*scores],50,DEV,REPLAY,source))
+    b.table("T-RQ3","RQ3   /   evidence and surrounding content","Post hoc  /  development  /  128K matched replay  /  official scores",
+            ["Task","Gold unit","n",*[label(a) for a in ARMS]],rows,
+            "All six unadjusted pairings per task appear in T-exploratory. The corrected arm restores gold within Snap's original head width. G+Random and G-only force the full opening prefix.")
 
 
 def pairrow(inp,group,t,a,other):
@@ -171,6 +187,6 @@ def cases(b,inp):
         b.table("case-"+ident,"Case "+ident+"   /   "+task(t),"Development  /  128K  /  Matched replay  /  n = 1  /  Reference: "+refs,
                 ["Arm","Subset pos.","Score","Visibility unit","First %","Across %","Peak %","Final %","Decoded output"],rows,
                 {"A":"Illustrative maximum mean-minus-first increase among qualifying Dynamic successes. Coverage can fall again at the final step. Quest uses 34 sparse layers.",
-                 "B":"Shortest maximum decoded length among qualifying items. Both restoration arms see the same whole sentence and full prefix. Original logs target-value coverage only.",
+                 "B":"Shortest maximum decoded length among qualifying items. Both restoration arms see the same whole sentence. G+Random forces the full prefix. Corrected Snap + Gold retains the prefix by rank. Original logs target-value coverage only.",
                  "C":"Illustrative item chosen for clearly different answer content. The accepted references describe music or record companies. FullKV sees every document token."}[ident])
     dumpcsv(b.data/"cases-verbatim.csv",allrows)

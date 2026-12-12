@@ -1,5 +1,7 @@
 # Prefix restoration in matched replay at 128K
 
+**Superseded X4 and X5 diagnostics.** The corrected RQ3 analysis uses the registered low-rank exchange. [Corrected four-arm comparisons](../../gold_evidence/correction/diagnostics/rq3-paired.csv)
+
 With the complete target needle visible, restoring the common prefix increased the multikey-3 G+Snap score from 16 to 66 and reduced the number of wrong generations containing repetition from 42 to 14. Random surrounding context at the same budget still scored 90. On ordinary Snap Correct, the same prefix swap preserved all 100 binary outcomes across single-3 and multikey-3.
 
 ## Runs and scoring

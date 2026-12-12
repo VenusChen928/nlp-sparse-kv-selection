@@ -1,0 +1,9 @@
+Task,Measure,Total slots,Median per head,Max per head,Median per item,Max per item
+multikey-3,High-ranked removals,1703577,31.0,35,34412.0,38203
+multikey-3,Still absent after X4,1449136,28.0,35,29429.0,33109
+multikey-3,Distractor key removed,188204,0.0,32,3730.0,4616
+multikey-3,Distractor value removed,210764,0.0,32,4204.0,5431
+qa_1,High-ranked removals,6113650,102.0,404,109354.0,440659
+qa_1,Still absent after X4,5679896,93.0,404,102710.0,424054
+qa_1,Non-gold document removed,5182010,83.0,404,91764.5,413411
+qa_1,Non-gold document still absent,5176059,82.5,404,91648.0,413011

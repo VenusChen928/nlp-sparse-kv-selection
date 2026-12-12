@@ -1,6 +1,7 @@
 """Numeric lineage and display bindings shared by every report asset."""
 import hashlib
 import math
+import subprocess
 from numbers import Real
 
 from report_inputs import ROOT, BASE, dumpcsv, csvread, digest
@@ -30,7 +31,13 @@ class Book:
                     assert all(r==rev for _,r in pairs)
                 else:
                     sha=digest(path)
-                    rev=BASE
+                    blob=subprocess.check_output(["git","-C",str(ROOT),"hash-object","--",name],text=True).strip()
+                    pinned=subprocess.run(["git","-C",str(ROOT),"rev-parse","--verify",f"{BASE}:{name}"],
+                                          capture_output=True,text=True)
+                    rev=BASE if pinned.stdout.strip()==blob else subprocess.check_output(
+                        ["git","-C",str(ROOT),"log","-1","--format=%H","--",name],text=True).strip()
+                    assert subprocess.check_output(["git","-C",str(ROOT),"rev-parse",f"{rev}:{name}"],
+                                                   text=True).strip()==blob, name
                 self.sources[name]=(sha,rev)
             revisions.append(self.sources[name][1])
         return "|".join(dict.fromkeys(revisions))

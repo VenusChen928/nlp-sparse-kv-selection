@@ -10,9 +10,9 @@ We compared FullKV, Random KV Drop, post-prefill StreamingLLM, SnapKV and two Qu
 
 The English figure and table packet includes the five figures, primary and exploratory comparisons, appendices, three item-level cases and the checked numerical ledger. [PDF and PNG index](report/README.md) · [Numbers and sources](report/numbers.csv)
 
-All five prespecified 128K comparisons passed Holm correction on the 150-item-per-task confirmation split. The two exploratory E5 development studies measured how often errors remained with a complete target document or needle sentence visible. [Confirmation and development follow-up report](results/matched_confirmation/REPORT.md)
+All five prespecified comparisons passed Holm correction on the 150-item confirmation split. The repaired E5 evicts the lowest eligible SnapKV ranks. Its Gold-minus-Random difference was 60.67 points on the same items previously evaluated with the defective rule. [Corrected primary families](results/gold_evidence/correction/primary/primary-versions.csv) · [Archived deviation](report/tables/A-E5-versions.pdf)
 
-The post hoc development rounds compared fixed and refreshed selections, the context surrounding restored evidence, and full attention in the first two layers. Restoring the opening prefix raised whole-needle G+Snap from 16 to 66 on multikey-3. With ordinary Snap Correct, the same prefix swap preserved all 100 binary outcomes across two tasks. [Exploratory score tables](results/posthoc/REPORT.md) · [Final prefix comparisons, paired tests and affected items](results/posthoc/prefix/REPORT.md)
+The post hoc development rounds compared fixed and refreshed selections, surrounding context, and full attention in the first two layers. Corrected whole-needle Gold scored 68 on multikey-3 and corrected document Gold scored 46 on QA-1. Equal-width random surrounding context scored 90 and 72. Prefix coverage differs between these constructions. [Four-arm comparison](report/tables/T-RQ3.pdf) · [Superseded prefix experiments](report/tables/A-controls.pdf)
 
 | Research question | Evidence from native baselines or historical diagnostics at 128K | Matched replay comparison |
 |---|---|---|
@@ -21,7 +21,7 @@ The post hoc development rounds compared fixed and refreshed selections, the con
 | RQ2. When does Quest page size matter? | The p8/p16 gap varied across the two UUID tasks above. | Compare p8 and p16 under Quest extrema scoring. Measure full target coverage, distractor exposure, actual visible budget and score. [Quest page size](experiments/quest/) |
 | RQ3. Does restoring missed evidence rescue an answer? | On QA-1, the gold in-place mask scored 72 and FullKV scored 52. This diagnostic changed which evidence was available. [Oracle results](results/gold_evidence/oracle_summary.md) | On multikey-3, compare restoring gold with inserting random tokens into the same SnapKV slots. Count rescues, regressions and errors with the whole target visible. [Evidence replacement](experiments/gold_evidence/) |
 
-The RULER baselines use their native access policies. E0 qualified matched replay for E1–E5, so the first answer token can depend on sparse selection. Development used 50 examples per cell. Confirmation used the frozen five-test family on 150 fresh examples per primary cell. [Frozen plan](protocol/FINAL_PROJECT_PLAN.md) · [Run matrix and implementation decisions](WORKSPACE_PLAN.md)
+The RULER baselines use their native access policies. E0 qualified matched replay for E1–E5, so the first answer token can depend on sparse selection. Development used 50 examples per cell. Confirmation used the frozen five-test family on 150 examples per primary cell, disjoint from development. The E5 correction reused the original confirmation identities. [Frozen plan](protocol/FINAL_PROJECT_PLAN.md) · [Run matrix and implementation decisions](WORKSPACE_PLAN.md)
 
 ## Find the project materials
 

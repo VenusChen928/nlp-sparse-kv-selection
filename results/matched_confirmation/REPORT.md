@@ -1,5 +1,7 @@
 # 128K confirmation and E5 development follow-up
 
+**Archived E5 implementation.** This record retains the original high-rank eviction and its historical Holm family. [Corrected five-test table and implementation comparison](../gold_evidence/correction/primary/primary-versions.csv)
+
 All five prespecified effects reproduced on the fixed-position confirmation split. At 128K, refreshing Quest on multivalue gained 60.83 official points and switching from 16-token to 8-token pages on multikey-3 gained 45.33 points. Restoring the target value helped multikey-3 by 13.33 points over Random. In exploratory development, whole-sentence restoration rescued one additional Gold error, and restoring whole QA documents left 30 of 50 answers wrong.
 
 ## Runs and analysis release

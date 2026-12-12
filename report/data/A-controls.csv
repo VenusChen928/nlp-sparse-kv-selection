@@ -1,6 +1,8 @@
-Check,Quantity,Value,n,Finding or limit
-X3 · dense layers,New wins over Original,1,100,Opening the first two layers rescued one answer across the tested tasks.
-X5 · prefix only,Changed binary outcomes,0,100,Prefix-only swaps preserved single-3 and multikey-3 outcomes. QA-1 was untested.
-Gold-needle,Official score,16.0,50,Full sentence visible. Inherited prefix loss limits attribution. X4 supersedes this interpretation.
-E5-QA Gold,Wrong despite full document,30,50,Document visible in all heads. Prefix-depleted surroundings confound remaining misses. Superseded by X4.
-3a · Gold repeat,Token-sequence mismatches,0,50,Value-only repeat reproduced the original outputs and selector hashes.
+Status,Check,Quantity,Value,n,Finding or limit
+Control,X3 · dense layers,New wins over Original,1,100,Opening the first two layers rescued one answer across the tested tasks.
+Superseded,X5 · prefix only,Changed binary outcomes,0,100,Prefix-only swaps preserved single-3 and multikey-3 outcomes. QA-1 was untested.
+Superseded,Defective Gold-needle,Official score,16.0,50,The entire sentence was visible after the first stage displaced high-ranked context.
+Superseded,Defective E5-QA Gold,Wrong despite full document,30,50,Document Gold inherited the reversed rank and prefix loss.
+Reproduction,3a · Gold repeat,Token-sequence mismatches,0,50,Value-only repeat reproduced the defective outputs and selector hashes.
+Superseded,X4 · qa_1,Official score,52.0,50,Prefix restoration retained other high-rank losses. See A-X4-evictions.
+Superseded,X4 · multikey-3,Official score,66.0,50,Prefix restoration retained other high-rank losses. See A-X4-evictions.

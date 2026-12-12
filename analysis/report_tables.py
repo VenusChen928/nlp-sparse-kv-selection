@@ -5,7 +5,7 @@ import runpy
 import numpy as np
 import yaml
 
-from report_inputs import ROOT, DEV, CONF, REPLAY, NATIVE, MK, csvread, digest
+from report_inputs import ROOT, DEV, CONF, REPLAY, NATIVE, MK, CORRECTION, csvread, digest
 from report_book import result,rel
 from report_panels import task,label,both
 
@@ -136,11 +136,22 @@ def appendices(b,inp,audit):
             ["Task","Items","Original <","Amended ≤","Original ties","Amended ties","Max abs. logit Δ"],rows,
             "Only the inclusive BF16 margin boundary changed. Multikey-3 had an equality at the first differing token. Budget, ID agreement and finite-logit gates still apply.")
     src=rel("matched_development/arms.csv")
+    corrected_src=rel(CORRECTION+"diagnostics/arm-scores.csv")
+    corrected={r["arm"]:r for r in csvread(ROOT/corrected_src) if r["task"]==MK and r["n"]=="50"}
+    devrows=[]
+    for r in csvread(ROOT/src):
+        arm=r["arm"]
+        fixed=corrected.get(arm) if r["task"]==MK else None
+        if fixed:
+            vals=[task(MK),arm+" (corrected)",50,float(fixed["official_score"]),int(fixed["cap_hits"]),
+                  float(fixed["first_and_across_full_pct"]),float(fixed["first_and_across_full_pct"])]
+        else:
+            vals=[task(r["task"]),arm,int(r["n"]),float(r["official_score"]),round(int(r["n"])*float(r["cap_hit"])),
+                  100*float(r["first_full"]),100*float(r["step_mean_full"])]
+        devrows.append((vals,50,DEV,REPLAY,corrected_src if fixed else src))
     b.table("A-development","Development matrix   /   all 28 cells","RULER_50 development  /  128K  /  matched replay",
-            ["Task","Arm","n","Score","Cap hits","Target full, first %","Target full, across %"],
-            [([task(r["task"]),r["arm"],int(r["n"]),float(r["official_score"]),round(int(r["n"])*float(r["cap_hit"])),
-               100*float(r["first_full"]),100*float(r["step_mean_full"])],50,DEV,REPLAY,src) for r in csvread(ROOT/src)],
-            "Coverage uses annotated target spans and the sparse layers of each policy. FullKV is fully visible. Cap hits are counts.")
+            ["Task","Arm","n","Score","Cap hits","Target full, first %","Target full, across %"],devrows,
+            "E5 uses the corrected low-rank exchange. Coverage uses annotated target spans and the sparse layers of each policy. FullKV is fully visible. Cap hits are counts.")
     src="manifests/fixed150-128k/manifest.json"; manifest=json.loads((ROOT/src).read_bytes())
     rows=[]
     for t,panel in manifest["panels"].items():
@@ -159,24 +170,85 @@ def appendices(b,inp,audit):
     b.table("A-oracle","Oracle in-place mask   /   budget check","Same labeled prompt positions in every layer and head",
             ["Task","Length","n","Median tokens","Max tokens","Above 1,920","Max excess"],rows,
             "The diagnostic imposes no sparse budget. All 128K CWE instances exceed the replay prompt quota. Compare their oracle scores only with unrestricted FullKV.")
-    rows=[]
-    for r in audit:
-        vals=[task(r["task"]),r["arm"],"dev" if r["split"]==DEV else "confirm",r["n"],r["head_observations"],
-              r["position_zero_pct"],r["full_prefix_pct"],r["availability"]]
-        rows.append((vals,r["n"],r["split"],REPLAY,r["source"]))
-    b.table("A-sink","E5 eviction-order audit","128K  /  matched replay  /  visible fraction of layer/head pairs",
-            ["Task","Arm","Split","n","Layer/head pairs","Position 0 %","Full prefix %","Evidence"],rows,
-            "Blank percentages are unidentifiable from saved runs. Original top-k is descending. Historical exchange evicted the first eligible slots. Gold and Random share the same removals. Insertions can differ in prefix membership.")
+    correction_tables(b,audit)
     src=rel("posthoc/paired.csv"); x3=[r for r in csvread(ROOT/src) if r["arm"]=="snap_dense01" and r["reference"]=="snap_correct"]
     x5src=rel("posthoc/prefix/paired.csv")
     x5=[r for r in csvread(ROOT/x5src) if r["arm"]=="snap_correct_prefix" and r["reference"]=="snap_correct"]
     ns=rel("gold_evidence/multikey3-needle/summary.json"); summary=json.loads((ROOT/ns).read_bytes())
     qs=rel("gold_evidence/qa1-restoration/arms.csv"); q=next(r for r in csvread(ROOT/qs) if r["arm"]=="snap_gold")
     checks=[
-        (["X3 · dense layers","New wins over Original",sum(int(r["wins"]) for r in x3),100,"Opening the first two layers rescued one answer across the tested tasks."],100,DEV,REPLAY,src),
-        (["X5 · prefix only","Changed binary outcomes",sum(int(r["wins"])+int(r["losses"]) for r in x5),100,"Prefix-only swaps preserved single-3 and multikey-3 outcomes. QA-1 was untested."],100,DEV,REPLAY,x5src),
-        (["Gold-needle","Official score",summary["whole_score"],50,"Full sentence visible. Inherited prefix loss limits attribution. X4 supersedes this interpretation."],50,DEV,REPLAY,ns),
-        (["E5-QA Gold","Wrong despite full document",int(q["full_and_wrong"]),50,"Document visible in all heads. Prefix-depleted surroundings confound remaining misses. Superseded by X4."],50,DEV,REPLAY,qs),
-        (["3a · Gold repeat","Token-sequence mismatches",summary["repeat_tokens_unequal"],50,"Value-only repeat reproduced the original outputs and selector hashes."],50,DEV,REPLAY,ns)]
+        (["Control","X3 · dense layers","New wins over Original",sum(int(r["wins"]) for r in x3),100,"Opening the first two layers rescued one answer across the tested tasks."],100,DEV,REPLAY,src),
+        (["Superseded","X5 · prefix only","Changed binary outcomes",sum(int(r["wins"])+int(r["losses"]) for r in x5),100,"Prefix-only swaps preserved single-3 and multikey-3 outcomes. QA-1 was untested."],100,DEV,REPLAY,x5src),
+        (["Superseded","Defective Gold-needle","Official score",summary["whole_score"],50,"The entire sentence was visible after the first stage displaced high-ranked context."],50,DEV,REPLAY,ns),
+        (["Superseded","Defective E5-QA Gold","Wrong despite full document",int(q["full_and_wrong"]),50,"Document Gold inherited the reversed rank and prefix loss."],50,DEV,REPLAY,qs),
+        (["Reproduction","3a · Gold repeat","Token-sequence mismatches",summary["repeat_tokens_unequal"],50,"Value-only repeat reproduced the defective outputs and selector hashes."],50,DEV,REPLAY,ns)]
+    for r in result("posthoc/prefix/rq3.csv"):
+        checks.append((["Superseded","X4 · "+task(r["task"]),"Official score",float(r["snap_gold_prefix"]),50,
+                        "Prefix restoration retained other high-rank losses. See A-X4-evictions."],50,DEV,REPLAY,rel("posthoc/prefix/rq3.csv")))
     b.table("A-controls","Controls and superseded results","Post hoc and exploratory checks  /  development  /  128K  /  matched replay",
-            ["Check","Quantity","Value","n","Finding or limit"],checks)
+            ["Status","Check","Quantity","Value","n","Finding or limit"],checks)
+
+
+def correction_tables(b, audit):
+    source=rel(CORRECTION+"diagnostics/prefix.csv")
+    prefix={(r["split"],r["task"],r["arm"],r["selector"],r["metric"]):r for r in csvread(ROOT/source)}
+    rows=[]
+    for (s,t,a,v,m),r in prefix.items():
+        if (v,m)!=("corrected","position_zero_heads"): continue
+        n=int(r["n"]); split=DEV if n==50 else CONF
+        unit="Random" if a=="snap_random" else "Whole-needle Gold" if a=="snap_gold_needle" else "Document Gold" if t=="qa_1" else "Value Gold"
+        def pct(selector):
+            return [100*float(prefix[s,t,a,selector,metric]["fraction"]) for metric in ("position_zero_heads","full_heads")]
+        src=source
+        if a=="snap_gold_needle":
+            legacy,=(x for x in audit if x["arm"]=="whole-needle Gold")
+            old=[legacy["position_zero_pct"],legacy["full_prefix_pct"]]
+            src=both(source,legacy["source"])
+        else: old=pct("defective")
+        rows.append(([task(t),unit,"dev" if n==50 else "confirm",n,int(r["head_observations"]),
+                      *pct("original"),*old,*pct("corrected")],n,split,REPLAY,src))
+    b.table("A-sink","Opening-prefix visibility by eviction rule","128K  /  matched replay  /  percent of layer/head pairs",[
+        "Task","Arm","Split","n","Head pairs","Original pos 0 %","Original prefix %","Defective pos 0 %","Defective prefix %",
+        "Corrected pos 0 %","Corrected prefix %"],rows,
+        "Each item contributes 36 layers × 32 query heads. Original is the pre-exchange Snap selection. Historical selections were verified by hash. G-only and G+Random force the full prefix in all heads.")
+    src=rel(CORRECTION+"primary/primary-versions.csv")
+    rows=[]
+    for r in csvread(ROOT/src):
+        if r["experiment"]!="E5":continue
+        n=int(r["n"])
+        rows.append((["Corrected · lowest" if r["family_version"]=="registered_low_rank" else "Defective · highest",
+                      r["stage"],n,*[float(r[k]) for k in ("left_mean","right_mean","delta_points","ci95_low","ci95_high","p","p_holm")],
+                      *[int(r[k]) for k in ("wins","losses","ties")]],n,DEV if n==50 else CONF,REPLAY,src))
+    b.table("A-E5-versions","E5   /   registered execution and implementation deviation","Multikey-3  /  128K matched replay  /  value Gold minus matched Random",
+            ["Evicted ranks","Split","n","Gold","Random","Δ","Low","High","p","Holm p","W","L","T"],rows,
+            "The two versions reuse the same items. Intervals use paired bootstrap. Each Holm p belongs to its own five-test family within split and version.")
+    src=rel(CORRECTION+"diagnostics/historical-x4.csv"); rows=[]
+    data={(r["task"],r["field"],r["unit"]):r for r in csvread(ROOT/src)}
+    fields={"wrong":"High-ranked removals","still_absent_x4":"Still absent after X4","wrong_key":"Distractor key removed",
+            "wrong_value":"Distractor value removed","wrong_doc":"Non-gold document removed","still_absent_doc":"Non-gold document still absent"}
+    for (t,k,u),r in data.items():
+        if u!="one layer/head/item" or k not in fields or int(r["total"])==0: continue
+        per_item=data[t,k,"sum over layer/heads per item"]
+        rows.append(([task(t),fields[k],int(r["total"]),float(r["median"]),int(r["maximum"]),
+                      float(per_item["median"]),int(per_item["maximum"])],50,DEV,REPLAY,src))
+    b.table("A-X4-evictions","High-ranked positions lost by historical X4","RULER_50 development  /  128K matched replay  /  n = 50 per task",
+            ["Task","Measure","Total slots","Median per head","Max per head","Median per item","Max per item"],rows,
+            "Per-item counts sum 1,152 layer/head pairs. Every removed distractor key and value on multikey-3 remained absent after X4.")
+    src=rel(CORRECTION+"diagnostics/arm-scores.csv")
+    rows=[]
+    for r in csvread(ROOT/src):
+        n=int(r["n"]); split=DEV if n==50 else CONF
+        rows.append(([task(r["task"]),r["arm"],"dev" if n==50 else "confirm",n,float(r["official_score"]),
+                      int(r["wrong"]),int(r["full_target_and_wrong"]),float(r["first_and_across_full_pct"])],n,split,REPLAY,src))
+    b.table("A-E5-coverage","Errors with the complete target visible","Corrected execution  /  128K matched replay",
+            ["Task","Arm","Split","n","Score","Wrong","Fully visible and wrong","Full coverage %"],rows,
+            "Fully visible and wrong requires complete evidence in every layer/head pair and an official miss. Target = value for the E5 primary, whole sentence for Gold-needle, document for QA-1. Snap retains its first selection across steps.")
+    src=rel(CORRECTION+"diagnostics/rq3-widths.csv")
+    for t in (MK,"qa_1"):
+        rr=[r for r in csvread(ROOT/src) if r["task"]==t]
+        assert len(rr)==50
+        for k in ("corrected_width","random_width"):
+            width,={int(row[k]) for row in rr}
+            b.reference(task(t)+" / "+k,width,len(rr),DEV,REPLAY,src,"prompt positions per layer and head")
+        for k in ("layer_heads","unequal_width_heads"):
+            b.reference(task(t)+" / "+k,sum(int(row[k]) for row in rr),len(rr),DEV,REPLAY,src,"layer/head/item counts")

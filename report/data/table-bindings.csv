@@ -89,1420 +89,1588 @@ T-primary,5,C Holm p,M00314
 T-primary,5,C W,M00315
 T-primary,5,C L,M00316
 T-primary,5,C T,M00317
-T-exploratory,1,Left score,M00318
-T-exploratory,1,Right score,M00319
-T-exploratory,1,Δ,M00320
-T-exploratory,1,W,M00321
-T-exploratory,1,L,M00322
-T-exploratory,1,T,M00323
-T-exploratory,1,Exact p,M00324
-T-exploratory,2,Left score,M00325
-T-exploratory,2,Right score,M00326
-T-exploratory,2,Δ,M00327
-T-exploratory,2,W,M00328
-T-exploratory,2,L,M00329
-T-exploratory,2,T,M00330
-T-exploratory,2,Exact p,M00331
-T-exploratory,3,Left score,M00332
-T-exploratory,3,Right score,M00333
-T-exploratory,3,Δ,M00334
-T-exploratory,3,W,M00335
-T-exploratory,3,L,M00336
-T-exploratory,3,T,M00337
-T-exploratory,3,Exact p,M00338
-T-exploratory,4,Left score,M00339
-T-exploratory,4,Right score,M00340
-T-exploratory,4,Δ,M00341
-T-exploratory,4,W,M00342
-T-exploratory,4,L,M00343
-T-exploratory,4,T,M00344
-T-exploratory,4,Exact p,M00345
-T-exploratory,5,Left score,M00346
-T-exploratory,5,Right score,M00347
-T-exploratory,5,Δ,M00348
-T-exploratory,5,W,M00349
-T-exploratory,5,L,M00350
-T-exploratory,5,T,M00351
-T-exploratory,5,Exact p,M00352
-T-exploratory,6,Left score,M00353
-T-exploratory,6,Right score,M00354
-T-exploratory,6,Δ,M00355
-T-exploratory,6,W,M00356
-T-exploratory,6,L,M00357
-T-exploratory,6,T,M00358
-T-exploratory,6,Exact p,M00359
-T-exploratory,7,Left score,M00360
-T-exploratory,7,Right score,M00361
-T-exploratory,7,Δ,M00362
-T-exploratory,7,W,M00363
-T-exploratory,7,L,M00364
-T-exploratory,7,T,M00365
-T-exploratory,7,Exact p,M00366
-T-exploratory,8,Left score,M00367
-T-exploratory,8,Right score,M00368
-T-exploratory,8,Δ,M00369
-T-exploratory,8,W,M00370
-T-exploratory,8,L,M00371
-T-exploratory,8,T,M00372
-T-exploratory,8,Exact p,M00373
-T-exploratory,9,Left score,M00374
-T-exploratory,9,Right score,M00375
-T-exploratory,9,Δ,M00376
-T-exploratory,9,W,M00377
-T-exploratory,9,L,M00378
-T-exploratory,9,T,M00379
-T-exploratory,9,Exact p,M00380
-T-exploratory,10,Left score,M00381
-T-exploratory,10,Right score,M00382
-T-exploratory,10,Δ,M00383
-T-exploratory,10,W,M00384
-T-exploratory,10,L,M00385
-T-exploratory,10,T,M00386
-T-exploratory,10,Exact p,M00387
-T-exploratory,11,Left score,M00388
-T-exploratory,11,Right score,M00389
-T-exploratory,11,Δ,M00390
-T-exploratory,11,W,M00391
-T-exploratory,11,L,M00392
-T-exploratory,11,T,M00393
-T-exploratory,11,Exact p,M00394
-T-exploratory,12,Left score,M00395
-T-exploratory,12,Right score,M00396
-T-exploratory,12,Δ,M00397
-T-exploratory,12,W,M00398
-T-exploratory,12,L,M00399
-T-exploratory,12,T,M00400
-T-exploratory,12,Exact p,M00401
-T-exploratory,13,Left score,M00402
-T-exploratory,13,Right score,M00403
-T-exploratory,13,Δ,M00404
-T-exploratory,13,W,M00405
-T-exploratory,13,L,M00406
-T-exploratory,13,T,M00407
-T-exploratory,13,Exact p,M00408
-T-exploratory,14,Left score,M00409
-T-exploratory,14,Right score,M00410
-T-exploratory,14,Δ,M00411
-T-exploratory,14,W,M00412
-T-exploratory,14,L,M00413
-T-exploratory,14,T,M00414
-T-exploratory,14,Exact p,M00415
-T-exploratory,15,Left score,M00416
-T-exploratory,15,Right score,M00417
-T-exploratory,15,Δ,M00418
-T-exploratory,15,W,M00419
-T-exploratory,15,L,M00420
-T-exploratory,15,T,M00421
-T-exploratory,15,Exact p,M00422
-T-exploratory,16,Left score,M00423
-T-exploratory,16,Right score,M00424
-T-exploratory,16,Δ,M00425
-T-exploratory,16,W,M00426
-T-exploratory,16,L,M00427
-T-exploratory,16,T,M00428
-T-exploratory,16,Exact p,M00429
-T-exploratory,17,Left score,M00430
-T-exploratory,17,Right score,M00431
-T-exploratory,17,Δ,M00432
-T-exploratory,17,W,M00433
-T-exploratory,17,L,M00434
-T-exploratory,17,T,M00435
-T-exploratory,17,Exact p,M00436
-T-exploratory,18,Left score,M00437
-T-exploratory,18,Right score,M00438
-T-exploratory,18,Δ,M00439
-T-exploratory,18,W,M00440
-T-exploratory,18,L,M00441
-T-exploratory,18,T,M00442
-T-exploratory,18,Exact p,M00443
-T1-resources,1,Prompt KV GiB,M00444
-T1-resources,1,Dense layers,M00445
-T1-resources,1,Extrema GiB,M00446
-T1-resources,1,ID MiB¹,M00447
-T1-resources,2,Prompt KV GiB,M00448
-T1-resources,2,Dense layers,M00449
-T1-resources,2,Extrema GiB,M00450
-T1-resources,2,ID MiB¹,M00451
-T1-resources,3,Prompt KV GiB,M00452
-T1-resources,3,Dense layers,M00453
-T1-resources,3,Extrema GiB,M00454
-T1-resources,3,ID MiB¹,M00455
-T1-resources,4,Prompt KV GiB,M00456
-T1-resources,4,Dense layers,M00457
-T1-resources,4,Extrema GiB,M00458
-T1-resources,4,ID MiB¹,M00459
-T1-resources,5,Prompt KV GiB,M00460
-T1-resources,5,Dense layers,M00461
-T1-resources,5,Extrema GiB,M00462
-T1-resources,5,ID MiB¹,M00463
-T1-resources,6,Prompt KV GiB,M00464
-T1-resources,6,Dense layers,M00465
-T1-resources,6,Extrema GiB,M00466
-T1-resources,6,ID MiB¹,M00467
-T1-resources,7,Prompt KV GiB,M00468
-T1-resources,7,Dense layers,M00469
-T1-resources,7,Extrema GiB,M00470
-T1-resources,7,ID MiB¹,M00471
-T1-resources,8,Prompt KV GiB,M00472
-T1-resources,8,Dense layers,M00473
-T1-resources,8,Extrema GiB,M00474
-T1-resources,8,ID MiB¹,M00475
-T1-resources,9,Prompt KV GiB,M00476
-T1-resources,9,Dense layers,M00477
-T1-resources,9,Extrema GiB,M00478
-T1-resources,9,ID MiB¹,M00479
-T1-resources,10,Prompt KV GiB,M00480
-T1-resources,10,Dense layers,M00481
-T1-resources,10,Extrema GiB,M00482
-T1-resources,10,ID MiB¹,M00483
-T1-resources,11,Prompt KV GiB,M00484
-T1-resources,11,Dense layers,M00485
-T1-resources,11,Extrema GiB,M00486
-T1-resources,11,ID MiB¹,M00487
-T1-resources,12,Prompt KV GiB,M00488
-T1-resources,12,Dense layers,M00489
-T1-resources,12,Extrema GiB,M00490
-T1-resources,12,ID MiB¹,M00491
-T1-resources,13,Prompt KV GiB,M00492
-T1-resources,13,Dense layers,M00493
-T1-resources,13,Extrema GiB,M00494
-T1-resources,13,ID MiB¹,M00495
-T1-resources,14,Prompt KV GiB,M00496
-T1-resources,14,Dense layers,M00497
-T1-resources,14,Extrema GiB,M00498
-T1-resources,14,ID MiB¹,M00499
-T1-resources,15,Prompt KV GiB,M00500
-T1-resources,15,Dense layers,M00501
-T1-resources,15,Extrema GiB,M00502
-T1-resources,15,ID MiB¹,M00503
-T1-resources,16,Prompt KV GiB,M00504
-T1-resources,16,Dense layers,M00505
-T1-resources,16,Extrema GiB,M00506
-T1-resources,16,ID MiB¹,M00507
-T1-resources,17,Prompt KV GiB,M00508
-T1-resources,17,Dense layers,M00509
-T1-resources,17,Extrema GiB,M00510
-T1-resources,17,ID MiB¹,M00511
-T1-resources,18,Prompt KV GiB,M00512
-T1-resources,18,Dense layers,M00513
-T1-resources,18,Extrema GiB,M00514
-T1-resources,18,ID MiB¹,M00515
-T1-resources,19,Prompt KV GiB,M00516
-T1-resources,19,Dense layers,M00517
-T1-resources,19,Extrema GiB,M00518
-T1-resources,19,ID MiB¹,M00519
-T1-resources,20,Prompt KV GiB,M00520
-T1-resources,20,Dense layers,M00521
-T1-resources,20,Extrema GiB,M00522
-T1-resources,20,ID MiB¹,M00523
-T1-resources,21,Prompt KV GiB,M00524
-T1-resources,21,Dense layers,M00525
-T1-resources,21,Extrema GiB,M00526
-T1-resources,21,ID MiB¹,M00527
-T1-resources,22,Prompt KV GiB,M00528
-T1-resources,22,Dense layers,M00529
-T1-resources,22,Extrema GiB,M00530
-T1-resources,22,ID MiB¹,M00531
-T1-resources,23,Prompt KV GiB,M00532
-T1-resources,23,Dense layers,M00533
-T1-resources,23,Extrema GiB,M00534
-T1-resources,23,ID MiB¹,M00535
-T1-resources,24,Prompt KV GiB,M00536
-T1-resources,24,Dense layers,M00537
-T1-resources,24,Extrema GiB,M00538
-T1-resources,24,ID MiB¹,M00539
-T1-resources,25,Prompt KV GiB,M00540
-T1-resources,25,Dense layers,M00541
-T1-resources,25,Extrema GiB,M00542
-T1-resources,25,ID MiB¹,M00543
-T1-resources,26,Prompt KV GiB,M00544
-T1-resources,26,Dense layers,M00545
-T1-resources,26,Extrema GiB,M00546
-T1-resources,26,ID MiB¹,M00547
-T1-resources,27,Prompt KV GiB,M00548
-T1-resources,27,Dense layers,M00549
-T1-resources,27,Extrema GiB,M00550
-T1-resources,27,ID MiB¹,M00551
-T1-resources,28,Prompt KV GiB,M00552
-T1-resources,28,Dense layers,M00553
-T1-resources,28,Extrema GiB,M00554
-T1-resources,28,ID MiB¹,M00555
-T1-resources,29,Prompt KV GiB,M00556
-T1-resources,29,Dense layers,M00557
-T1-resources,29,Extrema GiB,M00558
-T1-resources,29,ID MiB¹,M00559
-T1-resources,30,Prompt KV GiB,M00560
-T1-resources,30,Dense layers,M00561
-T1-resources,30,Extrema GiB,M00562
-T1-resources,30,ID MiB¹,M00563
-T1-resources,31,Dense layers,M00564
-T1-resources,31,Extrema GiB,M00565
-T1-resources,31,ID MiB¹,M00566
-T1-resources,32,Dense layers,M00567
-T1-resources,32,Extrema GiB,M00568
-T1-resources,32,ID MiB¹,M00569
-T1-geometry,1,Value,M00570
-T1-geometry,2,Value,M00571
-T1-geometry,3,Value,M00572
-T1-geometry,4,Value,M00573
-T1-geometry,5,Value,M00574
-T1-geometry,6,Value,M00575
-T1-geometry,7,Value,M00576
-T1-geometry,8,Value,M00577
-T1-geometry,9,Value,M00578
-T1-geometry,10,Value,M00579
-T1-geometry,11,Value,M00580
-T-family-NIAH-64K,1,FullKV,M00581
-T-family-NIAH-64K,1,Method score,M00582
-T-family-NIAH-64K,1,Sparse-only wrong,M00583
-T-family-NIAH-64K,1,Mean Δ,M00584
-T-family-NIAH-64K,2,FullKV,M00585
-T-family-NIAH-64K,2,Method score,M00586
-T-family-NIAH-64K,2,Sparse-only wrong,M00587
-T-family-NIAH-64K,2,Mean Δ,M00588
-T-family-NIAH-64K,3,FullKV,M00589
-T-family-NIAH-64K,3,Method score,M00590
-T-family-NIAH-64K,3,Sparse-only wrong,M00591
-T-family-NIAH-64K,3,Mean Δ,M00592
-T-family-NIAH-64K,4,FullKV,M00593
-T-family-NIAH-64K,4,Method score,M00594
-T-family-NIAH-64K,4,Sparse-only wrong,M00595
-T-family-NIAH-64K,4,Mean Δ,M00596
-T-family-NIAH-64K,5,FullKV,M00597
-T-family-NIAH-64K,5,Method score,M00598
-T-family-NIAH-64K,5,Sparse-only wrong,M00599
-T-family-NIAH-64K,5,Mean Δ,M00600
-T-family-NIAH-64K,6,FullKV,M00601
-T-family-NIAH-64K,6,Method score,M00602
-T-family-NIAH-64K,6,Sparse-only wrong,M00603
-T-family-NIAH-64K,6,Mean Δ,M00604
-T-family-NIAH-64K,7,FullKV,M00605
-T-family-NIAH-64K,7,Method score,M00606
-T-family-NIAH-64K,7,Sparse-only wrong,M00607
-T-family-NIAH-64K,7,Mean Δ,M00608
-T-family-NIAH-64K,8,FullKV,M00609
-T-family-NIAH-64K,8,Method score,M00610
-T-family-NIAH-64K,8,Sparse-only wrong,M00611
-T-family-NIAH-64K,8,Mean Δ,M00612
-T-family-NIAH-64K,9,FullKV,M00613
-T-family-NIAH-64K,9,Method score,M00614
-T-family-NIAH-64K,9,Sparse-only wrong,M00615
-T-family-NIAH-64K,9,Mean Δ,M00616
-T-family-NIAH-64K,10,FullKV,M00617
-T-family-NIAH-64K,10,Method score,M00618
-T-family-NIAH-64K,10,Sparse-only wrong,M00619
-T-family-NIAH-64K,10,Mean Δ,M00620
-T-family-NIAH-64K,11,FullKV,M00621
-T-family-NIAH-64K,11,Method score,M00622
-T-family-NIAH-64K,11,Sparse-only wrong,M00623
-T-family-NIAH-64K,11,Mean Δ,M00624
-T-family-NIAH-64K,12,FullKV,M00625
-T-family-NIAH-64K,12,Method score,M00626
-T-family-NIAH-64K,12,Sparse-only wrong,M00627
-T-family-NIAH-64K,12,Mean Δ,M00628
-T-family-NIAH-64K,13,FullKV,M00629
-T-family-NIAH-64K,13,Method score,M00630
-T-family-NIAH-64K,13,Sparse-only wrong,M00631
-T-family-NIAH-64K,13,Mean Δ,M00632
-T-family-NIAH-64K,14,FullKV,M00633
-T-family-NIAH-64K,14,Method score,M00634
-T-family-NIAH-64K,14,Sparse-only wrong,M00635
-T-family-NIAH-64K,14,Mean Δ,M00636
-T-family-NIAH-64K,15,FullKV,M00637
-T-family-NIAH-64K,15,Method score,M00638
-T-family-NIAH-64K,15,Sparse-only wrong,M00639
-T-family-NIAH-64K,15,Mean Δ,M00640
-T-family-NIAH-64K,16,FullKV,M00641
-T-family-NIAH-64K,16,Method score,M00642
-T-family-NIAH-64K,16,Higher,M00643
-T-family-NIAH-64K,16,Lower,M00644
-T-family-NIAH-64K,16,Tied,M00645
-T-family-NIAH-64K,16,Mean Δ,M00646
-T-family-NIAH-64K,17,FullKV,M00647
-T-family-NIAH-64K,17,Method score,M00648
-T-family-NIAH-64K,17,Higher,M00649
-T-family-NIAH-64K,17,Lower,M00650
-T-family-NIAH-64K,17,Tied,M00651
-T-family-NIAH-64K,17,Mean Δ,M00652
-T-family-NIAH-64K,18,FullKV,M00653
-T-family-NIAH-64K,18,Method score,M00654
-T-family-NIAH-64K,18,Higher,M00655
-T-family-NIAH-64K,18,Lower,M00656
-T-family-NIAH-64K,18,Tied,M00657
-T-family-NIAH-64K,18,Mean Δ,M00658
-T-family-NIAH-64K,19,FullKV,M00659
-T-family-NIAH-64K,19,Method score,M00660
-T-family-NIAH-64K,19,Higher,M00661
-T-family-NIAH-64K,19,Lower,M00662
-T-family-NIAH-64K,19,Tied,M00663
-T-family-NIAH-64K,19,Mean Δ,M00664
-T-family-NIAH-64K,20,FullKV,M00665
-T-family-NIAH-64K,20,Method score,M00666
-T-family-NIAH-64K,20,Higher,M00667
-T-family-NIAH-64K,20,Lower,M00668
-T-family-NIAH-64K,20,Tied,M00669
-T-family-NIAH-64K,20,Mean Δ,M00670
-T-family-NIAH-64K,21,FullKV,M00671
-T-family-NIAH-64K,21,Method score,M00672
-T-family-NIAH-64K,21,Higher,M00673
-T-family-NIAH-64K,21,Lower,M00674
-T-family-NIAH-64K,21,Tied,M00675
-T-family-NIAH-64K,21,Mean Δ,M00676
-T-family-NIAH-64K,22,FullKV,M00677
-T-family-NIAH-64K,22,Method score,M00678
-T-family-NIAH-64K,22,Higher,M00679
-T-family-NIAH-64K,22,Lower,M00680
-T-family-NIAH-64K,22,Tied,M00681
-T-family-NIAH-64K,22,Mean Δ,M00682
-T-family-NIAH-64K,23,FullKV,M00683
-T-family-NIAH-64K,23,Method score,M00684
-T-family-NIAH-64K,23,Higher,M00685
-T-family-NIAH-64K,23,Lower,M00686
-T-family-NIAH-64K,23,Tied,M00687
-T-family-NIAH-64K,23,Mean Δ,M00688
-T-family-NIAH-64K,24,FullKV,M00689
-T-family-NIAH-64K,24,Method score,M00690
-T-family-NIAH-64K,24,Higher,M00691
-T-family-NIAH-64K,24,Lower,M00692
-T-family-NIAH-64K,24,Tied,M00693
-T-family-NIAH-64K,24,Mean Δ,M00694
-T-family-NIAH-64K,25,FullKV,M00695
-T-family-NIAH-64K,25,Method score,M00696
-T-family-NIAH-64K,25,Higher,M00697
-T-family-NIAH-64K,25,Lower,M00698
-T-family-NIAH-64K,25,Tied,M00699
-T-family-NIAH-64K,25,Mean Δ,M00700
-T-family-NIAH-64K,26,FullKV,M00701
-T-family-NIAH-64K,26,Method score,M00702
-T-family-NIAH-64K,26,Sparse-only wrong,M00703
-T-family-NIAH-64K,26,Mean Δ,M00704
-T-family-NIAH-64K,27,FullKV,M00705
-T-family-NIAH-64K,27,Method score,M00706
-T-family-NIAH-64K,27,Sparse-only wrong,M00707
-T-family-NIAH-64K,27,Mean Δ,M00708
-T-family-NIAH-64K,28,FullKV,M00709
-T-family-NIAH-64K,28,Method score,M00710
-T-family-NIAH-64K,28,Sparse-only wrong,M00711
-T-family-NIAH-64K,28,Mean Δ,M00712
-T-family-NIAH-64K,29,FullKV,M00713
-T-family-NIAH-64K,29,Method score,M00714
-T-family-NIAH-64K,29,Sparse-only wrong,M00715
-T-family-NIAH-64K,29,Mean Δ,M00716
-T-family-NIAH-64K,30,FullKV,M00717
-T-family-NIAH-64K,30,Method score,M00718
-T-family-NIAH-64K,30,Sparse-only wrong,M00719
-T-family-NIAH-64K,30,Mean Δ,M00720
-T-family-NIAH-64K,31,FullKV,M00721
-T-family-NIAH-64K,31,Method score,M00722
-T-family-NIAH-64K,31,Sparse-only wrong,M00723
-T-family-NIAH-64K,31,Mean Δ,M00724
-T-family-NIAH-64K,32,FullKV,M00725
-T-family-NIAH-64K,32,Method score,M00726
-T-family-NIAH-64K,32,Sparse-only wrong,M00727
-T-family-NIAH-64K,32,Mean Δ,M00728
-T-family-NIAH-64K,33,FullKV,M00729
-T-family-NIAH-64K,33,Method score,M00730
-T-family-NIAH-64K,33,Sparse-only wrong,M00731
-T-family-NIAH-64K,33,Mean Δ,M00732
-T-family-NIAH-64K,34,FullKV,M00733
-T-family-NIAH-64K,34,Method score,M00734
-T-family-NIAH-64K,34,Sparse-only wrong,M00735
-T-family-NIAH-64K,34,Mean Δ,M00736
-T-family-NIAH-64K,35,FullKV,M00737
-T-family-NIAH-64K,35,Method score,M00738
-T-family-NIAH-64K,35,Sparse-only wrong,M00739
-T-family-NIAH-64K,35,Mean Δ,M00740
-T-family-NIAH-64K,36,FullKV,M00741
-T-family-NIAH-64K,36,Method score,M00742
-T-family-NIAH-64K,36,Sparse-only wrong,M00743
-T-family-NIAH-64K,36,Mean Δ,M00744
-T-family-NIAH-64K,37,FullKV,M00745
-T-family-NIAH-64K,37,Method score,M00746
-T-family-NIAH-64K,37,Sparse-only wrong,M00747
-T-family-NIAH-64K,37,Mean Δ,M00748
-T-family-NIAH-64K,38,FullKV,M00749
-T-family-NIAH-64K,38,Method score,M00750
-T-family-NIAH-64K,38,Sparse-only wrong,M00751
-T-family-NIAH-64K,38,Mean Δ,M00752
-T-family-NIAH-64K,39,FullKV,M00753
-T-family-NIAH-64K,39,Method score,M00754
-T-family-NIAH-64K,39,Sparse-only wrong,M00755
-T-family-NIAH-64K,39,Mean Δ,M00756
-T-family-NIAH-64K,40,FullKV,M00757
-T-family-NIAH-64K,40,Method score,M00758
-T-family-NIAH-64K,40,Sparse-only wrong,M00759
-T-family-NIAH-64K,40,Mean Δ,M00760
-T-family-QA-CWE-64K,1,FullKV,M00761
-T-family-QA-CWE-64K,1,Method score,M00762
-T-family-QA-CWE-64K,1,Method-only wrong,M00763
-T-family-QA-CWE-64K,1,Mean Δ,M00764
-T-family-QA-CWE-64K,2,FullKV,M00765
-T-family-QA-CWE-64K,2,Method score,M00766
-T-family-QA-CWE-64K,2,Method-only wrong,M00767
-T-family-QA-CWE-64K,2,Mean Δ,M00768
-T-family-QA-CWE-64K,3,FullKV,M00769
-T-family-QA-CWE-64K,3,Method score,M00770
-T-family-QA-CWE-64K,3,Method-only wrong,M00771
-T-family-QA-CWE-64K,3,Mean Δ,M00772
-T-family-QA-CWE-64K,4,FullKV,M00773
-T-family-QA-CWE-64K,4,Method score,M00774
-T-family-QA-CWE-64K,4,Method-only wrong,M00775
-T-family-QA-CWE-64K,4,Mean Δ,M00776
-T-family-QA-CWE-64K,5,FullKV,M00777
-T-family-QA-CWE-64K,5,Method score,M00778
-T-family-QA-CWE-64K,5,Method-only wrong,M00779
-T-family-QA-CWE-64K,5,Mean Δ,M00780
-T-family-QA-CWE-64K,6,FullKV,M00781
-T-family-QA-CWE-64K,6,Method score,M00782
-T-family-QA-CWE-64K,6,Method-only wrong,M00783
-T-family-QA-CWE-64K,6,Mean Δ,M00784
-T-family-QA-CWE-64K,7,FullKV,M00785
-T-family-QA-CWE-64K,7,Method score,M00786
-T-family-QA-CWE-64K,7,Method-only wrong,M00787
-T-family-QA-CWE-64K,7,Mean Δ,M00788
-T-family-QA-CWE-64K,8,FullKV,M00789
-T-family-QA-CWE-64K,8,Method score,M00790
-T-family-QA-CWE-64K,8,Method-only wrong,M00791
-T-family-QA-CWE-64K,8,Mean Δ,M00792
-T-family-QA-CWE-64K,9,FullKV,M00793
-T-family-QA-CWE-64K,9,Method score,M00794
-T-family-QA-CWE-64K,9,Method-only wrong,M00795
-T-family-QA-CWE-64K,9,Mean Δ,M00796
-T-family-QA-CWE-64K,10,FullKV,M00797
-T-family-QA-CWE-64K,10,Method score,M00798
-T-family-QA-CWE-64K,10,Method-only wrong,M00799
-T-family-QA-CWE-64K,10,Mean Δ,M00800
-T-family-QA-CWE-64K,11,FullKV,M00801
-T-family-QA-CWE-64K,11,Method score,M00802
-T-family-QA-CWE-64K,11,Method-only wrong,M00803
-T-family-QA-CWE-64K,11,Mean Δ,M00804
-T-family-QA-CWE-64K,12,FullKV,M00805
-T-family-QA-CWE-64K,12,Method score,M00806
-T-family-QA-CWE-64K,12,Method-only wrong,M00807
-T-family-QA-CWE-64K,12,Mean Δ,M00808
-T-family-QA-CWE-64K,13,FullKV,M00809
-T-family-QA-CWE-64K,13,Method score,M00810
-T-family-QA-CWE-64K,13,Method-only wrong,M00811
-T-family-QA-CWE-64K,13,Mean Δ,M00812
-T-family-QA-CWE-64K,14,FullKV,M00813
-T-family-QA-CWE-64K,14,Method score,M00814
-T-family-QA-CWE-64K,14,Method-only wrong,M00815
-T-family-QA-CWE-64K,14,Mean Δ,M00816
-T-family-QA-CWE-64K,15,FullKV,M00817
-T-family-QA-CWE-64K,15,Method score,M00818
-T-family-QA-CWE-64K,15,Method-only wrong,M00819
-T-family-QA-CWE-64K,15,Mean Δ,M00820
-T-family-QA-CWE-64K,16,FullKV,M00821
-T-family-QA-CWE-64K,16,Method score,M00822
-T-family-QA-CWE-64K,16,Method-only wrong,M00823
-T-family-QA-CWE-64K,16,Mean Δ,M00824
-T-family-QA-CWE-64K,17,FullKV,M00825
-T-family-QA-CWE-64K,17,Method score,M00826
-T-family-QA-CWE-64K,17,Higher,M00827
-T-family-QA-CWE-64K,17,Lower,M00828
-T-family-QA-CWE-64K,17,Tied,M00829
-T-family-QA-CWE-64K,17,Mean Δ,M00830
-T-family-QA-CWE-64K,18,FullKV,M00831
-T-family-QA-CWE-64K,18,Method score,M00832
-T-family-QA-CWE-64K,18,Higher,M00833
-T-family-QA-CWE-64K,18,Lower,M00834
-T-family-QA-CWE-64K,18,Tied,M00835
-T-family-QA-CWE-64K,18,Mean Δ,M00836
-T-family-QA-CWE-64K,19,FullKV,M00837
-T-family-QA-CWE-64K,19,Method score,M00838
-T-family-QA-CWE-64K,19,Higher,M00839
-T-family-QA-CWE-64K,19,Lower,M00840
-T-family-QA-CWE-64K,19,Tied,M00841
-T-family-QA-CWE-64K,19,Mean Δ,M00842
-T-family-QA-CWE-64K,20,FullKV,M00843
-T-family-QA-CWE-64K,20,Method score,M00844
-T-family-QA-CWE-64K,20,Higher,M00845
-T-family-QA-CWE-64K,20,Lower,M00846
-T-family-QA-CWE-64K,20,Tied,M00847
-T-family-QA-CWE-64K,20,Mean Δ,M00848
-T-family-QA-CWE-64K,21,FullKV,M00849
-T-family-QA-CWE-64K,21,Method score,M00850
-T-family-QA-CWE-64K,21,Higher,M00851
-T-family-QA-CWE-64K,21,Lower,M00852
-T-family-QA-CWE-64K,21,Tied,M00853
-T-family-QA-CWE-64K,21,Mean Δ,M00854
-T-family-QA-CWE-64K,22,FullKV,M00855
-T-family-QA-CWE-64K,22,Method score,M00856
-T-family-QA-CWE-64K,22,Higher,M00857
-T-family-QA-CWE-64K,22,Lower,M00858
-T-family-QA-CWE-64K,22,Tied,M00859
-T-family-QA-CWE-64K,22,Mean Δ,M00860
-T-family-QA-CWE-64K,23,FullKV,M00861
-T-family-QA-CWE-64K,23,Method score,M00862
-T-family-QA-CWE-64K,23,Higher,M00863
-T-family-QA-CWE-64K,23,Lower,M00864
-T-family-QA-CWE-64K,23,Tied,M00865
-T-family-QA-CWE-64K,23,Mean Δ,M00866
-T-family-QA-CWE-64K,24,FullKV,M00867
-T-family-QA-CWE-64K,24,Method score,M00868
-T-family-QA-CWE-64K,24,Higher,M00869
-T-family-QA-CWE-64K,24,Lower,M00870
-T-family-QA-CWE-64K,24,Tied,M00871
-T-family-QA-CWE-64K,24,Mean Δ,M00872
-T-family-QA-CWE-64K,25,FullKV,M00873
-T-family-QA-CWE-64K,25,Method score,M00874
-T-family-QA-CWE-64K,25,Higher,M00875
-T-family-QA-CWE-64K,25,Lower,M00876
-T-family-QA-CWE-64K,25,Tied,M00877
-T-family-QA-CWE-64K,25,Mean Δ,M00878
-T-family-QA-CWE-64K,26,FullKV,M00879
-T-family-QA-CWE-64K,26,Method score,M00880
-T-family-QA-CWE-64K,26,Higher,M00881
-T-family-QA-CWE-64K,26,Lower,M00882
-T-family-QA-CWE-64K,26,Tied,M00883
-T-family-QA-CWE-64K,26,Mean Δ,M00884
-T-family-QA-CWE-64K,27,FullKV,M00885
-T-family-QA-CWE-64K,27,Method score,M00886
-T-family-QA-CWE-64K,27,Higher,M00887
-T-family-QA-CWE-64K,27,Lower,M00888
-T-family-QA-CWE-64K,27,Tied,M00889
-T-family-QA-CWE-64K,27,Mean Δ,M00890
-T-family-QA-CWE-64K,28,FullKV,M00891
-T-family-QA-CWE-64K,28,Method score,M00892
-T-family-QA-CWE-64K,28,Higher,M00893
-T-family-QA-CWE-64K,28,Lower,M00894
-T-family-QA-CWE-64K,28,Tied,M00895
-T-family-QA-CWE-64K,28,Mean Δ,M00896
-T-family-QA-CWE-64K,29,FullKV,M00897
-T-family-QA-CWE-64K,29,Method score,M00898
-T-family-QA-CWE-64K,29,Higher,M00899
-T-family-QA-CWE-64K,29,Lower,M00900
-T-family-QA-CWE-64K,29,Tied,M00901
-T-family-QA-CWE-64K,29,Mean Δ,M00902
-T-family-NIAH-128K,1,FullKV,M00903
-T-family-NIAH-128K,1,Method score,M00904
-T-family-NIAH-128K,1,Sparse-only wrong,M00905
-T-family-NIAH-128K,1,Mean Δ,M00906
-T-family-NIAH-128K,2,FullKV,M00907
-T-family-NIAH-128K,2,Method score,M00908
-T-family-NIAH-128K,2,Sparse-only wrong,M00909
-T-family-NIAH-128K,2,Mean Δ,M00910
-T-family-NIAH-128K,3,FullKV,M00911
-T-family-NIAH-128K,3,Method score,M00912
-T-family-NIAH-128K,3,Sparse-only wrong,M00913
-T-family-NIAH-128K,3,Mean Δ,M00914
-T-family-NIAH-128K,4,FullKV,M00915
-T-family-NIAH-128K,4,Method score,M00916
-T-family-NIAH-128K,4,Sparse-only wrong,M00917
-T-family-NIAH-128K,4,Mean Δ,M00918
-T-family-NIAH-128K,5,FullKV,M00919
-T-family-NIAH-128K,5,Method score,M00920
-T-family-NIAH-128K,5,Sparse-only wrong,M00921
-T-family-NIAH-128K,5,Mean Δ,M00922
-T-family-NIAH-128K,6,FullKV,M00923
-T-family-NIAH-128K,6,Method score,M00924
-T-family-NIAH-128K,6,Sparse-only wrong,M00925
-T-family-NIAH-128K,6,Mean Δ,M00926
-T-family-NIAH-128K,7,FullKV,M00927
-T-family-NIAH-128K,7,Method score,M00928
-T-family-NIAH-128K,7,Sparse-only wrong,M00929
-T-family-NIAH-128K,7,Mean Δ,M00930
-T-family-NIAH-128K,8,FullKV,M00931
-T-family-NIAH-128K,8,Method score,M00932
-T-family-NIAH-128K,8,Sparse-only wrong,M00933
-T-family-NIAH-128K,8,Mean Δ,M00934
-T-family-NIAH-128K,9,FullKV,M00935
-T-family-NIAH-128K,9,Method score,M00936
-T-family-NIAH-128K,9,Sparse-only wrong,M00937
-T-family-NIAH-128K,9,Mean Δ,M00938
-T-family-NIAH-128K,10,FullKV,M00939
-T-family-NIAH-128K,10,Method score,M00940
-T-family-NIAH-128K,10,Sparse-only wrong,M00941
-T-family-NIAH-128K,10,Mean Δ,M00942
-T-family-NIAH-128K,11,FullKV,M00943
-T-family-NIAH-128K,11,Method score,M00944
-T-family-NIAH-128K,11,Sparse-only wrong,M00945
-T-family-NIAH-128K,11,Mean Δ,M00946
-T-family-NIAH-128K,12,FullKV,M00947
-T-family-NIAH-128K,12,Method score,M00948
-T-family-NIAH-128K,12,Sparse-only wrong,M00949
-T-family-NIAH-128K,12,Mean Δ,M00950
-T-family-NIAH-128K,13,FullKV,M00951
-T-family-NIAH-128K,13,Method score,M00952
-T-family-NIAH-128K,13,Sparse-only wrong,M00953
-T-family-NIAH-128K,13,Mean Δ,M00954
-T-family-NIAH-128K,14,FullKV,M00955
-T-family-NIAH-128K,14,Method score,M00956
-T-family-NIAH-128K,14,Sparse-only wrong,M00957
-T-family-NIAH-128K,14,Mean Δ,M00958
-T-family-NIAH-128K,15,FullKV,M00959
-T-family-NIAH-128K,15,Method score,M00960
-T-family-NIAH-128K,15,Sparse-only wrong,M00961
-T-family-NIAH-128K,15,Mean Δ,M00962
-T-family-NIAH-128K,16,FullKV,M00963
-T-family-NIAH-128K,16,Method score,M00964
-T-family-NIAH-128K,16,Higher,M00965
-T-family-NIAH-128K,16,Lower,M00966
-T-family-NIAH-128K,16,Tied,M00967
-T-family-NIAH-128K,16,Mean Δ,M00968
-T-family-NIAH-128K,17,FullKV,M00969
-T-family-NIAH-128K,17,Method score,M00970
-T-family-NIAH-128K,17,Higher,M00971
-T-family-NIAH-128K,17,Lower,M00972
-T-family-NIAH-128K,17,Tied,M00973
-T-family-NIAH-128K,17,Mean Δ,M00974
-T-family-NIAH-128K,18,FullKV,M00975
-T-family-NIAH-128K,18,Method score,M00976
-T-family-NIAH-128K,18,Higher,M00977
-T-family-NIAH-128K,18,Lower,M00978
-T-family-NIAH-128K,18,Tied,M00979
-T-family-NIAH-128K,18,Mean Δ,M00980
-T-family-NIAH-128K,19,FullKV,M00981
-T-family-NIAH-128K,19,Method score,M00982
-T-family-NIAH-128K,19,Higher,M00983
-T-family-NIAH-128K,19,Lower,M00984
-T-family-NIAH-128K,19,Tied,M00985
-T-family-NIAH-128K,19,Mean Δ,M00986
-T-family-NIAH-128K,20,FullKV,M00987
-T-family-NIAH-128K,20,Method score,M00988
-T-family-NIAH-128K,20,Higher,M00989
-T-family-NIAH-128K,20,Lower,M00990
-T-family-NIAH-128K,20,Tied,M00991
-T-family-NIAH-128K,20,Mean Δ,M00992
-T-family-NIAH-128K,21,FullKV,M00993
-T-family-NIAH-128K,21,Method score,M00994
-T-family-NIAH-128K,21,Higher,M00995
-T-family-NIAH-128K,21,Lower,M00996
-T-family-NIAH-128K,21,Tied,M00997
-T-family-NIAH-128K,21,Mean Δ,M00998
-T-family-NIAH-128K,22,FullKV,M00999
-T-family-NIAH-128K,22,Method score,M01000
-T-family-NIAH-128K,22,Higher,M01001
-T-family-NIAH-128K,22,Lower,M01002
-T-family-NIAH-128K,22,Tied,M01003
-T-family-NIAH-128K,22,Mean Δ,M01004
-T-family-NIAH-128K,23,FullKV,M01005
-T-family-NIAH-128K,23,Method score,M01006
-T-family-NIAH-128K,23,Higher,M01007
-T-family-NIAH-128K,23,Lower,M01008
-T-family-NIAH-128K,23,Tied,M01009
-T-family-NIAH-128K,23,Mean Δ,M01010
-T-family-NIAH-128K,24,FullKV,M01011
-T-family-NIAH-128K,24,Method score,M01012
-T-family-NIAH-128K,24,Higher,M01013
-T-family-NIAH-128K,24,Lower,M01014
-T-family-NIAH-128K,24,Tied,M01015
-T-family-NIAH-128K,24,Mean Δ,M01016
-T-family-NIAH-128K,25,FullKV,M01017
-T-family-NIAH-128K,25,Method score,M01018
-T-family-NIAH-128K,25,Higher,M01019
-T-family-NIAH-128K,25,Lower,M01020
-T-family-NIAH-128K,25,Tied,M01021
-T-family-NIAH-128K,25,Mean Δ,M01022
-T-family-NIAH-128K,26,FullKV,M01023
-T-family-NIAH-128K,26,Method score,M01024
-T-family-NIAH-128K,26,Sparse-only wrong,M01025
-T-family-NIAH-128K,26,Mean Δ,M01026
-T-family-NIAH-128K,27,FullKV,M01027
-T-family-NIAH-128K,27,Method score,M01028
-T-family-NIAH-128K,27,Sparse-only wrong,M01029
-T-family-NIAH-128K,27,Mean Δ,M01030
-T-family-NIAH-128K,28,FullKV,M01031
-T-family-NIAH-128K,28,Method score,M01032
-T-family-NIAH-128K,28,Sparse-only wrong,M01033
-T-family-NIAH-128K,28,Mean Δ,M01034
-T-family-NIAH-128K,29,FullKV,M01035
-T-family-NIAH-128K,29,Method score,M01036
-T-family-NIAH-128K,29,Sparse-only wrong,M01037
-T-family-NIAH-128K,29,Mean Δ,M01038
-T-family-NIAH-128K,30,FullKV,M01039
-T-family-NIAH-128K,30,Method score,M01040
-T-family-NIAH-128K,30,Sparse-only wrong,M01041
-T-family-NIAH-128K,30,Mean Δ,M01042
-T-family-NIAH-128K,31,FullKV,M01043
-T-family-NIAH-128K,31,Method score,M01044
-T-family-NIAH-128K,31,Sparse-only wrong,M01045
-T-family-NIAH-128K,31,Mean Δ,M01046
-T-family-NIAH-128K,32,FullKV,M01047
-T-family-NIAH-128K,32,Method score,M01048
-T-family-NIAH-128K,32,Sparse-only wrong,M01049
-T-family-NIAH-128K,32,Mean Δ,M01050
-T-family-NIAH-128K,33,FullKV,M01051
-T-family-NIAH-128K,33,Method score,M01052
-T-family-NIAH-128K,33,Sparse-only wrong,M01053
-T-family-NIAH-128K,33,Mean Δ,M01054
-T-family-NIAH-128K,34,FullKV,M01055
-T-family-NIAH-128K,34,Method score,M01056
-T-family-NIAH-128K,34,Sparse-only wrong,M01057
-T-family-NIAH-128K,34,Mean Δ,M01058
-T-family-NIAH-128K,35,FullKV,M01059
-T-family-NIAH-128K,35,Method score,M01060
-T-family-NIAH-128K,35,Sparse-only wrong,M01061
-T-family-NIAH-128K,35,Mean Δ,M01062
-T-family-NIAH-128K,36,FullKV,M01063
-T-family-NIAH-128K,36,Method score,M01064
-T-family-NIAH-128K,36,Sparse-only wrong,M01065
-T-family-NIAH-128K,36,Mean Δ,M01066
-T-family-NIAH-128K,37,FullKV,M01067
-T-family-NIAH-128K,37,Method score,M01068
-T-family-NIAH-128K,37,Sparse-only wrong,M01069
-T-family-NIAH-128K,37,Mean Δ,M01070
-T-family-NIAH-128K,38,FullKV,M01071
-T-family-NIAH-128K,38,Method score,M01072
-T-family-NIAH-128K,38,Sparse-only wrong,M01073
-T-family-NIAH-128K,38,Mean Δ,M01074
-T-family-NIAH-128K,39,FullKV,M01075
-T-family-NIAH-128K,39,Method score,M01076
-T-family-NIAH-128K,39,Sparse-only wrong,M01077
-T-family-NIAH-128K,39,Mean Δ,M01078
-T-family-NIAH-128K,40,FullKV,M01079
-T-family-NIAH-128K,40,Method score,M01080
-T-family-NIAH-128K,40,Sparse-only wrong,M01081
-T-family-NIAH-128K,40,Mean Δ,M01082
-T-family-QA-CWE-128K,1,FullKV,M01083
-T-family-QA-CWE-128K,1,Method score,M01084
-T-family-QA-CWE-128K,1,Method-only wrong,M01085
-T-family-QA-CWE-128K,1,Mean Δ,M01086
-T-family-QA-CWE-128K,2,FullKV,M01087
-T-family-QA-CWE-128K,2,Method score,M01088
-T-family-QA-CWE-128K,2,Method-only wrong,M01089
-T-family-QA-CWE-128K,2,Mean Δ,M01090
-T-family-QA-CWE-128K,3,FullKV,M01091
-T-family-QA-CWE-128K,3,Method score,M01092
-T-family-QA-CWE-128K,3,Method-only wrong,M01093
-T-family-QA-CWE-128K,3,Mean Δ,M01094
-T-family-QA-CWE-128K,4,FullKV,M01095
-T-family-QA-CWE-128K,4,Method score,M01096
-T-family-QA-CWE-128K,4,Method-only wrong,M01097
-T-family-QA-CWE-128K,4,Mean Δ,M01098
-T-family-QA-CWE-128K,5,FullKV,M01099
-T-family-QA-CWE-128K,5,Method score,M01100
-T-family-QA-CWE-128K,5,Method-only wrong,M01101
-T-family-QA-CWE-128K,5,Mean Δ,M01102
-T-family-QA-CWE-128K,6,FullKV,M01103
-T-family-QA-CWE-128K,6,Method score,M01104
-T-family-QA-CWE-128K,6,Method-only wrong,M01105
-T-family-QA-CWE-128K,6,Mean Δ,M01106
-T-family-QA-CWE-128K,7,FullKV,M01107
-T-family-QA-CWE-128K,7,Method score,M01108
-T-family-QA-CWE-128K,7,Method-only wrong,M01109
-T-family-QA-CWE-128K,7,Mean Δ,M01110
-T-family-QA-CWE-128K,8,FullKV,M01111
-T-family-QA-CWE-128K,8,Method score,M01112
-T-family-QA-CWE-128K,8,Method-only wrong,M01113
-T-family-QA-CWE-128K,8,Mean Δ,M01114
-T-family-QA-CWE-128K,9,FullKV,M01115
-T-family-QA-CWE-128K,9,Method score,M01116
-T-family-QA-CWE-128K,9,Method-only wrong,M01117
-T-family-QA-CWE-128K,9,Mean Δ,M01118
-T-family-QA-CWE-128K,10,FullKV,M01119
-T-family-QA-CWE-128K,10,Method score,M01120
-T-family-QA-CWE-128K,10,Method-only wrong,M01121
-T-family-QA-CWE-128K,10,Mean Δ,M01122
-T-family-QA-CWE-128K,11,FullKV,M01123
-T-family-QA-CWE-128K,11,Method score,M01124
-T-family-QA-CWE-128K,11,Method-only wrong,M01125
-T-family-QA-CWE-128K,11,Mean Δ,M01126
-T-family-QA-CWE-128K,12,FullKV,M01127
-T-family-QA-CWE-128K,12,Method score,M01128
-T-family-QA-CWE-128K,12,Method-only wrong,M01129
-T-family-QA-CWE-128K,12,Mean Δ,M01130
-T-family-QA-CWE-128K,13,FullKV,M01131
-T-family-QA-CWE-128K,13,Method score,M01132
-T-family-QA-CWE-128K,13,Method-only wrong,M01133
-T-family-QA-CWE-128K,13,Mean Δ,M01134
-T-family-QA-CWE-128K,14,FullKV,M01135
-T-family-QA-CWE-128K,14,Method score,M01136
-T-family-QA-CWE-128K,14,Method-only wrong,M01137
-T-family-QA-CWE-128K,14,Mean Δ,M01138
-T-family-QA-CWE-128K,15,FullKV,M01139
-T-family-QA-CWE-128K,15,Method score,M01140
-T-family-QA-CWE-128K,15,Method-only wrong,M01141
-T-family-QA-CWE-128K,15,Mean Δ,M01142
-T-family-QA-CWE-128K,16,FullKV,M01143
-T-family-QA-CWE-128K,16,Method score,M01144
-T-family-QA-CWE-128K,16,Method-only wrong,M01145
-T-family-QA-CWE-128K,16,Mean Δ,M01146
-T-family-QA-CWE-128K,17,FullKV,M01147
-T-family-QA-CWE-128K,17,Method score,M01148
-T-family-QA-CWE-128K,17,Higher,M01149
-T-family-QA-CWE-128K,17,Lower,M01150
-T-family-QA-CWE-128K,17,Tied,M01151
-T-family-QA-CWE-128K,17,Mean Δ,M01152
-T-family-QA-CWE-128K,18,FullKV,M01153
-T-family-QA-CWE-128K,18,Method score,M01154
-T-family-QA-CWE-128K,18,Higher,M01155
-T-family-QA-CWE-128K,18,Lower,M01156
-T-family-QA-CWE-128K,18,Tied,M01157
-T-family-QA-CWE-128K,18,Mean Δ,M01158
-T-family-QA-CWE-128K,19,FullKV,M01159
-T-family-QA-CWE-128K,19,Method score,M01160
-T-family-QA-CWE-128K,19,Higher,M01161
-T-family-QA-CWE-128K,19,Lower,M01162
-T-family-QA-CWE-128K,19,Tied,M01163
-T-family-QA-CWE-128K,19,Mean Δ,M01164
-T-family-QA-CWE-128K,20,FullKV,M01165
-T-family-QA-CWE-128K,20,Method score,M01166
-T-family-QA-CWE-128K,20,Higher,M01167
-T-family-QA-CWE-128K,20,Lower,M01168
-T-family-QA-CWE-128K,20,Tied,M01169
-T-family-QA-CWE-128K,20,Mean Δ,M01170
-T-family-QA-CWE-128K,21,FullKV,M01171
-T-family-QA-CWE-128K,21,Method score,M01172
-T-family-QA-CWE-128K,21,Higher,M01173
-T-family-QA-CWE-128K,21,Lower,M01174
-T-family-QA-CWE-128K,21,Tied,M01175
-T-family-QA-CWE-128K,21,Mean Δ,M01176
-T-family-QA-CWE-128K,22,FullKV,M01177
-T-family-QA-CWE-128K,22,Method score,M01178
-T-family-QA-CWE-128K,22,Higher,M01179
-T-family-QA-CWE-128K,22,Lower,M01180
-T-family-QA-CWE-128K,22,Tied,M01181
-T-family-QA-CWE-128K,22,Mean Δ,M01182
-T-family-QA-CWE-128K,23,FullKV,M01183
-T-family-QA-CWE-128K,23,Method score,M01184
-T-family-QA-CWE-128K,23,Higher,M01185
-T-family-QA-CWE-128K,23,Lower,M01186
-T-family-QA-CWE-128K,23,Tied,M01187
-T-family-QA-CWE-128K,23,Mean Δ,M01188
-T-family-QA-CWE-128K,24,FullKV,M01189
-T-family-QA-CWE-128K,24,Method score,M01190
-T-family-QA-CWE-128K,24,Higher,M01191
-T-family-QA-CWE-128K,24,Lower,M01192
-T-family-QA-CWE-128K,24,Tied,M01193
-T-family-QA-CWE-128K,24,Mean Δ,M01194
-T-family-QA-CWE-128K,25,FullKV,M01195
-T-family-QA-CWE-128K,25,Method score,M01196
-T-family-QA-CWE-128K,25,Higher,M01197
-T-family-QA-CWE-128K,25,Lower,M01198
-T-family-QA-CWE-128K,25,Tied,M01199
-T-family-QA-CWE-128K,25,Mean Δ,M01200
-T-family-QA-CWE-128K,26,FullKV,M01201
-T-family-QA-CWE-128K,26,Method score,M01202
-T-family-QA-CWE-128K,26,Higher,M01203
-T-family-QA-CWE-128K,26,Lower,M01204
-T-family-QA-CWE-128K,26,Tied,M01205
-T-family-QA-CWE-128K,26,Mean Δ,M01206
-T-family-QA-CWE-128K,27,FullKV,M01207
-T-family-QA-CWE-128K,27,Method score,M01208
-T-family-QA-CWE-128K,27,Higher,M01209
-T-family-QA-CWE-128K,27,Lower,M01210
-T-family-QA-CWE-128K,27,Tied,M01211
-T-family-QA-CWE-128K,27,Mean Δ,M01212
-T-family-QA-CWE-128K,28,FullKV,M01213
-T-family-QA-CWE-128K,28,Method score,M01214
-T-family-QA-CWE-128K,28,Higher,M01215
-T-family-QA-CWE-128K,28,Lower,M01216
-T-family-QA-CWE-128K,28,Tied,M01217
-T-family-QA-CWE-128K,28,Mean Δ,M01218
-T-family-QA-CWE-128K,29,FullKV,M01219
-T-family-QA-CWE-128K,29,Method score,M01220
-T-family-QA-CWE-128K,29,Higher,M01221
-T-family-QA-CWE-128K,29,Lower,M01222
-T-family-QA-CWE-128K,29,Tied,M01223
-T-family-QA-CWE-128K,29,Mean Δ,M01224
-T-anchors,1,n,M01225
-T-anchors,1,Native,M01226
-T-anchors,1,Replay,M01227
-T-anchors,1,Δ,M01228
-T-anchors,1,Higher,M01229
-T-anchors,1,Lower,M01230
-T-anchors,1,Tied,M01231
-T-anchors,2,n,M01232
-T-anchors,2,Native,M01233
-T-anchors,2,Replay,M01234
-T-anchors,2,Δ,M01235
-T-anchors,2,Higher,M01236
-T-anchors,2,Lower,M01237
-T-anchors,2,Tied,M01238
-T-anchors,3,n,M01239
-T-anchors,3,Native,M01240
-T-anchors,3,Replay,M01241
-T-anchors,3,Δ,M01242
-T-anchors,3,Higher,M01243
-T-anchors,3,Lower,M01244
-T-anchors,3,Tied,M01245
-T-anchors,4,n,M01246
-T-anchors,4,Native,M01247
-T-anchors,4,Replay,M01248
-T-anchors,4,Δ,M01249
-T-anchors,4,Higher,M01250
-T-anchors,4,Lower,M01251
-T-anchors,4,Tied,M01252
-T-anchors,5,n,M01253
-T-anchors,5,Native,M01254
-T-anchors,5,Replay,M01255
-T-anchors,5,Δ,M01256
-T-anchors,5,Higher,M01257
-T-anchors,5,Lower,M01258
-T-anchors,5,Tied,M01259
-T-anchors,6,n,M01260
-T-anchors,6,Native,M01261
-T-anchors,6,Replay,M01262
-T-anchors,6,Δ,M01263
-T-anchors,6,Higher,M01264
-T-anchors,6,Lower,M01265
-T-anchors,6,Tied,M01266
-T-anchors,7,n,M01267
-T-anchors,7,Native,M01268
-T-anchors,7,Replay,M01269
-T-anchors,7,Δ,M01270
-T-anchors,7,Higher,M01271
-T-anchors,7,Lower,M01272
-T-anchors,7,Tied,M01273
-T-anchors,8,n,M01274
-T-anchors,8,Native,M01275
-T-anchors,8,Replay,M01276
-T-anchors,8,Δ,M01277
-T-anchors,8,Higher,M01278
-T-anchors,8,Lower,M01279
-T-anchors,8,Tied,M01280
-T-anchors,9,n,M01281
-T-anchors,9,Native,M01282
-T-anchors,9,Replay,M01283
-T-anchors,9,Δ,M01284
-T-anchors,9,Higher,M01285
-T-anchors,9,Lower,M01286
-T-anchors,9,Tied,M01287
-T-anchors,10,n,M01288
-T-anchors,10,Native,M01289
-T-anchors,10,Replay,M01290
-T-anchors,10,Δ,M01291
-T-anchors,10,Higher,M01292
-T-anchors,10,Lower,M01293
-T-anchors,10,Tied,M01294
-T-anchors,11,n,M01295
-T-anchors,11,Native,M01296
-T-anchors,11,Replay,M01297
-T-anchors,11,Δ,M01298
-T-anchors,11,Higher,M01299
-T-anchors,11,Lower,M01300
-T-anchors,11,Tied,M01301
-T-anchors,12,n,M01302
-T-anchors,12,Native,M01303
-T-anchors,12,Replay,M01304
-T-anchors,12,Δ,M01305
-T-anchors,12,Higher,M01306
-T-anchors,12,Lower,M01307
-T-anchors,12,Tied,M01308
-T-anchors,13,n,M01309
-T-anchors,13,Native,M01310
-T-anchors,13,Replay,M01311
-T-anchors,13,Δ,M01312
-T-anchors,13,Higher,M01313
-T-anchors,13,Lower,M01314
-T-anchors,13,Tied,M01315
-T-anchors,14,n,M01316
-T-anchors,14,Native,M01317
-T-anchors,14,Replay,M01318
-T-anchors,14,Δ,M01319
-T-anchors,14,Higher,M01320
-T-anchors,14,Lower,M01321
-T-anchors,14,Tied,M01322
-T-anchors,15,n,M01323
-T-anchors,15,Native,M01324
-T-anchors,15,Replay,M01325
-T-anchors,15,Δ,M01326
-T-anchors,15,Higher,M01327
-T-anchors,15,Lower,M01328
-T-anchors,15,Tied,M01329
-T-anchors,16,n,M01330
-T-anchors,16,Native,M01331
-T-anchors,16,Replay,M01332
-T-anchors,16,Δ,M01333
-T-anchors,16,Higher,M01334
-T-anchors,16,Lower,M01335
-T-anchors,16,Tied,M01336
-T-anchors,17,n,M01337
-T-anchors,17,Native,M01338
-T-anchors,17,Replay,M01339
-T-anchors,17,Δ,M01340
-T-anchors,17,Higher,M01341
-T-anchors,17,Lower,M01342
-T-anchors,17,Tied,M01343
-T-anchors,18,n,M01344
-T-anchors,18,Native,M01345
-T-anchors,18,Replay,M01346
-T-anchors,18,Δ,M01347
-T-anchors,18,Higher,M01348
-T-anchors,18,Lower,M01349
-T-anchors,18,Tied,M01350
-T-anchors,19,n,M01351
-T-anchors,19,Native,M01352
-T-anchors,19,Replay,M01353
-T-anchors,19,Δ,M01354
-T-anchors,19,Higher,M01355
-T-anchors,19,Lower,M01356
-T-anchors,19,Tied,M01357
-T-anchors,20,n,M01358
-T-anchors,20,Native,M01359
-T-anchors,20,Replay,M01360
-T-anchors,20,Δ,M01361
-T-anchors,20,Higher,M01362
-T-anchors,20,Lower,M01363
-T-anchors,20,Tied,M01364
-A-E0,1,Items,M01365
-A-E0,1,Original ties,M01366
-A-E0,1,Amended ties,M01367
-A-E0,1,Max abs. logit Δ,M01368
-A-E0,2,Items,M01369
-A-E0,2,Original ties,M01370
-A-E0,2,Amended ties,M01371
-A-E0,2,Max abs. logit Δ,M01372
-A-E0,3,Items,M01373
-A-E0,3,Original ties,M01374
-A-E0,3,Amended ties,M01375
-A-E0,3,Max abs. logit Δ,M01376
-A-E0,4,Items,M01377
-A-E0,4,Original ties,M01378
-A-E0,4,Amended ties,M01379
-A-E0,4,Max abs. logit Δ,M01380
-A-development,1,n,M01381
-A-development,1,Score,M01382
-A-development,1,Cap hits,M01383
-A-development,1,"Target full, first %",M01384
-A-development,1,"Target full, across %",M01385
-A-development,2,n,M01386
-A-development,2,Score,M01387
-A-development,2,Cap hits,M01388
-A-development,2,"Target full, first %",M01389
-A-development,2,"Target full, across %",M01390
-A-development,3,n,M01391
-A-development,3,Score,M01392
-A-development,3,Cap hits,M01393
-A-development,3,"Target full, first %",M01394
-A-development,3,"Target full, across %",M01395
-A-development,4,n,M01396
-A-development,4,Score,M01397
-A-development,4,Cap hits,M01398
-A-development,4,"Target full, first %",M01399
-A-development,4,"Target full, across %",M01400
-A-development,5,n,M01401
-A-development,5,Score,M01402
-A-development,5,Cap hits,M01403
-A-development,5,"Target full, first %",M01404
-A-development,5,"Target full, across %",M01405
-A-development,6,n,M01406
-A-development,6,Score,M01407
-A-development,6,Cap hits,M01408
-A-development,6,"Target full, first %",M01409
-A-development,6,"Target full, across %",M01410
-A-development,7,n,M01411
-A-development,7,Score,M01412
-A-development,7,Cap hits,M01413
-A-development,7,"Target full, first %",M01414
-A-development,7,"Target full, across %",M01415
-A-development,8,n,M01416
-A-development,8,Score,M01417
-A-development,8,Cap hits,M01418
-A-development,8,"Target full, first %",M01419
-A-development,8,"Target full, across %",M01420
-A-development,9,n,M01421
-A-development,9,Score,M01422
-A-development,9,Cap hits,M01423
-A-development,9,"Target full, first %",M01424
-A-development,9,"Target full, across %",M01425
-A-development,10,n,M01426
-A-development,10,Score,M01427
-A-development,10,Cap hits,M01428
-A-development,10,"Target full, first %",M01429
-A-development,10,"Target full, across %",M01430
-A-development,11,n,M01431
-A-development,11,Score,M01432
-A-development,11,Cap hits,M01433
-A-development,11,"Target full, first %",M01434
-A-development,11,"Target full, across %",M01435
-A-development,12,n,M01436
-A-development,12,Score,M01437
-A-development,12,Cap hits,M01438
-A-development,12,"Target full, first %",M01439
-A-development,12,"Target full, across %",M01440
-A-development,13,n,M01441
-A-development,13,Score,M01442
-A-development,13,Cap hits,M01443
-A-development,13,"Target full, first %",M01444
-A-development,13,"Target full, across %",M01445
-A-development,14,n,M01446
-A-development,14,Score,M01447
-A-development,14,Cap hits,M01448
-A-development,14,"Target full, first %",M01449
-A-development,14,"Target full, across %",M01450
-A-development,15,n,M01451
-A-development,15,Score,M01452
-A-development,15,Cap hits,M01453
-A-development,15,"Target full, first %",M01454
-A-development,15,"Target full, across %",M01455
-A-development,16,n,M01456
-A-development,16,Score,M01457
-A-development,16,Cap hits,M01458
-A-development,16,"Target full, first %",M01459
-A-development,16,"Target full, across %",M01460
-A-development,17,n,M01461
-A-development,17,Score,M01462
-A-development,17,Cap hits,M01463
-A-development,17,"Target full, first %",M01464
-A-development,17,"Target full, across %",M01465
-A-development,18,n,M01466
-A-development,18,Score,M01467
-A-development,18,Cap hits,M01468
-A-development,18,"Target full, first %",M01469
-A-development,18,"Target full, across %",M01470
-A-development,19,n,M01471
-A-development,19,Score,M01472
-A-development,19,Cap hits,M01473
-A-development,19,"Target full, first %",M01474
-A-development,19,"Target full, across %",M01475
-A-development,20,n,M01476
-A-development,20,Score,M01477
-A-development,20,Cap hits,M01478
-A-development,20,"Target full, first %",M01479
-A-development,20,"Target full, across %",M01480
-A-development,21,n,M01481
-A-development,21,Score,M01482
-A-development,21,Cap hits,M01483
-A-development,21,"Target full, first %",M01484
-A-development,21,"Target full, across %",M01485
-A-development,22,n,M01486
-A-development,22,Score,M01487
-A-development,22,Cap hits,M01488
-A-development,22,"Target full, first %",M01489
-A-development,22,"Target full, across %",M01490
-A-development,23,n,M01491
-A-development,23,Score,M01492
-A-development,23,Cap hits,M01493
-A-development,23,"Target full, first %",M01494
-A-development,23,"Target full, across %",M01495
-A-development,24,n,M01496
-A-development,24,Score,M01497
-A-development,24,Cap hits,M01498
-A-development,24,"Target full, first %",M01499
-A-development,24,"Target full, across %",M01500
-A-development,25,n,M01501
-A-development,25,Score,M01502
-A-development,25,Cap hits,M01503
-A-development,25,"Target full, first %",M01504
-A-development,25,"Target full, across %",M01505
-A-development,26,n,M01506
-A-development,26,Score,M01507
-A-development,26,Cap hits,M01508
-A-development,26,"Target full, first %",M01509
-A-development,26,"Target full, across %",M01510
-A-development,27,n,M01511
-A-development,27,Score,M01512
-A-development,27,Cap hits,M01513
-A-development,27,"Target full, first %",M01514
-A-development,27,"Target full, across %",M01515
-A-development,28,n,M01516
-A-development,28,Score,M01517
-A-development,28,Cap hits,M01518
-A-development,28,"Target full, first %",M01519
-A-development,28,"Target full, across %",M01520
-A-split,1,Pool,M01521
-A-split,1,Accepted,M01522
-A-split,1,Replacements,M01523
-A-split,1,Missing,M01524
-A-split,2,Pool,M01525
-A-split,2,Accepted,M01526
-A-split,2,Replacements,M01527
-A-split,2,Missing,M01528
-A-split,3,Pool,M01529
-A-split,3,Accepted,M01530
-A-split,3,Replacements,M01531
-A-split,3,Missing,M01532
-A-substitutions,1,Requested,M01533
-A-substitutions,1,Accepted,M01534
-A-substitutions,2,Requested,M01535
-A-substitutions,2,Accepted,M01536
-A-substitutions,3,Requested,M01537
-A-substitutions,3,Accepted,M01538
-A-substitutions,4,Requested,M01539
-A-substitutions,4,Accepted,M01540
-A-substitutions,5,Requested,M01541
-A-substitutions,5,Accepted,M01542
-A-substitutions,6,Requested,M01543
-A-substitutions,6,Accepted,M01544
-A-substitutions,7,Requested,M01545
-A-substitutions,7,Accepted,M01546
-A-substitutions,8,Requested,M01547
-A-substitutions,8,Accepted,M01548
-A-substitutions,9,Requested,M01549
-A-substitutions,9,Accepted,M01550
-A-substitutions,10,Requested,M01551
-A-substitutions,10,Accepted,M01552
-A-substitutions,11,Requested,M01553
-A-substitutions,11,Accepted,M01554
-A-substitutions,12,Requested,M01555
-A-substitutions,12,Accepted,M01556
-A-substitutions,13,Requested,M01557
-A-substitutions,13,Accepted,M01558
-A-substitutions,14,Requested,M01559
-A-substitutions,14,Accepted,M01560
-A-substitutions,15,Requested,M01561
-A-substitutions,15,Accepted,M01562
-A-substitutions,16,Requested,M01563
-A-substitutions,16,Accepted,M01564
-A-substitutions,17,Requested,M01565
-A-substitutions,17,Accepted,M01566
-A-substitutions,18,Requested,M01567
-A-substitutions,18,Accepted,M01568
-A-substitutions,19,Requested,M01569
-A-substitutions,19,Accepted,M01570
-A-substitutions,20,Requested,M01571
-A-substitutions,20,Accepted,M01572
-A-substitutions,21,Requested,M01573
-A-substitutions,21,Accepted,M01574
-A-substitutions,22,Requested,M01575
-A-substitutions,22,Accepted,M01576
-A-substitutions,23,Requested,M01577
-A-substitutions,23,Accepted,M01578
-A-substitutions,24,Requested,M01579
-A-substitutions,24,Accepted,M01580
-A-substitutions,25,Requested,M01581
-A-substitutions,25,Accepted,M01582
-A-substitutions,26,Requested,M01583
-A-substitutions,26,Accepted,M01584
-A-substitutions,27,Requested,M01585
-A-substitutions,27,Accepted,M01586
-A-substitutions,28,Requested,M01587
-A-substitutions,28,Accepted,M01588
-A-substitutions,29,Requested,M01589
-A-substitutions,29,Accepted,M01590
-A-oracle,1,Length,M01591
-A-oracle,1,n,M01592
-A-oracle,1,Median tokens,M01593
-A-oracle,1,Max tokens,M01594
-A-oracle,1,"Above 1,920",M01595
-A-oracle,1,Max excess,M01596
-A-oracle,2,Length,M01597
-A-oracle,2,n,M01598
-A-oracle,2,Median tokens,M01599
-A-oracle,2,Max tokens,M01600
-A-oracle,2,"Above 1,920",M01601
-A-oracle,2,Max excess,M01602
-A-oracle,3,Length,M01603
-A-oracle,3,n,M01604
-A-oracle,3,Median tokens,M01605
-A-oracle,3,Max tokens,M01606
-A-oracle,3,"Above 1,920",M01607
-A-oracle,3,Max excess,M01608
-A-oracle,4,Length,M01609
-A-oracle,4,n,M01610
-A-oracle,4,Median tokens,M01611
-A-oracle,4,Max tokens,M01612
-A-oracle,4,"Above 1,920",M01613
-A-oracle,4,Max excess,M01614
-A-oracle,5,Length,M01615
-A-oracle,5,n,M01616
-A-oracle,5,Median tokens,M01617
-A-oracle,5,Max tokens,M01618
-A-oracle,5,"Above 1,920",M01619
-A-oracle,5,Max excess,M01620
-A-oracle,6,Length,M01621
-A-oracle,6,n,M01622
-A-oracle,6,Median tokens,M01623
-A-oracle,6,Max tokens,M01624
-A-oracle,6,"Above 1,920",M01625
-A-oracle,6,Max excess,M01626
-A-sink,1,n,M01627
-A-sink,1,Layer/head pairs,M01628
-A-sink,1,Position 0 %,M01629
-A-sink,1,Full prefix %,M01630
-A-sink,2,n,M01631
-A-sink,2,Layer/head pairs,M01632
-A-sink,2,Position 0 %,M01633
-A-sink,2,Full prefix %,M01634
-A-sink,3,n,M01635
-A-sink,3,Layer/head pairs,M01636
-A-sink,3,Position 0 %,M01637
-A-sink,3,Full prefix %,M01638
-A-sink,4,n,M01639
-A-sink,4,Layer/head pairs,M01640
-A-sink,4,Position 0 %,M01641
-A-sink,4,Full prefix %,M01642
-A-sink,5,n,M01643
-A-sink,5,Layer/head pairs,M01644
-A-sink,5,Position 0 %,M01645
-A-sink,5,Full prefix %,M01646
-A-sink,6,n,M01647
-A-sink,6,Layer/head pairs,M01648
-A-sink,7,n,M01649
-A-sink,7,Layer/head pairs,M01650
-A-sink,8,n,M01651
-A-sink,8,Layer/head pairs,M01652
-A-controls,1,Value,M01653
-A-controls,1,n,M01654
-A-controls,2,Value,M01655
-A-controls,2,n,M01656
-A-controls,3,Value,M01657
-A-controls,3,n,M01658
-A-controls,4,Value,M01659
-A-controls,4,n,M01660
-A-controls,5,Value,M01661
-A-controls,5,n,M01662
-case-A,1,Subset pos.,M01775
-case-A,1,Score,M01776
-case-A,1,First %,M01777
-case-A,1,Across %,M01778
-case-A,1,Peak %,M01779
-case-A,1,Final %,M01780
-case-A,2,Subset pos.,M01781
-case-A,2,Score,M01782
-case-A,2,First %,M01783
-case-A,2,Across %,M01784
-case-A,2,Peak %,M01785
-case-A,2,Final %,M01786
-case-A,3,Subset pos.,M01787
-case-A,3,Score,M01788
-case-A,3,First %,M01789
-case-A,3,Across %,M01790
-case-A,3,Peak %,M01791
-case-A,3,Final %,M01792
-case-B,1,Subset pos.,M01793
-case-B,1,Score,M01794
-case-B,1,First %,M01795
-case-B,1,Across %,M01796
-case-B,1,Peak %,M01797
-case-B,1,Final %,M01798
-case-B,2,Subset pos.,M01799
-case-B,2,Score,M01800
-case-B,2,First %,M01801
-case-B,2,Across %,M01802
-case-B,2,Peak %,M01803
-case-B,2,Final %,M01804
-case-B,3,Subset pos.,M01805
-case-B,3,Score,M01806
-case-B,3,First %,M01807
-case-B,3,Across %,M01808
-case-B,3,Peak %,M01809
-case-B,3,Final %,M01810
-case-B,4,Subset pos.,M01811
-case-B,4,Score,M01812
-case-B,4,First %,M01813
-case-B,4,Across %,M01814
-case-B,4,Peak %,M01815
-case-B,4,Final %,M01816
-case-C,1,Subset pos.,M01817
-case-C,1,Score,M01818
-case-C,1,First %,M01819
-case-C,1,Across %,M01820
-case-C,1,Peak %,M01821
-case-C,1,Final %,M01822
-case-C,2,Subset pos.,M01823
-case-C,2,Score,M01824
-case-C,2,First %,M01825
-case-C,2,Across %,M01826
-case-C,2,Peak %,M01827
-case-C,2,Final %,M01828
-case-C,3,Subset pos.,M01829
-case-C,3,Score,M01830
-case-C,3,First %,M01831
-case-C,3,Across %,M01832
-case-C,3,Peak %,M01833
-case-C,3,Final %,M01834
-case-C,4,Subset pos.,M01835
-case-C,4,Score,M01836
-case-C,4,First %,M01837
-case-C,4,Across %,M01838
-case-C,4,Peak %,M01839
-case-C,4,Final %,M01840
-case-C,5,Subset pos.,M01841
-case-C,5,Score,M01842
-case-C,5,First %,M01843
-case-C,5,Across %,M01844
-case-C,5,Peak %,M01845
-case-C,5,Final %,M01846
+T-primary,6,D n,M00318
+T-primary,6,D Δ,M00319
+T-primary,6,D Low,M00320
+T-primary,6,D High,M00321
+T-primary,6,D p,M00322
+T-primary,6,D Holm p,M00323
+T-primary,6,D W,M00324
+T-primary,6,D L,M00325
+T-primary,6,D T,M00326
+T-primary,6,C n,M00327
+T-primary,6,C Δ,M00328
+T-primary,6,C Low,M00329
+T-primary,6,C High,M00330
+T-primary,6,C p,M00331
+T-primary,6,C Holm p,M00332
+T-primary,6,C W,M00333
+T-primary,6,C L,M00334
+T-primary,6,C T,M00335
+T-exploratory,1,Left score,M00336
+T-exploratory,1,Right score,M00337
+T-exploratory,1,Δ,M00338
+T-exploratory,1,W,M00339
+T-exploratory,1,L,M00340
+T-exploratory,1,T,M00341
+T-exploratory,1,Exact p,M00342
+T-exploratory,2,Left score,M00343
+T-exploratory,2,Right score,M00344
+T-exploratory,2,Δ,M00345
+T-exploratory,2,W,M00346
+T-exploratory,2,L,M00347
+T-exploratory,2,T,M00348
+T-exploratory,2,Exact p,M00349
+T-exploratory,3,Left score,M00350
+T-exploratory,3,Right score,M00351
+T-exploratory,3,Δ,M00352
+T-exploratory,3,W,M00353
+T-exploratory,3,L,M00354
+T-exploratory,3,T,M00355
+T-exploratory,3,Exact p,M00356
+T-exploratory,4,Left score,M00357
+T-exploratory,4,Right score,M00358
+T-exploratory,4,Δ,M00359
+T-exploratory,4,W,M00360
+T-exploratory,4,L,M00361
+T-exploratory,4,T,M00362
+T-exploratory,4,Exact p,M00363
+T-exploratory,5,Left score,M00364
+T-exploratory,5,Right score,M00365
+T-exploratory,5,Δ,M00366
+T-exploratory,5,W,M00367
+T-exploratory,5,L,M00368
+T-exploratory,5,T,M00369
+T-exploratory,5,Exact p,M00370
+T-exploratory,6,Left score,M00371
+T-exploratory,6,Right score,M00372
+T-exploratory,6,Δ,M00373
+T-exploratory,6,W,M00374
+T-exploratory,6,L,M00375
+T-exploratory,6,T,M00376
+T-exploratory,6,Exact p,M00377
+T-exploratory,7,Left score,M00378
+T-exploratory,7,Right score,M00379
+T-exploratory,7,Δ,M00380
+T-exploratory,7,W,M00381
+T-exploratory,7,L,M00382
+T-exploratory,7,T,M00383
+T-exploratory,7,Exact p,M00384
+T-exploratory,8,Left score,M00385
+T-exploratory,8,Right score,M00386
+T-exploratory,8,Δ,M00387
+T-exploratory,8,W,M00388
+T-exploratory,8,L,M00389
+T-exploratory,8,T,M00390
+T-exploratory,8,Exact p,M00391
+T-exploratory,9,Left score,M00392
+T-exploratory,9,Right score,M00393
+T-exploratory,9,Δ,M00394
+T-exploratory,9,W,M00395
+T-exploratory,9,L,M00396
+T-exploratory,9,T,M00397
+T-exploratory,9,Exact p,M00398
+T-exploratory,10,Left score,M00399
+T-exploratory,10,Right score,M00400
+T-exploratory,10,Δ,M00401
+T-exploratory,10,W,M00402
+T-exploratory,10,L,M00403
+T-exploratory,10,T,M00404
+T-exploratory,10,Exact p,M00405
+T-exploratory,11,Left score,M00406
+T-exploratory,11,Right score,M00407
+T-exploratory,11,Δ,M00408
+T-exploratory,11,W,M00409
+T-exploratory,11,L,M00410
+T-exploratory,11,T,M00411
+T-exploratory,11,Exact p,M00412
+T-exploratory,12,Left score,M00413
+T-exploratory,12,Right score,M00414
+T-exploratory,12,Δ,M00415
+T-exploratory,12,W,M00416
+T-exploratory,12,L,M00417
+T-exploratory,12,T,M00418
+T-exploratory,12,Exact p,M00419
+T-exploratory,13,Left score,M00420
+T-exploratory,13,Right score,M00421
+T-exploratory,13,Δ,M00422
+T-exploratory,13,W,M00423
+T-exploratory,13,L,M00424
+T-exploratory,13,T,M00425
+T-exploratory,13,Exact p,M00426
+T-exploratory,14,Left score,M00427
+T-exploratory,14,Right score,M00428
+T-exploratory,14,Δ,M00429
+T-exploratory,14,W,M00430
+T-exploratory,14,L,M00431
+T-exploratory,14,T,M00432
+T-exploratory,14,Exact p,M00433
+T-exploratory,15,Left score,M00434
+T-exploratory,15,Right score,M00435
+T-exploratory,15,Δ,M00436
+T-exploratory,15,W,M00437
+T-exploratory,15,L,M00438
+T-exploratory,15,T,M00439
+T-exploratory,15,Exact p,M00440
+T-exploratory,16,Left score,M00441
+T-exploratory,16,Right score,M00442
+T-exploratory,16,Δ,M00443
+T-exploratory,16,W,M00444
+T-exploratory,16,L,M00445
+T-exploratory,16,T,M00446
+T-exploratory,16,Exact p,M00447
+T-exploratory,17,Left score,M00448
+T-exploratory,17,Right score,M00449
+T-exploratory,17,Δ,M00450
+T-exploratory,17,W,M00451
+T-exploratory,17,L,M00452
+T-exploratory,17,T,M00453
+T-exploratory,17,Exact p,M00454
+T-exploratory,18,Left score,M00455
+T-exploratory,18,Right score,M00456
+T-exploratory,18,Δ,M00457
+T-exploratory,18,W,M00458
+T-exploratory,18,L,M00459
+T-exploratory,18,T,M00460
+T-exploratory,18,Exact p,M00461
+T-RQ3,1,n,M00462
+T-RQ3,1,Original,M00463
+T-RQ3,1,Snap + Gold (corrected),M00464
+T-RQ3,1,Gold + Random,M00465
+T-RQ3,1,Gold only,M00466
+T-RQ3,2,n,M00467
+T-RQ3,2,Original,M00468
+T-RQ3,2,Snap + Gold (corrected),M00469
+T-RQ3,2,Gold + Random,M00470
+T-RQ3,2,Gold only,M00471
+T1-resources,1,Prompt KV GiB,M00472
+T1-resources,1,Dense layers,M00473
+T1-resources,1,Extrema GiB,M00474
+T1-resources,1,ID MiB¹,M00475
+T1-resources,2,Prompt KV GiB,M00476
+T1-resources,2,Dense layers,M00477
+T1-resources,2,Extrema GiB,M00478
+T1-resources,2,ID MiB¹,M00479
+T1-resources,3,Prompt KV GiB,M00480
+T1-resources,3,Dense layers,M00481
+T1-resources,3,Extrema GiB,M00482
+T1-resources,3,ID MiB¹,M00483
+T1-resources,4,Prompt KV GiB,M00484
+T1-resources,4,Dense layers,M00485
+T1-resources,4,Extrema GiB,M00486
+T1-resources,4,ID MiB¹,M00487
+T1-resources,5,Prompt KV GiB,M00488
+T1-resources,5,Dense layers,M00489
+T1-resources,5,Extrema GiB,M00490
+T1-resources,5,ID MiB¹,M00491
+T1-resources,6,Prompt KV GiB,M00492
+T1-resources,6,Dense layers,M00493
+T1-resources,6,Extrema GiB,M00494
+T1-resources,6,ID MiB¹,M00495
+T1-resources,7,Prompt KV GiB,M00496
+T1-resources,7,Dense layers,M00497
+T1-resources,7,Extrema GiB,M00498
+T1-resources,7,ID MiB¹,M00499
+T1-resources,8,Prompt KV GiB,M00500
+T1-resources,8,Dense layers,M00501
+T1-resources,8,Extrema GiB,M00502
+T1-resources,8,ID MiB¹,M00503
+T1-resources,9,Prompt KV GiB,M00504
+T1-resources,9,Dense layers,M00505
+T1-resources,9,Extrema GiB,M00506
+T1-resources,9,ID MiB¹,M00507
+T1-resources,10,Prompt KV GiB,M00508
+T1-resources,10,Dense layers,M00509
+T1-resources,10,Extrema GiB,M00510
+T1-resources,10,ID MiB¹,M00511
+T1-resources,11,Prompt KV GiB,M00512
+T1-resources,11,Dense layers,M00513
+T1-resources,11,Extrema GiB,M00514
+T1-resources,11,ID MiB¹,M00515
+T1-resources,12,Prompt KV GiB,M00516
+T1-resources,12,Dense layers,M00517
+T1-resources,12,Extrema GiB,M00518
+T1-resources,12,ID MiB¹,M00519
+T1-resources,13,Prompt KV GiB,M00520
+T1-resources,13,Dense layers,M00521
+T1-resources,13,Extrema GiB,M00522
+T1-resources,13,ID MiB¹,M00523
+T1-resources,14,Prompt KV GiB,M00524
+T1-resources,14,Dense layers,M00525
+T1-resources,14,Extrema GiB,M00526
+T1-resources,14,ID MiB¹,M00527
+T1-resources,15,Prompt KV GiB,M00528
+T1-resources,15,Dense layers,M00529
+T1-resources,15,Extrema GiB,M00530
+T1-resources,15,ID MiB¹,M00531
+T1-resources,16,Prompt KV GiB,M00532
+T1-resources,16,Dense layers,M00533
+T1-resources,16,Extrema GiB,M00534
+T1-resources,16,ID MiB¹,M00535
+T1-resources,17,Prompt KV GiB,M00536
+T1-resources,17,Dense layers,M00537
+T1-resources,17,Extrema GiB,M00538
+T1-resources,17,ID MiB¹,M00539
+T1-resources,18,Prompt KV GiB,M00540
+T1-resources,18,Dense layers,M00541
+T1-resources,18,Extrema GiB,M00542
+T1-resources,18,ID MiB¹,M00543
+T1-resources,19,Prompt KV GiB,M00544
+T1-resources,19,Dense layers,M00545
+T1-resources,19,Extrema GiB,M00546
+T1-resources,19,ID MiB¹,M00547
+T1-resources,20,Prompt KV GiB,M00548
+T1-resources,20,Dense layers,M00549
+T1-resources,20,Extrema GiB,M00550
+T1-resources,20,ID MiB¹,M00551
+T1-resources,21,Prompt KV GiB,M00552
+T1-resources,21,Dense layers,M00553
+T1-resources,21,Extrema GiB,M00554
+T1-resources,21,ID MiB¹,M00555
+T1-resources,22,Prompt KV GiB,M00556
+T1-resources,22,Dense layers,M00557
+T1-resources,22,Extrema GiB,M00558
+T1-resources,22,ID MiB¹,M00559
+T1-resources,23,Prompt KV GiB,M00560
+T1-resources,23,Dense layers,M00561
+T1-resources,23,Extrema GiB,M00562
+T1-resources,23,ID MiB¹,M00563
+T1-resources,24,Prompt KV GiB,M00564
+T1-resources,24,Dense layers,M00565
+T1-resources,24,Extrema GiB,M00566
+T1-resources,24,ID MiB¹,M00567
+T1-resources,25,Prompt KV GiB,M00568
+T1-resources,25,Dense layers,M00569
+T1-resources,25,Extrema GiB,M00570
+T1-resources,25,ID MiB¹,M00571
+T1-resources,26,Prompt KV GiB,M00572
+T1-resources,26,Dense layers,M00573
+T1-resources,26,Extrema GiB,M00574
+T1-resources,26,ID MiB¹,M00575
+T1-resources,27,Prompt KV GiB,M00576
+T1-resources,27,Dense layers,M00577
+T1-resources,27,Extrema GiB,M00578
+T1-resources,27,ID MiB¹,M00579
+T1-resources,28,Prompt KV GiB,M00580
+T1-resources,28,Dense layers,M00581
+T1-resources,28,Extrema GiB,M00582
+T1-resources,28,ID MiB¹,M00583
+T1-resources,29,Prompt KV GiB,M00584
+T1-resources,29,Dense layers,M00585
+T1-resources,29,Extrema GiB,M00586
+T1-resources,29,ID MiB¹,M00587
+T1-resources,30,Prompt KV GiB,M00588
+T1-resources,30,Dense layers,M00589
+T1-resources,30,Extrema GiB,M00590
+T1-resources,30,ID MiB¹,M00591
+T1-resources,31,Dense layers,M00592
+T1-resources,31,Extrema GiB,M00593
+T1-resources,31,ID MiB¹,M00594
+T1-resources,32,Dense layers,M00595
+T1-resources,32,Extrema GiB,M00596
+T1-resources,32,ID MiB¹,M00597
+T1-geometry,1,Value,M00598
+T1-geometry,2,Value,M00599
+T1-geometry,3,Value,M00600
+T1-geometry,4,Value,M00601
+T1-geometry,5,Value,M00602
+T1-geometry,6,Value,M00603
+T1-geometry,7,Value,M00604
+T1-geometry,8,Value,M00605
+T1-geometry,9,Value,M00606
+T1-geometry,10,Value,M00607
+T1-geometry,11,Value,M00608
+T-family-NIAH-64K,1,FullKV,M00609
+T-family-NIAH-64K,1,Method score,M00610
+T-family-NIAH-64K,1,Sparse-only wrong,M00611
+T-family-NIAH-64K,1,Mean Δ,M00612
+T-family-NIAH-64K,2,FullKV,M00613
+T-family-NIAH-64K,2,Method score,M00614
+T-family-NIAH-64K,2,Sparse-only wrong,M00615
+T-family-NIAH-64K,2,Mean Δ,M00616
+T-family-NIAH-64K,3,FullKV,M00617
+T-family-NIAH-64K,3,Method score,M00618
+T-family-NIAH-64K,3,Sparse-only wrong,M00619
+T-family-NIAH-64K,3,Mean Δ,M00620
+T-family-NIAH-64K,4,FullKV,M00621
+T-family-NIAH-64K,4,Method score,M00622
+T-family-NIAH-64K,4,Sparse-only wrong,M00623
+T-family-NIAH-64K,4,Mean Δ,M00624
+T-family-NIAH-64K,5,FullKV,M00625
+T-family-NIAH-64K,5,Method score,M00626
+T-family-NIAH-64K,5,Sparse-only wrong,M00627
+T-family-NIAH-64K,5,Mean Δ,M00628
+T-family-NIAH-64K,6,FullKV,M00629
+T-family-NIAH-64K,6,Method score,M00630
+T-family-NIAH-64K,6,Sparse-only wrong,M00631
+T-family-NIAH-64K,6,Mean Δ,M00632
+T-family-NIAH-64K,7,FullKV,M00633
+T-family-NIAH-64K,7,Method score,M00634
+T-family-NIAH-64K,7,Sparse-only wrong,M00635
+T-family-NIAH-64K,7,Mean Δ,M00636
+T-family-NIAH-64K,8,FullKV,M00637
+T-family-NIAH-64K,8,Method score,M00638
+T-family-NIAH-64K,8,Sparse-only wrong,M00639
+T-family-NIAH-64K,8,Mean Δ,M00640
+T-family-NIAH-64K,9,FullKV,M00641
+T-family-NIAH-64K,9,Method score,M00642
+T-family-NIAH-64K,9,Sparse-only wrong,M00643
+T-family-NIAH-64K,9,Mean Δ,M00644
+T-family-NIAH-64K,10,FullKV,M00645
+T-family-NIAH-64K,10,Method score,M00646
+T-family-NIAH-64K,10,Sparse-only wrong,M00647
+T-family-NIAH-64K,10,Mean Δ,M00648
+T-family-NIAH-64K,11,FullKV,M00649
+T-family-NIAH-64K,11,Method score,M00650
+T-family-NIAH-64K,11,Sparse-only wrong,M00651
+T-family-NIAH-64K,11,Mean Δ,M00652
+T-family-NIAH-64K,12,FullKV,M00653
+T-family-NIAH-64K,12,Method score,M00654
+T-family-NIAH-64K,12,Sparse-only wrong,M00655
+T-family-NIAH-64K,12,Mean Δ,M00656
+T-family-NIAH-64K,13,FullKV,M00657
+T-family-NIAH-64K,13,Method score,M00658
+T-family-NIAH-64K,13,Sparse-only wrong,M00659
+T-family-NIAH-64K,13,Mean Δ,M00660
+T-family-NIAH-64K,14,FullKV,M00661
+T-family-NIAH-64K,14,Method score,M00662
+T-family-NIAH-64K,14,Sparse-only wrong,M00663
+T-family-NIAH-64K,14,Mean Δ,M00664
+T-family-NIAH-64K,15,FullKV,M00665
+T-family-NIAH-64K,15,Method score,M00666
+T-family-NIAH-64K,15,Sparse-only wrong,M00667
+T-family-NIAH-64K,15,Mean Δ,M00668
+T-family-NIAH-64K,16,FullKV,M00669
+T-family-NIAH-64K,16,Method score,M00670
+T-family-NIAH-64K,16,Higher,M00671
+T-family-NIAH-64K,16,Lower,M00672
+T-family-NIAH-64K,16,Tied,M00673
+T-family-NIAH-64K,16,Mean Δ,M00674
+T-family-NIAH-64K,17,FullKV,M00675
+T-family-NIAH-64K,17,Method score,M00676
+T-family-NIAH-64K,17,Higher,M00677
+T-family-NIAH-64K,17,Lower,M00678
+T-family-NIAH-64K,17,Tied,M00679
+T-family-NIAH-64K,17,Mean Δ,M00680
+T-family-NIAH-64K,18,FullKV,M00681
+T-family-NIAH-64K,18,Method score,M00682
+T-family-NIAH-64K,18,Higher,M00683
+T-family-NIAH-64K,18,Lower,M00684
+T-family-NIAH-64K,18,Tied,M00685
+T-family-NIAH-64K,18,Mean Δ,M00686
+T-family-NIAH-64K,19,FullKV,M00687
+T-family-NIAH-64K,19,Method score,M00688
+T-family-NIAH-64K,19,Higher,M00689
+T-family-NIAH-64K,19,Lower,M00690
+T-family-NIAH-64K,19,Tied,M00691
+T-family-NIAH-64K,19,Mean Δ,M00692
+T-family-NIAH-64K,20,FullKV,M00693
+T-family-NIAH-64K,20,Method score,M00694
+T-family-NIAH-64K,20,Higher,M00695
+T-family-NIAH-64K,20,Lower,M00696
+T-family-NIAH-64K,20,Tied,M00697
+T-family-NIAH-64K,20,Mean Δ,M00698
+T-family-NIAH-64K,21,FullKV,M00699
+T-family-NIAH-64K,21,Method score,M00700
+T-family-NIAH-64K,21,Higher,M00701
+T-family-NIAH-64K,21,Lower,M00702
+T-family-NIAH-64K,21,Tied,M00703
+T-family-NIAH-64K,21,Mean Δ,M00704
+T-family-NIAH-64K,22,FullKV,M00705
+T-family-NIAH-64K,22,Method score,M00706
+T-family-NIAH-64K,22,Higher,M00707
+T-family-NIAH-64K,22,Lower,M00708
+T-family-NIAH-64K,22,Tied,M00709
+T-family-NIAH-64K,22,Mean Δ,M00710
+T-family-NIAH-64K,23,FullKV,M00711
+T-family-NIAH-64K,23,Method score,M00712
+T-family-NIAH-64K,23,Higher,M00713
+T-family-NIAH-64K,23,Lower,M00714
+T-family-NIAH-64K,23,Tied,M00715
+T-family-NIAH-64K,23,Mean Δ,M00716
+T-family-NIAH-64K,24,FullKV,M00717
+T-family-NIAH-64K,24,Method score,M00718
+T-family-NIAH-64K,24,Higher,M00719
+T-family-NIAH-64K,24,Lower,M00720
+T-family-NIAH-64K,24,Tied,M00721
+T-family-NIAH-64K,24,Mean Δ,M00722
+T-family-NIAH-64K,25,FullKV,M00723
+T-family-NIAH-64K,25,Method score,M00724
+T-family-NIAH-64K,25,Higher,M00725
+T-family-NIAH-64K,25,Lower,M00726
+T-family-NIAH-64K,25,Tied,M00727
+T-family-NIAH-64K,25,Mean Δ,M00728
+T-family-NIAH-64K,26,FullKV,M00729
+T-family-NIAH-64K,26,Method score,M00730
+T-family-NIAH-64K,26,Sparse-only wrong,M00731
+T-family-NIAH-64K,26,Mean Δ,M00732
+T-family-NIAH-64K,27,FullKV,M00733
+T-family-NIAH-64K,27,Method score,M00734
+T-family-NIAH-64K,27,Sparse-only wrong,M00735
+T-family-NIAH-64K,27,Mean Δ,M00736
+T-family-NIAH-64K,28,FullKV,M00737
+T-family-NIAH-64K,28,Method score,M00738
+T-family-NIAH-64K,28,Sparse-only wrong,M00739
+T-family-NIAH-64K,28,Mean Δ,M00740
+T-family-NIAH-64K,29,FullKV,M00741
+T-family-NIAH-64K,29,Method score,M00742
+T-family-NIAH-64K,29,Sparse-only wrong,M00743
+T-family-NIAH-64K,29,Mean Δ,M00744
+T-family-NIAH-64K,30,FullKV,M00745
+T-family-NIAH-64K,30,Method score,M00746
+T-family-NIAH-64K,30,Sparse-only wrong,M00747
+T-family-NIAH-64K,30,Mean Δ,M00748
+T-family-NIAH-64K,31,FullKV,M00749
+T-family-NIAH-64K,31,Method score,M00750
+T-family-NIAH-64K,31,Sparse-only wrong,M00751
+T-family-NIAH-64K,31,Mean Δ,M00752
+T-family-NIAH-64K,32,FullKV,M00753
+T-family-NIAH-64K,32,Method score,M00754
+T-family-NIAH-64K,32,Sparse-only wrong,M00755
+T-family-NIAH-64K,32,Mean Δ,M00756
+T-family-NIAH-64K,33,FullKV,M00757
+T-family-NIAH-64K,33,Method score,M00758
+T-family-NIAH-64K,33,Sparse-only wrong,M00759
+T-family-NIAH-64K,33,Mean Δ,M00760
+T-family-NIAH-64K,34,FullKV,M00761
+T-family-NIAH-64K,34,Method score,M00762
+T-family-NIAH-64K,34,Sparse-only wrong,M00763
+T-family-NIAH-64K,34,Mean Δ,M00764
+T-family-NIAH-64K,35,FullKV,M00765
+T-family-NIAH-64K,35,Method score,M00766
+T-family-NIAH-64K,35,Sparse-only wrong,M00767
+T-family-NIAH-64K,35,Mean Δ,M00768
+T-family-NIAH-64K,36,FullKV,M00769
+T-family-NIAH-64K,36,Method score,M00770
+T-family-NIAH-64K,36,Sparse-only wrong,M00771
+T-family-NIAH-64K,36,Mean Δ,M00772
+T-family-NIAH-64K,37,FullKV,M00773
+T-family-NIAH-64K,37,Method score,M00774
+T-family-NIAH-64K,37,Sparse-only wrong,M00775
+T-family-NIAH-64K,37,Mean Δ,M00776
+T-family-NIAH-64K,38,FullKV,M00777
+T-family-NIAH-64K,38,Method score,M00778
+T-family-NIAH-64K,38,Sparse-only wrong,M00779
+T-family-NIAH-64K,38,Mean Δ,M00780
+T-family-NIAH-64K,39,FullKV,M00781
+T-family-NIAH-64K,39,Method score,M00782
+T-family-NIAH-64K,39,Sparse-only wrong,M00783
+T-family-NIAH-64K,39,Mean Δ,M00784
+T-family-NIAH-64K,40,FullKV,M00785
+T-family-NIAH-64K,40,Method score,M00786
+T-family-NIAH-64K,40,Sparse-only wrong,M00787
+T-family-NIAH-64K,40,Mean Δ,M00788
+T-family-QA-CWE-64K,1,FullKV,M00789
+T-family-QA-CWE-64K,1,Method score,M00790
+T-family-QA-CWE-64K,1,Method-only wrong,M00791
+T-family-QA-CWE-64K,1,Mean Δ,M00792
+T-family-QA-CWE-64K,2,FullKV,M00793
+T-family-QA-CWE-64K,2,Method score,M00794
+T-family-QA-CWE-64K,2,Method-only wrong,M00795
+T-family-QA-CWE-64K,2,Mean Δ,M00796
+T-family-QA-CWE-64K,3,FullKV,M00797
+T-family-QA-CWE-64K,3,Method score,M00798
+T-family-QA-CWE-64K,3,Method-only wrong,M00799
+T-family-QA-CWE-64K,3,Mean Δ,M00800
+T-family-QA-CWE-64K,4,FullKV,M00801
+T-family-QA-CWE-64K,4,Method score,M00802
+T-family-QA-CWE-64K,4,Method-only wrong,M00803
+T-family-QA-CWE-64K,4,Mean Δ,M00804
+T-family-QA-CWE-64K,5,FullKV,M00805
+T-family-QA-CWE-64K,5,Method score,M00806
+T-family-QA-CWE-64K,5,Method-only wrong,M00807
+T-family-QA-CWE-64K,5,Mean Δ,M00808
+T-family-QA-CWE-64K,6,FullKV,M00809
+T-family-QA-CWE-64K,6,Method score,M00810
+T-family-QA-CWE-64K,6,Method-only wrong,M00811
+T-family-QA-CWE-64K,6,Mean Δ,M00812
+T-family-QA-CWE-64K,7,FullKV,M00813
+T-family-QA-CWE-64K,7,Method score,M00814
+T-family-QA-CWE-64K,7,Method-only wrong,M00815
+T-family-QA-CWE-64K,7,Mean Δ,M00816
+T-family-QA-CWE-64K,8,FullKV,M00817
+T-family-QA-CWE-64K,8,Method score,M00818
+T-family-QA-CWE-64K,8,Method-only wrong,M00819
+T-family-QA-CWE-64K,8,Mean Δ,M00820
+T-family-QA-CWE-64K,9,FullKV,M00821
+T-family-QA-CWE-64K,9,Method score,M00822
+T-family-QA-CWE-64K,9,Method-only wrong,M00823
+T-family-QA-CWE-64K,9,Mean Δ,M00824
+T-family-QA-CWE-64K,10,FullKV,M00825
+T-family-QA-CWE-64K,10,Method score,M00826
+T-family-QA-CWE-64K,10,Method-only wrong,M00827
+T-family-QA-CWE-64K,10,Mean Δ,M00828
+T-family-QA-CWE-64K,11,FullKV,M00829
+T-family-QA-CWE-64K,11,Method score,M00830
+T-family-QA-CWE-64K,11,Method-only wrong,M00831
+T-family-QA-CWE-64K,11,Mean Δ,M00832
+T-family-QA-CWE-64K,12,FullKV,M00833
+T-family-QA-CWE-64K,12,Method score,M00834
+T-family-QA-CWE-64K,12,Method-only wrong,M00835
+T-family-QA-CWE-64K,12,Mean Δ,M00836
+T-family-QA-CWE-64K,13,FullKV,M00837
+T-family-QA-CWE-64K,13,Method score,M00838
+T-family-QA-CWE-64K,13,Method-only wrong,M00839
+T-family-QA-CWE-64K,13,Mean Δ,M00840
+T-family-QA-CWE-64K,14,FullKV,M00841
+T-family-QA-CWE-64K,14,Method score,M00842
+T-family-QA-CWE-64K,14,Method-only wrong,M00843
+T-family-QA-CWE-64K,14,Mean Δ,M00844
+T-family-QA-CWE-64K,15,FullKV,M00845
+T-family-QA-CWE-64K,15,Method score,M00846
+T-family-QA-CWE-64K,15,Method-only wrong,M00847
+T-family-QA-CWE-64K,15,Mean Δ,M00848
+T-family-QA-CWE-64K,16,FullKV,M00849
+T-family-QA-CWE-64K,16,Method score,M00850
+T-family-QA-CWE-64K,16,Method-only wrong,M00851
+T-family-QA-CWE-64K,16,Mean Δ,M00852
+T-family-QA-CWE-64K,17,FullKV,M00853
+T-family-QA-CWE-64K,17,Method score,M00854
+T-family-QA-CWE-64K,17,Higher,M00855
+T-family-QA-CWE-64K,17,Lower,M00856
+T-family-QA-CWE-64K,17,Tied,M00857
+T-family-QA-CWE-64K,17,Mean Δ,M00858
+T-family-QA-CWE-64K,18,FullKV,M00859
+T-family-QA-CWE-64K,18,Method score,M00860
+T-family-QA-CWE-64K,18,Higher,M00861
+T-family-QA-CWE-64K,18,Lower,M00862
+T-family-QA-CWE-64K,18,Tied,M00863
+T-family-QA-CWE-64K,18,Mean Δ,M00864
+T-family-QA-CWE-64K,19,FullKV,M00865
+T-family-QA-CWE-64K,19,Method score,M00866
+T-family-QA-CWE-64K,19,Higher,M00867
+T-family-QA-CWE-64K,19,Lower,M00868
+T-family-QA-CWE-64K,19,Tied,M00869
+T-family-QA-CWE-64K,19,Mean Δ,M00870
+T-family-QA-CWE-64K,20,FullKV,M00871
+T-family-QA-CWE-64K,20,Method score,M00872
+T-family-QA-CWE-64K,20,Higher,M00873
+T-family-QA-CWE-64K,20,Lower,M00874
+T-family-QA-CWE-64K,20,Tied,M00875
+T-family-QA-CWE-64K,20,Mean Δ,M00876
+T-family-QA-CWE-64K,21,FullKV,M00877
+T-family-QA-CWE-64K,21,Method score,M00878
+T-family-QA-CWE-64K,21,Higher,M00879
+T-family-QA-CWE-64K,21,Lower,M00880
+T-family-QA-CWE-64K,21,Tied,M00881
+T-family-QA-CWE-64K,21,Mean Δ,M00882
+T-family-QA-CWE-64K,22,FullKV,M00883
+T-family-QA-CWE-64K,22,Method score,M00884
+T-family-QA-CWE-64K,22,Higher,M00885
+T-family-QA-CWE-64K,22,Lower,M00886
+T-family-QA-CWE-64K,22,Tied,M00887
+T-family-QA-CWE-64K,22,Mean Δ,M00888
+T-family-QA-CWE-64K,23,FullKV,M00889
+T-family-QA-CWE-64K,23,Method score,M00890
+T-family-QA-CWE-64K,23,Higher,M00891
+T-family-QA-CWE-64K,23,Lower,M00892
+T-family-QA-CWE-64K,23,Tied,M00893
+T-family-QA-CWE-64K,23,Mean Δ,M00894
+T-family-QA-CWE-64K,24,FullKV,M00895
+T-family-QA-CWE-64K,24,Method score,M00896
+T-family-QA-CWE-64K,24,Higher,M00897
+T-family-QA-CWE-64K,24,Lower,M00898
+T-family-QA-CWE-64K,24,Tied,M00899
+T-family-QA-CWE-64K,24,Mean Δ,M00900
+T-family-QA-CWE-64K,25,FullKV,M00901
+T-family-QA-CWE-64K,25,Method score,M00902
+T-family-QA-CWE-64K,25,Higher,M00903
+T-family-QA-CWE-64K,25,Lower,M00904
+T-family-QA-CWE-64K,25,Tied,M00905
+T-family-QA-CWE-64K,25,Mean Δ,M00906
+T-family-QA-CWE-64K,26,FullKV,M00907
+T-family-QA-CWE-64K,26,Method score,M00908
+T-family-QA-CWE-64K,26,Higher,M00909
+T-family-QA-CWE-64K,26,Lower,M00910
+T-family-QA-CWE-64K,26,Tied,M00911
+T-family-QA-CWE-64K,26,Mean Δ,M00912
+T-family-QA-CWE-64K,27,FullKV,M00913
+T-family-QA-CWE-64K,27,Method score,M00914
+T-family-QA-CWE-64K,27,Higher,M00915
+T-family-QA-CWE-64K,27,Lower,M00916
+T-family-QA-CWE-64K,27,Tied,M00917
+T-family-QA-CWE-64K,27,Mean Δ,M00918
+T-family-QA-CWE-64K,28,FullKV,M00919
+T-family-QA-CWE-64K,28,Method score,M00920
+T-family-QA-CWE-64K,28,Higher,M00921
+T-family-QA-CWE-64K,28,Lower,M00922
+T-family-QA-CWE-64K,28,Tied,M00923
+T-family-QA-CWE-64K,28,Mean Δ,M00924
+T-family-QA-CWE-64K,29,FullKV,M00925
+T-family-QA-CWE-64K,29,Method score,M00926
+T-family-QA-CWE-64K,29,Higher,M00927
+T-family-QA-CWE-64K,29,Lower,M00928
+T-family-QA-CWE-64K,29,Tied,M00929
+T-family-QA-CWE-64K,29,Mean Δ,M00930
+T-family-NIAH-128K,1,FullKV,M00931
+T-family-NIAH-128K,1,Method score,M00932
+T-family-NIAH-128K,1,Sparse-only wrong,M00933
+T-family-NIAH-128K,1,Mean Δ,M00934
+T-family-NIAH-128K,2,FullKV,M00935
+T-family-NIAH-128K,2,Method score,M00936
+T-family-NIAH-128K,2,Sparse-only wrong,M00937
+T-family-NIAH-128K,2,Mean Δ,M00938
+T-family-NIAH-128K,3,FullKV,M00939
+T-family-NIAH-128K,3,Method score,M00940
+T-family-NIAH-128K,3,Sparse-only wrong,M00941
+T-family-NIAH-128K,3,Mean Δ,M00942
+T-family-NIAH-128K,4,FullKV,M00943
+T-family-NIAH-128K,4,Method score,M00944
+T-family-NIAH-128K,4,Sparse-only wrong,M00945
+T-family-NIAH-128K,4,Mean Δ,M00946
+T-family-NIAH-128K,5,FullKV,M00947
+T-family-NIAH-128K,5,Method score,M00948
+T-family-NIAH-128K,5,Sparse-only wrong,M00949
+T-family-NIAH-128K,5,Mean Δ,M00950
+T-family-NIAH-128K,6,FullKV,M00951
+T-family-NIAH-128K,6,Method score,M00952
+T-family-NIAH-128K,6,Sparse-only wrong,M00953
+T-family-NIAH-128K,6,Mean Δ,M00954
+T-family-NIAH-128K,7,FullKV,M00955
+T-family-NIAH-128K,7,Method score,M00956
+T-family-NIAH-128K,7,Sparse-only wrong,M00957
+T-family-NIAH-128K,7,Mean Δ,M00958
+T-family-NIAH-128K,8,FullKV,M00959
+T-family-NIAH-128K,8,Method score,M00960
+T-family-NIAH-128K,8,Sparse-only wrong,M00961
+T-family-NIAH-128K,8,Mean Δ,M00962
+T-family-NIAH-128K,9,FullKV,M00963
+T-family-NIAH-128K,9,Method score,M00964
+T-family-NIAH-128K,9,Sparse-only wrong,M00965
+T-family-NIAH-128K,9,Mean Δ,M00966
+T-family-NIAH-128K,10,FullKV,M00967
+T-family-NIAH-128K,10,Method score,M00968
+T-family-NIAH-128K,10,Sparse-only wrong,M00969
+T-family-NIAH-128K,10,Mean Δ,M00970
+T-family-NIAH-128K,11,FullKV,M00971
+T-family-NIAH-128K,11,Method score,M00972
+T-family-NIAH-128K,11,Sparse-only wrong,M00973
+T-family-NIAH-128K,11,Mean Δ,M00974
+T-family-NIAH-128K,12,FullKV,M00975
+T-family-NIAH-128K,12,Method score,M00976
+T-family-NIAH-128K,12,Sparse-only wrong,M00977
+T-family-NIAH-128K,12,Mean Δ,M00978
+T-family-NIAH-128K,13,FullKV,M00979
+T-family-NIAH-128K,13,Method score,M00980
+T-family-NIAH-128K,13,Sparse-only wrong,M00981
+T-family-NIAH-128K,13,Mean Δ,M00982
+T-family-NIAH-128K,14,FullKV,M00983
+T-family-NIAH-128K,14,Method score,M00984
+T-family-NIAH-128K,14,Sparse-only wrong,M00985
+T-family-NIAH-128K,14,Mean Δ,M00986
+T-family-NIAH-128K,15,FullKV,M00987
+T-family-NIAH-128K,15,Method score,M00988
+T-family-NIAH-128K,15,Sparse-only wrong,M00989
+T-family-NIAH-128K,15,Mean Δ,M00990
+T-family-NIAH-128K,16,FullKV,M00991
+T-family-NIAH-128K,16,Method score,M00992
+T-family-NIAH-128K,16,Higher,M00993
+T-family-NIAH-128K,16,Lower,M00994
+T-family-NIAH-128K,16,Tied,M00995
+T-family-NIAH-128K,16,Mean Δ,M00996
+T-family-NIAH-128K,17,FullKV,M00997
+T-family-NIAH-128K,17,Method score,M00998
+T-family-NIAH-128K,17,Higher,M00999
+T-family-NIAH-128K,17,Lower,M01000
+T-family-NIAH-128K,17,Tied,M01001
+T-family-NIAH-128K,17,Mean Δ,M01002
+T-family-NIAH-128K,18,FullKV,M01003
+T-family-NIAH-128K,18,Method score,M01004
+T-family-NIAH-128K,18,Higher,M01005
+T-family-NIAH-128K,18,Lower,M01006
+T-family-NIAH-128K,18,Tied,M01007
+T-family-NIAH-128K,18,Mean Δ,M01008
+T-family-NIAH-128K,19,FullKV,M01009
+T-family-NIAH-128K,19,Method score,M01010
+T-family-NIAH-128K,19,Higher,M01011
+T-family-NIAH-128K,19,Lower,M01012
+T-family-NIAH-128K,19,Tied,M01013
+T-family-NIAH-128K,19,Mean Δ,M01014
+T-family-NIAH-128K,20,FullKV,M01015
+T-family-NIAH-128K,20,Method score,M01016
+T-family-NIAH-128K,20,Higher,M01017
+T-family-NIAH-128K,20,Lower,M01018
+T-family-NIAH-128K,20,Tied,M01019
+T-family-NIAH-128K,20,Mean Δ,M01020
+T-family-NIAH-128K,21,FullKV,M01021
+T-family-NIAH-128K,21,Method score,M01022
+T-family-NIAH-128K,21,Higher,M01023
+T-family-NIAH-128K,21,Lower,M01024
+T-family-NIAH-128K,21,Tied,M01025
+T-family-NIAH-128K,21,Mean Δ,M01026
+T-family-NIAH-128K,22,FullKV,M01027
+T-family-NIAH-128K,22,Method score,M01028
+T-family-NIAH-128K,22,Higher,M01029
+T-family-NIAH-128K,22,Lower,M01030
+T-family-NIAH-128K,22,Tied,M01031
+T-family-NIAH-128K,22,Mean Δ,M01032
+T-family-NIAH-128K,23,FullKV,M01033
+T-family-NIAH-128K,23,Method score,M01034
+T-family-NIAH-128K,23,Higher,M01035
+T-family-NIAH-128K,23,Lower,M01036
+T-family-NIAH-128K,23,Tied,M01037
+T-family-NIAH-128K,23,Mean Δ,M01038
+T-family-NIAH-128K,24,FullKV,M01039
+T-family-NIAH-128K,24,Method score,M01040
+T-family-NIAH-128K,24,Higher,M01041
+T-family-NIAH-128K,24,Lower,M01042
+T-family-NIAH-128K,24,Tied,M01043
+T-family-NIAH-128K,24,Mean Δ,M01044
+T-family-NIAH-128K,25,FullKV,M01045
+T-family-NIAH-128K,25,Method score,M01046
+T-family-NIAH-128K,25,Higher,M01047
+T-family-NIAH-128K,25,Lower,M01048
+T-family-NIAH-128K,25,Tied,M01049
+T-family-NIAH-128K,25,Mean Δ,M01050
+T-family-NIAH-128K,26,FullKV,M01051
+T-family-NIAH-128K,26,Method score,M01052
+T-family-NIAH-128K,26,Sparse-only wrong,M01053
+T-family-NIAH-128K,26,Mean Δ,M01054
+T-family-NIAH-128K,27,FullKV,M01055
+T-family-NIAH-128K,27,Method score,M01056
+T-family-NIAH-128K,27,Sparse-only wrong,M01057
+T-family-NIAH-128K,27,Mean Δ,M01058
+T-family-NIAH-128K,28,FullKV,M01059
+T-family-NIAH-128K,28,Method score,M01060
+T-family-NIAH-128K,28,Sparse-only wrong,M01061
+T-family-NIAH-128K,28,Mean Δ,M01062
+T-family-NIAH-128K,29,FullKV,M01063
+T-family-NIAH-128K,29,Method score,M01064
+T-family-NIAH-128K,29,Sparse-only wrong,M01065
+T-family-NIAH-128K,29,Mean Δ,M01066
+T-family-NIAH-128K,30,FullKV,M01067
+T-family-NIAH-128K,30,Method score,M01068
+T-family-NIAH-128K,30,Sparse-only wrong,M01069
+T-family-NIAH-128K,30,Mean Δ,M01070
+T-family-NIAH-128K,31,FullKV,M01071
+T-family-NIAH-128K,31,Method score,M01072
+T-family-NIAH-128K,31,Sparse-only wrong,M01073
+T-family-NIAH-128K,31,Mean Δ,M01074
+T-family-NIAH-128K,32,FullKV,M01075
+T-family-NIAH-128K,32,Method score,M01076
+T-family-NIAH-128K,32,Sparse-only wrong,M01077
+T-family-NIAH-128K,32,Mean Δ,M01078
+T-family-NIAH-128K,33,FullKV,M01079
+T-family-NIAH-128K,33,Method score,M01080
+T-family-NIAH-128K,33,Sparse-only wrong,M01081
+T-family-NIAH-128K,33,Mean Δ,M01082
+T-family-NIAH-128K,34,FullKV,M01083
+T-family-NIAH-128K,34,Method score,M01084
+T-family-NIAH-128K,34,Sparse-only wrong,M01085
+T-family-NIAH-128K,34,Mean Δ,M01086
+T-family-NIAH-128K,35,FullKV,M01087
+T-family-NIAH-128K,35,Method score,M01088
+T-family-NIAH-128K,35,Sparse-only wrong,M01089
+T-family-NIAH-128K,35,Mean Δ,M01090
+T-family-NIAH-128K,36,FullKV,M01091
+T-family-NIAH-128K,36,Method score,M01092
+T-family-NIAH-128K,36,Sparse-only wrong,M01093
+T-family-NIAH-128K,36,Mean Δ,M01094
+T-family-NIAH-128K,37,FullKV,M01095
+T-family-NIAH-128K,37,Method score,M01096
+T-family-NIAH-128K,37,Sparse-only wrong,M01097
+T-family-NIAH-128K,37,Mean Δ,M01098
+T-family-NIAH-128K,38,FullKV,M01099
+T-family-NIAH-128K,38,Method score,M01100
+T-family-NIAH-128K,38,Sparse-only wrong,M01101
+T-family-NIAH-128K,38,Mean Δ,M01102
+T-family-NIAH-128K,39,FullKV,M01103
+T-family-NIAH-128K,39,Method score,M01104
+T-family-NIAH-128K,39,Sparse-only wrong,M01105
+T-family-NIAH-128K,39,Mean Δ,M01106
+T-family-NIAH-128K,40,FullKV,M01107
+T-family-NIAH-128K,40,Method score,M01108
+T-family-NIAH-128K,40,Sparse-only wrong,M01109
+T-family-NIAH-128K,40,Mean Δ,M01110
+T-family-QA-CWE-128K,1,FullKV,M01111
+T-family-QA-CWE-128K,1,Method score,M01112
+T-family-QA-CWE-128K,1,Method-only wrong,M01113
+T-family-QA-CWE-128K,1,Mean Δ,M01114
+T-family-QA-CWE-128K,2,FullKV,M01115
+T-family-QA-CWE-128K,2,Method score,M01116
+T-family-QA-CWE-128K,2,Method-only wrong,M01117
+T-family-QA-CWE-128K,2,Mean Δ,M01118
+T-family-QA-CWE-128K,3,FullKV,M01119
+T-family-QA-CWE-128K,3,Method score,M01120
+T-family-QA-CWE-128K,3,Method-only wrong,M01121
+T-family-QA-CWE-128K,3,Mean Δ,M01122
+T-family-QA-CWE-128K,4,FullKV,M01123
+T-family-QA-CWE-128K,4,Method score,M01124
+T-family-QA-CWE-128K,4,Method-only wrong,M01125
+T-family-QA-CWE-128K,4,Mean Δ,M01126
+T-family-QA-CWE-128K,5,FullKV,M01127
+T-family-QA-CWE-128K,5,Method score,M01128
+T-family-QA-CWE-128K,5,Method-only wrong,M01129
+T-family-QA-CWE-128K,5,Mean Δ,M01130
+T-family-QA-CWE-128K,6,FullKV,M01131
+T-family-QA-CWE-128K,6,Method score,M01132
+T-family-QA-CWE-128K,6,Method-only wrong,M01133
+T-family-QA-CWE-128K,6,Mean Δ,M01134
+T-family-QA-CWE-128K,7,FullKV,M01135
+T-family-QA-CWE-128K,7,Method score,M01136
+T-family-QA-CWE-128K,7,Method-only wrong,M01137
+T-family-QA-CWE-128K,7,Mean Δ,M01138
+T-family-QA-CWE-128K,8,FullKV,M01139
+T-family-QA-CWE-128K,8,Method score,M01140
+T-family-QA-CWE-128K,8,Method-only wrong,M01141
+T-family-QA-CWE-128K,8,Mean Δ,M01142
+T-family-QA-CWE-128K,9,FullKV,M01143
+T-family-QA-CWE-128K,9,Method score,M01144
+T-family-QA-CWE-128K,9,Method-only wrong,M01145
+T-family-QA-CWE-128K,9,Mean Δ,M01146
+T-family-QA-CWE-128K,10,FullKV,M01147
+T-family-QA-CWE-128K,10,Method score,M01148
+T-family-QA-CWE-128K,10,Method-only wrong,M01149
+T-family-QA-CWE-128K,10,Mean Δ,M01150
+T-family-QA-CWE-128K,11,FullKV,M01151
+T-family-QA-CWE-128K,11,Method score,M01152
+T-family-QA-CWE-128K,11,Method-only wrong,M01153
+T-family-QA-CWE-128K,11,Mean Δ,M01154
+T-family-QA-CWE-128K,12,FullKV,M01155
+T-family-QA-CWE-128K,12,Method score,M01156
+T-family-QA-CWE-128K,12,Method-only wrong,M01157
+T-family-QA-CWE-128K,12,Mean Δ,M01158
+T-family-QA-CWE-128K,13,FullKV,M01159
+T-family-QA-CWE-128K,13,Method score,M01160
+T-family-QA-CWE-128K,13,Method-only wrong,M01161
+T-family-QA-CWE-128K,13,Mean Δ,M01162
+T-family-QA-CWE-128K,14,FullKV,M01163
+T-family-QA-CWE-128K,14,Method score,M01164
+T-family-QA-CWE-128K,14,Method-only wrong,M01165
+T-family-QA-CWE-128K,14,Mean Δ,M01166
+T-family-QA-CWE-128K,15,FullKV,M01167
+T-family-QA-CWE-128K,15,Method score,M01168
+T-family-QA-CWE-128K,15,Method-only wrong,M01169
+T-family-QA-CWE-128K,15,Mean Δ,M01170
+T-family-QA-CWE-128K,16,FullKV,M01171
+T-family-QA-CWE-128K,16,Method score,M01172
+T-family-QA-CWE-128K,16,Method-only wrong,M01173
+T-family-QA-CWE-128K,16,Mean Δ,M01174
+T-family-QA-CWE-128K,17,FullKV,M01175
+T-family-QA-CWE-128K,17,Method score,M01176
+T-family-QA-CWE-128K,17,Higher,M01177
+T-family-QA-CWE-128K,17,Lower,M01178
+T-family-QA-CWE-128K,17,Tied,M01179
+T-family-QA-CWE-128K,17,Mean Δ,M01180
+T-family-QA-CWE-128K,18,FullKV,M01181
+T-family-QA-CWE-128K,18,Method score,M01182
+T-family-QA-CWE-128K,18,Higher,M01183
+T-family-QA-CWE-128K,18,Lower,M01184
+T-family-QA-CWE-128K,18,Tied,M01185
+T-family-QA-CWE-128K,18,Mean Δ,M01186
+T-family-QA-CWE-128K,19,FullKV,M01187
+T-family-QA-CWE-128K,19,Method score,M01188
+T-family-QA-CWE-128K,19,Higher,M01189
+T-family-QA-CWE-128K,19,Lower,M01190
+T-family-QA-CWE-128K,19,Tied,M01191
+T-family-QA-CWE-128K,19,Mean Δ,M01192
+T-family-QA-CWE-128K,20,FullKV,M01193
+T-family-QA-CWE-128K,20,Method score,M01194
+T-family-QA-CWE-128K,20,Higher,M01195
+T-family-QA-CWE-128K,20,Lower,M01196
+T-family-QA-CWE-128K,20,Tied,M01197
+T-family-QA-CWE-128K,20,Mean Δ,M01198
+T-family-QA-CWE-128K,21,FullKV,M01199
+T-family-QA-CWE-128K,21,Method score,M01200
+T-family-QA-CWE-128K,21,Higher,M01201
+T-family-QA-CWE-128K,21,Lower,M01202
+T-family-QA-CWE-128K,21,Tied,M01203
+T-family-QA-CWE-128K,21,Mean Δ,M01204
+T-family-QA-CWE-128K,22,FullKV,M01205
+T-family-QA-CWE-128K,22,Method score,M01206
+T-family-QA-CWE-128K,22,Higher,M01207
+T-family-QA-CWE-128K,22,Lower,M01208
+T-family-QA-CWE-128K,22,Tied,M01209
+T-family-QA-CWE-128K,22,Mean Δ,M01210
+T-family-QA-CWE-128K,23,FullKV,M01211
+T-family-QA-CWE-128K,23,Method score,M01212
+T-family-QA-CWE-128K,23,Higher,M01213
+T-family-QA-CWE-128K,23,Lower,M01214
+T-family-QA-CWE-128K,23,Tied,M01215
+T-family-QA-CWE-128K,23,Mean Δ,M01216
+T-family-QA-CWE-128K,24,FullKV,M01217
+T-family-QA-CWE-128K,24,Method score,M01218
+T-family-QA-CWE-128K,24,Higher,M01219
+T-family-QA-CWE-128K,24,Lower,M01220
+T-family-QA-CWE-128K,24,Tied,M01221
+T-family-QA-CWE-128K,24,Mean Δ,M01222
+T-family-QA-CWE-128K,25,FullKV,M01223
+T-family-QA-CWE-128K,25,Method score,M01224
+T-family-QA-CWE-128K,25,Higher,M01225
+T-family-QA-CWE-128K,25,Lower,M01226
+T-family-QA-CWE-128K,25,Tied,M01227
+T-family-QA-CWE-128K,25,Mean Δ,M01228
+T-family-QA-CWE-128K,26,FullKV,M01229
+T-family-QA-CWE-128K,26,Method score,M01230
+T-family-QA-CWE-128K,26,Higher,M01231
+T-family-QA-CWE-128K,26,Lower,M01232
+T-family-QA-CWE-128K,26,Tied,M01233
+T-family-QA-CWE-128K,26,Mean Δ,M01234
+T-family-QA-CWE-128K,27,FullKV,M01235
+T-family-QA-CWE-128K,27,Method score,M01236
+T-family-QA-CWE-128K,27,Higher,M01237
+T-family-QA-CWE-128K,27,Lower,M01238
+T-family-QA-CWE-128K,27,Tied,M01239
+T-family-QA-CWE-128K,27,Mean Δ,M01240
+T-family-QA-CWE-128K,28,FullKV,M01241
+T-family-QA-CWE-128K,28,Method score,M01242
+T-family-QA-CWE-128K,28,Higher,M01243
+T-family-QA-CWE-128K,28,Lower,M01244
+T-family-QA-CWE-128K,28,Tied,M01245
+T-family-QA-CWE-128K,28,Mean Δ,M01246
+T-family-QA-CWE-128K,29,FullKV,M01247
+T-family-QA-CWE-128K,29,Method score,M01248
+T-family-QA-CWE-128K,29,Higher,M01249
+T-family-QA-CWE-128K,29,Lower,M01250
+T-family-QA-CWE-128K,29,Tied,M01251
+T-family-QA-CWE-128K,29,Mean Δ,M01252
+T-anchors,1,n,M01253
+T-anchors,1,Native,M01254
+T-anchors,1,Replay,M01255
+T-anchors,1,Δ,M01256
+T-anchors,1,Higher,M01257
+T-anchors,1,Lower,M01258
+T-anchors,1,Tied,M01259
+T-anchors,2,n,M01260
+T-anchors,2,Native,M01261
+T-anchors,2,Replay,M01262
+T-anchors,2,Δ,M01263
+T-anchors,2,Higher,M01264
+T-anchors,2,Lower,M01265
+T-anchors,2,Tied,M01266
+T-anchors,3,n,M01267
+T-anchors,3,Native,M01268
+T-anchors,3,Replay,M01269
+T-anchors,3,Δ,M01270
+T-anchors,3,Higher,M01271
+T-anchors,3,Lower,M01272
+T-anchors,3,Tied,M01273
+T-anchors,4,n,M01274
+T-anchors,4,Native,M01275
+T-anchors,4,Replay,M01276
+T-anchors,4,Δ,M01277
+T-anchors,4,Higher,M01278
+T-anchors,4,Lower,M01279
+T-anchors,4,Tied,M01280
+T-anchors,5,n,M01281
+T-anchors,5,Native,M01282
+T-anchors,5,Replay,M01283
+T-anchors,5,Δ,M01284
+T-anchors,5,Higher,M01285
+T-anchors,5,Lower,M01286
+T-anchors,5,Tied,M01287
+T-anchors,6,n,M01288
+T-anchors,6,Native,M01289
+T-anchors,6,Replay,M01290
+T-anchors,6,Δ,M01291
+T-anchors,6,Higher,M01292
+T-anchors,6,Lower,M01293
+T-anchors,6,Tied,M01294
+T-anchors,7,n,M01295
+T-anchors,7,Native,M01296
+T-anchors,7,Replay,M01297
+T-anchors,7,Δ,M01298
+T-anchors,7,Higher,M01299
+T-anchors,7,Lower,M01300
+T-anchors,7,Tied,M01301
+T-anchors,8,n,M01302
+T-anchors,8,Native,M01303
+T-anchors,8,Replay,M01304
+T-anchors,8,Δ,M01305
+T-anchors,8,Higher,M01306
+T-anchors,8,Lower,M01307
+T-anchors,8,Tied,M01308
+T-anchors,9,n,M01309
+T-anchors,9,Native,M01310
+T-anchors,9,Replay,M01311
+T-anchors,9,Δ,M01312
+T-anchors,9,Higher,M01313
+T-anchors,9,Lower,M01314
+T-anchors,9,Tied,M01315
+T-anchors,10,n,M01316
+T-anchors,10,Native,M01317
+T-anchors,10,Replay,M01318
+T-anchors,10,Δ,M01319
+T-anchors,10,Higher,M01320
+T-anchors,10,Lower,M01321
+T-anchors,10,Tied,M01322
+T-anchors,11,n,M01323
+T-anchors,11,Native,M01324
+T-anchors,11,Replay,M01325
+T-anchors,11,Δ,M01326
+T-anchors,11,Higher,M01327
+T-anchors,11,Lower,M01328
+T-anchors,11,Tied,M01329
+T-anchors,12,n,M01330
+T-anchors,12,Native,M01331
+T-anchors,12,Replay,M01332
+T-anchors,12,Δ,M01333
+T-anchors,12,Higher,M01334
+T-anchors,12,Lower,M01335
+T-anchors,12,Tied,M01336
+T-anchors,13,n,M01337
+T-anchors,13,Native,M01338
+T-anchors,13,Replay,M01339
+T-anchors,13,Δ,M01340
+T-anchors,13,Higher,M01341
+T-anchors,13,Lower,M01342
+T-anchors,13,Tied,M01343
+T-anchors,14,n,M01344
+T-anchors,14,Native,M01345
+T-anchors,14,Replay,M01346
+T-anchors,14,Δ,M01347
+T-anchors,14,Higher,M01348
+T-anchors,14,Lower,M01349
+T-anchors,14,Tied,M01350
+T-anchors,15,n,M01351
+T-anchors,15,Native,M01352
+T-anchors,15,Replay,M01353
+T-anchors,15,Δ,M01354
+T-anchors,15,Higher,M01355
+T-anchors,15,Lower,M01356
+T-anchors,15,Tied,M01357
+T-anchors,16,n,M01358
+T-anchors,16,Native,M01359
+T-anchors,16,Replay,M01360
+T-anchors,16,Δ,M01361
+T-anchors,16,Higher,M01362
+T-anchors,16,Lower,M01363
+T-anchors,16,Tied,M01364
+T-anchors,17,n,M01365
+T-anchors,17,Native,M01366
+T-anchors,17,Replay,M01367
+T-anchors,17,Δ,M01368
+T-anchors,17,Higher,M01369
+T-anchors,17,Lower,M01370
+T-anchors,17,Tied,M01371
+T-anchors,18,n,M01372
+T-anchors,18,Native,M01373
+T-anchors,18,Replay,M01374
+T-anchors,18,Δ,M01375
+T-anchors,18,Higher,M01376
+T-anchors,18,Lower,M01377
+T-anchors,18,Tied,M01378
+T-anchors,19,n,M01379
+T-anchors,19,Native,M01380
+T-anchors,19,Replay,M01381
+T-anchors,19,Δ,M01382
+T-anchors,19,Higher,M01383
+T-anchors,19,Lower,M01384
+T-anchors,19,Tied,M01385
+T-anchors,20,n,M01386
+T-anchors,20,Native,M01387
+T-anchors,20,Replay,M01388
+T-anchors,20,Δ,M01389
+T-anchors,20,Higher,M01390
+T-anchors,20,Lower,M01391
+T-anchors,20,Tied,M01392
+A-E0,1,Items,M01393
+A-E0,1,Original ties,M01394
+A-E0,1,Amended ties,M01395
+A-E0,1,Max abs. logit Δ,M01396
+A-E0,2,Items,M01397
+A-E0,2,Original ties,M01398
+A-E0,2,Amended ties,M01399
+A-E0,2,Max abs. logit Δ,M01400
+A-E0,3,Items,M01401
+A-E0,3,Original ties,M01402
+A-E0,3,Amended ties,M01403
+A-E0,3,Max abs. logit Δ,M01404
+A-E0,4,Items,M01405
+A-E0,4,Original ties,M01406
+A-E0,4,Amended ties,M01407
+A-E0,4,Max abs. logit Δ,M01408
+A-development,1,n,M01409
+A-development,1,Score,M01410
+A-development,1,Cap hits,M01411
+A-development,1,"Target full, first %",M01412
+A-development,1,"Target full, across %",M01413
+A-development,2,n,M01414
+A-development,2,Score,M01415
+A-development,2,Cap hits,M01416
+A-development,2,"Target full, first %",M01417
+A-development,2,"Target full, across %",M01418
+A-development,3,n,M01419
+A-development,3,Score,M01420
+A-development,3,Cap hits,M01421
+A-development,3,"Target full, first %",M01422
+A-development,3,"Target full, across %",M01423
+A-development,4,n,M01424
+A-development,4,Score,M01425
+A-development,4,Cap hits,M01426
+A-development,4,"Target full, first %",M01427
+A-development,4,"Target full, across %",M01428
+A-development,5,n,M01429
+A-development,5,Score,M01430
+A-development,5,Cap hits,M01431
+A-development,5,"Target full, first %",M01432
+A-development,5,"Target full, across %",M01433
+A-development,6,n,M01434
+A-development,6,Score,M01435
+A-development,6,Cap hits,M01436
+A-development,6,"Target full, first %",M01437
+A-development,6,"Target full, across %",M01438
+A-development,7,n,M01439
+A-development,7,Score,M01440
+A-development,7,Cap hits,M01441
+A-development,7,"Target full, first %",M01442
+A-development,7,"Target full, across %",M01443
+A-development,8,n,M01444
+A-development,8,Score,M01445
+A-development,8,Cap hits,M01446
+A-development,8,"Target full, first %",M01447
+A-development,8,"Target full, across %",M01448
+A-development,9,n,M01449
+A-development,9,Score,M01450
+A-development,9,Cap hits,M01451
+A-development,9,"Target full, first %",M01452
+A-development,9,"Target full, across %",M01453
+A-development,10,n,M01454
+A-development,10,Score,M01455
+A-development,10,Cap hits,M01456
+A-development,10,"Target full, first %",M01457
+A-development,10,"Target full, across %",M01458
+A-development,11,n,M01459
+A-development,11,Score,M01460
+A-development,11,Cap hits,M01461
+A-development,11,"Target full, first %",M01462
+A-development,11,"Target full, across %",M01463
+A-development,12,n,M01464
+A-development,12,Score,M01465
+A-development,12,Cap hits,M01466
+A-development,12,"Target full, first %",M01467
+A-development,12,"Target full, across %",M01468
+A-development,13,n,M01469
+A-development,13,Score,M01470
+A-development,13,Cap hits,M01471
+A-development,13,"Target full, first %",M01472
+A-development,13,"Target full, across %",M01473
+A-development,14,n,M01474
+A-development,14,Score,M01475
+A-development,14,Cap hits,M01476
+A-development,14,"Target full, first %",M01477
+A-development,14,"Target full, across %",M01478
+A-development,15,n,M01479
+A-development,15,Score,M01480
+A-development,15,Cap hits,M01481
+A-development,15,"Target full, first %",M01482
+A-development,15,"Target full, across %",M01483
+A-development,16,n,M01484
+A-development,16,Score,M01485
+A-development,16,Cap hits,M01486
+A-development,16,"Target full, first %",M01487
+A-development,16,"Target full, across %",M01488
+A-development,17,n,M01489
+A-development,17,Score,M01490
+A-development,17,Cap hits,M01491
+A-development,17,"Target full, first %",M01492
+A-development,17,"Target full, across %",M01493
+A-development,18,n,M01494
+A-development,18,Score,M01495
+A-development,18,Cap hits,M01496
+A-development,18,"Target full, first %",M01497
+A-development,18,"Target full, across %",M01498
+A-development,19,n,M01499
+A-development,19,Score,M01500
+A-development,19,Cap hits,M01501
+A-development,19,"Target full, first %",M01502
+A-development,19,"Target full, across %",M01503
+A-development,20,n,M01504
+A-development,20,Score,M01505
+A-development,20,Cap hits,M01506
+A-development,20,"Target full, first %",M01507
+A-development,20,"Target full, across %",M01508
+A-development,21,n,M01509
+A-development,21,Score,M01510
+A-development,21,Cap hits,M01511
+A-development,21,"Target full, first %",M01512
+A-development,21,"Target full, across %",M01513
+A-development,22,n,M01514
+A-development,22,Score,M01515
+A-development,22,Cap hits,M01516
+A-development,22,"Target full, first %",M01517
+A-development,22,"Target full, across %",M01518
+A-development,23,n,M01519
+A-development,23,Score,M01520
+A-development,23,Cap hits,M01521
+A-development,23,"Target full, first %",M01522
+A-development,23,"Target full, across %",M01523
+A-development,24,n,M01524
+A-development,24,Score,M01525
+A-development,24,Cap hits,M01526
+A-development,24,"Target full, first %",M01527
+A-development,24,"Target full, across %",M01528
+A-development,25,n,M01529
+A-development,25,Score,M01530
+A-development,25,Cap hits,M01531
+A-development,25,"Target full, first %",M01532
+A-development,25,"Target full, across %",M01533
+A-development,26,n,M01534
+A-development,26,Score,M01535
+A-development,26,Cap hits,M01536
+A-development,26,"Target full, first %",M01537
+A-development,26,"Target full, across %",M01538
+A-development,27,n,M01539
+A-development,27,Score,M01540
+A-development,27,Cap hits,M01541
+A-development,27,"Target full, first %",M01542
+A-development,27,"Target full, across %",M01543
+A-development,28,n,M01544
+A-development,28,Score,M01545
+A-development,28,Cap hits,M01546
+A-development,28,"Target full, first %",M01547
+A-development,28,"Target full, across %",M01548
+A-split,1,Pool,M01549
+A-split,1,Accepted,M01550
+A-split,1,Replacements,M01551
+A-split,1,Missing,M01552
+A-split,2,Pool,M01553
+A-split,2,Accepted,M01554
+A-split,2,Replacements,M01555
+A-split,2,Missing,M01556
+A-split,3,Pool,M01557
+A-split,3,Accepted,M01558
+A-split,3,Replacements,M01559
+A-split,3,Missing,M01560
+A-substitutions,1,Requested,M01561
+A-substitutions,1,Accepted,M01562
+A-substitutions,2,Requested,M01563
+A-substitutions,2,Accepted,M01564
+A-substitutions,3,Requested,M01565
+A-substitutions,3,Accepted,M01566
+A-substitutions,4,Requested,M01567
+A-substitutions,4,Accepted,M01568
+A-substitutions,5,Requested,M01569
+A-substitutions,5,Accepted,M01570
+A-substitutions,6,Requested,M01571
+A-substitutions,6,Accepted,M01572
+A-substitutions,7,Requested,M01573
+A-substitutions,7,Accepted,M01574
+A-substitutions,8,Requested,M01575
+A-substitutions,8,Accepted,M01576
+A-substitutions,9,Requested,M01577
+A-substitutions,9,Accepted,M01578
+A-substitutions,10,Requested,M01579
+A-substitutions,10,Accepted,M01580
+A-substitutions,11,Requested,M01581
+A-substitutions,11,Accepted,M01582
+A-substitutions,12,Requested,M01583
+A-substitutions,12,Accepted,M01584
+A-substitutions,13,Requested,M01585
+A-substitutions,13,Accepted,M01586
+A-substitutions,14,Requested,M01587
+A-substitutions,14,Accepted,M01588
+A-substitutions,15,Requested,M01589
+A-substitutions,15,Accepted,M01590
+A-substitutions,16,Requested,M01591
+A-substitutions,16,Accepted,M01592
+A-substitutions,17,Requested,M01593
+A-substitutions,17,Accepted,M01594
+A-substitutions,18,Requested,M01595
+A-substitutions,18,Accepted,M01596
+A-substitutions,19,Requested,M01597
+A-substitutions,19,Accepted,M01598
+A-substitutions,20,Requested,M01599
+A-substitutions,20,Accepted,M01600
+A-substitutions,21,Requested,M01601
+A-substitutions,21,Accepted,M01602
+A-substitutions,22,Requested,M01603
+A-substitutions,22,Accepted,M01604
+A-substitutions,23,Requested,M01605
+A-substitutions,23,Accepted,M01606
+A-substitutions,24,Requested,M01607
+A-substitutions,24,Accepted,M01608
+A-substitutions,25,Requested,M01609
+A-substitutions,25,Accepted,M01610
+A-substitutions,26,Requested,M01611
+A-substitutions,26,Accepted,M01612
+A-substitutions,27,Requested,M01613
+A-substitutions,27,Accepted,M01614
+A-substitutions,28,Requested,M01615
+A-substitutions,28,Accepted,M01616
+A-substitutions,29,Requested,M01617
+A-substitutions,29,Accepted,M01618
+A-oracle,1,Length,M01619
+A-oracle,1,n,M01620
+A-oracle,1,Median tokens,M01621
+A-oracle,1,Max tokens,M01622
+A-oracle,1,"Above 1,920",M01623
+A-oracle,1,Max excess,M01624
+A-oracle,2,Length,M01625
+A-oracle,2,n,M01626
+A-oracle,2,Median tokens,M01627
+A-oracle,2,Max tokens,M01628
+A-oracle,2,"Above 1,920",M01629
+A-oracle,2,Max excess,M01630
+A-oracle,3,Length,M01631
+A-oracle,3,n,M01632
+A-oracle,3,Median tokens,M01633
+A-oracle,3,Max tokens,M01634
+A-oracle,3,"Above 1,920",M01635
+A-oracle,3,Max excess,M01636
+A-oracle,4,Length,M01637
+A-oracle,4,n,M01638
+A-oracle,4,Median tokens,M01639
+A-oracle,4,Max tokens,M01640
+A-oracle,4,"Above 1,920",M01641
+A-oracle,4,Max excess,M01642
+A-oracle,5,Length,M01643
+A-oracle,5,n,M01644
+A-oracle,5,Median tokens,M01645
+A-oracle,5,Max tokens,M01646
+A-oracle,5,"Above 1,920",M01647
+A-oracle,5,Max excess,M01648
+A-oracle,6,Length,M01649
+A-oracle,6,n,M01650
+A-oracle,6,Median tokens,M01651
+A-oracle,6,Max tokens,M01652
+A-oracle,6,"Above 1,920",M01653
+A-oracle,6,Max excess,M01654
+A-sink,1,n,M01655
+A-sink,1,Head pairs,M01656
+A-sink,1,Original pos 0 %,M01657
+A-sink,1,Original prefix %,M01658
+A-sink,1,Defective pos 0 %,M01659
+A-sink,1,Defective prefix %,M01660
+A-sink,1,Corrected pos 0 %,M01661
+A-sink,1,Corrected prefix %,M01662
+A-sink,2,n,M01663
+A-sink,2,Head pairs,M01664
+A-sink,2,Original pos 0 %,M01665
+A-sink,2,Original prefix %,M01666
+A-sink,2,Defective pos 0 %,M01667
+A-sink,2,Defective prefix %,M01668
+A-sink,2,Corrected pos 0 %,M01669
+A-sink,2,Corrected prefix %,M01670
+A-sink,3,n,M01671
+A-sink,3,Head pairs,M01672
+A-sink,3,Original pos 0 %,M01673
+A-sink,3,Original prefix %,M01674
+A-sink,3,Defective pos 0 %,M01675
+A-sink,3,Defective prefix %,M01676
+A-sink,3,Corrected pos 0 %,M01677
+A-sink,3,Corrected prefix %,M01678
+A-sink,4,n,M01679
+A-sink,4,Head pairs,M01680
+A-sink,4,Original pos 0 %,M01681
+A-sink,4,Original prefix %,M01682
+A-sink,4,Defective pos 0 %,M01683
+A-sink,4,Defective prefix %,M01684
+A-sink,4,Corrected pos 0 %,M01685
+A-sink,4,Corrected prefix %,M01686
+A-sink,5,n,M01687
+A-sink,5,Head pairs,M01688
+A-sink,5,Original pos 0 %,M01689
+A-sink,5,Original prefix %,M01690
+A-sink,5,Defective pos 0 %,M01691
+A-sink,5,Defective prefix %,M01692
+A-sink,5,Corrected pos 0 %,M01693
+A-sink,5,Corrected prefix %,M01694
+A-sink,6,n,M01695
+A-sink,6,Head pairs,M01696
+A-sink,6,Original pos 0 %,M01697
+A-sink,6,Original prefix %,M01698
+A-sink,6,Defective pos 0 %,M01699
+A-sink,6,Defective prefix %,M01700
+A-sink,6,Corrected pos 0 %,M01701
+A-sink,6,Corrected prefix %,M01702
+A-E5-versions,1,n,M01703
+A-E5-versions,1,Gold,M01704
+A-E5-versions,1,Random,M01705
+A-E5-versions,1,Δ,M01706
+A-E5-versions,1,Low,M01707
+A-E5-versions,1,High,M01708
+A-E5-versions,1,p,M01709
+A-E5-versions,1,Holm p,M01710
+A-E5-versions,1,W,M01711
+A-E5-versions,1,L,M01712
+A-E5-versions,1,T,M01713
+A-E5-versions,2,n,M01714
+A-E5-versions,2,Gold,M01715
+A-E5-versions,2,Random,M01716
+A-E5-versions,2,Δ,M01717
+A-E5-versions,2,Low,M01718
+A-E5-versions,2,High,M01719
+A-E5-versions,2,p,M01720
+A-E5-versions,2,Holm p,M01721
+A-E5-versions,2,W,M01722
+A-E5-versions,2,L,M01723
+A-E5-versions,2,T,M01724
+A-E5-versions,3,n,M01725
+A-E5-versions,3,Gold,M01726
+A-E5-versions,3,Random,M01727
+A-E5-versions,3,Δ,M01728
+A-E5-versions,3,Low,M01729
+A-E5-versions,3,High,M01730
+A-E5-versions,3,p,M01731
+A-E5-versions,3,Holm p,M01732
+A-E5-versions,3,W,M01733
+A-E5-versions,3,L,M01734
+A-E5-versions,3,T,M01735
+A-E5-versions,4,n,M01736
+A-E5-versions,4,Gold,M01737
+A-E5-versions,4,Random,M01738
+A-E5-versions,4,Δ,M01739
+A-E5-versions,4,Low,M01740
+A-E5-versions,4,High,M01741
+A-E5-versions,4,p,M01742
+A-E5-versions,4,Holm p,M01743
+A-E5-versions,4,W,M01744
+A-E5-versions,4,L,M01745
+A-E5-versions,4,T,M01746
+A-X4-evictions,1,Total slots,M01747
+A-X4-evictions,1,Median per head,M01748
+A-X4-evictions,1,Max per head,M01749
+A-X4-evictions,1,Median per item,M01750
+A-X4-evictions,1,Max per item,M01751
+A-X4-evictions,2,Total slots,M01752
+A-X4-evictions,2,Median per head,M01753
+A-X4-evictions,2,Max per head,M01754
+A-X4-evictions,2,Median per item,M01755
+A-X4-evictions,2,Max per item,M01756
+A-X4-evictions,3,Total slots,M01757
+A-X4-evictions,3,Median per head,M01758
+A-X4-evictions,3,Max per head,M01759
+A-X4-evictions,3,Median per item,M01760
+A-X4-evictions,3,Max per item,M01761
+A-X4-evictions,4,Total slots,M01762
+A-X4-evictions,4,Median per head,M01763
+A-X4-evictions,4,Max per head,M01764
+A-X4-evictions,4,Median per item,M01765
+A-X4-evictions,4,Max per item,M01766
+A-X4-evictions,5,Total slots,M01767
+A-X4-evictions,5,Median per head,M01768
+A-X4-evictions,5,Max per head,M01769
+A-X4-evictions,5,Median per item,M01770
+A-X4-evictions,5,Max per item,M01771
+A-X4-evictions,6,Total slots,M01772
+A-X4-evictions,6,Median per head,M01773
+A-X4-evictions,6,Max per head,M01774
+A-X4-evictions,6,Median per item,M01775
+A-X4-evictions,6,Max per item,M01776
+A-X4-evictions,7,Total slots,M01777
+A-X4-evictions,7,Median per head,M01778
+A-X4-evictions,7,Max per head,M01779
+A-X4-evictions,7,Median per item,M01780
+A-X4-evictions,7,Max per item,M01781
+A-X4-evictions,8,Total slots,M01782
+A-X4-evictions,8,Median per head,M01783
+A-X4-evictions,8,Max per head,M01784
+A-X4-evictions,8,Median per item,M01785
+A-X4-evictions,8,Max per item,M01786
+A-E5-coverage,1,n,M01787
+A-E5-coverage,1,Score,M01788
+A-E5-coverage,1,Wrong,M01789
+A-E5-coverage,1,Fully visible and wrong,M01790
+A-E5-coverage,1,Full coverage %,M01791
+A-E5-coverage,2,n,M01792
+A-E5-coverage,2,Score,M01793
+A-E5-coverage,2,Wrong,M01794
+A-E5-coverage,2,Fully visible and wrong,M01795
+A-E5-coverage,2,Full coverage %,M01796
+A-E5-coverage,3,n,M01797
+A-E5-coverage,3,Score,M01798
+A-E5-coverage,3,Wrong,M01799
+A-E5-coverage,3,Fully visible and wrong,M01800
+A-E5-coverage,3,Full coverage %,M01801
+A-E5-coverage,4,n,M01802
+A-E5-coverage,4,Score,M01803
+A-E5-coverage,4,Wrong,M01804
+A-E5-coverage,4,Fully visible and wrong,M01805
+A-E5-coverage,4,Full coverage %,M01806
+A-E5-coverage,5,n,M01807
+A-E5-coverage,5,Score,M01808
+A-E5-coverage,5,Wrong,M01809
+A-E5-coverage,5,Fully visible and wrong,M01810
+A-E5-coverage,5,Full coverage %,M01811
+A-E5-coverage,6,n,M01812
+A-E5-coverage,6,Score,M01813
+A-E5-coverage,6,Wrong,M01814
+A-E5-coverage,6,Fully visible and wrong,M01815
+A-E5-coverage,6,Full coverage %,M01816
+A-controls,1,Value,M01825
+A-controls,1,n,M01826
+A-controls,2,Value,M01827
+A-controls,2,n,M01828
+A-controls,3,Value,M01829
+A-controls,3,n,M01830
+A-controls,4,Value,M01831
+A-controls,4,n,M01832
+A-controls,5,Value,M01833
+A-controls,5,n,M01834
+A-controls,6,Value,M01835
+A-controls,6,n,M01836
+A-controls,7,Value,M01837
+A-controls,7,n,M01838
+case-A,1,Subset pos.,M01951
+case-A,1,Score,M01952
+case-A,1,First %,M01953
+case-A,1,Across %,M01954
+case-A,1,Peak %,M01955
+case-A,1,Final %,M01956
+case-A,2,Subset pos.,M01957
+case-A,2,Score,M01958
+case-A,2,First %,M01959
+case-A,2,Across %,M01960
+case-A,2,Peak %,M01961
+case-A,2,Final %,M01962
+case-A,3,Subset pos.,M01963
+case-A,3,Score,M01964
+case-A,3,First %,M01965
+case-A,3,Across %,M01966
+case-A,3,Peak %,M01967
+case-A,3,Final %,M01968
+case-B,1,Subset pos.,M01969
+case-B,1,Score,M01970
+case-B,1,First %,M01971
+case-B,1,Across %,M01972
+case-B,1,Peak %,M01973
+case-B,1,Final %,M01974
+case-B,2,Subset pos.,M01975
+case-B,2,Score,M01976
+case-B,2,First %,M01977
+case-B,2,Across %,M01978
+case-B,2,Peak %,M01979
+case-B,2,Final %,M01980
+case-B,3,Subset pos.,M01981
+case-B,3,Score,M01982
+case-B,3,First %,M01983
+case-B,3,Across %,M01984
+case-B,3,Peak %,M01985
+case-B,3,Final %,M01986
+case-B,4,Subset pos.,M01987
+case-B,4,Score,M01988
+case-B,4,First %,M01989
+case-B,4,Across %,M01990
+case-B,4,Peak %,M01991
+case-B,4,Final %,M01992
+case-C,1,Subset pos.,M01993
+case-C,1,Score,M01994
+case-C,1,First %,M01995
+case-C,1,Across %,M01996
+case-C,1,Peak %,M01997
+case-C,1,Final %,M01998
+case-C,2,Subset pos.,M01999
+case-C,2,Score,M02000
+case-C,2,First %,M02001
+case-C,2,Across %,M02002
+case-C,2,Peak %,M02003
+case-C,2,Final %,M02004
+case-C,3,Subset pos.,M02005
+case-C,3,Score,M02006
+case-C,3,First %,M02007
+case-C,3,Across %,M02008
+case-C,3,Peak %,M02009
+case-C,3,Final %,M02010
+case-C,4,Subset pos.,M02011
+case-C,4,Score,M02012
+case-C,4,First %,M02013
+case-C,4,Across %,M02014
+case-C,4,Peak %,M02015
+case-C,4,Final %,M02016
+case-C,5,Subset pos.,M02017
+case-C,5,Score,M02018
+case-C,5,First %,M02019
+case-C,5,Across %,M02020
+case-C,5,Peak %,M02021
+case-C,5,Final %,M02022

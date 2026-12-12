@@ -1,489 +1,501 @@
 id,meaning,value
-M01847,niah_single_1 / 4096 / FullKV / official score,100.0
-M01848,niah_single_1 / 8192 / FullKV / official score,100.0
-M01849,niah_single_1 / 16384 / FullKV / official score,100.0
-M01850,niah_single_1 / 32768 / FullKV / official score,100.0
-M01851,niah_single_1 / 65536 / FullKV / official score,100.0
-M01852,niah_single_1 / 131072 / FullKV / official score,100.0
-M01853,niah_single_2 / 4096 / FullKV / official score,100.0
-M01854,niah_single_2 / 8192 / FullKV / official score,100.0
-M01855,niah_single_2 / 16384 / FullKV / official score,100.0
-M01856,niah_single_2 / 32768 / FullKV / official score,100.0
-M01857,niah_single_2 / 65536 / FullKV / official score,100.0
-M01858,niah_single_2 / 131072 / FullKV / official score,100.0
-M01859,niah_single_3 / 4096 / FullKV / official score,100.0
-M01860,niah_single_3 / 8192 / FullKV / official score,100.0
-M01861,niah_single_3 / 16384 / FullKV / official score,100.0
-M01862,niah_single_3 / 32768 / FullKV / official score,100.0
-M01863,niah_single_3 / 65536 / FullKV / official score,100.0
-M01864,niah_single_3 / 131072 / FullKV / official score,100.0
-M01865,niah_multikey_1 / 4096 / FullKV / official score,100.0
-M01866,niah_multikey_1 / 8192 / FullKV / official score,100.0
-M01867,niah_multikey_1 / 16384 / FullKV / official score,100.0
-M01868,niah_multikey_1 / 32768 / FullKV / official score,100.0
-M01869,niah_multikey_1 / 65536 / FullKV / official score,100.0
-M01870,niah_multikey_1 / 131072 / FullKV / official score,98.0
-M01871,niah_multikey_2 / 4096 / FullKV / official score,100.0
-M01872,niah_multikey_2 / 8192 / FullKV / official score,100.0
-M01873,niah_multikey_2 / 16384 / FullKV / official score,100.0
-M01874,niah_multikey_2 / 32768 / FullKV / official score,100.0
-M01875,niah_multikey_2 / 65536 / FullKV / official score,98.0
-M01876,niah_multikey_2 / 131072 / FullKV / official score,96.0
-M01877,niah_multikey_3 / 4096 / FullKV / official score,100.0
-M01878,niah_multikey_3 / 8192 / FullKV / official score,100.0
-M01879,niah_multikey_3 / 16384 / FullKV / official score,100.0
-M01880,niah_multikey_3 / 32768 / FullKV / official score,100.0
-M01881,niah_multikey_3 / 65536 / FullKV / official score,100.0
-M01882,niah_multikey_3 / 131072 / FullKV / official score,100.0
-M01883,niah_multivalue / 4096 / FullKV / official score,99.5
-M01884,niah_multivalue / 8192 / FullKV / official score,99.5
-M01885,niah_multivalue / 16384 / FullKV / official score,100.0
-M01886,niah_multivalue / 32768 / FullKV / official score,100.0
-M01887,niah_multivalue / 65536 / FullKV / official score,99.5
-M01888,niah_multivalue / 131072 / FullKV / official score,100.0
-M01889,niah_multiquery / 4096 / FullKV / official score,100.0
-M01890,niah_multiquery / 8192 / FullKV / official score,100.0
-M01891,niah_multiquery / 16384 / FullKV / official score,100.0
-M01892,niah_multiquery / 32768 / FullKV / official score,99.5
-M01893,niah_multiquery / 65536 / FullKV / official score,99.5
-M01894,niah_multiquery / 131072 / FullKV / official score,98.0
-M01895,vt / 4096 / FullKV / official score,100.0
-M01896,vt / 8192 / FullKV / official score,100.0
-M01897,vt / 16384 / FullKV / official score,100.0
-M01898,vt / 32768 / FullKV / official score,100.0
-M01899,vt / 65536 / FullKV / official score,99.6
-M01900,vt / 131072 / FullKV / official score,93.2
-M01901,cwe / 4096 / FullKV / official score,99.8
-M01902,cwe / 8192 / FullKV / official score,96.2
-M01903,cwe / 16384 / FullKV / official score,93.4
-M01904,cwe / 32768 / FullKV / official score,85.0
-M01905,cwe / 65536 / FullKV / official score,65.6
-M01906,cwe / 131072 / FullKV / official score,31.0
-M01907,fwe / 4096 / FullKV / official score,68.67
-M01908,fwe / 8192 / FullKV / official score,84.67
-M01909,fwe / 16384 / FullKV / official score,94.0
-M01910,fwe / 32768 / FullKV / official score,85.33
-M01911,fwe / 65536 / FullKV / official score,98.0
-M01912,fwe / 131072 / FullKV / official score,83.33
-M01913,qa_1 / 4096 / FullKV / official score,74.0
-M01914,qa_1 / 8192 / FullKV / official score,62.0
-M01915,qa_1 / 16384 / FullKV / official score,62.0
-M01916,qa_1 / 32768 / FullKV / official score,54.0
-M01917,qa_1 / 65536 / FullKV / official score,56.0
-M01918,qa_1 / 131072 / FullKV / official score,52.0
-M01919,qa_2 / 4096 / FullKV / official score,66.0
-M01920,qa_2 / 8192 / FullKV / official score,60.0
-M01921,qa_2 / 16384 / FullKV / official score,60.0
-M01922,qa_2 / 32768 / FullKV / official score,64.0
-M01923,qa_2 / 65536 / FullKV / official score,58.0
-M01924,qa_2 / 131072 / FullKV / official score,46.0
-M01925,niah_single_1 / 4096 / Random KV Drop / official score,50.0
-M01926,niah_single_1 / 8192 / Random KV Drop / official score,22.0
-M01927,niah_single_1 / 16384 / Random KV Drop / official score,8.0
-M01928,niah_single_1 / 32768 / Random KV Drop / official score,8.0
-M01929,niah_single_1 / 65536 / Random KV Drop / official score,2.0
-M01930,niah_single_1 / 131072 / Random KV Drop / official score,0.0
-M01931,niah_single_2 / 4096 / Random KV Drop / official score,44.0
-M01932,niah_single_2 / 8192 / Random KV Drop / official score,32.0
-M01933,niah_single_2 / 16384 / Random KV Drop / official score,12.0
-M01934,niah_single_2 / 32768 / Random KV Drop / official score,4.0
-M01935,niah_single_2 / 65536 / Random KV Drop / official score,4.0
-M01936,niah_single_2 / 131072 / Random KV Drop / official score,0.0
-M01937,niah_single_3 / 4096 / Random KV Drop / official score,46.0
-M01938,niah_single_3 / 8192 / Random KV Drop / official score,30.0
-M01939,niah_single_3 / 16384 / Random KV Drop / official score,10.0
-M01940,niah_single_3 / 32768 / Random KV Drop / official score,4.0
-M01941,niah_single_3 / 65536 / Random KV Drop / official score,0.0
-M01942,niah_single_3 / 131072 / Random KV Drop / official score,4.0
-M01943,niah_multikey_1 / 4096 / Random KV Drop / official score,54.0
-M01944,niah_multikey_1 / 8192 / Random KV Drop / official score,22.0
-M01945,niah_multikey_1 / 16384 / Random KV Drop / official score,16.0
-M01946,niah_multikey_1 / 32768 / Random KV Drop / official score,4.0
-M01947,niah_multikey_1 / 65536 / Random KV Drop / official score,2.0
-M01948,niah_multikey_1 / 131072 / Random KV Drop / official score,0.0
-M01949,niah_multikey_2 / 4096 / Random KV Drop / official score,62.0
-M01950,niah_multikey_2 / 8192 / Random KV Drop / official score,12.0
-M01951,niah_multikey_2 / 16384 / Random KV Drop / official score,14.0
-M01952,niah_multikey_2 / 32768 / Random KV Drop / official score,2.0
-M01953,niah_multikey_2 / 65536 / Random KV Drop / official score,2.0
-M01954,niah_multikey_2 / 131072 / Random KV Drop / official score,0.0
-M01955,niah_multikey_3 / 4096 / Random KV Drop / official score,74.0
-M01956,niah_multikey_3 / 8192 / Random KV Drop / official score,32.0
-M01957,niah_multikey_3 / 16384 / Random KV Drop / official score,10.0
-M01958,niah_multikey_3 / 32768 / Random KV Drop / official score,2.0
-M01959,niah_multikey_3 / 65536 / Random KV Drop / official score,4.0
-M01960,niah_multikey_3 / 131072 / Random KV Drop / official score,2.0
-M01961,niah_multivalue / 4096 / Random KV Drop / official score,53.0
-M01962,niah_multivalue / 8192 / Random KV Drop / official score,29.5
-M01963,niah_multivalue / 16384 / Random KV Drop / official score,14.0
-M01964,niah_multivalue / 32768 / Random KV Drop / official score,4.5
-M01965,niah_multivalue / 65536 / Random KV Drop / official score,4.0
-M01966,niah_multivalue / 131072 / Random KV Drop / official score,1.5
-M01967,niah_multiquery / 4096 / Random KV Drop / official score,58.0
-M01968,niah_multiquery / 8192 / Random KV Drop / official score,29.0
-M01969,niah_multiquery / 16384 / Random KV Drop / official score,14.0
-M01970,niah_multiquery / 32768 / Random KV Drop / official score,5.0
-M01971,niah_multiquery / 65536 / Random KV Drop / official score,4.0
-M01972,niah_multiquery / 131072 / Random KV Drop / official score,1.0
-M01973,vt / 4096 / Random KV Drop / official score,62.0
-M01974,vt / 8192 / Random KV Drop / official score,33.6
-M01975,vt / 16384 / Random KV Drop / official score,16.4
-M01976,vt / 32768 / Random KV Drop / official score,9.6
-M01977,vt / 65536 / Random KV Drop / official score,2.4
-M01978,vt / 131072 / Random KV Drop / official score,2.0
-M01979,cwe / 4096 / Random KV Drop / official score,95.2
-M01980,cwe / 8192 / Random KV Drop / official score,75.0
-M01981,cwe / 16384 / Random KV Drop / official score,56.0
-M01982,cwe / 32768 / Random KV Drop / official score,32.4
-M01983,cwe / 65536 / Random KV Drop / official score,15.0
-M01984,cwe / 131072 / Random KV Drop / official score,5.4
-M01985,fwe / 4096 / Random KV Drop / official score,72.0
-M01986,fwe / 8192 / Random KV Drop / official score,83.33
-M01987,fwe / 16384 / Random KV Drop / official score,93.33
-M01988,fwe / 32768 / Random KV Drop / official score,88.67
-M01989,fwe / 65536 / Random KV Drop / official score,94.67
-M01990,fwe / 131072 / Random KV Drop / official score,74.67
-M01991,qa_1 / 4096 / Random KV Drop / official score,62.0
-M01992,qa_1 / 8192 / Random KV Drop / official score,44.0
-M01993,qa_1 / 16384 / Random KV Drop / official score,50.0
-M01994,qa_1 / 32768 / Random KV Drop / official score,30.0
-M01995,qa_1 / 65536 / Random KV Drop / official score,30.0
-M01996,qa_1 / 131072 / Random KV Drop / official score,26.0
-M01997,qa_2 / 4096 / Random KV Drop / official score,56.0
-M01998,qa_2 / 8192 / Random KV Drop / official score,42.0
-M01999,qa_2 / 16384 / Random KV Drop / official score,34.0
-M02000,qa_2 / 32768 / Random KV Drop / official score,30.0
-M02001,qa_2 / 65536 / Random KV Drop / official score,36.0
-M02002,qa_2 / 131072 / Random KV Drop / official score,20.0
-M02003,niah_single_1 / 4096 / StreamingLLM postprefill / official score,54.0
-M02004,niah_single_1 / 8192 / StreamingLLM postprefill / official score,32.0
-M02005,niah_single_1 / 16384 / StreamingLLM postprefill / official score,18.0
-M02006,niah_single_1 / 32768 / StreamingLLM postprefill / official score,4.0
-M02007,niah_single_1 / 65536 / StreamingLLM postprefill / official score,6.0
-M02008,niah_single_1 / 131072 / StreamingLLM postprefill / official score,2.0
-M02009,niah_single_2 / 4096 / StreamingLLM postprefill / official score,52.0
-M02010,niah_single_2 / 8192 / StreamingLLM postprefill / official score,20.0
-M02011,niah_single_2 / 16384 / StreamingLLM postprefill / official score,12.0
-M02012,niah_single_2 / 32768 / StreamingLLM postprefill / official score,0.0
-M02013,niah_single_2 / 65536 / StreamingLLM postprefill / official score,6.0
-M02014,niah_single_2 / 131072 / StreamingLLM postprefill / official score,4.0
-M02015,niah_single_3 / 4096 / StreamingLLM postprefill / official score,64.0
-M02016,niah_single_3 / 8192 / StreamingLLM postprefill / official score,50.0
-M02017,niah_single_3 / 16384 / StreamingLLM postprefill / official score,14.0
-M02018,niah_single_3 / 32768 / StreamingLLM postprefill / official score,14.0
-M02019,niah_single_3 / 65536 / StreamingLLM postprefill / official score,0.0
-M02020,niah_single_3 / 131072 / StreamingLLM postprefill / official score,0.0
-M02021,niah_multikey_1 / 4096 / StreamingLLM postprefill / official score,64.0
-M02022,niah_multikey_1 / 8192 / StreamingLLM postprefill / official score,32.0
-M02023,niah_multikey_1 / 16384 / StreamingLLM postprefill / official score,18.0
-M02024,niah_multikey_1 / 32768 / StreamingLLM postprefill / official score,8.0
-M02025,niah_multikey_1 / 65536 / StreamingLLM postprefill / official score,4.0
-M02026,niah_multikey_1 / 131072 / StreamingLLM postprefill / official score,2.0
-M02027,niah_multikey_2 / 4096 / StreamingLLM postprefill / official score,52.0
-M02028,niah_multikey_2 / 8192 / StreamingLLM postprefill / official score,20.0
-M02029,niah_multikey_2 / 16384 / StreamingLLM postprefill / official score,14.0
-M02030,niah_multikey_2 / 32768 / StreamingLLM postprefill / official score,8.0
-M02031,niah_multikey_2 / 65536 / StreamingLLM postprefill / official score,4.0
-M02032,niah_multikey_2 / 131072 / StreamingLLM postprefill / official score,0.0
-M02033,niah_multikey_3 / 4096 / StreamingLLM postprefill / official score,52.0
-M02034,niah_multikey_3 / 8192 / StreamingLLM postprefill / official score,22.0
-M02035,niah_multikey_3 / 16384 / StreamingLLM postprefill / official score,2.0
-M02036,niah_multikey_3 / 32768 / StreamingLLM postprefill / official score,6.0
-M02037,niah_multikey_3 / 65536 / StreamingLLM postprefill / official score,6.0
-M02038,niah_multikey_3 / 131072 / StreamingLLM postprefill / official score,0.0
-M02039,niah_multivalue / 4096 / StreamingLLM postprefill / official score,53.0
-M02040,niah_multivalue / 8192 / StreamingLLM postprefill / official score,24.5
-M02041,niah_multivalue / 16384 / StreamingLLM postprefill / official score,10.5
-M02042,niah_multivalue / 32768 / StreamingLLM postprefill / official score,9.5
-M02043,niah_multivalue / 65536 / StreamingLLM postprefill / official score,2.0
-M02044,niah_multivalue / 131072 / StreamingLLM postprefill / official score,1.5
-M02045,niah_multiquery / 4096 / StreamingLLM postprefill / official score,56.0
-M02046,niah_multiquery / 8192 / StreamingLLM postprefill / official score,24.0
-M02047,niah_multiquery / 16384 / StreamingLLM postprefill / official score,10.5
-M02048,niah_multiquery / 32768 / StreamingLLM postprefill / official score,9.0
-M02049,niah_multiquery / 65536 / StreamingLLM postprefill / official score,3.0
-M02050,niah_multiquery / 131072 / StreamingLLM postprefill / official score,2.5
-M02051,vt / 4096 / StreamingLLM postprefill / official score,70.0
-M02052,vt / 8192 / StreamingLLM postprefill / official score,30.4
-M02053,vt / 16384 / StreamingLLM postprefill / official score,26.0
-M02054,vt / 32768 / StreamingLLM postprefill / official score,12.4
-M02055,vt / 65536 / StreamingLLM postprefill / official score,4.0
-M02056,vt / 131072 / StreamingLLM postprefill / official score,2.4
-M02057,cwe / 4096 / StreamingLLM postprefill / official score,95.0
-M02058,cwe / 8192 / StreamingLLM postprefill / official score,72.4
-M02059,cwe / 16384 / StreamingLLM postprefill / official score,60.4
-M02060,cwe / 32768 / StreamingLLM postprefill / official score,29.4
-M02061,cwe / 65536 / StreamingLLM postprefill / official score,8.4
-M02062,cwe / 131072 / StreamingLLM postprefill / official score,4.6
-M02063,fwe / 4096 / StreamingLLM postprefill / official score,90.67
-M02064,fwe / 8192 / StreamingLLM postprefill / official score,85.33
-M02065,fwe / 16384 / StreamingLLM postprefill / official score,87.33
-M02066,fwe / 32768 / StreamingLLM postprefill / official score,96.0
-M02067,fwe / 65536 / StreamingLLM postprefill / official score,94.67
-M02068,fwe / 131072 / StreamingLLM postprefill / official score,76.0
-M02069,qa_1 / 4096 / StreamingLLM postprefill / official score,76.0
-M02070,qa_1 / 8192 / StreamingLLM postprefill / official score,42.0
-M02071,qa_1 / 16384 / StreamingLLM postprefill / official score,40.0
-M02072,qa_1 / 32768 / StreamingLLM postprefill / official score,38.0
-M02073,qa_1 / 65536 / StreamingLLM postprefill / official score,32.0
-M02074,qa_1 / 131072 / StreamingLLM postprefill / official score,22.0
-M02075,qa_2 / 4096 / StreamingLLM postprefill / official score,64.0
-M02076,qa_2 / 8192 / StreamingLLM postprefill / official score,56.0
-M02077,qa_2 / 16384 / StreamingLLM postprefill / official score,42.0
-M02078,qa_2 / 32768 / StreamingLLM postprefill / official score,40.0
-M02079,qa_2 / 65536 / StreamingLLM postprefill / official score,34.0
-M02080,qa_2 / 131072 / StreamingLLM postprefill / official score,30.0
-M02081,niah_single_1 / 4096 / SnapKV / official score,100.0
-M02082,niah_single_1 / 8192 / SnapKV / official score,100.0
-M02083,niah_single_1 / 16384 / SnapKV / official score,100.0
-M02084,niah_single_1 / 32768 / SnapKV / official score,100.0
-M02085,niah_single_1 / 65536 / SnapKV / official score,100.0
-M02086,niah_single_1 / 131072 / SnapKV / official score,100.0
-M02087,niah_single_2 / 4096 / SnapKV / official score,100.0
-M02088,niah_single_2 / 8192 / SnapKV / official score,100.0
-M02089,niah_single_2 / 16384 / SnapKV / official score,100.0
-M02090,niah_single_2 / 32768 / SnapKV / official score,100.0
-M02091,niah_single_2 / 65536 / SnapKV / official score,100.0
-M02092,niah_single_2 / 131072 / SnapKV / official score,98.0
-M02093,niah_single_3 / 4096 / SnapKV / official score,100.0
-M02094,niah_single_3 / 8192 / SnapKV / official score,88.0
-M02095,niah_single_3 / 16384 / SnapKV / official score,62.0
-M02096,niah_single_3 / 32768 / SnapKV / official score,52.0
-M02097,niah_single_3 / 65536 / SnapKV / official score,20.0
-M02098,niah_single_3 / 131072 / SnapKV / official score,4.0
-M02099,niah_multikey_1 / 4096 / SnapKV / official score,100.0
-M02100,niah_multikey_1 / 8192 / SnapKV / official score,100.0
-M02101,niah_multikey_1 / 16384 / SnapKV / official score,100.0
-M02102,niah_multikey_1 / 32768 / SnapKV / official score,100.0
-M02103,niah_multikey_1 / 65536 / SnapKV / official score,100.0
-M02104,niah_multikey_1 / 131072 / SnapKV / official score,98.0
-M02105,niah_multikey_2 / 4096 / SnapKV / official score,98.0
-M02106,niah_multikey_2 / 8192 / SnapKV / official score,84.0
-M02107,niah_multikey_2 / 16384 / SnapKV / official score,88.0
-M02108,niah_multikey_2 / 32768 / SnapKV / official score,86.0
-M02109,niah_multikey_2 / 65536 / SnapKV / official score,54.0
-M02110,niah_multikey_2 / 131072 / SnapKV / official score,30.0
-M02111,niah_multikey_3 / 4096 / SnapKV / official score,100.0
-M02112,niah_multikey_3 / 8192 / SnapKV / official score,78.0
-M02113,niah_multikey_3 / 16384 / SnapKV / official score,38.0
-M02114,niah_multikey_3 / 32768 / SnapKV / official score,26.0
-M02115,niah_multikey_3 / 65536 / SnapKV / official score,8.0
-M02116,niah_multikey_3 / 131072 / SnapKV / official score,4.0
-M02117,niah_multivalue / 4096 / SnapKV / official score,99.0
-M02118,niah_multivalue / 8192 / SnapKV / official score,98.0
-M02119,niah_multivalue / 16384 / SnapKV / official score,99.0
-M02120,niah_multivalue / 32768 / SnapKV / official score,95.5
-M02121,niah_multivalue / 65536 / SnapKV / official score,94.5
-M02122,niah_multivalue / 131072 / SnapKV / official score,77.0
-M02123,niah_multiquery / 4096 / SnapKV / official score,100.0
-M02124,niah_multiquery / 8192 / SnapKV / official score,100.0
-M02125,niah_multiquery / 16384 / SnapKV / official score,100.0
-M02126,niah_multiquery / 32768 / SnapKV / official score,99.5
-M02127,niah_multiquery / 65536 / SnapKV / official score,99.0
-M02128,niah_multiquery / 131072 / SnapKV / official score,96.0
-M02129,vt / 4096 / SnapKV / official score,100.0
-M02130,vt / 8192 / SnapKV / official score,100.0
-M02131,vt / 16384 / SnapKV / official score,100.0
-M02132,vt / 32768 / SnapKV / official score,100.0
-M02133,vt / 65536 / SnapKV / official score,99.2
-M02134,vt / 131072 / SnapKV / official score,95.2
-M02135,cwe / 4096 / SnapKV / official score,99.4
-M02136,cwe / 8192 / SnapKV / official score,94.4
-M02137,cwe / 16384 / SnapKV / official score,78.6
-M02138,cwe / 32768 / SnapKV / official score,61.8
-M02139,cwe / 65536 / SnapKV / official score,34.0
-M02140,cwe / 131072 / SnapKV / official score,10.4
-M02141,fwe / 4096 / SnapKV / official score,66.0
-M02142,fwe / 8192 / SnapKV / official score,79.33
-M02143,fwe / 16384 / SnapKV / official score,86.67
-M02144,fwe / 32768 / SnapKV / official score,70.0
-M02145,fwe / 65536 / SnapKV / official score,87.33
-M02146,fwe / 131072 / SnapKV / official score,62.67
-M02147,qa_1 / 4096 / SnapKV / official score,76.0
-M02148,qa_1 / 8192 / SnapKV / official score,62.0
-M02149,qa_1 / 16384 / SnapKV / official score,64.0
-M02150,qa_1 / 32768 / SnapKV / official score,54.0
-M02151,qa_1 / 65536 / SnapKV / official score,52.0
-M02152,qa_1 / 131072 / SnapKV / official score,48.0
-M02153,qa_2 / 4096 / SnapKV / official score,66.0
-M02154,qa_2 / 8192 / SnapKV / official score,60.0
-M02155,qa_2 / 16384 / SnapKV / official score,64.0
-M02156,qa_2 / 32768 / SnapKV / official score,60.0
-M02157,qa_2 / 65536 / SnapKV / official score,48.0
-M02158,qa_2 / 131072 / SnapKV / official score,48.0
-M02159,niah_single_1 / 4096 / Quest p8 / official score,100.0
-M02160,niah_single_1 / 8192 / Quest p8 / official score,100.0
-M02161,niah_single_1 / 16384 / Quest p8 / official score,100.0
-M02162,niah_single_1 / 32768 / Quest p8 / official score,100.0
-M02163,niah_single_1 / 65536 / Quest p8 / official score,100.0
-M02164,niah_single_1 / 131072 / Quest p8 / official score,100.0
-M02165,niah_single_2 / 4096 / Quest p8 / official score,100.0
-M02166,niah_single_2 / 8192 / Quest p8 / official score,100.0
-M02167,niah_single_2 / 16384 / Quest p8 / official score,100.0
-M02168,niah_single_2 / 32768 / Quest p8 / official score,100.0
-M02169,niah_single_2 / 65536 / Quest p8 / official score,100.0
-M02170,niah_single_2 / 131072 / Quest p8 / official score,100.0
-M02171,niah_single_3 / 4096 / Quest p8 / official score,100.0
-M02172,niah_single_3 / 8192 / Quest p8 / official score,100.0
-M02173,niah_single_3 / 16384 / Quest p8 / official score,100.0
-M02174,niah_single_3 / 32768 / Quest p8 / official score,100.0
-M02175,niah_single_3 / 65536 / Quest p8 / official score,100.0
-M02176,niah_single_3 / 131072 / Quest p8 / official score,100.0
-M02177,niah_multikey_1 / 4096 / Quest p8 / official score,100.0
-M02178,niah_multikey_1 / 8192 / Quest p8 / official score,100.0
-M02179,niah_multikey_1 / 16384 / Quest p8 / official score,100.0
-M02180,niah_multikey_1 / 32768 / Quest p8 / official score,100.0
-M02181,niah_multikey_1 / 65536 / Quest p8 / official score,100.0
-M02182,niah_multikey_1 / 131072 / Quest p8 / official score,98.0
-M02183,niah_multikey_2 / 4096 / Quest p8 / official score,100.0
-M02184,niah_multikey_2 / 8192 / Quest p8 / official score,100.0
-M02185,niah_multikey_2 / 16384 / Quest p8 / official score,100.0
-M02186,niah_multikey_2 / 32768 / Quest p8 / official score,100.0
-M02187,niah_multikey_2 / 65536 / Quest p8 / official score,98.0
-M02188,niah_multikey_2 / 131072 / Quest p8 / official score,94.0
-M02189,niah_multikey_3 / 4096 / Quest p8 / official score,100.0
-M02190,niah_multikey_3 / 8192 / Quest p8 / official score,100.0
-M02191,niah_multikey_3 / 16384 / Quest p8 / official score,100.0
-M02192,niah_multikey_3 / 32768 / Quest p8 / official score,100.0
-M02193,niah_multikey_3 / 65536 / Quest p8 / official score,96.0
-M02194,niah_multikey_3 / 131072 / Quest p8 / official score,48.0
-M02195,niah_multivalue / 4096 / Quest p8 / official score,99.5
-M02196,niah_multivalue / 8192 / Quest p8 / official score,99.5
-M02197,niah_multivalue / 16384 / Quest p8 / official score,100.0
-M02198,niah_multivalue / 32768 / Quest p8 / official score,100.0
-M02199,niah_multivalue / 65536 / Quest p8 / official score,99.5
-M02200,niah_multivalue / 131072 / Quest p8 / official score,100.0
-M02201,niah_multiquery / 4096 / Quest p8 / official score,100.0
-M02202,niah_multiquery / 8192 / Quest p8 / official score,100.0
-M02203,niah_multiquery / 16384 / Quest p8 / official score,100.0
-M02204,niah_multiquery / 32768 / Quest p8 / official score,99.5
-M02205,niah_multiquery / 65536 / Quest p8 / official score,98.5
-M02206,niah_multiquery / 131072 / Quest p8 / official score,98.5
-M02207,vt / 4096 / Quest p8 / official score,100.0
-M02208,vt / 8192 / Quest p8 / official score,100.0
-M02209,vt / 16384 / Quest p8 / official score,100.0
-M02210,vt / 32768 / Quest p8 / official score,100.0
-M02211,vt / 65536 / Quest p8 / official score,99.2
-M02212,vt / 131072 / Quest p8 / official score,94.0
-M02213,cwe / 4096 / Quest p8 / official score,99.8
-M02214,cwe / 8192 / Quest p8 / official score,92.8
-M02215,cwe / 16384 / Quest p8 / official score,89.4
-M02216,cwe / 32768 / Quest p8 / official score,78.4
-M02217,cwe / 65536 / Quest p8 / official score,54.8
-M02218,cwe / 131072 / Quest p8 / official score,32.8
-M02219,fwe / 4096 / Quest p8 / official score,67.33
-M02220,fwe / 8192 / Quest p8 / official score,83.33
-M02221,fwe / 16384 / Quest p8 / official score,91.33
-M02222,fwe / 32768 / Quest p8 / official score,81.33
-M02223,fwe / 65536 / Quest p8 / official score,95.33
-M02224,fwe / 131072 / Quest p8 / official score,74.0
-M02225,qa_1 / 4096 / Quest p8 / official score,74.0
-M02226,qa_1 / 8192 / Quest p8 / official score,62.0
-M02227,qa_1 / 16384 / Quest p8 / official score,62.0
-M02228,qa_1 / 32768 / Quest p8 / official score,52.0
-M02229,qa_1 / 65536 / Quest p8 / official score,58.0
-M02230,qa_1 / 131072 / Quest p8 / official score,50.0
-M02231,qa_2 / 4096 / Quest p8 / official score,66.0
-M02232,qa_2 / 8192 / Quest p8 / official score,60.0
-M02233,qa_2 / 16384 / Quest p8 / official score,64.0
-M02234,qa_2 / 32768 / Quest p8 / official score,62.0
-M02235,qa_2 / 65536 / Quest p8 / official score,62.0
-M02236,qa_2 / 131072 / Quest p8 / official score,50.0
-M02237,niah_single_1 / 4096 / Quest p16 / official score,100.0
-M02238,niah_single_1 / 8192 / Quest p16 / official score,100.0
-M02239,niah_single_1 / 16384 / Quest p16 / official score,100.0
-M02240,niah_single_1 / 32768 / Quest p16 / official score,100.0
-M02241,niah_single_1 / 65536 / Quest p16 / official score,100.0
-M02242,niah_single_1 / 131072 / Quest p16 / official score,100.0
-M02243,niah_single_2 / 4096 / Quest p16 / official score,100.0
-M02244,niah_single_2 / 8192 / Quest p16 / official score,100.0
-M02245,niah_single_2 / 16384 / Quest p16 / official score,100.0
-M02246,niah_single_2 / 32768 / Quest p16 / official score,100.0
-M02247,niah_single_2 / 65536 / Quest p16 / official score,100.0
-M02248,niah_single_2 / 131072 / Quest p16 / official score,100.0
-M02249,niah_single_3 / 4096 / Quest p16 / official score,100.0
-M02250,niah_single_3 / 8192 / Quest p16 / official score,100.0
-M02251,niah_single_3 / 16384 / Quest p16 / official score,100.0
-M02252,niah_single_3 / 32768 / Quest p16 / official score,100.0
-M02253,niah_single_3 / 65536 / Quest p16 / official score,100.0
-M02254,niah_single_3 / 131072 / Quest p16 / official score,100.0
-M02255,niah_multikey_1 / 4096 / Quest p16 / official score,100.0
-M02256,niah_multikey_1 / 8192 / Quest p16 / official score,100.0
-M02257,niah_multikey_1 / 16384 / Quest p16 / official score,100.0
-M02258,niah_multikey_1 / 32768 / Quest p16 / official score,100.0
-M02259,niah_multikey_1 / 65536 / Quest p16 / official score,100.0
-M02260,niah_multikey_1 / 131072 / Quest p16 / official score,98.0
-M02261,niah_multikey_2 / 4096 / Quest p16 / official score,100.0
-M02262,niah_multikey_2 / 8192 / Quest p16 / official score,100.0
-M02263,niah_multikey_2 / 16384 / Quest p16 / official score,100.0
-M02264,niah_multikey_2 / 32768 / Quest p16 / official score,100.0
-M02265,niah_multikey_2 / 65536 / Quest p16 / official score,98.0
-M02266,niah_multikey_2 / 131072 / Quest p16 / official score,92.0
-M02267,niah_multikey_3 / 4096 / Quest p16 / official score,100.0
-M02268,niah_multikey_3 / 8192 / Quest p16 / official score,100.0
-M02269,niah_multikey_3 / 16384 / Quest p16 / official score,98.0
-M02270,niah_multikey_3 / 32768 / Quest p16 / official score,96.0
-M02271,niah_multikey_3 / 65536 / Quest p16 / official score,50.0
-M02272,niah_multikey_3 / 131072 / Quest p16 / official score,8.0
-M02273,niah_multivalue / 4096 / Quest p16 / official score,99.5
-M02274,niah_multivalue / 8192 / Quest p16 / official score,99.5
-M02275,niah_multivalue / 16384 / Quest p16 / official score,99.5
-M02276,niah_multivalue / 32768 / Quest p16 / official score,100.0
-M02277,niah_multivalue / 65536 / Quest p16 / official score,99.0
-M02278,niah_multivalue / 131072 / Quest p16 / official score,97.0
-M02279,niah_multiquery / 4096 / Quest p16 / official score,100.0
-M02280,niah_multiquery / 8192 / Quest p16 / official score,100.0
-M02281,niah_multiquery / 16384 / Quest p16 / official score,100.0
-M02282,niah_multiquery / 32768 / Quest p16 / official score,99.5
-M02283,niah_multiquery / 65536 / Quest p16 / official score,99.0
-M02284,niah_multiquery / 131072 / Quest p16 / official score,96.5
-M02285,vt / 4096 / Quest p16 / official score,100.0
-M02286,vt / 8192 / Quest p16 / official score,100.0
-M02287,vt / 16384 / Quest p16 / official score,100.0
-M02288,vt / 32768 / Quest p16 / official score,100.0
-M02289,vt / 65536 / Quest p16 / official score,99.6
-M02290,vt / 131072 / Quest p16 / official score,93.2
-M02291,cwe / 4096 / Quest p16 / official score,100.0
-M02292,cwe / 8192 / Quest p16 / official score,90.6
-M02293,cwe / 16384 / Quest p16 / official score,86.2
-M02294,cwe / 32768 / Quest p16 / official score,78.6
-M02295,cwe / 65536 / Quest p16 / official score,49.0
-M02296,cwe / 131072 / Quest p16 / official score,21.0
-M02297,fwe / 4096 / Quest p16 / official score,66.67
-M02298,fwe / 8192 / Quest p16 / official score,83.33
-M02299,fwe / 16384 / Quest p16 / official score,92.0
-M02300,fwe / 32768 / Quest p16 / official score,79.33
-M02301,fwe / 65536 / Quest p16 / official score,96.67
-M02302,fwe / 131072 / Quest p16 / official score,78.67
-M02303,qa_1 / 4096 / Quest p16 / official score,74.0
-M02304,qa_1 / 8192 / Quest p16 / official score,62.0
-M02305,qa_1 / 16384 / Quest p16 / official score,66.0
-M02306,qa_1 / 32768 / Quest p16 / official score,54.0
-M02307,qa_1 / 65536 / Quest p16 / official score,64.0
-M02308,qa_1 / 131072 / Quest p16 / official score,52.0
-M02309,qa_2 / 4096 / Quest p16 / official score,66.0
-M02310,qa_2 / 8192 / Quest p16 / official score,60.0
-M02311,qa_2 / 16384 / Quest p16 / official score,62.0
-M02312,qa_2 / 32768 / Quest p16 / official score,62.0
-M02313,qa_2 / 65536 / Quest p16 / official score,56.0
-M02314,qa_2 / 131072 / Quest p16 / official score,40.0
-M02315,E1 / niah_multikey_2 / snap_correct / official score,28.0
-M02316,E1 / niah_multikey_2 / snap_blind / official score,0.0
-M02317,E1 / niah_multikey_2 / snap_correct / official score,28.0
-M02318,E1 / niah_multikey_2 / snap_mismatched / official score,0.0
-M02319,E2 / niah_multivalue / quest8 / official score,100.0
-M02320,E2 / niah_multivalue / quest_frozen / official score,37.0
-M02321,E3 / niah_multikey_3 / quest8 / official score,46.0
-M02322,E3 / niah_multikey_3 / quest16 / official score,10.0
-M02323,E5 / niah_multikey_3 / snap_gold / official score,14.0
-M02324,E5 / niah_multikey_3 / snap_random / official score,0.0
-M02325,E1 / niah_multikey_2 / snap_correct / official score,26.0
-M02326,E1 / niah_multikey_2 / snap_blind / official score,0.0
-M02327,E1 / niah_multikey_2 / snap_correct / official score,26.0
-M02328,E1 / niah_multikey_2 / snap_mismatched / official score,0.0
-M02329,E2 / niah_multivalue / quest8 / official score,99.66666666666667
-M02330,E2 / niah_multivalue / quest_frozen / official score,38.833333333333336
-M02331,E3 / niah_multikey_3 / quest8 / official score,51.333333333333336
-M02332,E3 / niah_multikey_3 / quest16 / official score,6.0
-M02333,E5 / niah_multikey_3 / snap_gold / official score,13.333333333333334
-M02334,E5 / niah_multikey_3 / snap_random / official score,0.0
+M01817,multikey-3 / corrected_width,1920
+M01818,multikey-3 / random_width,1920
+M01819,multikey-3 / layer_heads,57600
+M01820,multikey-3 / unequal_width_heads,0
+M01821,qa_1 / corrected_width,1920
+M01822,qa_1 / random_width,1920
+M01823,qa_1 / layer_heads,57600
+M01824,qa_1 / unequal_width_heads,0
+M02023,niah_single_1 / 4096 / FullKV / official score,100.0
+M02024,niah_single_1 / 8192 / FullKV / official score,100.0
+M02025,niah_single_1 / 16384 / FullKV / official score,100.0
+M02026,niah_single_1 / 32768 / FullKV / official score,100.0
+M02027,niah_single_1 / 65536 / FullKV / official score,100.0
+M02028,niah_single_1 / 131072 / FullKV / official score,100.0
+M02029,niah_single_2 / 4096 / FullKV / official score,100.0
+M02030,niah_single_2 / 8192 / FullKV / official score,100.0
+M02031,niah_single_2 / 16384 / FullKV / official score,100.0
+M02032,niah_single_2 / 32768 / FullKV / official score,100.0
+M02033,niah_single_2 / 65536 / FullKV / official score,100.0
+M02034,niah_single_2 / 131072 / FullKV / official score,100.0
+M02035,niah_single_3 / 4096 / FullKV / official score,100.0
+M02036,niah_single_3 / 8192 / FullKV / official score,100.0
+M02037,niah_single_3 / 16384 / FullKV / official score,100.0
+M02038,niah_single_3 / 32768 / FullKV / official score,100.0
+M02039,niah_single_3 / 65536 / FullKV / official score,100.0
+M02040,niah_single_3 / 131072 / FullKV / official score,100.0
+M02041,niah_multikey_1 / 4096 / FullKV / official score,100.0
+M02042,niah_multikey_1 / 8192 / FullKV / official score,100.0
+M02043,niah_multikey_1 / 16384 / FullKV / official score,100.0
+M02044,niah_multikey_1 / 32768 / FullKV / official score,100.0
+M02045,niah_multikey_1 / 65536 / FullKV / official score,100.0
+M02046,niah_multikey_1 / 131072 / FullKV / official score,98.0
+M02047,niah_multikey_2 / 4096 / FullKV / official score,100.0
+M02048,niah_multikey_2 / 8192 / FullKV / official score,100.0
+M02049,niah_multikey_2 / 16384 / FullKV / official score,100.0
+M02050,niah_multikey_2 / 32768 / FullKV / official score,100.0
+M02051,niah_multikey_2 / 65536 / FullKV / official score,98.0
+M02052,niah_multikey_2 / 131072 / FullKV / official score,96.0
+M02053,niah_multikey_3 / 4096 / FullKV / official score,100.0
+M02054,niah_multikey_3 / 8192 / FullKV / official score,100.0
+M02055,niah_multikey_3 / 16384 / FullKV / official score,100.0
+M02056,niah_multikey_3 / 32768 / FullKV / official score,100.0
+M02057,niah_multikey_3 / 65536 / FullKV / official score,100.0
+M02058,niah_multikey_3 / 131072 / FullKV / official score,100.0
+M02059,niah_multivalue / 4096 / FullKV / official score,99.5
+M02060,niah_multivalue / 8192 / FullKV / official score,99.5
+M02061,niah_multivalue / 16384 / FullKV / official score,100.0
+M02062,niah_multivalue / 32768 / FullKV / official score,100.0
+M02063,niah_multivalue / 65536 / FullKV / official score,99.5
+M02064,niah_multivalue / 131072 / FullKV / official score,100.0
+M02065,niah_multiquery / 4096 / FullKV / official score,100.0
+M02066,niah_multiquery / 8192 / FullKV / official score,100.0
+M02067,niah_multiquery / 16384 / FullKV / official score,100.0
+M02068,niah_multiquery / 32768 / FullKV / official score,99.5
+M02069,niah_multiquery / 65536 / FullKV / official score,99.5
+M02070,niah_multiquery / 131072 / FullKV / official score,98.0
+M02071,vt / 4096 / FullKV / official score,100.0
+M02072,vt / 8192 / FullKV / official score,100.0
+M02073,vt / 16384 / FullKV / official score,100.0
+M02074,vt / 32768 / FullKV / official score,100.0
+M02075,vt / 65536 / FullKV / official score,99.6
+M02076,vt / 131072 / FullKV / official score,93.2
+M02077,cwe / 4096 / FullKV / official score,99.8
+M02078,cwe / 8192 / FullKV / official score,96.2
+M02079,cwe / 16384 / FullKV / official score,93.4
+M02080,cwe / 32768 / FullKV / official score,85.0
+M02081,cwe / 65536 / FullKV / official score,65.6
+M02082,cwe / 131072 / FullKV / official score,31.0
+M02083,fwe / 4096 / FullKV / official score,68.67
+M02084,fwe / 8192 / FullKV / official score,84.67
+M02085,fwe / 16384 / FullKV / official score,94.0
+M02086,fwe / 32768 / FullKV / official score,85.33
+M02087,fwe / 65536 / FullKV / official score,98.0
+M02088,fwe / 131072 / FullKV / official score,83.33
+M02089,qa_1 / 4096 / FullKV / official score,74.0
+M02090,qa_1 / 8192 / FullKV / official score,62.0
+M02091,qa_1 / 16384 / FullKV / official score,62.0
+M02092,qa_1 / 32768 / FullKV / official score,54.0
+M02093,qa_1 / 65536 / FullKV / official score,56.0
+M02094,qa_1 / 131072 / FullKV / official score,52.0
+M02095,qa_2 / 4096 / FullKV / official score,66.0
+M02096,qa_2 / 8192 / FullKV / official score,60.0
+M02097,qa_2 / 16384 / FullKV / official score,60.0
+M02098,qa_2 / 32768 / FullKV / official score,64.0
+M02099,qa_2 / 65536 / FullKV / official score,58.0
+M02100,qa_2 / 131072 / FullKV / official score,46.0
+M02101,niah_single_1 / 4096 / Random KV Drop / official score,50.0
+M02102,niah_single_1 / 8192 / Random KV Drop / official score,22.0
+M02103,niah_single_1 / 16384 / Random KV Drop / official score,8.0
+M02104,niah_single_1 / 32768 / Random KV Drop / official score,8.0
+M02105,niah_single_1 / 65536 / Random KV Drop / official score,2.0
+M02106,niah_single_1 / 131072 / Random KV Drop / official score,0.0
+M02107,niah_single_2 / 4096 / Random KV Drop / official score,44.0
+M02108,niah_single_2 / 8192 / Random KV Drop / official score,32.0
+M02109,niah_single_2 / 16384 / Random KV Drop / official score,12.0
+M02110,niah_single_2 / 32768 / Random KV Drop / official score,4.0
+M02111,niah_single_2 / 65536 / Random KV Drop / official score,4.0
+M02112,niah_single_2 / 131072 / Random KV Drop / official score,0.0
+M02113,niah_single_3 / 4096 / Random KV Drop / official score,46.0
+M02114,niah_single_3 / 8192 / Random KV Drop / official score,30.0
+M02115,niah_single_3 / 16384 / Random KV Drop / official score,10.0
+M02116,niah_single_3 / 32768 / Random KV Drop / official score,4.0
+M02117,niah_single_3 / 65536 / Random KV Drop / official score,0.0
+M02118,niah_single_3 / 131072 / Random KV Drop / official score,4.0
+M02119,niah_multikey_1 / 4096 / Random KV Drop / official score,54.0
+M02120,niah_multikey_1 / 8192 / Random KV Drop / official score,22.0
+M02121,niah_multikey_1 / 16384 / Random KV Drop / official score,16.0
+M02122,niah_multikey_1 / 32768 / Random KV Drop / official score,4.0
+M02123,niah_multikey_1 / 65536 / Random KV Drop / official score,2.0
+M02124,niah_multikey_1 / 131072 / Random KV Drop / official score,0.0
+M02125,niah_multikey_2 / 4096 / Random KV Drop / official score,62.0
+M02126,niah_multikey_2 / 8192 / Random KV Drop / official score,12.0
+M02127,niah_multikey_2 / 16384 / Random KV Drop / official score,14.0
+M02128,niah_multikey_2 / 32768 / Random KV Drop / official score,2.0
+M02129,niah_multikey_2 / 65536 / Random KV Drop / official score,2.0
+M02130,niah_multikey_2 / 131072 / Random KV Drop / official score,0.0
+M02131,niah_multikey_3 / 4096 / Random KV Drop / official score,74.0
+M02132,niah_multikey_3 / 8192 / Random KV Drop / official score,32.0
+M02133,niah_multikey_3 / 16384 / Random KV Drop / official score,10.0
+M02134,niah_multikey_3 / 32768 / Random KV Drop / official score,2.0
+M02135,niah_multikey_3 / 65536 / Random KV Drop / official score,4.0
+M02136,niah_multikey_3 / 131072 / Random KV Drop / official score,2.0
+M02137,niah_multivalue / 4096 / Random KV Drop / official score,53.0
+M02138,niah_multivalue / 8192 / Random KV Drop / official score,29.5
+M02139,niah_multivalue / 16384 / Random KV Drop / official score,14.0
+M02140,niah_multivalue / 32768 / Random KV Drop / official score,4.5
+M02141,niah_multivalue / 65536 / Random KV Drop / official score,4.0
+M02142,niah_multivalue / 131072 / Random KV Drop / official score,1.5
+M02143,niah_multiquery / 4096 / Random KV Drop / official score,58.0
+M02144,niah_multiquery / 8192 / Random KV Drop / official score,29.0
+M02145,niah_multiquery / 16384 / Random KV Drop / official score,14.0
+M02146,niah_multiquery / 32768 / Random KV Drop / official score,5.0
+M02147,niah_multiquery / 65536 / Random KV Drop / official score,4.0
+M02148,niah_multiquery / 131072 / Random KV Drop / official score,1.0
+M02149,vt / 4096 / Random KV Drop / official score,62.0
+M02150,vt / 8192 / Random KV Drop / official score,33.6
+M02151,vt / 16384 / Random KV Drop / official score,16.4
+M02152,vt / 32768 / Random KV Drop / official score,9.6
+M02153,vt / 65536 / Random KV Drop / official score,2.4
+M02154,vt / 131072 / Random KV Drop / official score,2.0
+M02155,cwe / 4096 / Random KV Drop / official score,95.2
+M02156,cwe / 8192 / Random KV Drop / official score,75.0
+M02157,cwe / 16384 / Random KV Drop / official score,56.0
+M02158,cwe / 32768 / Random KV Drop / official score,32.4
+M02159,cwe / 65536 / Random KV Drop / official score,15.0
+M02160,cwe / 131072 / Random KV Drop / official score,5.4
+M02161,fwe / 4096 / Random KV Drop / official score,72.0
+M02162,fwe / 8192 / Random KV Drop / official score,83.33
+M02163,fwe / 16384 / Random KV Drop / official score,93.33
+M02164,fwe / 32768 / Random KV Drop / official score,88.67
+M02165,fwe / 65536 / Random KV Drop / official score,94.67
+M02166,fwe / 131072 / Random KV Drop / official score,74.67
+M02167,qa_1 / 4096 / Random KV Drop / official score,62.0
+M02168,qa_1 / 8192 / Random KV Drop / official score,44.0
+M02169,qa_1 / 16384 / Random KV Drop / official score,50.0
+M02170,qa_1 / 32768 / Random KV Drop / official score,30.0
+M02171,qa_1 / 65536 / Random KV Drop / official score,30.0
+M02172,qa_1 / 131072 / Random KV Drop / official score,26.0
+M02173,qa_2 / 4096 / Random KV Drop / official score,56.0
+M02174,qa_2 / 8192 / Random KV Drop / official score,42.0
+M02175,qa_2 / 16384 / Random KV Drop / official score,34.0
+M02176,qa_2 / 32768 / Random KV Drop / official score,30.0
+M02177,qa_2 / 65536 / Random KV Drop / official score,36.0
+M02178,qa_2 / 131072 / Random KV Drop / official score,20.0
+M02179,niah_single_1 / 4096 / StreamingLLM postprefill / official score,54.0
+M02180,niah_single_1 / 8192 / StreamingLLM postprefill / official score,32.0
+M02181,niah_single_1 / 16384 / StreamingLLM postprefill / official score,18.0
+M02182,niah_single_1 / 32768 / StreamingLLM postprefill / official score,4.0
+M02183,niah_single_1 / 65536 / StreamingLLM postprefill / official score,6.0
+M02184,niah_single_1 / 131072 / StreamingLLM postprefill / official score,2.0
+M02185,niah_single_2 / 4096 / StreamingLLM postprefill / official score,52.0
+M02186,niah_single_2 / 8192 / StreamingLLM postprefill / official score,20.0
+M02187,niah_single_2 / 16384 / StreamingLLM postprefill / official score,12.0
+M02188,niah_single_2 / 32768 / StreamingLLM postprefill / official score,0.0
+M02189,niah_single_2 / 65536 / StreamingLLM postprefill / official score,6.0
+M02190,niah_single_2 / 131072 / StreamingLLM postprefill / official score,4.0
+M02191,niah_single_3 / 4096 / StreamingLLM postprefill / official score,64.0
+M02192,niah_single_3 / 8192 / StreamingLLM postprefill / official score,50.0
+M02193,niah_single_3 / 16384 / StreamingLLM postprefill / official score,14.0
+M02194,niah_single_3 / 32768 / StreamingLLM postprefill / official score,14.0
+M02195,niah_single_3 / 65536 / StreamingLLM postprefill / official score,0.0
+M02196,niah_single_3 / 131072 / StreamingLLM postprefill / official score,0.0
+M02197,niah_multikey_1 / 4096 / StreamingLLM postprefill / official score,64.0
+M02198,niah_multikey_1 / 8192 / StreamingLLM postprefill / official score,32.0
+M02199,niah_multikey_1 / 16384 / StreamingLLM postprefill / official score,18.0
+M02200,niah_multikey_1 / 32768 / StreamingLLM postprefill / official score,8.0
+M02201,niah_multikey_1 / 65536 / StreamingLLM postprefill / official score,4.0
+M02202,niah_multikey_1 / 131072 / StreamingLLM postprefill / official score,2.0
+M02203,niah_multikey_2 / 4096 / StreamingLLM postprefill / official score,52.0
+M02204,niah_multikey_2 / 8192 / StreamingLLM postprefill / official score,20.0
+M02205,niah_multikey_2 / 16384 / StreamingLLM postprefill / official score,14.0
+M02206,niah_multikey_2 / 32768 / StreamingLLM postprefill / official score,8.0
+M02207,niah_multikey_2 / 65536 / StreamingLLM postprefill / official score,4.0
+M02208,niah_multikey_2 / 131072 / StreamingLLM postprefill / official score,0.0
+M02209,niah_multikey_3 / 4096 / StreamingLLM postprefill / official score,52.0
+M02210,niah_multikey_3 / 8192 / StreamingLLM postprefill / official score,22.0
+M02211,niah_multikey_3 / 16384 / StreamingLLM postprefill / official score,2.0
+M02212,niah_multikey_3 / 32768 / StreamingLLM postprefill / official score,6.0
+M02213,niah_multikey_3 / 65536 / StreamingLLM postprefill / official score,6.0
+M02214,niah_multikey_3 / 131072 / StreamingLLM postprefill / official score,0.0
+M02215,niah_multivalue / 4096 / StreamingLLM postprefill / official score,53.0
+M02216,niah_multivalue / 8192 / StreamingLLM postprefill / official score,24.5
+M02217,niah_multivalue / 16384 / StreamingLLM postprefill / official score,10.5
+M02218,niah_multivalue / 32768 / StreamingLLM postprefill / official score,9.5
+M02219,niah_multivalue / 65536 / StreamingLLM postprefill / official score,2.0
+M02220,niah_multivalue / 131072 / StreamingLLM postprefill / official score,1.5
+M02221,niah_multiquery / 4096 / StreamingLLM postprefill / official score,56.0
+M02222,niah_multiquery / 8192 / StreamingLLM postprefill / official score,24.0
+M02223,niah_multiquery / 16384 / StreamingLLM postprefill / official score,10.5
+M02224,niah_multiquery / 32768 / StreamingLLM postprefill / official score,9.0
+M02225,niah_multiquery / 65536 / StreamingLLM postprefill / official score,3.0
+M02226,niah_multiquery / 131072 / StreamingLLM postprefill / official score,2.5
+M02227,vt / 4096 / StreamingLLM postprefill / official score,70.0
+M02228,vt / 8192 / StreamingLLM postprefill / official score,30.4
+M02229,vt / 16384 / StreamingLLM postprefill / official score,26.0
+M02230,vt / 32768 / StreamingLLM postprefill / official score,12.4
+M02231,vt / 65536 / StreamingLLM postprefill / official score,4.0
+M02232,vt / 131072 / StreamingLLM postprefill / official score,2.4
+M02233,cwe / 4096 / StreamingLLM postprefill / official score,95.0
+M02234,cwe / 8192 / StreamingLLM postprefill / official score,72.4
+M02235,cwe / 16384 / StreamingLLM postprefill / official score,60.4
+M02236,cwe / 32768 / StreamingLLM postprefill / official score,29.4
+M02237,cwe / 65536 / StreamingLLM postprefill / official score,8.4
+M02238,cwe / 131072 / StreamingLLM postprefill / official score,4.6
+M02239,fwe / 4096 / StreamingLLM postprefill / official score,90.67
+M02240,fwe / 8192 / StreamingLLM postprefill / official score,85.33
+M02241,fwe / 16384 / StreamingLLM postprefill / official score,87.33
+M02242,fwe / 32768 / StreamingLLM postprefill / official score,96.0
+M02243,fwe / 65536 / StreamingLLM postprefill / official score,94.67
+M02244,fwe / 131072 / StreamingLLM postprefill / official score,76.0
+M02245,qa_1 / 4096 / StreamingLLM postprefill / official score,76.0
+M02246,qa_1 / 8192 / StreamingLLM postprefill / official score,42.0
+M02247,qa_1 / 16384 / StreamingLLM postprefill / official score,40.0
+M02248,qa_1 / 32768 / StreamingLLM postprefill / official score,38.0
+M02249,qa_1 / 65536 / StreamingLLM postprefill / official score,32.0
+M02250,qa_1 / 131072 / StreamingLLM postprefill / official score,22.0
+M02251,qa_2 / 4096 / StreamingLLM postprefill / official score,64.0
+M02252,qa_2 / 8192 / StreamingLLM postprefill / official score,56.0
+M02253,qa_2 / 16384 / StreamingLLM postprefill / official score,42.0
+M02254,qa_2 / 32768 / StreamingLLM postprefill / official score,40.0
+M02255,qa_2 / 65536 / StreamingLLM postprefill / official score,34.0
+M02256,qa_2 / 131072 / StreamingLLM postprefill / official score,30.0
+M02257,niah_single_1 / 4096 / SnapKV / official score,100.0
+M02258,niah_single_1 / 8192 / SnapKV / official score,100.0
+M02259,niah_single_1 / 16384 / SnapKV / official score,100.0
+M02260,niah_single_1 / 32768 / SnapKV / official score,100.0
+M02261,niah_single_1 / 65536 / SnapKV / official score,100.0
+M02262,niah_single_1 / 131072 / SnapKV / official score,100.0
+M02263,niah_single_2 / 4096 / SnapKV / official score,100.0
+M02264,niah_single_2 / 8192 / SnapKV / official score,100.0
+M02265,niah_single_2 / 16384 / SnapKV / official score,100.0
+M02266,niah_single_2 / 32768 / SnapKV / official score,100.0
+M02267,niah_single_2 / 65536 / SnapKV / official score,100.0
+M02268,niah_single_2 / 131072 / SnapKV / official score,98.0
+M02269,niah_single_3 / 4096 / SnapKV / official score,100.0
+M02270,niah_single_3 / 8192 / SnapKV / official score,88.0
+M02271,niah_single_3 / 16384 / SnapKV / official score,62.0
+M02272,niah_single_3 / 32768 / SnapKV / official score,52.0
+M02273,niah_single_3 / 65536 / SnapKV / official score,20.0
+M02274,niah_single_3 / 131072 / SnapKV / official score,4.0
+M02275,niah_multikey_1 / 4096 / SnapKV / official score,100.0
+M02276,niah_multikey_1 / 8192 / SnapKV / official score,100.0
+M02277,niah_multikey_1 / 16384 / SnapKV / official score,100.0
+M02278,niah_multikey_1 / 32768 / SnapKV / official score,100.0
+M02279,niah_multikey_1 / 65536 / SnapKV / official score,100.0
+M02280,niah_multikey_1 / 131072 / SnapKV / official score,98.0
+M02281,niah_multikey_2 / 4096 / SnapKV / official score,98.0
+M02282,niah_multikey_2 / 8192 / SnapKV / official score,84.0
+M02283,niah_multikey_2 / 16384 / SnapKV / official score,88.0
+M02284,niah_multikey_2 / 32768 / SnapKV / official score,86.0
+M02285,niah_multikey_2 / 65536 / SnapKV / official score,54.0
+M02286,niah_multikey_2 / 131072 / SnapKV / official score,30.0
+M02287,niah_multikey_3 / 4096 / SnapKV / official score,100.0
+M02288,niah_multikey_3 / 8192 / SnapKV / official score,78.0
+M02289,niah_multikey_3 / 16384 / SnapKV / official score,38.0
+M02290,niah_multikey_3 / 32768 / SnapKV / official score,26.0
+M02291,niah_multikey_3 / 65536 / SnapKV / official score,8.0
+M02292,niah_multikey_3 / 131072 / SnapKV / official score,4.0
+M02293,niah_multivalue / 4096 / SnapKV / official score,99.0
+M02294,niah_multivalue / 8192 / SnapKV / official score,98.0
+M02295,niah_multivalue / 16384 / SnapKV / official score,99.0
+M02296,niah_multivalue / 32768 / SnapKV / official score,95.5
+M02297,niah_multivalue / 65536 / SnapKV / official score,94.5
+M02298,niah_multivalue / 131072 / SnapKV / official score,77.0
+M02299,niah_multiquery / 4096 / SnapKV / official score,100.0
+M02300,niah_multiquery / 8192 / SnapKV / official score,100.0
+M02301,niah_multiquery / 16384 / SnapKV / official score,100.0
+M02302,niah_multiquery / 32768 / SnapKV / official score,99.5
+M02303,niah_multiquery / 65536 / SnapKV / official score,99.0
+M02304,niah_multiquery / 131072 / SnapKV / official score,96.0
+M02305,vt / 4096 / SnapKV / official score,100.0
+M02306,vt / 8192 / SnapKV / official score,100.0
+M02307,vt / 16384 / SnapKV / official score,100.0
+M02308,vt / 32768 / SnapKV / official score,100.0
+M02309,vt / 65536 / SnapKV / official score,99.2
+M02310,vt / 131072 / SnapKV / official score,95.2
+M02311,cwe / 4096 / SnapKV / official score,99.4
+M02312,cwe / 8192 / SnapKV / official score,94.4
+M02313,cwe / 16384 / SnapKV / official score,78.6
+M02314,cwe / 32768 / SnapKV / official score,61.8
+M02315,cwe / 65536 / SnapKV / official score,34.0
+M02316,cwe / 131072 / SnapKV / official score,10.4
+M02317,fwe / 4096 / SnapKV / official score,66.0
+M02318,fwe / 8192 / SnapKV / official score,79.33
+M02319,fwe / 16384 / SnapKV / official score,86.67
+M02320,fwe / 32768 / SnapKV / official score,70.0
+M02321,fwe / 65536 / SnapKV / official score,87.33
+M02322,fwe / 131072 / SnapKV / official score,62.67
+M02323,qa_1 / 4096 / SnapKV / official score,76.0
+M02324,qa_1 / 8192 / SnapKV / official score,62.0
+M02325,qa_1 / 16384 / SnapKV / official score,64.0
+M02326,qa_1 / 32768 / SnapKV / official score,54.0
+M02327,qa_1 / 65536 / SnapKV / official score,52.0
+M02328,qa_1 / 131072 / SnapKV / official score,48.0
+M02329,qa_2 / 4096 / SnapKV / official score,66.0
+M02330,qa_2 / 8192 / SnapKV / official score,60.0
+M02331,qa_2 / 16384 / SnapKV / official score,64.0
+M02332,qa_2 / 32768 / SnapKV / official score,60.0
+M02333,qa_2 / 65536 / SnapKV / official score,48.0
+M02334,qa_2 / 131072 / SnapKV / official score,48.0
+M02335,niah_single_1 / 4096 / Quest p8 / official score,100.0
+M02336,niah_single_1 / 8192 / Quest p8 / official score,100.0
+M02337,niah_single_1 / 16384 / Quest p8 / official score,100.0
+M02338,niah_single_1 / 32768 / Quest p8 / official score,100.0
+M02339,niah_single_1 / 65536 / Quest p8 / official score,100.0
+M02340,niah_single_1 / 131072 / Quest p8 / official score,100.0
+M02341,niah_single_2 / 4096 / Quest p8 / official score,100.0
+M02342,niah_single_2 / 8192 / Quest p8 / official score,100.0
+M02343,niah_single_2 / 16384 / Quest p8 / official score,100.0
+M02344,niah_single_2 / 32768 / Quest p8 / official score,100.0
+M02345,niah_single_2 / 65536 / Quest p8 / official score,100.0
+M02346,niah_single_2 / 131072 / Quest p8 / official score,100.0
+M02347,niah_single_3 / 4096 / Quest p8 / official score,100.0
+M02348,niah_single_3 / 8192 / Quest p8 / official score,100.0
+M02349,niah_single_3 / 16384 / Quest p8 / official score,100.0
+M02350,niah_single_3 / 32768 / Quest p8 / official score,100.0
+M02351,niah_single_3 / 65536 / Quest p8 / official score,100.0
+M02352,niah_single_3 / 131072 / Quest p8 / official score,100.0
+M02353,niah_multikey_1 / 4096 / Quest p8 / official score,100.0
+M02354,niah_multikey_1 / 8192 / Quest p8 / official score,100.0
+M02355,niah_multikey_1 / 16384 / Quest p8 / official score,100.0
+M02356,niah_multikey_1 / 32768 / Quest p8 / official score,100.0
+M02357,niah_multikey_1 / 65536 / Quest p8 / official score,100.0
+M02358,niah_multikey_1 / 131072 / Quest p8 / official score,98.0
+M02359,niah_multikey_2 / 4096 / Quest p8 / official score,100.0
+M02360,niah_multikey_2 / 8192 / Quest p8 / official score,100.0
+M02361,niah_multikey_2 / 16384 / Quest p8 / official score,100.0
+M02362,niah_multikey_2 / 32768 / Quest p8 / official score,100.0
+M02363,niah_multikey_2 / 65536 / Quest p8 / official score,98.0
+M02364,niah_multikey_2 / 131072 / Quest p8 / official score,94.0
+M02365,niah_multikey_3 / 4096 / Quest p8 / official score,100.0
+M02366,niah_multikey_3 / 8192 / Quest p8 / official score,100.0
+M02367,niah_multikey_3 / 16384 / Quest p8 / official score,100.0
+M02368,niah_multikey_3 / 32768 / Quest p8 / official score,100.0
+M02369,niah_multikey_3 / 65536 / Quest p8 / official score,96.0
+M02370,niah_multikey_3 / 131072 / Quest p8 / official score,48.0
+M02371,niah_multivalue / 4096 / Quest p8 / official score,99.5
+M02372,niah_multivalue / 8192 / Quest p8 / official score,99.5
+M02373,niah_multivalue / 16384 / Quest p8 / official score,100.0
+M02374,niah_multivalue / 32768 / Quest p8 / official score,100.0
+M02375,niah_multivalue / 65536 / Quest p8 / official score,99.5
+M02376,niah_multivalue / 131072 / Quest p8 / official score,100.0
+M02377,niah_multiquery / 4096 / Quest p8 / official score,100.0
+M02378,niah_multiquery / 8192 / Quest p8 / official score,100.0
+M02379,niah_multiquery / 16384 / Quest p8 / official score,100.0
+M02380,niah_multiquery / 32768 / Quest p8 / official score,99.5
+M02381,niah_multiquery / 65536 / Quest p8 / official score,98.5
+M02382,niah_multiquery / 131072 / Quest p8 / official score,98.5
+M02383,vt / 4096 / Quest p8 / official score,100.0
+M02384,vt / 8192 / Quest p8 / official score,100.0
+M02385,vt / 16384 / Quest p8 / official score,100.0
+M02386,vt / 32768 / Quest p8 / official score,100.0
+M02387,vt / 65536 / Quest p8 / official score,99.2
+M02388,vt / 131072 / Quest p8 / official score,94.0
+M02389,cwe / 4096 / Quest p8 / official score,99.8
+M02390,cwe / 8192 / Quest p8 / official score,92.8
+M02391,cwe / 16384 / Quest p8 / official score,89.4
+M02392,cwe / 32768 / Quest p8 / official score,78.4
+M02393,cwe / 65536 / Quest p8 / official score,54.8
+M02394,cwe / 131072 / Quest p8 / official score,32.8
+M02395,fwe / 4096 / Quest p8 / official score,67.33
+M02396,fwe / 8192 / Quest p8 / official score,83.33
+M02397,fwe / 16384 / Quest p8 / official score,91.33
+M02398,fwe / 32768 / Quest p8 / official score,81.33
+M02399,fwe / 65536 / Quest p8 / official score,95.33
+M02400,fwe / 131072 / Quest p8 / official score,74.0
+M02401,qa_1 / 4096 / Quest p8 / official score,74.0
+M02402,qa_1 / 8192 / Quest p8 / official score,62.0
+M02403,qa_1 / 16384 / Quest p8 / official score,62.0
+M02404,qa_1 / 32768 / Quest p8 / official score,52.0
+M02405,qa_1 / 65536 / Quest p8 / official score,58.0
+M02406,qa_1 / 131072 / Quest p8 / official score,50.0
+M02407,qa_2 / 4096 / Quest p8 / official score,66.0
+M02408,qa_2 / 8192 / Quest p8 / official score,60.0
+M02409,qa_2 / 16384 / Quest p8 / official score,64.0
+M02410,qa_2 / 32768 / Quest p8 / official score,62.0
+M02411,qa_2 / 65536 / Quest p8 / official score,62.0
+M02412,qa_2 / 131072 / Quest p8 / official score,50.0
+M02413,niah_single_1 / 4096 / Quest p16 / official score,100.0
+M02414,niah_single_1 / 8192 / Quest p16 / official score,100.0
+M02415,niah_single_1 / 16384 / Quest p16 / official score,100.0
+M02416,niah_single_1 / 32768 / Quest p16 / official score,100.0
+M02417,niah_single_1 / 65536 / Quest p16 / official score,100.0
+M02418,niah_single_1 / 131072 / Quest p16 / official score,100.0
+M02419,niah_single_2 / 4096 / Quest p16 / official score,100.0
+M02420,niah_single_2 / 8192 / Quest p16 / official score,100.0
+M02421,niah_single_2 / 16384 / Quest p16 / official score,100.0
+M02422,niah_single_2 / 32768 / Quest p16 / official score,100.0
+M02423,niah_single_2 / 65536 / Quest p16 / official score,100.0
+M02424,niah_single_2 / 131072 / Quest p16 / official score,100.0
+M02425,niah_single_3 / 4096 / Quest p16 / official score,100.0
+M02426,niah_single_3 / 8192 / Quest p16 / official score,100.0
+M02427,niah_single_3 / 16384 / Quest p16 / official score,100.0
+M02428,niah_single_3 / 32768 / Quest p16 / official score,100.0
+M02429,niah_single_3 / 65536 / Quest p16 / official score,100.0
+M02430,niah_single_3 / 131072 / Quest p16 / official score,100.0
+M02431,niah_multikey_1 / 4096 / Quest p16 / official score,100.0
+M02432,niah_multikey_1 / 8192 / Quest p16 / official score,100.0
+M02433,niah_multikey_1 / 16384 / Quest p16 / official score,100.0
+M02434,niah_multikey_1 / 32768 / Quest p16 / official score,100.0
+M02435,niah_multikey_1 / 65536 / Quest p16 / official score,100.0
+M02436,niah_multikey_1 / 131072 / Quest p16 / official score,98.0
+M02437,niah_multikey_2 / 4096 / Quest p16 / official score,100.0
+M02438,niah_multikey_2 / 8192 / Quest p16 / official score,100.0
+M02439,niah_multikey_2 / 16384 / Quest p16 / official score,100.0
+M02440,niah_multikey_2 / 32768 / Quest p16 / official score,100.0
+M02441,niah_multikey_2 / 65536 / Quest p16 / official score,98.0
+M02442,niah_multikey_2 / 131072 / Quest p16 / official score,92.0
+M02443,niah_multikey_3 / 4096 / Quest p16 / official score,100.0
+M02444,niah_multikey_3 / 8192 / Quest p16 / official score,100.0
+M02445,niah_multikey_3 / 16384 / Quest p16 / official score,98.0
+M02446,niah_multikey_3 / 32768 / Quest p16 / official score,96.0
+M02447,niah_multikey_3 / 65536 / Quest p16 / official score,50.0
+M02448,niah_multikey_3 / 131072 / Quest p16 / official score,8.0
+M02449,niah_multivalue / 4096 / Quest p16 / official score,99.5
+M02450,niah_multivalue / 8192 / Quest p16 / official score,99.5
+M02451,niah_multivalue / 16384 / Quest p16 / official score,99.5
+M02452,niah_multivalue / 32768 / Quest p16 / official score,100.0
+M02453,niah_multivalue / 65536 / Quest p16 / official score,99.0
+M02454,niah_multivalue / 131072 / Quest p16 / official score,97.0
+M02455,niah_multiquery / 4096 / Quest p16 / official score,100.0
+M02456,niah_multiquery / 8192 / Quest p16 / official score,100.0
+M02457,niah_multiquery / 16384 / Quest p16 / official score,100.0
+M02458,niah_multiquery / 32768 / Quest p16 / official score,99.5
+M02459,niah_multiquery / 65536 / Quest p16 / official score,99.0
+M02460,niah_multiquery / 131072 / Quest p16 / official score,96.5
+M02461,vt / 4096 / Quest p16 / official score,100.0
+M02462,vt / 8192 / Quest p16 / official score,100.0
+M02463,vt / 16384 / Quest p16 / official score,100.0
+M02464,vt / 32768 / Quest p16 / official score,100.0
+M02465,vt / 65536 / Quest p16 / official score,99.6
+M02466,vt / 131072 / Quest p16 / official score,93.2
+M02467,cwe / 4096 / Quest p16 / official score,100.0
+M02468,cwe / 8192 / Quest p16 / official score,90.6
+M02469,cwe / 16384 / Quest p16 / official score,86.2
+M02470,cwe / 32768 / Quest p16 / official score,78.6
+M02471,cwe / 65536 / Quest p16 / official score,49.0
+M02472,cwe / 131072 / Quest p16 / official score,21.0
+M02473,fwe / 4096 / Quest p16 / official score,66.67
+M02474,fwe / 8192 / Quest p16 / official score,83.33
+M02475,fwe / 16384 / Quest p16 / official score,92.0
+M02476,fwe / 32768 / Quest p16 / official score,79.33
+M02477,fwe / 65536 / Quest p16 / official score,96.67
+M02478,fwe / 131072 / Quest p16 / official score,78.67
+M02479,qa_1 / 4096 / Quest p16 / official score,74.0
+M02480,qa_1 / 8192 / Quest p16 / official score,62.0
+M02481,qa_1 / 16384 / Quest p16 / official score,66.0
+M02482,qa_1 / 32768 / Quest p16 / official score,54.0
+M02483,qa_1 / 65536 / Quest p16 / official score,64.0
+M02484,qa_1 / 131072 / Quest p16 / official score,52.0
+M02485,qa_2 / 4096 / Quest p16 / official score,66.0
+M02486,qa_2 / 8192 / Quest p16 / official score,60.0
+M02487,qa_2 / 16384 / Quest p16 / official score,62.0
+M02488,qa_2 / 32768 / Quest p16 / official score,62.0
+M02489,qa_2 / 65536 / Quest p16 / official score,56.0
+M02490,qa_2 / 131072 / Quest p16 / official score,40.0
+M02491,E1 / niah_multikey_2 / snap_correct / official score,28.0
+M02492,E1 / niah_multikey_2 / snap_blind / official score,0.0
+M02493,E1 / niah_multikey_2 / snap_correct / official score,28.0
+M02494,E1 / niah_multikey_2 / snap_mismatched / official score,0.0
+M02495,E2 / niah_multivalue / quest8 / official score,100.0
+M02496,E2 / niah_multivalue / quest_frozen / official score,37.0
+M02497,E3 / niah_multikey_3 / quest8 / official score,46.0
+M02498,E3 / niah_multikey_3 / quest16 / official score,10.0
+M02499,E5 / niah_multikey_3 / snap_gold / official score,70.0
+M02500,E5 / niah_multikey_3 / snap_random / official score,2.0
+M02501,E1 / niah_multikey_2 / snap_correct / official score,26.0
+M02502,E1 / niah_multikey_2 / snap_blind / official score,0.0
+M02503,E1 / niah_multikey_2 / snap_correct / official score,26.0
+M02504,E1 / niah_multikey_2 / snap_mismatched / official score,0.0
+M02505,E2 / niah_multivalue / quest8 / official score,99.66666666666667
+M02506,E2 / niah_multivalue / quest_frozen / official score,38.833333333333336
+M02507,E3 / niah_multikey_3 / quest8 / official score,51.333333333333336
+M02508,E3 / niah_multikey_3 / quest16 / official score,6.0
+M02509,E5 / niah_multikey_3 / snap_gold / official score,61.333333333333336
+M02510,E5 / niah_multikey_3 / snap_random / official score,0.6666666666666666
+M02511,E5 correction / Completed elements,10
+M02512,E5 correction / Scored generations,500
+M02513,E5 correction / Allocated GPU time,21387
+M02514,E5 correction / Allocated GPU time,5.940833333333333

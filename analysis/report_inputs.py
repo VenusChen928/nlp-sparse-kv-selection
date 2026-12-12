@@ -16,6 +16,8 @@ CONF = "fixed150 confirmation"
 REPLAY = "matched replay"
 NATIVE = "native"
 GOLD = "snap_gold_prefix"
+RESTORED = "corrected_gold"
+CORRECTION = "gold_evidence/correction/"
 MK = "niah_multikey_3"
 SINGLE = "niah_single_3"
 
@@ -38,6 +40,10 @@ def digest(path):
 
 
 def name(task, arm, split):
+    if arm == RESTORED:
+        assert split == DEV and task in (MK, "qa_1")
+        unit = "snap_gold_needle" if task == MK else "snap_gold"
+        return [f"dev-e5fix-20261211-{task}-{unit}"]
     if split == CONF:
         return [f"confirm-20261210a-{task}-{arm}-s{i}" for i in range(3)]
     post = (arm in (GOLD, "snap_g_only", "snap_g_random", "snap_correct_prefix", "snap_dense01")
@@ -73,7 +79,8 @@ class Inputs:
             cfg = json.loads(self.raw(rid,"config.json").read_bytes())
             scores = {int(r["subset_position"]):r for r in csvread(self.raw(rid,"official/item_scores.csv"))}
             preds = {int(r["ID"].split("/")[-2]):r["Prediction"] for r in csvread(self.raw(rid,"official/submission.csv"))}
-            assert cfg["task"] == task and cfg["arms"] == [arm] and cfg["length"] == 131072
+            run_arm = rid.split(task + "-")[-1] if arm == RESTORED else arm
+            assert cfg["task"] == task and cfg["arms"] == [run_arm] and cfg["length"] == 131072
             with self.raw(rid,"items.jsonl").open() as f:
                 for line in f:
                     r = json.loads(line)

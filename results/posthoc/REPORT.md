@@ -1,5 +1,7 @@
 # Final exploratory results on RULER_50 at 128K
 
+**Historical RQ3 results.** The report now uses corrected Snap + Gold for both RQ3 tasks. [Updated four-arm table](../../report/tables/T-RQ3.pdf)
+
 The four additional X4/X5 cells completed official scoring. Restoring the common prefix with the whole target sentence visible raised multikey-3 G+Snap from 16 to 66. Equal-budget G+Random scored 90. Restoring the prefix on ordinary Snap Correct preserved every official outcome on both retrieval tasks. [X4 and X5 scores, exact tests and affected items](prefix/REPORT.md)
 
 Fixing Quest p8's first selection reduced its scores on all three new retrieval tasks. On single-3, Dynamic answered all 50 items correctly and Frozen answered two. Giving Snap Correct full access in its first two layers changed the official outcome of just one item across the two tested tasks. When complete gold evidence was visible, changing the remaining prompt positions had task-dependent effects. QA-1 scored 72 with both G-only and G+Random. On multikey-3 the corresponding scores were 80 and 90.

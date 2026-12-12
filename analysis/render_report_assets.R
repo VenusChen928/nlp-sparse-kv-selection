@@ -151,7 +151,7 @@ save2("figures/F5-restoration",12.5,7.3,function(){
  panel(.035,.475,.93,.345,function() bars(subsetp("F5","Official score"),"Official score",left=.15))
  panel(.035,.085,.455,.345,function() stacked(subsetp("F5","qa_1 errors"),"QA-1  /  error counts",left=.34))
  panel(.525,.085,.44,.345,function() stacked(subsetp("F5","multikey-3 errors"),"Multikey-3  /  error counts",left=.34))
- txt(.035,.035,"Gold is the evidence document for QA-1 and the complete needle sentence for multikey-3. Error categories are mutually exclusive.",9,muted)
+ txt(.035,.035,"Corrected Snap + Gold evicts the lowest eligible ranks. Gold is the QA-1 document or the full multikey-3 needle. Only Gold + Random and Gold only force the full prefix.",9,muted)
 })
 save2("cases/case-A-steps",9.7,4.8,function(){
   d<-subsetp("case-A-steps","Complete target")
@@ -188,7 +188,7 @@ cellnum <- function(x,k) {
   if(is.na(x)) return("")
   if(grepl(" p$|^p$|^Exact p$",k) && x>0 && x<.001) return(sprintf("%.2e",x))
   if(x==round(x)) return(sprintf("%.0f",x))
-  if(grepl(" p$",k)) return(sub("0+$","",sprintf("%.4f",x)))
+  if(grepl(" p$|^p$",k)) return(sub("0+$","",sprintf("%.4f",x)))
   sub("\\.$","",sub("0+$","",sprintf(if(grepl("GiB|MiB|%",k)) "%.3f" else "%.2f",x)))
 }
 for(i in seq_len(nrow(sheets))){
