@@ -140,6 +140,9 @@ def native(d):
             d.linked("native","tasks",t,method,ident,boot(x) if t in ("multivalue","cwe") else "binary",
                      source=str((predictions/(raw+".csv")).relative_to(d.repo)))
 
+    # Preserve ledger bindings for the full native reproduction.
+    d.points=[r for r in d.points if r["panel"]!="tasks" or r["series"] not in METHODS[1:3]]
+
 
 def primary_signal(d):
     for r in read(d.data/"T-primary.csv")[:5]:

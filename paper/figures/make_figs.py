@@ -88,8 +88,9 @@ def native(v):
     a.set(ylim=(0,100),ylabel="Macro-average score (%)",xlabel="Context length",xticks=range(6),xticklabels=["4K","8K","16K","32K","64K","128K"])
     a.tick_params(axis="x",labelrotation=36)
     for yi,t in enumerate(TASKS[::-1]):
-        for j,(method,col,mk) in enumerate(zip(METHODS,NATIVE_COLORS,NATIVE_MARKERS)):
-            point(b,yi+(.32-.128*j),v.interval("tasks",t,method),col,mk,ms=2.8)
+        for j,index in enumerate((0,3,4,5)):
+            point(b,yi+.27-.18*j,v.interval("tasks",t,METHODS[index]),
+                  NATIVE_COLORS[index],NATIVE_MARKERS[index],ms=2.8)
     axis(b,range(6),["CWE","QA-1","multivalue","multikey-3","multikey-2","single-3"],"128K score (%)",True)
     tag(a,"a"); tag(b,"b")
     fig.legend(handles=[handle(m.replace(" postprefill",""),c,k) for m,c,k in zip(METHODS,NATIVE_COLORS,NATIVE_MARKERS)],

@@ -110,12 +110,6 @@ native,macro,128K,Quest p16,high,76.91552307692308,Pfcd707566444
 native,tasks,cwe,FullKV,value,31.0,M00046
 native,tasks,cwe,FullKV,low,25.2,P7099286da923
 native,tasks,cwe,FullKV,high,36.8,P03a303d2539d
-native,tasks,cwe,Random KV Drop,value,5.4,M00059
-native,tasks,cwe,Random KV Drop,low,3.6,Pb5f3cf55b790
-native,tasks,cwe,Random KV Drop,high,7.204999999999927,P52e36ca4d4cc
-native,tasks,cwe,StreamingLLM postprefill,value,4.6,M00072
-native,tasks,cwe,StreamingLLM postprefill,low,2.8,Pb6dc8be915e1
-native,tasks,cwe,StreamingLLM postprefill,high,6.6,Peb5d9038acaa
 native,tasks,cwe,SnapKV,value,10.4,M00085
 native,tasks,cwe,SnapKV,low,7.8,P9319e7a84967
 native,tasks,cwe,SnapKV,high,13.2,P32c1ea5846af
@@ -128,12 +122,6 @@ native,tasks,cwe,Quest p16,high,25.2,P51f46d29ebf9
 native,tasks,qa_1,FullKV,value,52.0,M00048
 native,tasks,qa_1,FullKV,low,38.51151225880844,Pa7ddaecd3435
 native,tasks,qa_1,FullKV,high,65.20308760449429,P7526571c8679
-native,tasks,qa_1,Random KV Drop,value,26.0,M00061
-native,tasks,qa_1,Random KV Drop,low,15.871379651367384,Pc52975c83d70
-native,tasks,qa_1,Random KV Drop,high,39.55342198899992,P49b39970e419
-native,tasks,qa_1,StreamingLLM postprefill,value,22.0,M00074
-native,tasks,qa_1,StreamingLLM postprefill,low,12.753786224302289,Pccb42f0da57f
-native,tasks,qa_1,StreamingLLM postprefill,high,35.24181568945956,P94250accfc35
 native,tasks,qa_1,SnapKV,value,48.0,M00087
 native,tasks,qa_1,SnapKV,low,34.79691239550571,Pfa1389e1a49b
 native,tasks,qa_1,SnapKV,high,61.48848774119157,P19d7373d0719
@@ -146,12 +134,6 @@ native,tasks,qa_1,Quest p16,high,65.20308760449429,P528e4501c7c0
 native,tasks,multivalue,FullKV,value,100.0,M00043
 native,tasks,multivalue,FullKV,low,100.0,Pd6f240e0757f
 native,tasks,multivalue,FullKV,high,100.0,Pa1bbbe01deed
-native,tasks,multivalue,Random KV Drop,value,1.5,M00056
-native,tasks,multivalue,Random KV Drop,low,0.0,P3ee40975f55d
-native,tasks,multivalue,Random KV Drop,high,3.5,P7775f03aa258
-native,tasks,multivalue,StreamingLLM postprefill,value,1.5,M00069
-native,tasks,multivalue,StreamingLLM postprefill,low,0.0,P14b77a68c4e5
-native,tasks,multivalue,StreamingLLM postprefill,high,3.5,Pfd3a9362d158
 native,tasks,multivalue,SnapKV,value,77.0,M00082
 native,tasks,multivalue,SnapKV,low,70.5,Pb8b2b17d439f
 native,tasks,multivalue,SnapKV,high,83.0,P77ffc017b3ab
@@ -164,12 +146,6 @@ native,tasks,multivalue,Quest p16,high,99.5,P1f9c149b507e
 native,tasks,multikey-3,FullKV,value,100.0,M00042
 native,tasks,multikey-3,FullKV,low,92.86499658256812,P22ec5092c859
 native,tasks,multikey-3,FullKV,high,100,P6b42c8775b7d
-native,tasks,multikey-3,Random KV Drop,value,2.0,M00055
-native,tasks,multikey-3,Random KV Drop,low,0.35391680889764604,P5faeb566eec9
-native,tasks,multikey-3,Random KV Drop,high,10.495686471836953,P10a5effa4f0f
-native,tasks,multikey-3,StreamingLLM postprefill,value,0.0,M00068
-native,tasks,multikey-3,StreamingLLM postprefill,low,0,Pd39eb9ac5564
-native,tasks,multikey-3,StreamingLLM postprefill,high,7.135003417431873,Pffcd1b1aed5a
 native,tasks,multikey-3,SnapKV,value,4.0,M00081
 native,tasks,multikey-3,SnapKV,low,1.1038652660826578,Pf826ddb28c3c
 native,tasks,multikey-3,SnapKV,high,13.460337877954668,Pb7e44c8cc7fa
@@ -182,12 +158,6 @@ native,tasks,multikey-3,Quest p16,high,18.838502545063704,P2e96c3b4b79c
 native,tasks,multikey-2,FullKV,value,96.0,M00041
 native,tasks,multikey-2,FullKV,low,86.53966212204534,Pd9bab03a1c21
 native,tasks,multikey-2,FullKV,high,98.89613473391734,P93891b955448
-native,tasks,multikey-2,Random KV Drop,value,0.0,M00054
-native,tasks,multikey-2,Random KV Drop,low,0,Pb849f9d02637
-native,tasks,multikey-2,Random KV Drop,high,7.135003417431873,P579d3ab8308b
-native,tasks,multikey-2,StreamingLLM postprefill,value,0.0,M00067
-native,tasks,multikey-2,StreamingLLM postprefill,low,0,Pab190cda049d
-native,tasks,multikey-2,StreamingLLM postprefill,high,7.135003417431873,P9efb83a05763
 native,tasks,multikey-2,SnapKV,value,30.0,M00080
 native,tasks,multikey-2,SnapKV,low,19.10338908960936,P191280d74be0
 native,tasks,multikey-2,SnapKV,high,43.75061227736339,Pd2b27b941eff
@@ -200,12 +170,6 @@ native,tasks,multikey-2,Quest p16,high,96.84509967442094,P801208fe0bdb
 native,tasks,single-3,FullKV,value,100.0,M00039
 native,tasks,single-3,FullKV,low,92.86499658256812,P7b6d18a6fb16
 native,tasks,single-3,FullKV,high,100,Pba3d43663be7
-native,tasks,single-3,Random KV Drop,value,4.0,M00052
-native,tasks,single-3,Random KV Drop,low,1.1038652660826578,P49e13f03032a
-native,tasks,single-3,Random KV Drop,high,13.460337877954668,P361ddadacaaf
-native,tasks,single-3,StreamingLLM postprefill,value,0.0,M00065
-native,tasks,single-3,StreamingLLM postprefill,low,0,P771f4df317b7
-native,tasks,single-3,StreamingLLM postprefill,high,7.135003417431873,P10dc9b1c6079
 native,tasks,single-3,SnapKV,value,4.0,M00078
 native,tasks,single-3,SnapKV,low,1.1038652660826578,Pcaf16b0ae177
 native,tasks,single-3,SnapKV,high,13.460337877954668,Pde5f481b3781

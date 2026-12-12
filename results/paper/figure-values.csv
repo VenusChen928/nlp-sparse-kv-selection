@@ -59,24 +59,6 @@ native,macro,64K,Random KV Drop,high,17.08206192307692,Pc2a0062f070e
 native,macro,128K,Random KV Drop,value,10.5054,M00012
 native,macro,128K,Random KV Drop,low,9.11301423076923,Pb8a34b257621
 native,macro,128K,Random KV Drop,high,11.984848846153847,P0730c56e0a37
-native,tasks,single-3,Random KV Drop,value,4.0,M00052
-native,tasks,single-3,Random KV Drop,low,1.1038652660826578,P49e13f03032a
-native,tasks,single-3,Random KV Drop,high,13.460337877954668,P361ddadacaaf
-native,tasks,multikey-2,Random KV Drop,value,0.0,M00054
-native,tasks,multikey-2,Random KV Drop,low,0,Pb849f9d02637
-native,tasks,multikey-2,Random KV Drop,high,7.135003417431873,P579d3ab8308b
-native,tasks,multikey-3,Random KV Drop,value,2.0,M00055
-native,tasks,multikey-3,Random KV Drop,low,0.35391680889764604,P5faeb566eec9
-native,tasks,multikey-3,Random KV Drop,high,10.495686471836953,P10a5effa4f0f
-native,tasks,multivalue,Random KV Drop,value,1.5,M00056
-native,tasks,multivalue,Random KV Drop,low,0.0,P3ee40975f55d
-native,tasks,multivalue,Random KV Drop,high,3.5,P7775f03aa258
-native,tasks,qa_1,Random KV Drop,value,26.0,M00061
-native,tasks,qa_1,Random KV Drop,low,15.871379651367384,Pc52975c83d70
-native,tasks,qa_1,Random KV Drop,high,39.55342198899992,P49b39970e419
-native,tasks,cwe,Random KV Drop,value,5.4,M00059
-native,tasks,cwe,Random KV Drop,low,3.6,Pb5f3cf55b790
-native,tasks,cwe,Random KV Drop,high,7.204999999999927,P52e36ca4d4cc
 native,macro,4K,StreamingLLM postprefill,value,64.8208,M00013
 native,macro,4K,StreamingLLM postprefill,low,61.75382499999999,Pc6bdf5b80d78
 native,macro,4K,StreamingLLM postprefill,high,67.87706384615385,P5c7c5db81866
@@ -95,24 +77,6 @@ native,macro,64K,StreamingLLM postprefill,high,17.582076923076922,P63290525dc6b
 native,macro,128K,StreamingLLM postprefill,value,11.3077,M00018
 native,macro,128K,StreamingLLM postprefill,low,9.833444230769231,P40b70d7ab9f6
 native,macro,128K,StreamingLLM postprefill,high,12.879661923076926,P9db8d48e7718
-native,tasks,single-3,StreamingLLM postprefill,value,0.0,M00065
-native,tasks,single-3,StreamingLLM postprefill,low,0,P771f4df317b7
-native,tasks,single-3,StreamingLLM postprefill,high,7.135003417431873,P10dc9b1c6079
-native,tasks,multikey-2,StreamingLLM postprefill,value,0.0,M00067
-native,tasks,multikey-2,StreamingLLM postprefill,low,0,Pab190cda049d
-native,tasks,multikey-2,StreamingLLM postprefill,high,7.135003417431873,P9efb83a05763
-native,tasks,multikey-3,StreamingLLM postprefill,value,0.0,M00068
-native,tasks,multikey-3,StreamingLLM postprefill,low,0,Pd39eb9ac5564
-native,tasks,multikey-3,StreamingLLM postprefill,high,7.135003417431873,Pffcd1b1aed5a
-native,tasks,multivalue,StreamingLLM postprefill,value,1.5,M00069
-native,tasks,multivalue,StreamingLLM postprefill,low,0.0,P14b77a68c4e5
-native,tasks,multivalue,StreamingLLM postprefill,high,3.5,Pfd3a9362d158
-native,tasks,qa_1,StreamingLLM postprefill,value,22.0,M00074
-native,tasks,qa_1,StreamingLLM postprefill,low,12.753786224302289,Pccb42f0da57f
-native,tasks,qa_1,StreamingLLM postprefill,high,35.24181568945956,P94250accfc35
-native,tasks,cwe,StreamingLLM postprefill,value,4.6,M00072
-native,tasks,cwe,StreamingLLM postprefill,low,2.8,Pb6dc8be915e1
-native,tasks,cwe,StreamingLLM postprefill,high,6.6,Peb5d9038acaa
 native,macro,4K,SnapKV,value,92.6462,M00019
 native,macro,4K,SnapKV,low,91.20785923076923,P90387e98aa1f
 native,macro,4K,SnapKV,high,94.01824884615384,Pbf887d4b86de
