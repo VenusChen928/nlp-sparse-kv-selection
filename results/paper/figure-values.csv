@@ -1,0 +1,495 @@
+figure,panel,row,series,role,value,id
+design,quota,Replay prompt quota,positions,value,1920.0,M00600
+design,quota,Replay generated reserve,positions,value,128.0,M00607
+native,macro,4K,FullKV,value,92.9208,M00001
+native,macro,4K,FullKV,low,91.49767615384616,Pa8dd9818c10b
+native,macro,4K,FullKV,high,94.28248384615385,P94d6e34d27a8
+native,macro,8K,FullKV,value,92.49,M00002
+native,macro,8K,FullKV,low,90.92312230769232,P9626cdb9da2e
+native,macro,8K,FullKV,high,93.95652384615384,P8f3205fd1198
+native,macro,16K,FullKV,value,93.0308,M00003
+native,macro,16K,FullKV,low,91.48723076923078,Pcaf3d78a87f5
+native,macro,16K,FullKV,high,94.48723076923078,P866aef1b31c5
+native,macro,32K,FullKV,value,91.3715,M00004
+native,macro,32K,FullKV,low,89.82824423076923,Pbda4304d2f36
+native,macro,32K,FullKV,high,92.88994,P49ed309892f7
+native,macro,64K,FullKV,value,90.3231,M00005
+native,macro,64K,FullKV,low,88.73590769230769,Pefbd7547883c
+native,macro,64K,FullKV,high,91.85399000000001,P3d241f1b06d1
+native,macro,128K,FullKV,value,84.4254,M00006
+native,macro,128K,FullKV,low,82.70262846153845,P6791fd10bec4
+native,macro,128K,FullKV,high,86.15914076923077,Pe17a1469fd19
+native,tasks,single-3,FullKV,value,100.0,M00039
+native,tasks,single-3,FullKV,low,92.86499658256812,P7b6d18a6fb16
+native,tasks,single-3,FullKV,high,100,Pba3d43663be7
+native,tasks,multikey-2,FullKV,value,96.0,M00041
+native,tasks,multikey-2,FullKV,low,86.53966212204534,Pd9bab03a1c21
+native,tasks,multikey-2,FullKV,high,98.89613473391734,P93891b955448
+native,tasks,multikey-3,FullKV,value,100.0,M00042
+native,tasks,multikey-3,FullKV,low,92.86499658256812,P22ec5092c859
+native,tasks,multikey-3,FullKV,high,100,P6b42c8775b7d
+native,tasks,multivalue,FullKV,value,100.0,M00043
+native,tasks,multivalue,FullKV,low,100.0,Pd6f240e0757f
+native,tasks,multivalue,FullKV,high,100.0,Pa1bbbe01deed
+native,tasks,qa_1,FullKV,value,52.0,M00048
+native,tasks,qa_1,FullKV,low,38.51151225880844,Pa7ddaecd3435
+native,tasks,qa_1,FullKV,high,65.20308760449429,P7526571c8679
+native,tasks,cwe,FullKV,value,31.0,M00046
+native,tasks,cwe,FullKV,low,25.2,P7099286da923
+native,tasks,cwe,FullKV,high,36.8,P03a303d2539d
+native,macro,4K,Random KV Drop,value,60.6308,M00007
+native,macro,4K,Random KV Drop,low,57.53336423076924,P012535b99a40
+native,macro,4K,Random KV Drop,high,63.684848076923075,Pa6526621993a
+native,macro,8K,Random KV Drop,value,37.4177,M00008
+native,macro,8K,Random KV Drop,low,34.55909230769231,Pf30b98499c6f
+native,macro,8K,Random KV Drop,high,40.28472346153846,P1bea7b9c2ff2
+native,macro,16K,Random KV Drop,value,26.7485,M00009
+native,macro,16K,Random KV Drop,low,24.397476923076926,Pe62c2675940d
+native,macro,16K,Random KV Drop,high,29.138556923076923,P66ada1136a31
+native,macro,32K,Random KV Drop,value,17.2438,M00010
+native,macro,32K,Random KV Drop,low,15.461614230769232,P5cd9bc316cc0
+native,macro,32K,Random KV Drop,high,19.177063846153846,P42c59218f15f
+native,macro,64K,Random KV Drop,value,15.39,M00011
+native,macro,64K,Random KV Drop,low,13.710228076923077,P7cd9e5047b3e
+native,macro,64K,Random KV Drop,high,17.08206192307692,Pc2a0062f070e
+native,macro,128K,Random KV Drop,value,10.5054,M00012
+native,macro,128K,Random KV Drop,low,9.11301423076923,Pb8a34b257621
+native,macro,128K,Random KV Drop,high,11.984848846153847,P0730c56e0a37
+native,tasks,single-3,Random KV Drop,value,4.0,M00052
+native,tasks,single-3,Random KV Drop,low,1.1038652660826578,P49e13f03032a
+native,tasks,single-3,Random KV Drop,high,13.460337877954668,P361ddadacaaf
+native,tasks,multikey-2,Random KV Drop,value,0.0,M00054
+native,tasks,multikey-2,Random KV Drop,low,0,Pb849f9d02637
+native,tasks,multikey-2,Random KV Drop,high,7.135003417431873,P579d3ab8308b
+native,tasks,multikey-3,Random KV Drop,value,2.0,M00055
+native,tasks,multikey-3,Random KV Drop,low,0.35391680889764604,P5faeb566eec9
+native,tasks,multikey-3,Random KV Drop,high,10.495686471836953,P10a5effa4f0f
+native,tasks,multivalue,Random KV Drop,value,1.5,M00056
+native,tasks,multivalue,Random KV Drop,low,0.0,P3ee40975f55d
+native,tasks,multivalue,Random KV Drop,high,3.5,P7775f03aa258
+native,tasks,qa_1,Random KV Drop,value,26.0,M00061
+native,tasks,qa_1,Random KV Drop,low,15.871379651367384,Pc52975c83d70
+native,tasks,qa_1,Random KV Drop,high,39.55342198899992,P49b39970e419
+native,tasks,cwe,Random KV Drop,value,5.4,M00059
+native,tasks,cwe,Random KV Drop,low,3.6,Pb5f3cf55b790
+native,tasks,cwe,Random KV Drop,high,7.204999999999927,P52e36ca4d4cc
+native,macro,4K,StreamingLLM postprefill,value,64.8208,M00013
+native,macro,4K,StreamingLLM postprefill,low,61.75382499999999,Pc6bdf5b80d78
+native,macro,4K,StreamingLLM postprefill,high,67.87706384615385,P5c7c5db81866
+native,macro,8K,StreamingLLM postprefill,value,39.2792,M00014
+native,macro,8K,StreamingLLM postprefill,low,36.382120384615384,P5db091df2b4d
+native,macro,8K,StreamingLLM postprefill,high,42.27701576923077,P4f80a5f2ade4
+native,macro,16K,StreamingLLM postprefill,value,27.2869,M00015
+native,macro,16K,StreamingLLM postprefill,low,24.80266076923077,P34ced619b4c4
+native,macro,16K,StreamingLLM postprefill,high,29.771877692307694,P9c02a19d48ae
+native,macro,32K,StreamingLLM postprefill,value,21.1,M00016
+native,macro,32K,StreamingLLM postprefill,low,19.02309230769231,P3c6eb0e1adc5
+native,macro,32K,StreamingLLM postprefill,high,23.18472538461539,P5c1f4c58153b
+native,macro,64K,StreamingLLM postprefill,value,15.6977,M00017
+native,macro,64K,StreamingLLM postprefill,low,13.928103076923076,Pea80454e396e
+native,macro,64K,StreamingLLM postprefill,high,17.582076923076922,P63290525dc6b
+native,macro,128K,StreamingLLM postprefill,value,11.3077,M00018
+native,macro,128K,StreamingLLM postprefill,low,9.833444230769231,P40b70d7ab9f6
+native,macro,128K,StreamingLLM postprefill,high,12.879661923076926,P9db8d48e7718
+native,tasks,single-3,StreamingLLM postprefill,value,0.0,M00065
+native,tasks,single-3,StreamingLLM postprefill,low,0,P771f4df317b7
+native,tasks,single-3,StreamingLLM postprefill,high,7.135003417431873,P10dc9b1c6079
+native,tasks,multikey-2,StreamingLLM postprefill,value,0.0,M00067
+native,tasks,multikey-2,StreamingLLM postprefill,low,0,Pab190cda049d
+native,tasks,multikey-2,StreamingLLM postprefill,high,7.135003417431873,P9efb83a05763
+native,tasks,multikey-3,StreamingLLM postprefill,value,0.0,M00068
+native,tasks,multikey-3,StreamingLLM postprefill,low,0,Pd39eb9ac5564
+native,tasks,multikey-3,StreamingLLM postprefill,high,7.135003417431873,Pffcd1b1aed5a
+native,tasks,multivalue,StreamingLLM postprefill,value,1.5,M00069
+native,tasks,multivalue,StreamingLLM postprefill,low,0.0,P14b77a68c4e5
+native,tasks,multivalue,StreamingLLM postprefill,high,3.5,Pfd3a9362d158
+native,tasks,qa_1,StreamingLLM postprefill,value,22.0,M00074
+native,tasks,qa_1,StreamingLLM postprefill,low,12.753786224302289,Pccb42f0da57f
+native,tasks,qa_1,StreamingLLM postprefill,high,35.24181568945956,P94250accfc35
+native,tasks,cwe,StreamingLLM postprefill,value,4.6,M00072
+native,tasks,cwe,StreamingLLM postprefill,low,2.8,Pb6dc8be915e1
+native,tasks,cwe,StreamingLLM postprefill,high,6.6,Peb5d9038acaa
+native,macro,4K,SnapKV,value,92.6462,M00019
+native,macro,4K,SnapKV,low,91.20785923076923,P90387e98aa1f
+native,macro,4K,SnapKV,high,94.01824884615384,Pbf887d4b86de
+native,macro,8K,SnapKV,value,87.9792,M00020
+native,macro,8K,SnapKV,low,85.84625884615384,P3c43846a66a3
+native,macro,8K,SnapKV,high,89.92835461538462,P102fbd74eaa5
+native,macro,16K,SnapKV,value,83.0977,M00021
+native,macro,16K,SnapKV,low,80.88730692307692,P93c36d88aa1a
+native,macro,16K,SnapKV,high,85.31043269230769,P86764fdedfae
+native,macro,32K,SnapKV,value,77.2923,M00022
+native,macro,32K,SnapKV,low,75.01796499999999,P0ac95967f43c
+native,macro,32K,SnapKV,high,79.53093884615384,Pc354fdae32da
+native,macro,64K,SnapKV,value,68.9254,M00023
+native,macro,64K,SnapKV,low,66.73595076923077,P0ef837a604aa
+native,macro,64K,SnapKV,high,71.10521538461539,P55dc71cee247
+native,macro,128K,SnapKV,value,59.3285,M00024
+native,macro,128K,SnapKV,low,57.28990615384615,P4adcdad38d79
+native,macro,128K,SnapKV,high,61.38484730769231,P1ec51c0aade6
+native,tasks,single-3,SnapKV,value,4.0,M00078
+native,tasks,single-3,SnapKV,low,1.1038652660826578,Pcaf16b0ae177
+native,tasks,single-3,SnapKV,high,13.460337877954668,Pde5f481b3781
+native,tasks,multikey-2,SnapKV,value,30.0,M00080
+native,tasks,multikey-2,SnapKV,low,19.10338908960936,P191280d74be0
+native,tasks,multikey-2,SnapKV,high,43.75061227736339,Pd2b27b941eff
+native,tasks,multikey-3,SnapKV,value,4.0,M00081
+native,tasks,multikey-3,SnapKV,low,1.1038652660826578,Pf826ddb28c3c
+native,tasks,multikey-3,SnapKV,high,13.460337877954668,Pb7e44c8cc7fa
+native,tasks,multivalue,SnapKV,value,77.0,M00082
+native,tasks,multivalue,SnapKV,low,70.5,Pb8b2b17d439f
+native,tasks,multivalue,SnapKV,high,83.0,P77ffc017b3ab
+native,tasks,qa_1,SnapKV,value,48.0,M00087
+native,tasks,qa_1,SnapKV,low,34.79691239550571,Pfa1389e1a49b
+native,tasks,qa_1,SnapKV,high,61.48848774119157,P19d7373d0719
+native,tasks,cwe,SnapKV,value,10.4,M00085
+native,tasks,cwe,SnapKV,low,7.8,P9319e7a84967
+native,tasks,cwe,SnapKV,high,13.2,P32c1ea5846af
+native,macro,4K,Quest p8,value,92.8177,M00025
+native,macro,4K,Quest p8,low,91.40784384615384,P79a964bd9932
+native,macro,4K,Quest p8,high,94.1796926923077,P8ffa5ef0aa58
+native,macro,8K,Quest p8,value,92.1254,M00026
+native,macro,8K,Quest p8,low,90.54364384615384,Pca8c4b7900b4
+native,macro,8K,Quest p8,high,93.63089269230768,Pdbef778656fa
+native,macro,16K,Quest p8,value,92.8254,M00027
+native,macro,16K,Quest p8,low,91.29752307692307,P42c166e37c1d
+native,macro,16K,Quest p8,high,94.29236923076922,Peb28c50fdb26
+native,macro,32K,Quest p8,value,90.2485,M00028
+native,macro,32K,Quest p8,low,88.68978307692308,Pc2e023d58d63
+native,macro,32K,Quest p8,high,91.75915692307692,P2e4a17ac8cb3
+native,macro,64K,Quest p8,value,89.3331,M00029
+native,macro,64K,Quest p8,low,87.70772307692307,Pc2a319bf1d0d
+native,macro,64K,Quest p8,high,90.94618461538462,P16d4751a4c67
+native,macro,128K,Quest p8,value,79.9462,M00030
+native,macro,128K,Quest p8,low,77.92062807692308,Pcd31e593dc98
+native,macro,128K,Quest p8,high,81.92331038461538,P75127698125d
+native,tasks,single-3,Quest p8,value,100.0,M00091
+native,tasks,single-3,Quest p8,low,92.86499658256812,Pe4521236b4de
+native,tasks,single-3,Quest p8,high,100,P65a79c263598
+native,tasks,multikey-2,Quest p8,value,94.0,M00093
+native,tasks,multikey-2,Quest p8,low,83.78265662912298,Pd07ad1350b06
+native,tasks,multikey-2,Quest p8,high,97.93854036353696,P12383d4ea869
+native,tasks,multikey-3,Quest p8,value,48.0,M00094
+native,tasks,multikey-3,Quest p8,low,34.79691239550571,P047455a33642
+native,tasks,multikey-3,Quest p8,high,61.48848774119157,Pd43c2794d110
+native,tasks,multivalue,Quest p8,value,100.0,M00095
+native,tasks,multivalue,Quest p8,low,100.0,Pd47a5347dae1
+native,tasks,multivalue,Quest p8,high,100.0,Pce001d2945a0
+native,tasks,qa_1,Quest p8,value,50.0,M00100
+native,tasks,qa_1,Quest p8,low,36.64428641233285,Paed22de57bc3
+native,tasks,qa_1,Quest p8,high,63.35571358766714,P71aed1a45dfc
+native,tasks,cwe,Quest p8,value,32.8,M00098
+native,tasks,cwe,Quest p8,low,28.4,Pbbadb76af2cd
+native,tasks,cwe,Quest p8,high,37.4,P762bc962cfd2
+native,macro,4K,Quest p16,value,92.7823,M00031
+native,macro,4K,Quest p16,low,91.35919961538461,Pd159ca9229b0
+native,macro,4K,Quest p16,high,94.12843115384615,Pacdc9172682e
+native,macro,8K,Quest p16,value,91.9562,M00032
+native,macro,8K,Quest p16,low,90.38219961538462,P327d1d81baf7
+native,macro,8K,Quest p16,high,93.42070923076922,P4e62188b6eb0
+native,macro,16K,Quest p16,value,92.5923,M00033
+native,macro,16K,Quest p16,low,91.02572269230768,Pea7484e4a3a7
+native,macro,16K,Quest p16,high,94.06672346153847,P0fc37f52d784
+native,macro,32K,Quest p16,value,89.9562,M00034
+native,macro,32K,Quest p16,low,88.33855192307693,Pa4d225e8efa2
+native,macro,32K,Quest p16,high,91.5156169230769,P0d2fca693927
+native,macro,64K,Quest p16,value,85.4823,M00035
+native,macro,64K,Quest p16,low,83.55644615384615,P2cfc4d93ca2e
+native,macro,64K,Quest p16,high,87.34111038461539,Pfd457eecfd3c
+native,macro,128K,Quest p16,value,75.1054,M00036
+native,macro,128K,Quest p16,low,73.25393692307692,P8175b56cb920
+native,macro,128K,Quest p16,high,76.91552307692308,Pfcd707566444
+native,tasks,single-3,Quest p16,value,100.0,M00104
+native,tasks,single-3,Quest p16,low,92.86499658256812,Pba6466490899
+native,tasks,single-3,Quest p16,high,100,P25d6c9cf31af
+native,tasks,multikey-2,Quest p16,value,92.0,M00106
+native,tasks,multikey-2,Quest p16,low,81.1614974549363,P9ddb14c8b6d2
+native,tasks,multikey-2,Quest p16,high,96.84509967442094,P801208fe0bdb
+native,tasks,multikey-3,Quest p16,value,8.0,M00107
+native,tasks,multikey-3,Quest p16,low,3.1549003255790686,P289578789f00
+native,tasks,multikey-3,Quest p16,high,18.838502545063704,P2e96c3b4b79c
+native,tasks,multivalue,Quest p16,value,97.0,M00108
+native,tasks,multivalue,Quest p16,low,93.0,P0fdda1db1294
+native,tasks,multivalue,Quest p16,high,99.5,P1f9c149b507e
+native,tasks,qa_1,Quest p16,value,52.0,M00113
+native,tasks,qa_1,Quest p16,low,38.51151225880844,Pc8a36c5ba7f4
+native,tasks,qa_1,Quest p16,high,65.20308760449429,P528e4501c7c0
+native,tasks,cwe,Quest p16,value,21.0,M00111
+native,tasks,cwe,Quest p16,low,16.8,Pcfc2ba4053d7
+native,tasks,cwe,Quest p16,high,25.2,P51f46d29ebf9
+primary_effects,effect,E1a,D,value,28.0,M00229
+primary_effects,effect,E1a,D,low,16.0,M00230
+primary_effects,effect,E1a,D,high,40.0,M00231
+primary_effects,effect,E1a,C,value,26.0,M00238
+primary_effects,effect,E1a,C,low,19.333333333333332,M00239
+primary_effects,effect,E1a,C,high,33.333333333333336,M00240
+primary_effects,counts,E1a,W,value,39.0,M00243
+primary_effects,counts,E1a,L,value,0.0,M00244
+primary_effects,counts,E1a,T,value,111.0,M00245
+primary_effects,effect,E1b,D,value,28.0,M00247
+primary_effects,effect,E1b,D,low,16.0,M00248
+primary_effects,effect,E1b,D,high,40.0,M00249
+primary_effects,effect,E1b,C,value,26.0,M00256
+primary_effects,effect,E1b,C,low,19.333333333333332,M00257
+primary_effects,effect,E1b,C,high,33.333333333333336,M00258
+primary_effects,counts,E1b,W,value,39.0,M00261
+primary_effects,counts,E1b,L,value,0.0,M00262
+primary_effects,counts,E1b,T,value,111.0,M00263
+primary_effects,effect,E2,D,value,63.0,M00265
+primary_effects,effect,E2,D,low,55.0,M00266
+primary_effects,effect,E2,D,high,71.0,M00267
+primary_effects,effect,E2,C,value,60.833333333333336,M00274
+primary_effects,effect,E2,C,low,55.666666666666664,M00275
+primary_effects,effect,E2,C,high,65.83333333333333,M00276
+primary_effects,counts,E2,W,value,137.0,M00279
+primary_effects,counts,E2,L,value,0.0,M00280
+primary_effects,counts,E2,T,value,13.0,M00281
+primary_effects,effect,E3,D,value,36.0,M00283
+primary_effects,effect,E3,D,low,22.0,M00284
+primary_effects,effect,E3,D,high,50.0,M00285
+primary_effects,effect,E3,C,value,45.333333333333336,M00292
+primary_effects,effect,E3,C,low,36.666666666666664,M00293
+primary_effects,effect,E3,C,high,53.333333333333336,M00294
+primary_effects,counts,E3,W,value,70.0,M00297
+primary_effects,counts,E3,L,value,2.0,M00298
+primary_effects,counts,E3,T,value,78.0,M00299
+primary_effects,effect,E5*,D,value,68.0,M00301
+primary_effects,effect,E5*,D,low,54.0,M00302
+primary_effects,effect,E5*,D,high,80.0,M00303
+primary_effects,effect,E5*,C,value,60.666666666666664,M00310
+primary_effects,effect,E5*,C,low,52.666666666666664,M00311
+primary_effects,effect,E5*,C,high,68.66666666666667,M00312
+primary_effects,counts,E5*,W,value,91.0,M00315
+primary_effects,counts,E5*,L,value,0.0,M00316
+primary_effects,counts,E5*,T,value,59.0,M00317
+rq1_signal,score,Correct,Dev,value,28.0,M00115
+rq1_signal,score,Correct,Dev,low,17.47401435768036,P37805fb0ca82
+rq1_signal,score,Correct,Dev,high,41.66538714598967,Pc3ea105b82c2
+rq1_signal,score,Correct,Conf,value,26.0,M00130
+rq1_signal,score,Correct,Conf,low,19.642034813317323,P44e485566c98
+rq1_signal,score,Correct,Conf,high,33.556579865677186,Pc477d7b14b38
+rq1_signal,errors,Correct,Assigned donor,value,0.0,M00131
+rq1_signal,errors,Correct,Other needle,value,1.0,M00132
+rq1_signal,errors,Correct,Absent number,value,93.0,M00133
+rq1_signal,errors,Correct,No full number,value,17.0,M00134
+rq1_signal,score,Blind,Dev,value,0.0,M00120
+rq1_signal,score,Blind,Dev,low,0,P5aac16f0ebc6
+rq1_signal,score,Blind,Dev,high,7.135003417431873,P4b82561cd697
+rq1_signal,score,Blind,Conf,value,0.0,M00135
+rq1_signal,score,Blind,Conf,low,0,P903a73354e25
+rq1_signal,score,Blind,Conf,high,2.4971139145718713,P2de49ab46f47
+rq1_signal,errors,Blind,Assigned donor,value,2.0,M00136
+rq1_signal,errors,Blind,Other needle,value,6.0,M00137
+rq1_signal,errors,Blind,Absent number,value,128.0,M00138
+rq1_signal,errors,Blind,No full number,value,14.0,M00139
+rq1_signal,score,Mismatched,Dev,value,0.0,M00125
+rq1_signal,score,Mismatched,Dev,low,0,P37b00221fdbb
+rq1_signal,score,Mismatched,Dev,high,7.135003417431873,P36456fbc2ca2
+rq1_signal,score,Mismatched,Conf,value,0.0,M00140
+rq1_signal,score,Mismatched,Conf,low,0,P740ac23b7a3d
+rq1_signal,score,Mismatched,Conf,high,2.4971139145718713,P61397b89cd76
+rq1_signal,errors,Mismatched,Assigned donor,value,4.0,M00141
+rq1_signal,errors,Mismatched,Other needle,value,3.0,M00142
+rq1_signal,errors,Mismatched,Absent number,value,137.0,M00143
+rq1_signal,errors,Mismatched,No full number,value,6.0,M00144
+rq1_signal,effects,niah_multikey_2,Dev,value,28.0,P4c45646444f9
+rq1_signal,effects,niah_multikey_2,Dev,low,16.0,P252767bea3e2
+rq1_signal,effects,niah_multikey_2,Dev,high,40.0,P28ebe15e12fe
+rq1_signal,effects,cwe,Dev,value,5.8,Pac69f3a926fb
+rq1_signal,effects,cwe,Dev,low,3.2,Pa68d211407a5
+rq1_signal,effects,cwe,Dev,high,8.6,Pf9b8ca18c0fd
+rq1_signal,effects,qa_1,Dev,value,16.0,Pa01252464acb
+rq1_signal,effects,qa_1,Dev,low,4.0,P0e6d6b53b646
+rq1_signal,effects,qa_1,Dev,high,28.0,Pb6c3a6f2f3d0
+rq1_signal,effects,niah_multikey_2,Conf,value,26.0,M00238
+rq1_signal,effects,niah_multikey_2,Conf,low,19.333333333333332,M00239
+rq1_signal,effects,niah_multikey_2,Conf,high,33.333333333333336,M00240
+rq2_timing,score,single-3,Snap Correct,value,2.0,M00149
+rq2_timing,score,single-3,Snap Correct,low,0.35391680889764604,Peca07f20ae13
+rq2_timing,score,single-3,Snap Correct,high,10.495686471836953,Pb200a0653330
+rq2_timing,visibility,Snap Correct,First,value,2.828125,M00150
+rq2_timing,visibility,Snap Correct,First,low,2.4114583333333335,P64a58346da9b
+rq2_timing,visibility,Snap Correct,First,high,3.2795138888888893,P7377a884d226
+rq2_timing,visibility,Snap Correct,Across,value,2.828124999999999,M00151
+rq2_timing,visibility,Snap Correct,Across,low,2.4114583333333335,Pa5debcf22932
+rq2_timing,visibility,Snap Correct,Across,high,3.2795138888888893,P3d365bb71c13
+rq2_timing,score,single-3,Quest frozen,value,4.0,M00152
+rq2_timing,score,single-3,Quest frozen,low,1.1038652660826578,Pe52257976329
+rq2_timing,score,single-3,Quest frozen,high,13.460337877954668,Pe50b298cdf2e
+rq2_timing,visibility,Quest frozen,First,value,2.391544117647059,M00153
+rq2_timing,visibility,Quest frozen,First,low,1.9466911764705883,P6d6de5a95713
+rq2_timing,visibility,Quest frozen,First,high,2.8713235294117645,P0f7ff8082442
+rq2_timing,visibility,Quest frozen,Across,value,2.391544117647059,M00154
+rq2_timing,visibility,Quest frozen,Across,low,1.9466911764705883,P078ca7ee54ab
+rq2_timing,visibility,Quest frozen,Across,high,2.8713235294117645,Pad55fc3ad438
+rq2_timing,score,single-3,Quest dynamic,value,100.0,M00155
+rq2_timing,score,single-3,Quest dynamic,low,92.86499658256812,P6a281de06d39
+rq2_timing,score,single-3,Quest dynamic,high,100,P379523cda912
+rq2_timing,visibility,Quest dynamic,First,value,2.391544117647059,M00156
+rq2_timing,visibility,Quest dynamic,First,low,1.9466911764705883,Pa86507bb066d
+rq2_timing,visibility,Quest dynamic,First,high,2.8713235294117645,P40ddea1ad703
+rq2_timing,visibility,Quest dynamic,Across,value,7.524146605006229,M00157
+rq2_timing,visibility,Quest dynamic,Across,low,6.819012145665135,P347c0082e34b
+rq2_timing,visibility,Quest dynamic,Across,high,8.259386361020747,P879aa0baa8b2
+rq2_timing,score,single-3,Snap dense,value,2.0,Pa559eb1de3ff
+rq2_timing,score,single-3,Snap dense,low,0.35391680889764604,P367adda225b3
+rq2_timing,score,single-3,Snap dense,high,10.495686471836953,P9da385394174
+rq2_timing,score,multikey-2,Snap Correct,value,28.0,M00158
+rq2_timing,score,multikey-2,Snap Correct,low,17.47401435768036,P9bef5c6a71b6
+rq2_timing,score,multikey-2,Snap Correct,high,41.66538714598967,Pb67dd5500b77
+rq2_timing,score,multikey-2,Quest frozen,value,38.0,M00159
+rq2_timing,score,multikey-2,Quest frozen,low,25.862595842577218,Pea5d326574e7
+rq2_timing,score,multikey-2,Quest frozen,high,51.849804977606425,Pdf4e920a2027
+rq2_timing,score,multikey-2,Quest dynamic,value,94.0,M00160
+rq2_timing,score,multikey-2,Quest dynamic,low,83.78265662912298,Pd4ce37908867
+rq2_timing,score,multikey-2,Quest dynamic,high,97.93854036353696,P1f7a44abafd8
+rq2_timing,score,multikey-2,Snap dense,value,30.0,Pdf5e934738bc
+rq2_timing,score,multikey-2,Snap dense,low,19.10338908960936,P408a75464897
+rq2_timing,score,multikey-2,Snap dense,high,43.75061227736339,Pfd684daf9505
+rq2_timing,score,multikey-3,Snap Correct,value,2.0,M00161
+rq2_timing,score,multikey-3,Snap Correct,low,0.35391680889764604,Pc5f9ccf9056c
+rq2_timing,score,multikey-3,Snap Correct,high,10.495686471836953,P850a87077412
+rq2_timing,score,multikey-3,Quest frozen,value,0.0,M00162
+rq2_timing,score,multikey-3,Quest frozen,low,0,Pd9c7d5073ed7
+rq2_timing,score,multikey-3,Quest frozen,high,7.135003417431873,P933ee9219750
+rq2_timing,score,multikey-3,Quest dynamic,value,46.0,M00163
+rq2_timing,score,multikey-3,Quest dynamic,low,32.96943460178263,P70e26e3f88f0
+rq2_timing,score,multikey-3,Quest dynamic,high,59.601365671611916,Pa5880f3f429f
+rq2_timing,score,multivalue,Snap Correct,value,77.5,M00164
+rq2_timing,score,multivalue,Snap Correct,low,71.5,P577cd9473251
+rq2_timing,score,multivalue,Snap Correct,high,83.5,P91f179307206
+rq2_timing,score,multivalue,Quest frozen,value,37.0,M00167
+rq2_timing,score,multivalue,Quest frozen,low,29.0,P9dfbc4ab2c42
+rq2_timing,score,multivalue,Quest frozen,high,45.0,P9a5ed02b8b25
+rq2_timing,score,multivalue,Quest dynamic,value,100.0,M00170
+rq2_timing,score,multivalue,Quest dynamic,low,100.0,P58bd4814f68f
+rq2_timing,score,multivalue,Quest dynamic,high,100.0,P9ca88c0586e3
+rq2_timing,score,qa_1,Snap Correct,value,44.0,M00173
+rq2_timing,score,qa_1,Snap Correct,low,31.161987210235342,P255f948cf195
+rq2_timing,score,qa_1,Snap Correct,high,57.69421319985648,P4a29df5714fe
+rq2_timing,score,qa_1,Quest frozen,value,48.0,M00174
+rq2_timing,score,qa_1,Quest frozen,low,34.79691239550571,P46dcea5b1741
+rq2_timing,score,qa_1,Quest frozen,high,61.48848774119157,Pc00c88353363
+rq2_timing,score,qa_1,Quest dynamic,value,48.0,M00175
+rq2_timing,score,qa_1,Quest dynamic,low,34.79691239550571,Pa1c42f431e5c
+rq2_timing,score,qa_1,Quest dynamic,high,61.48848774119157,P043fcad52ad8
+rq2_timing,emission,Per-step,IQR,value,24.356617647058826,P68205e8ad575
+rq2_timing,emission,Per-step,IQR,low,19.11764705882353,Pc00da81bb81c
+rq2_timing,emission,Per-step,IQR,high,28.14797794117647,Pbf10b12886d0
+rq2_timing,emission,Per-step,IQR,n,200,P093c8f349f11
+rq2_timing,emission,Frozen · both emitted,IQR,value,17.325367647058822,P73ab9b7b6bc3
+rq2_timing,emission,Frozen · both emitted,IQR,low,13.786764705882351,Pc229dc7b68e8
+rq2_timing,emission,Frozen · both emitted,IQR,high,19.738051470588236,P3b24ef22f5af
+rq2_timing,emission,Frozen · both emitted,IQR,n,74,P9b0b7ad35f44
+rq2_timing,emission,Frozen · missed,IQR,value,11.580882352941178,Pd098cd15c086
+rq2_timing,emission,Frozen · missed,IQR,low,8.915441176470589,Pcad8f3f9d90e
+rq2_timing,emission,Frozen · missed,IQR,high,15.716911764705882,P6ee52c05b3be
+rq2_timing,emission,Frozen · missed,IQR,n,125,P81f5dd39f74e
+rq2_unit,score,multikey-3 / dev,p8,value,46.0,M00176
+rq2_unit,score,multikey-3 / dev,p8,low,32.96943460178263,Pb22628bb115c
+rq2_unit,score,multikey-3 / dev,p8,high,59.601365671611916,Pb7d032da6d72
+rq2_unit,First,multikey-3 / dev,p8,value,30.763864707338097,P30b7f6a6e4f5
+rq2_unit,First,multikey-3 / dev,p8,low,30.6494140410382,P997e0c9c97c7
+rq2_unit,First,multikey-3 / dev,p8,high,30.87008220206978,P9f9e8c086fc9
+rq2_unit,Across,multikey-3 / dev,p8,value,40.188900545471355,M00177
+rq2_unit,Across,multikey-3 / dev,p8,low,39.85992406140347,Pd5551dd9e530
+rq2_unit,Across,multikey-3 / dev,p8,high,40.482635637098994,P433ea5a64c74
+rq2_unit,score,multikey-3 / dev,p16,value,10.0,M00178
+rq2_unit,score,multikey-3 / dev,p16,low,4.347512399157111,P119108bd1f2c
+rq2_unit,score,multikey-3 / dev,p16,high,21.36049033478839,P3d68ae60545a
+rq2_unit,First,multikey-3 / dev,p16,value,46.919316460081006,Pada1e3e3cb4f
+rq2_unit,First,multikey-3 / dev,p16,low,46.812000126391816,P6c7000fe1110
+rq2_unit,First,multikey-3 / dev,p16,high,47.029926677361125,P7aab4ffffc69
+rq2_unit,Across,multikey-3 / dev,p16,value,51.13062194117888,M00179
+rq2_unit,Across,multikey-3 / dev,p16,low,50.983995655322495,P7434e8f3d749
+rq2_unit,Across,multikey-3 / dev,p16,high,51.276960499240566,P3c9ba91d86ee
+rq2_unit,score,multikey-3 / conf,p8,value,51.333333333333336,M00180
+rq2_unit,score,multikey-3 / conf,p8,low,43.40164856450284,P6fb042211bbc
+rq2_unit,score,multikey-3 / conf,p8,high,59.19842839777524,Pb729e7cff124
+rq2_unit,First,multikey-3 / conf,p8,value,30.827617153835327,Pcae6843dacf5
+rq2_unit,First,multikey-3 / conf,p8,low,30.751581991384725,Pe15f6ed72828
+rq2_unit,First,multikey-3 / conf,p8,high,30.902875704153974,P578dd0240fa9
+rq2_unit,Across,multikey-3 / conf,p8,value,40.340764850624836,M00181
+rq2_unit,Across,multikey-3 / conf,p8,low,40.134922771790386,Pf672974b2930
+rq2_unit,Across,multikey-3 / conf,p8,high,40.542847124240865,Pe9a054abeb4e
+rq2_unit,score,multikey-3 / conf,p16,value,6.0,M00182
+rq2_unit,score,multikey-3 / conf,p16,low,3.1883682005327776,Pbe667ba2e199
+rq2_unit,score,multikey-3 / conf,p16,high,11.009092044290467,P45bcc04b5ad8
+rq2_unit,First,multikey-3 / conf,p16,value,46.99914319770409,P7236465642ef
+rq2_unit,First,multikey-3 / conf,p16,low,46.93681197914723,Pe6dba22d2699
+rq2_unit,First,multikey-3 / conf,p16,high,47.06076314151103,P0c0eb349e518
+rq2_unit,Across,multikey-3 / conf,p16,value,51.16335993104774,M00183
+rq2_unit,Across,multikey-3 / conf,p16,low,51.078716482010805,P770cdc1d1eaa
+rq2_unit,Across,multikey-3 / conf,p16,high,51.24669726231577,P40b92428bb5e
+rq2_unit,score,single-3 / dev,p8,value,100.0,M00184
+rq2_unit,score,single-3 / dev,p8,low,92.86499658256812,P6595f0653d23
+rq2_unit,score,single-3 / dev,p8,high,100,Pea5017cc41ca
+rq2_unit,score,single-3 / dev,p16,value,100.0,M00186
+rq2_unit,score,single-3 / dev,p16,low,92.86499658256812,Pbd428dbf8a6f
+rq2_unit,score,single-3 / dev,p16,high,100,Pc8a9a5295da5
+rq3_evidence,score,multikey-3,Original,value,2.0,M00468
+rq3_evidence,score,multikey-3,Original,low,0.35391680889764604,P0cf7a2b9bf00
+rq3_evidence,score,multikey-3,Original,high,10.495686471836953,Pb49f4d463133
+rq3_evidence,score,multikey-3,Snap + Gold (corrected),value,68.0,M00469
+rq3_evidence,score,multikey-3,Snap + Gold (corrected),low,54.18944286372393,Pd882c7a55c20
+rq3_evidence,score,multikey-3,Snap + Gold (corrected),high,79.24195590600061,P6370aaad2ee6
+rq3_evidence,score,multikey-3,Gold + Random,value,90.0,M00470
+rq3_evidence,score,multikey-3,Gold + Random,low,78.63950966521162,P2421a922e6a7
+rq3_evidence,score,multikey-3,Gold + Random,high,95.65248760084289,P7f1324564bc1
+rq3_evidence,score,multikey-3,Gold only,value,80.0,M00471
+rq3_evidence,score,multikey-3,Gold only,low,66.96262789551477,P0a1fb7bb8a84
+rq3_evidence,score,multikey-3,Gold only,high,88.75637005402612,Pdb1721e2892c
+rq3_evidence,score,multikey-3,Snap + Gold + prefix,value,68.0,M02582
+rq3_evidence,score,multikey-3,Snap + Gold + prefix,low,54.18944286372393,P70c1d896fc0c
+rq3_evidence,score,multikey-3,Snap + Gold + prefix,high,79.24195590600061,Pb73e9861cfc7
+rq3_evidence,score,qa_1,Original,value,44.0,M00463
+rq3_evidence,score,qa_1,Original,low,31.161987210235342,Pbd74eb8aa28f
+rq3_evidence,score,qa_1,Original,high,57.69421319985648,Paffb3d1b6a28
+rq3_evidence,score,qa_1,Snap + Gold (corrected),value,46.0,M00464
+rq3_evidence,score,qa_1,Snap + Gold (corrected),low,32.96943460178263,P1d0ea0db6451
+rq3_evidence,score,qa_1,Snap + Gold (corrected),high,59.601365671611916,P3f9c3c1a5cad
+rq3_evidence,score,qa_1,Gold + Random,value,72.0,M00465
+rq3_evidence,score,qa_1,Gold + Random,low,58.33461285401034,P7e8b0b591508
+rq3_evidence,score,qa_1,Gold + Random,high,82.52598564231963,P37c2676ec1d5
+rq3_evidence,score,qa_1,Gold only,value,72.0,M00466
+rq3_evidence,score,qa_1,Gold only,low,58.33461285401034,P66bb30cbee21
+rq3_evidence,score,qa_1,Gold only,high,82.52598564231963,P0c5f0ff1e3ca
+rq3_evidence,score,qa_1,Snap + Gold + prefix,value,46.0,M02581
+rq3_evidence,score,qa_1,Snap + Gold + prefix,low,32.96943460178263,P8b9a629c38e6
+rq3_evidence,score,qa_1,Snap + Gold + prefix,high,59.601365671611916,P7d1117f1728c
+rq3_evidence,score,multikey-3,Gold development,value,70.0,M01715
+rq3_evidence,score,multikey-3,Gold development,low,56.2493877226366,P732fd41e095e
+rq3_evidence,score,multikey-3,Gold development,high,80.89661091039063,P40638f2c0d0a
+rq3_evidence,score,multikey-3,Random development,value,2.0,M01716
+rq3_evidence,score,multikey-3,Random development,low,0.35391680889764604,P3052ff9bc68c
+rq3_evidence,score,multikey-3,Random development,high,10.495686471836953,Pd42d44c952e8
+rq3_evidence,score,multikey-3,Gold confirmation,value,61.333333333333336,M01737
+rq3_evidence,score,multikey-3,Gold confirmation,low,53.349642944521406,Pc3b03793dab8
+rq3_evidence,score,multikey-3,Gold confirmation,high,68.75101123484232,P0c8a00bf6c7b
+rq3_evidence,score,multikey-3,Random confirmation,value,0.6666666666666666,M01738
+rq3_evidence,score,multikey-3,Random confirmation,low,0.11777710231334511,P5f6fd9813ee3
+rq3_evidence,score,multikey-3,Random confirmation,high,3.6793752933975674,Pcb30de41d146
+rq3_evidence,score,qa_1,FullKV,value,50.0,P094383593a4f
+rq3_evidence,score,qa_1,FullKV,low,36.64428641233285,P8ecd994d2135
+rq3_evidence,score,qa_1,FullKV,high,63.35571358766714,P614004f7c5ed
+rq3_evidence,score,qa_1,Oracle,value,72.0,P3eca251700dd
+rq3_evidence,score,qa_1,Oracle,low,58.33461285401034,Pfdf936d0908a
+rq3_evidence,score,qa_1,Oracle,high,82.52598564231963,P8c61d09bf442
+rq3_evidence,errors,Gold value (conf.),Repetition,value,51,P55577dd35bfa
+rq3_evidence,errors,Snap + Gold (corrected),Repetition,value,14.0,M00216
+rq3_evidence,errors,Gold only,Repetition,value,0.0,M00226
+rq3_evidence,errors,Gold + Random,Repetition,value,2.0,M00221
+rq3_evidence,errors,Gold value (conf.),True prefix,value,0,Pacece93357c0
+rq3_evidence,errors,Snap + Gold (corrected),True prefix,value,0.0,M00215
+rq3_evidence,errors,Gold only,True prefix,value,1.0,M00225
+rq3_evidence,errors,Gold + Random,True prefix,value,0.0,M00220
+rq3_evidence,errors,Gold value (conf.),Other,value,7,P4d1003da8adb
+rq3_evidence,errors,Snap + Gold (corrected),Other,value,2.0,M00217
+rq3_evidence,errors,Gold only,Other,value,9.0,M00227
+rq3_evidence,errors,Gold + Random,Other,value,3.0,M00222
+rq3_evidence,composition,distractor_fraction,paired,value,-0.30655543228324317,A1-p0051-3
+rq3_evidence,composition,distractor_fraction,paired,low,-0.308654849816165,A1-p0051-4
+rq3_evidence,composition,distractor_fraction,paired,high,-0.301964121667912,A1-p0051-5
+rq3_evidence,composition,complete_sentences,paired,value,0.3220486111111111,A1-p0102-3
+rq3_evidence,composition,complete_sentences,paired,low,0.3177083333333333,A1-p0102-4
+rq3_evidence,composition,complete_sentences,paired,high,0.3302951388888889,A1-p0102-5

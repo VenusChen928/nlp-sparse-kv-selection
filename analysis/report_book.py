@@ -118,6 +118,11 @@ class Book:
         for r in csvread(self.data/"table-bindings.csv"):
             assert ledger[r["id"]]==float(tables[r["asset"]][int(r["row"])-1][r["column"]])
             seen.add(r["id"])
+        if any(not k.startswith("M") for k in ledger):
+            from paper_ledger import supplement
+            for row in supplement():
+                assert ledger[row["id"]] == float(row["value"])
+                seen.add(row["id"])
         assert seen==set(ledger)
 
 

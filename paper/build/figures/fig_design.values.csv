@@ -1,0 +1,3 @@
+figure,panel,row,series,role,value,id
+design,quota,Replay prompt quota,positions,value,1920.0,M00600
+design,quota,Replay generated reserve,positions,value,128.0,M00607

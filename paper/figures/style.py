@@ -44,6 +44,7 @@ ERR = {                        # error-form colours (categorical, separate famil
     "prefix": "#56B4E9",
     "absent": "#0072B2",
     "distractor": "#D55E00",
+    "other_needle": "#F4C08A",   # other labeled needle, as in the approved RQ1 template
     "nofull": "#999999",
     "other": "#DDDDDD",
 }
@@ -76,6 +77,7 @@ def setup():
         "mathtext.rm": FONT,
         "mathtext.it": f"{FONT}:italic",
         "mathtext.bf": f"{FONT}:bold",
+        "mathtext.cal": FONT,
         "pdf.fonttype": 42,        # embed TrueType: text stays editable/searchable
         "ps.fonttype": 42,
         "savefig.dpi": 300,
@@ -98,6 +100,11 @@ def save(fig, out_dir, name):
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
     # No title, no suptitle, no footnote inside the figure: those belong to the LaTeX caption.
-    fig.savefig(out / f"{name}.pdf", bbox_inches="tight", pad_inches=0.02)
-    fig.savefig(out / f"{name}.png", bbox_inches="tight", pad_inches=0.02, dpi=300)
+    fig.canvas.draw()
+    box = fig.get_tightbbox(fig.canvas.get_renderer())
+    width, height = fig.get_size_inches()
+    if min(box.x0, box.y0, width - box.x1, height - box.y1) < -0.015:
+        raise ValueError(f"{name}: content outside {width} × {height} in: {box.bounds}")
+    fig.savefig(out / f"{name}.pdf")
+    fig.savefig(out / f"{name}.png", dpi=300)
     plt.close(fig)

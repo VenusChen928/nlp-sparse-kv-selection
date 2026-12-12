@@ -60,6 +60,8 @@ def main():
             book.reference(f"QA-1 filler pool / {pool} / {endpoint}",value,50,DEV,REPLAY,QA_CERTIFICATES,"eligible positions")
     check(book)
     book.finish()
+    from paper_ledger import extend
+    extend(book.out)
     print(f"Bound {write_claims(book.out)} factual claims to the verified ledger.", flush=True)
     print(f"Verified {len(book.numbers)} ledger entries across displays and reference lookups.",flush=True)
 

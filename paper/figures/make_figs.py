@@ -1,12 +1,6 @@
-"""Paper figures (NeurIPS layout) drawn from the repository's ledger-bound CSVs.
-
-Usage: python make_figs.py --repo /path/to/nlp-sparse-kv-selection --out out/
-Each figure is one function. Nothing here computes a new result: every plotted value
-is read from report/data or results/, which carry the numbers.csv ledger bindings.
-"""
+"""Render final-size paper exhibits and export the exact inputs consumed by each artist."""
 import argparse
 import csv
-from math import sqrt
 from pathlib import Path
 
 import matplotlib.pyplot as plt
@@ -17,261 +11,246 @@ from matplotlib.patches import Patch
 import style
 from style import C, ERR
 
-
-# ---------------------------------------------------------------- helpers ----
-def rows(path):
-    with open(path, newline="") as f:
-        return list(csv.DictReader(f))
-
-
-def wilson(score, n, z=1.96):
-    """95% Wilson interval for a binary task scored 0-100; returns (lo, hi) in points."""
-    p = score / 100
-    k = 1 + z * z / n
-    c = (p + z * z / (2 * n)) / k
-    h = z * sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / k
-    return 100 * max(c - h, 0), 100 * min(c + h, 1)
+TASKS=["single-3","multikey-2","multikey-3","multivalue","qa_1","cwe"]
+METHODS=["FullKV","Random KV Drop","StreamingLLM postprefill","SnapKV","Quest p8","Quest p16"]
+NATIVE_COLORS=[C[k] for k in ("fullkv","random","fullkv","snap","quest","quest_alt")]
+NATIVE_MARKERS=["o","s","^","D","o","s"]
 
 
-def err_from(score, n):
-    lo, hi = wilson(score, n)
-    return [[score - lo], [hi - score]]
+class Values:
+    def __init__(self,root,out,figure):
+        self.name="fig_"+figure
+        self.out=out
+        with (root/"results/paper/figure-values.csv").open() as f:
+            self.rows={(r["panel"],r["row"],r["series"],r["role"]):r for r in csv.DictReader(f) if r["figure"]==figure}
+        self.used={}
+
+    def get(self,panel,row,series,role="value"):
+        key=(panel,row,series,role)
+        r=self.rows[key]
+        self.used[key]=r
+        return float(r["value"])
+
+    def interval(self,*key):
+        return [self.get(*key,role=s) for s in ("value","low","high")]
+
+    def save(self,fig=None):
+        assert self.rows and self.used.keys()==self.rows.keys(),self.rows.keys()-self.used.keys()
+        self.out.mkdir(parents=True,exist_ok=True)
+        rows=list(self.used.values())
+        with (self.out/(self.name+".values.csv")).open("w",newline="") as f:
+            w=csv.DictWriter(f,rows[0].keys(),lineterminator="\n")
+            w.writeheader()
+            w.writerows(rows)
+        if fig is not None:
+            style.save(fig,self.out,self.name)
 
 
-def fig_data(repo, asset):
-    return [r for r in rows(repo / "report/data/figure-data.csv") if r["asset"] == asset]
+def handle(label,col,marker="o",hollow=False):
+    return Line2D([],[],marker=marker,ls="",ms=4,mec=col,mfc="white" if hollow else col,label=label)
 
 
-def two_line_labels(ax, ys, mains, subs, x=-0.015):
-    """Black main label over a grey sub-label, right-aligned left of the axes."""
-    ax.set_yticks([])
-    for y, m, s in zip(ys, mains, subs):
-        ax.text(x, y + 0.13, m, transform=ax.get_yaxis_transform(), ha="right", va="center")
-        ax.text(x, y - 0.20, s, transform=ax.get_yaxis_transform(), ha="right", va="center",
-                color="#6B6B6B", fontsize=style.BASE - 0.5)
+def point(ax,at,interval,col,marker="o",hollow=False,vertical=False,ms=3.4):
+    v,lo,hi=interval
+    # Degenerate bootstrap intervals can miss a rounded official point by machine epsilon.
+    if vertical:
+        ax.vlines(at,lo,hi,color=col,lw=.8)
+        ax.plot(at,v,marker=marker,mec=col,mfc="white" if hollow else col,ms=ms,clip_on=False)
+    else:
+        ax.hlines(at,lo,hi,color=col,lw=.85)
+        ax.plot(v,at,marker=marker,mec=col,mfc="white" if hollow else col,ms=ms,clip_on=False)
 
 
-def hbar_ladder(ax, items, n=50):
-    """Horizontal accuracy bars with Wilson CIs; optional confirmation diamond and prefix marker."""
-    yy = np.arange(len(items))[::-1]
-    for yi, it in zip(yy, items):
-        ax.barh(yi, it["s"], 0.62, color=it["c"], hatch=it.get("h"), edgecolor=it.get("ec", it["c"]),
-                lw=0.6, zorder=2)
-        ax.errorbar(it["s"], yi, xerr=err_from(it["s"], n), fmt="none", ecolor="black", elinewidth=0.7, zorder=3)
-        if "conf" in it:
-            ax.errorbar(it["conf"], yi, xerr=err_from(it["conf"], 150), fmt="D", ms=3.0, mfc="white",
-                        mec="black", ecolor="#444444", elinewidth=0.6, capsize=1.2, zorder=4)
-        if "mark" in it:
-            ax.plot(it["mark"], yi + 0.42, marker="v", ms=3.6, color="black", zorder=4, clip_on=False)
-    ax.set_yticks(yy, [it["l"] for it in items])
-    ax.tick_params(axis="y", length=0)
-    ax.set_xlim(0, 100)
-    ax.set_xticks([0, 25, 50, 75, 100])
+def axis(ax,y,labels,xlabel,accuracy=False):
+    ax.set_yticks(y,labels)
+    ax.tick_params(axis="y",length=0)
+    ax.set_xlabel(xlabel)
+    if accuracy:
+        ax.set_xlim(0,100)
+        ax.set_xticks([0,50,100])
     style.xgrid(ax)
 
 
-# ------------------------------------------------- Figure: primary effects ----
-def primary_effects(repo, out):
-    """Five registered paired tests, development vs confirmation, with 95% bootstrap CIs."""
-    t = {r["Contrast"].split()[0]: r for r in rows(repo / "report/data/T-primary.csv")}
-    spec = [  # key in T-primary, main label, sub-label (task · element)
-        ("E1a", "SnapKV: true − blind question", "multikey-2 · RQ1 signal"),
-        ("E1b", "SnapKV: true − mismatched question", "multikey-2 · RQ1 signal"),
-        ("E2", "Quest: per-step − frozen selection", "multivalue · RQ2 timing"),
-        ("E3", "Quest: 8- vs. 16-token pages", "multikey-3 · RQ2 unit"),
-        ("E5*", "SnapKV: gold − random replacement", "multikey-3 · RQ3 evidence"),
-    ]
-    fig, ax = plt.subplots(figsize=(style.TEXT_WIDTH * 0.74, 2.15))
-    y = np.arange(len(spec))[::-1]
-    for yi, (key, _, _) in zip(y, spec):
-        r = t[key]
-        for split, dy, mk, face in (("D", 0.16, "o", "white"), ("C", -0.16, "s", "black")):
-            d, lo, hi = (float(r[f"{split} {k}"]) for k in ("Δ", "Low", "High"))
-            ax.errorbar(d, yi + dy, xerr=[[d - lo], [hi - d]], fmt=mk, ms=3.4,
-                        mfc=face, mec="black", ecolor="black", elinewidth=0.8, zorder=3)
-        ax.text(1.02, yi, f"{r['C W']}/{r['C L']}/{r['C T']}", transform=ax.get_yaxis_transform(),
-                va="center", ha="left")
-    two_line_labels(ax, y, [s[1] for s in spec], [s[2] for s in spec])
-    ax.text(1.02, len(spec) - 0.5, "W/L/T (conf.)", transform=ax.get_yaxis_transform(),
-            ha="left", va="bottom", color="#6B6B6B", fontsize=style.BASE - 0.5)
-    ax.axvline(0, color="#999999", lw=0.6, zorder=1)
-    ax.set_xlim(-2, 82)
-    ax.set_ylim(-0.6, len(spec) - 0.4)
-    ax.set_xlabel("Paired difference (RULER points)")
-    style.xgrid(ax)
-    ax.legend(handles=[
-        Line2D([], [], marker="o", ls="", mfc="white", mec="black", ms=3.4, label="Development, $n{=}50$"),
-        Line2D([], [], marker="s", ls="", mfc="black", mec="black", ms=3.4, label="Confirmation, $n{=}150$")],
-        loc="lower left", bbox_to_anchor=(0.0, 1.0), ncol=2, borderaxespad=0.2)
-    style.save(fig, out, "fig_primary_effects")
+def tag(ax,s):
+    ax.text(0,1.04,"("+s+")",transform=ax.transAxes,ha="left",va="bottom",weight="bold",fontsize=8)
 
 
-# ------------------------------------------------------------ Figure: RQ1 ----
-def rq1(repo, out):
-    f2 = fig_data(repo, "F2")
-    score = {(r["category"], r["series"]): float(r["value"]) for r in f2 if r["panel"] == "Multikey-2 score"}
-    comp = {(r["category"], r["series"]): int(float(r["value"])) for r in f2 if r["panel"] == "Error composition"}
-    paired = {(r["task"], r["purpose"]): r for r in rows(repo / "results/matched_development/paired.csv")
-              if r["experiment"] == "E1"}
-    prim = {r["Contrast"].split()[0]: r for r in rows(repo / "report/data/T-primary.csv")}
-
-    fig = plt.figure(figsize=(style.TEXT_WIDTH, 1.75))
-    gs = fig.add_gridspec(1, 3, width_ratios=[0.95, 0.9, 1.25], wspace=1.0)
-    arms = ["Correct", "Blind", "Mismatched"]
-
-    # (a) multikey-2 accuracy by scoring question; dev solid, conf hollow; 95% Wilson CI
-    ax = fig.add_subplot(gs[0])
-    for i, arm in enumerate(arms):
-        col = C["snap"] if arm == "Correct" else C["snap_alt"]
-        for split, n, dx, filled in (("Dev", 50, -0.19, True), ("Conf", 150, 0.19, False)):
-            s = score[(arm, split)]
-            ax.bar(i + dx, s, 0.36, color=col if filled else "white", edgecolor=col, lw=0.9, zorder=2)
-            ax.errorbar(i + dx, s, yerr=err_from(s, n), fmt="none", ecolor="black", elinewidth=0.7, zorder=3)
-    ax.set_xticks(range(3), ["True", "Blind", "Mism."], fontsize=style.BASE - 0.5)
-    ax.set_ylim(0, 50)
-    ax.set_ylabel("Accuracy (%)")
-    ax.legend(handles=[Patch(fc=C["snap"], ec=C["snap"], label="Dev"),
-                       Patch(fc="white", ec=C["snap"], label="Conf")], loc="upper right", bbox_to_anchor=(1.04, 1.04))
-    style.panel_label(ax, "a", x=-0.32)
-
-    # (b) true − blind paired difference by task; 95% paired bootstrap CI
-    ax = fig.add_subplot(gs[1])
-    def dev(task, purpose):
-        r = paired[(task, purpose)]
-        return [float(r[k]) for k in ("delta_points", "ci95_low", "ci95_high")]
-    pts = [("multikey-2", "conf", [float(prim["E1a"][k]) for k in ("C Δ", "C Low", "C High")], True),
-           ("multikey-2", "dev", dev("niah_multikey_2", "primary"), False),
-           ("QA-1", "dev", dev("qa_1", "transfer"), False),
-           ("CWE", "dev", dev("cwe", "contrast"), False)]
-    yy = np.arange(len(pts))[::-1]
-    for yi, (_, _, (d, lo, hi), conf) in zip(yy, pts):
-        ax.errorbar(d, yi, xerr=[[d - lo], [hi - d]], fmt="s" if conf else "o", ms=3.4,
-                    mfc="black" if conf else "white", mec="black", ecolor="black", elinewidth=0.8, zorder=3)
-    ax.axvline(0, color="#999999", lw=0.6)
-    ax.set_yticks(yy, [f"{t} ({s})" for t, s, _, _ in pts])
-    ax.tick_params(axis="y", length=0)
-    ax.set_xlim(-2, 42)
-    ax.set_ylim(-0.6, len(pts) - 0.4)
-    ax.set_xlabel("True − blind (points)")
-    style.xgrid(ax)
-    style.panel_label(ax, "b", x=-0.95)
-
-    # (c) content of wrong answers, confirmation (n=150 per arm)
-    ax = fig.add_subplot(gs[2])
-    cats = [("Assigned donor", "Mismatched key's value", ERR["distractor"]),
-            ("Other needle", "Other needle's value", "#F4C08A"),
-            ("Absent number", "Number absent from input", ERR["absent"]),
-            ("No full number", "No complete number", ERR["nofull"])]
-    yy = np.arange(3)[::-1]
-    for yi, arm in zip(yy, arms):
-        left = 0
-        for key, _, col in cats:
-            v = comp[(f"Conf {arm}", key)]
-            ax.barh(yi, v, left=left, height=0.62, color=col, edgecolor="white", lw=0.4, zorder=2)
-            left += v
-    ax.set_yticks(yy, ["True", "Blind", "Mismatched"])
-    ax.tick_params(axis="y", length=0)
-    ax.set_xlim(0, 150)
-    ax.set_xticks([0, 50, 100, 150])
-    ax.set_xlabel("Wrong answers (conf., of 150)")
-    style.xgrid(ax)
-    ax.legend(handles=[Patch(color=c, label=l) for _, l, c in cats], loc="upper left",
-              bbox_to_anchor=(1.01, 1.0), ncol=1, borderaxespad=0, fontsize=style.BASE - 0.5)
-    style.panel_label(ax, "c", x=-0.33)
-    style.save(fig, out, "fig_rq1_signal")
+def design(v):
+    quota=v.get("quota","Replay prompt quota","positions")
+    reserve=v.get("quota","Replay generated reserve","positions")
+    v.save()
+    (v.out/"design-quota.tex").write_text(r"\def\PromptQuota{"+f"{quota:,.0f}"+r"}\def\GeneratedReserve{"+f"{reserve:.0f}"+"}\n")
 
 
-# ------------------------------------------------------------ Figure: RQ3 ----
-def rq3(repo, out):
-    rq = {r["Task"]: r for r in rows(repo / "report/data/T-RQ3.csv")}
-    e5 = {(r["Evicted ranks"].split()[0], r["Split"]): r for r in rows(repo / "report/data/A-E5-versions.csv")}
-    allvis = {r["task"]: float(r["official_score"]) for r in rows(repo / "results/matched_development/arms.csv")
-              if r["arm"] == "all_visible"}
-    inplace = [r for r in rows(repo / "results/gold_evidence/paired-audit/paired-counts.csv")
-               if r["task"] == "qa_1" and r["length"] == "131072" and r["method"] == "gold_inplace_mask"][0]
-    errs = {(r["category"], r["series"]): int(float(r["value"])) for r in fig_data(repo, "F5")
-            if r["panel"] == "multikey-3 errors"}
-    conf_err = {r["category"]: int(r["count"]) for r in
-                rows(repo / "results/gold_evidence/correction/diagnostics/error-counts.csv")
-                if r["split"] == "RULER_fixed150_confirmation" and r["task"] == "niah_multikey_3" and r["arm"] == "snap_gold"}
-
-    fig = plt.figure(figsize=(style.TEXT_WIDTH, 3.05))
-    gs = fig.add_gridspec(2, 2, height_ratios=[1.55, 1.0], hspace=0.62, wspace=0.95)
-    m, q = rq["multikey-3"], rq["qa_1"]
-    cor_d, cor_c = e5[("Corrected", "development")], e5[("Corrected", "confirmation")]
-
-    # (a) multikey-3
-    ax = fig.add_subplot(gs[0, 0])
-    hbar_ladder(ax, [
-        {"l": "SnapKV", "s": float(m["Original"]), "c": C["snap"]},
-        {"l": "+ random tokens", "s": float(cor_d["Random"]), "c": C["random"], "conf": float(cor_c["Random"])},
-        {"l": "+ gold value", "s": float(cor_d["Gold"]), "c": C["gold"], "conf": float(cor_c["Gold"])},
-        {"l": "+ gold sentence", "s": float(m["Snap + Gold (corrected)"]), "c": C["gold"]},
-        {"l": "Gold only", "s": float(m["Gold only"]), "c": "white", "ec": C["gold_ctx"], "h": "/////"},
-        {"l": "Gold + random context", "s": float(m["Gold + Random"]), "c": C["gold_ctx"]},
-    ])
-    ax.set_xlabel("Accuracy (%), multikey-3")
-    style.panel_label(ax, "a", x=-0.62)
-
-    # (b) QA-1
-    ax = fig.add_subplot(gs[0, 1])
-    hbar_ladder(ax, [
-        {"l": "FullKV (all visible)", "s": allvis["qa_1"], "c": C["fullkv"]},
-        {"l": "SnapKV", "s": float(q["Original"]), "c": C["snap"]},
-        {"l": "+ gold document", "s": float(q["Snap + Gold (corrected)"]), "c": C["gold"]},
-        {"l": "Gold only", "s": float(q["Gold only"]), "c": "white", "ec": C["gold_ctx"], "h": "/////"},
-        {"l": "Gold + random context", "s": float(q["Gold + Random"]), "c": C["gold_ctx"]},
-        {"l": "Annotated mask (oracle)", "s": float(inplace["mean_score"]), "c": "white", "ec": C["oracle"], "h": "....."},
-    ])
-    ax.set_xlabel("Accuracy (%), QA-1")
-    style.panel_label(ax, "b", x=-0.95)
-
-    # (c) form of wrong answers when the gold unit is visible in every head (multikey-3)
-    ax = fig.add_subplot(gs[1, 0])
-    keys = ("Repetition", "True prefix", "Other")
-    groups = [("+ gold value (conf.)", {"Repetition": conf_err.get("repeated output", 0),
-                                        "True prefix": conf_err.get("true value prefix", 0),
-                                        "Other": conf_err.get("other", 0)}),
-              ("+ gold sentence", {k: errs[("Snap + Gold (corrected)", k)] for k in keys}),
-              ("Gold only", {k: errs[("Gold only", k)] for k in keys}),
-              ("Gold + random context", {k: errs[("Gold + Random", k)] for k in keys})]
-    cols = {"Repetition": ERR["repetition"], "True prefix": ERR["prefix"], "Other": ERR["other"]}
-    yy = np.arange(len(groups))[::-1]
-    for yi, (_, d) in zip(yy, groups):
-        total, left = sum(d.values()), 0
-        for k in keys:
-            ax.barh(yi, 100 * d[k] / total, left=left, height=0.62, color=cols[k], edgecolor="white", lw=0.4, zorder=2)
-            left += 100 * d[k] / total
-        ax.text(1.02, yi, f"{total}", transform=ax.get_yaxis_transform(), va="center")
-    ax.text(1.02, len(groups) - 0.45, "errors", transform=ax.get_yaxis_transform(), va="bottom",
-            color="#6B6B6B", fontsize=style.BASE - 0.5)
-    ax.set_yticks(yy, [g[0] for g in groups])
-    ax.tick_params(axis="y", length=0)
-    ax.set_xlim(0, 100)
-    ax.set_xticks([0, 50, 100])
-    ax.set_xlabel("Share of wrong answers (%), multikey-3")
-    style.xgrid(ax)
-    style.panel_label(ax, "c", x=-0.62)
-
-    # shared legend in the free lower-right cell
-    lax = fig.add_subplot(gs[1, 1]); lax.axis("off")
-    lax.legend(handles=[
-        Patch(fc=C["gold"], label="Gold inside SnapKV's selection"),
-        Patch(fc="white", ec=C["gold_ctx"], hatch="/////", label="Gold only (no other context)"),
-        Patch(fc=C["gold_ctx"], label="Gold + random context, same width"),
-        Line2D([], [], marker="D", ls="", mfc="white", mec="black", ms=3.0, label="Confirmation, $n{=}150$"),
-        *[Patch(color=c, label=f"Error: {k.lower()}") for k, c in cols.items()]],
-        loc="center left", bbox_to_anchor=(-0.55, 0.45), ncol=2, fontsize=style.BASE - 0.5,
-        columnspacing=0.8, handletextpad=0.4, labelspacing=0.45)
-    style.save(fig, out, "fig_rq3_evidence")
+def native(v):
+    fig,(a,b)=plt.subplots(1,2,figsize=(style.TEXT_WIDTH,3.65))
+    fig.subplots_adjust(left=.09,right=.975,top=.93,bottom=.27,wspace=.77)
+    for method,color,mk in zip(METHODS,NATIVE_COLORS,NATIVE_MARKERS):
+        vals=[]
+        for i,length in enumerate(["4K","8K","16K","32K","64K","128K"]):
+            ci=v.interval("macro",length,method)
+            vals.append(ci[0])
+            point(a,i,ci,color,mk,vertical=True,ms=2.7)
+        a.plot(range(6),vals,color=color,lw=.8,ls="--" if method.startswith("Streaming") else "-")
+    a.set(ylim=(0,100),ylabel="Macro-average score (%)",xlabel="Context length",xticks=range(6),xticklabels=["4K","8K","16K","32K","64K","128K"])
+    a.tick_params(axis="x",labelrotation=36)
+    for yi,t in enumerate(TASKS[::-1]):
+        for j,(method,col,mk) in enumerate(zip(METHODS,NATIVE_COLORS,NATIVE_MARKERS)):
+            point(b,yi+(.32-.128*j),v.interval("tasks",t,method),col,mk,ms=2.8)
+    axis(b,range(6),["CWE","QA-1","multivalue","multikey-3","multikey-2","single-3"],"128K score (%)",True)
+    tag(a,"a"); tag(b,"b")
+    fig.legend(handles=[handle(m.replace(" postprefill",""),c,k) for m,c,k in zip(METHODS,NATIVE_COLORS,NATIVE_MARKERS)],
+               loc="lower center",ncol=3)
+    v.save(fig)
 
 
-if __name__ == "__main__":
-    p = argparse.ArgumentParser()
-    p.add_argument("--repo", type=Path, required=True)
-    p.add_argument("--out", type=Path, required=True)
-    a = p.parse_args()
+def primary_effects(v):
+    fig,ax=plt.subplots(figsize=(style.TEXT_WIDTH,2.12))
+    fig.subplots_adjust(left=.37,right=.84,bottom=.21,top=.82)
+    keys=["E1a","E1b","E2","E3","E5*"]
+    labels=["True − blind question","True − mismatched question","Per-step − frozen selection","8- vs 16-token pages","Gold − random replacement"]
+    for i,k in enumerate(keys[::-1]):
+        for split,dy,mk in (("D",.15,"o"),("C",-.15,"s")):
+            point(ax,i+dy,v.interval("effect",k,split),"black",mk,split=="D")
+        counts=[int(v.get("counts",k,c)) for c in ("W","L","T")]
+        ax.text(1.04,i,"/".join(map(str,counts)),transform=ax.get_yaxis_transform(),va="center")
+    ax.text(1.04,1.03,"W/L/T",transform=ax.transAxes)
+    ax.axvline(0,color="#999",lw=.6)
+    axis(ax,range(5),[f"{k}   {l}" for k,l in zip(keys,labels)][::-1],"Paired difference (RULER points)")
+    fig.legend(handles=[handle("Development","black",hollow=True),handle("Confirmation","black","s")],
+               loc="upper center",ncol=2)
+    v.save(fig)
+
+
+def rq1_signal(v):
+    fig,(a,b,c)=plt.subplots(1,3,figsize=(style.TEXT_WIDTH,2.18),gridspec_kw={"width_ratios":[1,.95,1.12]})
+    fig.subplots_adjust(left=.095,right=.975,top=.88,bottom=.36,wspace=.99)
+    arms=["Correct","Blind","Mismatched"]
+    for i,arm in enumerate(arms):
+        col=C["snap" if i==0 else "snap_alt"]
+        for split,dx in (("Dev",-.19),("Conf",.19)):
+            value,lo,hi=v.interval("score",arm,split)
+            a.bar(i+dx,value,.35,color=col if split=="Dev" else "white",edgecolor=col)
+            a.errorbar(i+dx,value,yerr=[[max(0,value-lo)],[max(0,hi-value)]],fmt="none",ecolor="black",lw=.7)
+    a.set(xticks=range(3),xticklabels=["True","Blind","Mism."],ylim=(0,100),ylabel="Accuracy (%)")
+    a.legend(handles=[Patch(fc=C["snap"],label="Dev"),Patch(fc="white",ec=C["snap"],label="Conf")],loc="upper right",borderpad=.1,handlelength=.7)
+    keys=[("cwe","Dev"),("qa_1","Dev"),("niah_multikey_2","Dev"),("niah_multikey_2","Conf")]
+    for i,(t,s) in enumerate(keys):
+        point(b,i,v.interval("effects",t,s),"black","s" if s=="Conf" else "o",s=="Dev")
+    axis(b,range(4),["CWE","QA-1","MK-2 dev","MK-2 conf"],"True − blind (points)")
+    cats=["Assigned donor","Other needle","Absent number","No full number"]
+    cols=[ERR["distractor"],ERR["other_needle"],ERR["absent"],ERR["nofull"]]
+    for i,k in enumerate(arms[::-1]):
+        left=0
+        for cat,col in zip(cats,cols):
+            n=v.get("errors",k,cat)
+            c.barh(i,n,left=left,height=.6,color=col,edgecolor="white",lw=.4)
+            left+=n
+    c.set_xlim(0,150)
+    axis(c,range(3),["Mism.","Blind","True"],"Wrong answers")
+    for ax,l in zip((a,b,c),"abc"): tag(ax,l)
+    fig.legend(handles=[Patch(fc=col,label=lab) for col,lab in zip(cols,["Assigned donor’s value","Other needle’s value","Absent number","No complete number"])],
+               ncol=2,loc="lower center")
+    v.save(fig)
+
+
+def rq2_timing(v):
+    fig=plt.figure(figsize=(style.TEXT_WIDTH,3.10))
+    g=fig.add_gridspec(2,2,left=.14,right=.98,bottom=.15,top=.85,wspace=.96,hspace=.86,width_ratios=[1.08,1])
+    a,b,c=fig.add_subplot(g[:,0]),fig.add_subplot(g[0,1]),fig.add_subplot(g[1,1])
+    tasks=TASKS[:5]
+    specs=[("Snap Correct","SnapKV",C["snap"],"o"),("Quest frozen","Frozen",C["quest_alt"],"s"),
+           ("Quest dynamic","Per-step",C["quest"],"o"),("Snap dense","SnapKV + dense 0–1",C["snap"],"o")]
+    for yi,t in enumerate(tasks[::-1]):
+        for j,(key,_,col,mk) in enumerate(specs):
+            if key=="Snap dense" and t not in tasks[:2]: continue
+            point(a,yi+.31-j*.19,v.interval("score",t,key),col,mk,key=="Snap dense")
+    axis(a,range(5),["QA-1","multivalue","multikey-3","multikey-2","single-3"],"Development score (%)",True)
+    names=["Frozen · missed","Frozen · both emitted","Per-step"]
+    for i,k in enumerate(names):
+        point(b,i,v.interval("emission",k,"IQR"),C["quest" if i==2 else "quest_alt"])
+    axis(b,range(3),[f"{s} ({int(v.get('emission',k,'IQR','n'))})" for s,k in zip(["Missed","Both","Per-step"],names)],"Visible at emission (%)")
+    for i,(arm,label,col,mk) in enumerate(specs[:3]):
+        for j,clock in enumerate(("First","Across")):
+            point(c,j+.19*(1-i),v.interval("visibility",arm,clock),col,mk)
+    axis(c,[0,1],["First","Across"],"Complete target (%)")
+    for ax,l in zip((a,b,c),"abc"): tag(ax,l)
+    fig.legend(handles=[handle(label,col,mk,key=="Snap dense") for key,label,col,mk in specs],loc="upper center",ncol=4)
+    v.save(fig)
+
+
+def rq2_unit(v):
+    fig,(a,b)=plt.subplots(2,1,figsize=(style.HALF_WIDTH,3.65))
+    fig.subplots_adjust(left=.33,right=.965,top=.87,bottom=.15,hspace=.87)
+    cells=["single-3 / dev","multikey-3 / conf","multikey-3 / dev"]
+    for i,cell in enumerate(cells):
+        for j,page in enumerate(("p8","p16")):
+            point(a,i+.13-.26*j,v.interval("score",cell,page),C["quest" if j==0 else "quest_alt"],
+                  "D" if cell.endswith("conf") else "o",cell.endswith("conf"))
+    axis(a,range(3),["Single-3 dev","MK-3 conf","MK-3 dev"],"Accuracy (%)",True)
+    for i,clock in enumerate(("Across","First")):
+        for j,page in enumerate(("p8","p16")):
+            for k,split in enumerate(("dev","conf")):
+                point(b,i+.30-.39*j-.15*k,v.interval(clock,"multikey-3 / "+split,page),
+                      C["quest" if j==0 else "quest_alt"],"D" if k else "o",bool(k))
+    axis(b,range(2),["Across","First"],"Visible distractor slots (%)")
+    b.text(1,-.54,"Single-3: no labeled distractors",transform=b.transAxes,ha="right",fontsize=7.5)
+    fig.legend(handles=[handle("8-token pages",C["quest"]),handle("16-token pages",C["quest_alt"])],loc="upper center",ncol=2)
+    tag(a,"a"); tag(b,"b")
+    v.save(fig)
+
+
+def rq3_evidence(v):
+    fig=plt.figure(figsize=(style.TEXT_WIDTH,4.35))
+    g=fig.add_gridspec(2,2,left=.226,right=.978,top=.94,bottom=.19,wspace=1.24,hspace=.75,height_ratios=[1.42,1])
+    a,b,c=fig.add_subplot(g[0,0]),fig.add_subplot(g[0,1]),fig.add_subplot(g[1,0])
+    sub=g[1,1].subgridspec(2,1,hspace=1.58)
+    d,e=fig.add_subplot(sub[0]),fig.add_subplot(sub[1])
+    for ax,t in ((a,"multikey-3"),(b,"qa_1")):
+        mk=t=="multikey-3"
+        rows=([("Original","SnapKV","snap"),("Random development","+ random tokens","random"),("Gold development","+ gold value","gold")] if mk
+              else [("FullKV","FullKV","fullkv"),("Original","SnapKV","snap")])
+        rows+=[("Snap + Gold (corrected)","+ gold "+("sentence" if mk else "document"),"gold"),("Gold only","Gold only","gold_ctx"),
+               ("Gold + Random","Gold + random context","gold_ctx")]
+        if not mk: rows.append(("Oracle","In-place oracle","oracle"))
+        for yi,(k,label,color) in enumerate(rows[::-1]):
+            col=C[color]
+            ci=v.interval("score",t,k)
+            hatch="////" if k=="Gold only" else ".." if k=="Oracle" else None
+            ax.barh(yi,ci[0],.57,color="white" if hatch else col,edgecolor=col,lw=.6,hatch=hatch)
+            point(ax,yi,ci,"black",ms=1.3)
+            if k.endswith(" development"):
+                point(ax,yi+.16,v.interval("score",t,k.replace("development","confirmation")),"black","D",True)
+            if k=="Snap + Gold (corrected)":
+                point(ax,yi+.38,v.interval("score",t,"Snap + Gold + prefix"),"black","v",ms=3)
+        axis(ax,range(len(rows)),[r[1] for r in rows[::-1]],"Accuracy (%), "+("MK-3" if mk else "QA-1"),True)
+    labels=["+ gold value (conf.)","+ gold sentence","Gold only","Gold + random context"]
+    arms=["Gold value (conf.)","Snap + Gold (corrected)","Gold only","Gold + Random"]
+    cats=["Repetition","True prefix","Other"]
+    for i,k in enumerate(arms[::-1]):
+        left=0
+        for cat,col in zip(cats,[ERR["repetition"],ERR["prefix"],ERR["other"]]):
+            n=v.get("errors",k,cat)
+            c.barh(i,n,left=left,height=.55,color=col,edgecolor="white",lw=.4)
+            left+=n
+    axis(c,range(4),labels[::-1],"Wrong answers")
+    for ax,measure,label in ((d,"distractor_fraction","Distractor fraction (Δ)"),(e,"complete_sentences","Complete sentences / head (Δ)")):
+        point(ax,0,v.interval("composition",measure,"paired"),C["gold"])
+        ax.set(yticks=[],xlabel=label)
+        ax.locator_params(axis="x",nbins=3)
+        style.xgrid(ax)
+    for ax,l in zip((a,b,c,d),"abcd"): tag(ax,l)
+    fig.legend(handles=[handle("Confirmation","black","D",True),handle("Restored prefix","black","v"),
+               *[Patch(fc=ERR[k],label=l) for k,l in zip(("repetition","prefix","other"),cats)]],
+               loc="lower center",ncol=3)
+    v.save(fig)
+
+
+if __name__=="__main__":
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--repo",required=True,type=Path)
+    parser.add_argument("--out",required=True,type=Path)
+    a=parser.parse_args()
     style.setup()
-    for f in (primary_effects, rq1, rq3):
-        f(a.repo, a.out)
-        print("wrote", f.__name__)
+    for function in (design,native,rq1_signal,rq2_timing,rq2_unit,rq3_evidence,primary_effects):
+        function(Values(a.repo,a.out,function.__name__))
