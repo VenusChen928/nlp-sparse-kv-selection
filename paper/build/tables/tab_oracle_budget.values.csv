@@ -1,0 +1,37 @@
+id,value,meaning
+M01619,65536,qa_1 | Length
+M01620,50,qa_1 | n
+M01621,189.0,qa_1 | Median tokens
+M01622,478,qa_1 | Max tokens
+M01623,0,"qa_1 | Above 1,920"
+M01624,0,qa_1 | Max excess
+M01625,131072,qa_1 | Length
+M01626,50,qa_1 | n
+M01627,189.0,qa_1 | Median tokens
+M01628,478,qa_1 | Max tokens
+M01629,0,"qa_1 | Above 1,920"
+M01630,0,qa_1 | Max excess
+M01631,65536,qa_2 | Length
+M01632,50,qa_2 | n
+M01633,313.0,qa_2 | Median tokens
+M01634,732,qa_2 | Max tokens
+M01635,0,"qa_2 | Above 1,920"
+M01636,0,qa_2 | Max excess
+M01637,131072,qa_2 | Length
+M01638,50,qa_2 | n
+M01639,314.0,qa_2 | Median tokens
+M01640,733,qa_2 | Max tokens
+M01641,0,"qa_2 | Above 1,920"
+M01642,0,qa_2 | Max excess
+M01643,65536,cwe | Length
+M01644,50,cwe | n
+M01645,1953.0,cwe | Median tokens
+M01646,2135,cwe | Max tokens
+M01647,35,"cwe | Above 1,920"
+M01648,215,cwe | Max excess
+M01649,131072,cwe | Length
+M01650,50,cwe | n
+M01651,2082.0,cwe | Median tokens
+M01652,2258,cwe | Max tokens
+M01653,50,"cwe | Above 1,920"
+M01654,338,cwe | Max excess

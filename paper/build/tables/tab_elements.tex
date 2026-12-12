@@ -1,0 +1,47 @@
+\begin{table}[htbp]\centering
+\begingroup\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.08}
+% TODO authors — Native access after dense prefill. Identify timing, selection unit, cache fate and dense decoding layers.
+\caption{\textit{TODO authors}}\label{tab:elements}
+\begin{tabularx}{\linewidth}{@{}lXXXXX@{}}
+\toprule
+Method & Scoring signal & Selection timing & Selection unit & Unselected KV & Dense layers \\
+\midrule
+% FullKV — Scoring signal — src/native/RULER/pred_pipeline/inference.py:run_fullkv_case
+% FullKV — Selection timing — src/native/RULER/pred_pipeline/inference.py:run_fullkv_case
+% FullKV — Selection unit — src/native/RULER/pred_pipeline/inference.py:run_fullkv_case
+% FullKV — Unselected KV — src/native/RULER/pred_pipeline/inference.py:run_fullkv_case
+% FullKV — Dense layers — src/native/RULER/pred_pipeline/inference.py:run_fullkv_case
+FullKV & All positions & Every step & All tokens & Retained & All \\
+% Random KV Drop — Scoring signal — src/native/kvdrop/fixed2048/run_ruler.py:exact_random_window_keep_mask
+% Random KV Drop — Selection timing — src/native/kvdrop/common/kvdrop_utils.py:run_kv_drop_generation_case
+% Random KV Drop — Selection unit — src/native/kvdrop/fixed2048/run_ruler.py:exact_random_window_keep_mask
+% Random KV Drop — Unselected KV — src/native/kvdrop/common/kvdrop_utils.py:prune_past_key_values
+% Random KV Drop — Dense layers — src/native/kvdrop/common/kvdrop_utils.py:prune_past_key_values
+Random KV Drop & Seeded random windows & After prefill & Shared window mask & Evicted & None \\
+% StreamingLLM — Scoring signal — src/native/streamingLLM/common/cache_policy.py:start_recent_indices
+% StreamingLLM — Selection timing — src/native/streamingLLM/common/generation.py:run_streaming_case
+% StreamingLLM — Selection unit — src/native/streamingLLM/common/cache_policy.py:start_recent_indices
+% StreamingLLM — Unselected KV — src/native/streamingLLM/common/cache_policy.py:compact_start_recent_cache
+% StreamingLLM — Dense layers — src/native/streamingLLM/common/cache_policy.py:compact_start_recent_cache
+StreamingLLM & Sink and recency & After prefill and during decode & Token position & Evicted & None \\
+% SnapKV — Scoring signal — src/native/snapkv/common/policy.py:snapkv_attention_votes, pooled_votes
+% SnapKV — Selection timing — src/native/snapkv/common/qwen3_snapkv.py:_compress_prefill_cache
+% SnapKV — Selection unit — src/native/snapkv/common/policy.py:select_snapkv_indices
+% SnapKV — Unselected KV — src/native/snapkv/common/policy.py:compress_prompt_kv
+% SnapKV — Dense layers — src/native/snapkv/common/qwen3_snapkv.py:enable_qwen3_snapkv_attention
+SnapKV & Pooled final-query attention & After prefill & Token per head & Evicted & None \\
+% Quest — Scoring signal — src/native/quest/common/metadata.py:grouped_quest_page_scores
+% Quest — Selection timing — src/native/quest/common/qwen3_quest.py:_quest_qwen3_forward
+% Quest — Selection unit — src/native/quest/common/metadata.py:select_quest_pages
+% Quest — Unselected KV — src/native/quest/common/qwen3_quest.py:_metadata_gather_attention
+% Quest — Dense layers — src/native/quest/common/qwen3_quest.py:enable_qwen3_quest_attention
+Quest & Query and page extrema & Every step & Page per head & Retained & First two \\
+\midrule \multicolumn{6}{@{}l}{\textit{Additional methods}} \\
+H2O & \todo{verify} & \todo{verify} & \todo{verify} & \todo{verify} & \todo{verify} \\
+TOVA & \todo{verify} & \todo{verify} & \todo{verify} & \todo{verify} & \todo{verify} \\
+PyramidKV & \todo{verify} & \todo{verify} & \todo{verify} & \todo{verify} & \todo{verify} \\
+InfLLM & \todo{verify} & \todo{verify} & \todo{verify} & \todo{verify} & \todo{verify} \\
+\bottomrule
+\end{tabularx}
+\endgroup
+\end{table}

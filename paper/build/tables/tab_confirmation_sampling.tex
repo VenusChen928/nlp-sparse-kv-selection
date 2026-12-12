@@ -1,0 +1,15 @@
+\begin{table}[htbp]\centering
+\begingroup\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.08}
+% TODO authors — Fixed150 selection from the registered 500-item pool per task. Include systematic offsets, deterministic fallback and multivalue replacements. Corrected E5 reuses sealed identities.
+\caption{\textit{TODO authors}}\label{app:confirmation-sampling}
+\begin{tabular}{@{}lrrrrll@{}}
+\toprule
+Task & Pool & Accepted & Replaced & Missing & Offsets & Fallback order \\
+\midrule
+multikey-2 & 500 & 150 & 0 & 0 & 1, 4, 8 & 2, 3, 6, 7, 9, 0 \\
+multivalue & 500 & 150 & 29 & 0 & 1, 4, 8 & 2, 3, 6, 7, 9, 0 \\
+multikey-3 & 500 & 150 & 0 & 0 & 1, 4, 8 & 2, 3, 6, 7, 9, 0 \\
+\bottomrule
+\end{tabular}
+\endgroup
+\end{table}

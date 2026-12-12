@@ -1,0 +1,18 @@
+\begin{table}[htbp]\centering
+\begingroup\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.08}
+% TODO authors — Realized visible prompt tokens on the historical annotated oracle, versus the matched prompt cap. Include excess and number above cap.
+\caption{\textit{TODO authors}}\label{app:oracle-budget}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Task & Length & $n$ & Median & Maximum & Above cap & Max. excess \\
+\midrule
+QA-1 & 65536 & 50 & 189 & 478 & 0 & 0 \\
+QA-1 & 131072 & 50 & 189 & 478 & 0 & 0 \\
+QA-2 & 65536 & 50 & 313 & 732 & 0 & 0 \\
+QA-2 & 131072 & 50 & 314 & 733 & 0 & 0 \\
+CWE & 65536 & 50 & 1953 & 2135 & 35 & 215 \\
+CWE & 131072 & 50 & 2082 & 2258 & 50 & 338 \\
+\bottomrule
+\end{tabular}
+\endgroup
+\end{table}

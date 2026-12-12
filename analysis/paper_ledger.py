@@ -6,8 +6,11 @@ ROOT=Path(__file__).resolve().parents[1]
 
 
 def supplement():
-    with (ROOT/"results/paper/numbers.csv").open(newline="") as stream:
-        return list(csv.DictReader(stream))
+    rows=[]
+    for path in sorted((ROOT/"results/paper").glob("*numbers.csv")):
+        with path.open(newline="") as stream:
+            rows.extend(csv.DictReader(stream))
+    return rows
 
 
 def extend(report):

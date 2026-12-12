@@ -1,0 +1,37 @@
+id,value,meaning
+M01704,14.0,Defective · highest / development | Gold
+M01705,0.0,Defective · highest / development | Random
+M01706,14.0,Defective · highest / development | Δ
+M01707,6.0,Defective · highest / development | Low
+M01708,24.0,Defective · highest / development | High
+M01710,0.015625,Defective · highest / development | Holm p
+M01711,7,Defective · highest / development | W
+M01712,0,Defective · highest / development | L
+M01713,43,Defective · highest / development | T
+M01715,70.0,Corrected · lowest / development | Gold
+M01716,2.0,Corrected · lowest / development | Random
+M01717,68.0,Corrected · lowest / development | Δ
+M01718,54.0,Corrected · lowest / development | Low
+M01719,80.0,Corrected · lowest / development | High
+M01721,5.820766091346741e-10,Corrected · lowest / development | Holm p
+M01722,34,Corrected · lowest / development | W
+M01723,0,Corrected · lowest / development | L
+M01724,16,Corrected · lowest / development | T
+M01726,13.333333333333334,Defective · highest / confirmation | Gold
+M01727,0.0,Defective · highest / confirmation | Random
+M01728,13.333333333333334,Defective · highest / confirmation | Δ
+M01729,8.0,Defective · highest / confirmation | Low
+M01730,18.666666666666668,Defective · highest / confirmation | High
+M01732,3.814697265625e-06,Defective · highest / confirmation | Holm p
+M01733,20,Defective · highest / confirmation | W
+M01734,0,Defective · highest / confirmation | L
+M01735,130,Defective · highest / confirmation | T
+M01737,61.333333333333336,Corrected · lowest / confirmation | Gold
+M01738,0.6666666666666666,Corrected · lowest / confirmation | Random
+M01739,60.666666666666664,Corrected · lowest / confirmation | Δ
+M01740,52.666666666666664,Corrected · lowest / confirmation | Low
+M01741,68.66666666666667,Corrected · lowest / confirmation | High
+M01743,4.0389678347315804e-27,Corrected · lowest / confirmation | Holm p
+M01744,91,Corrected · lowest / confirmation | W
+M01745,0,Corrected · lowest / confirmation | L
+M01746,59,Corrected · lowest / confirmation | T

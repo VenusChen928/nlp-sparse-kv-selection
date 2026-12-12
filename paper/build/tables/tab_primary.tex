@@ -1,0 +1,20 @@
+\begin{table}[htbp]\centering
+\begingroup\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.08}
+% TODO authors — Five registered pairs, matched replay. Development and confirmation have separate Holm families. Report paired percentile 95% intervals, W/L/T orientation, exact McNemar or paired sign permutation for partial credit, and corrected E5 identity reuse.
+\caption{\textit{TODO authors}}\label{tab:primary}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Contrast & Task & \shortstack{Dev. ($n=50$)\\$\Delta$ [95\% CI]} & $p_{\rm Holm}$ & \shortstack{Conf. ($n=150$)\\$\Delta$ [95\% CI]} & $p_{\rm Holm}$ & W/L/T \\
+\midrule
+\midrule \multicolumn{7}{@{}l}{\textit{RQ1 — scoring signal (SnapKV)}} \\
+True $-$ blind & multikey-2 & +28 [16, 40] & $3\times 10^{-4}$ & +26.0 [19.3, 33.3] & $1\times 10^{-11}$ & 39/0/111 \\
+True $-$ mismatched & multikey-2 & +28 [16, 40] & $3\times 10^{-4}$ & +26.0 [19.3, 33.3] & $1\times 10^{-11}$ & 39/0/111 \\
+\midrule \multicolumn{7}{@{}l}{\textit{RQ2 — timing and unit (Quest)}} \\
+Per-step $-$ frozen & multivalue & +63.0 [55.0, 71.0] & $3\times 10^{-4}$ & +60.8 [55.7, 65.8] & $1\times 10^{-4}$ & 137/0/13 \\
+8- $-$ 16-token pages & multikey-3 & +36 [22, 50] & $2\times 10^{-4}$ & +45.3 [36.7, 53.3] & $4\times 10^{-18}$ & 70/2/78 \\
+\midrule \multicolumn{7}{@{}l}{\textit{RQ3 — evidence (SnapKV)}} \\
+Gold $-$ random tokens & multikey-3 & +68 [54, 80] & $6\times 10^{-10}$ & +60.7 [52.7, 68.7] & $4\times 10^{-27}$ & 91/0/59 \\
+\bottomrule
+\end{tabular}
+\endgroup
+\end{table}

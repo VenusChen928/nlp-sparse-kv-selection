@@ -1,0 +1,27 @@
+id,value,meaning
+M00381,1,RQ3 / qa_1 / Snap + Gold (corrected) / Original | W
+M00382,0,RQ3 / qa_1 / Snap + Gold (corrected) / Original | L
+M00383,49,RQ3 / qa_1 / Snap + Gold (corrected) / Original | T
+M00384,1.0,RQ3 / qa_1 / Snap + Gold (corrected) / Original | Exact p
+M02542,0,RQ3 / qa_1 / Snap + Gold + prefix / Gold + Random | W
+M02543,13,RQ3 / qa_1 / Snap + Gold + prefix / Gold + Random | L
+M02544,37,RQ3 / qa_1 / Snap + Gold + prefix / Gold + Random | T
+M02545,0.000244140625,RQ3 / qa_1 / Snap + Gold + prefix / Gold + Random | Exact p
+M00463,44.0,qa_1 / Document | Original
+M00464,46.0,qa_1 / Document | Snap + Gold (corrected)
+M02581,46.0,qa_1 / Document | Snap + Gold + prefix
+M00465,72.0,qa_1 / Document | Gold + Random
+M00466,72.0,qa_1 / Document | Gold only
+M00423,33,RQ3 / multikey-3 / Snap + Gold (corrected) / Original | W
+M00424,0,RQ3 / multikey-3 / Snap + Gold (corrected) / Original | L
+M00425,17,RQ3 / multikey-3 / Snap + Gold (corrected) / Original | T
+M00426,2.3283064365386963e-10,RQ3 / multikey-3 / Snap + Gold (corrected) / Original | Exact p
+M02570,2,RQ3 / multikey-3 / Snap + Gold + prefix / Gold + Random | W
+M02571,13,RQ3 / multikey-3 / Snap + Gold + prefix / Gold + Random | L
+M02572,35,RQ3 / multikey-3 / Snap + Gold + prefix / Gold + Random | T
+M02573,0.00738525390625,RQ3 / multikey-3 / Snap + Gold + prefix / Gold + Random | Exact p
+M00468,2.0,multikey-3 / Whole needle | Original
+M00469,68.0,multikey-3 / Whole needle | Snap + Gold (corrected)
+M02582,68.0,multikey-3 / Whole needle | Snap + Gold + prefix
+M00470,90.0,multikey-3 / Whole needle | Gold + Random
+M00471,80.0,multikey-3 / Whole needle | Gold only

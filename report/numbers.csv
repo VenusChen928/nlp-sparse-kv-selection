@@ -5812,3 +5812,36 @@ P8c61d09bf442,rq3_evidence | score | qa_1 | Oracle | high,82.52598564231963,50,R
 P55577dd35bfa,rq3_evidence | errors | Gold value (conf.) | Repetition | value,51,150,fixed150 confirmation,matched replay,items,results/gold_evidence/correction/diagnostics/error-counts.csv,0aab92c92d619213d58616f070edf6a5c1e51f14,rq3_evidence
 Pacece93357c0,rq3_evidence | errors | Gold value (conf.) | True prefix | value,0,150,fixed150 confirmation,matched replay,items,results/gold_evidence/correction/diagnostics/error-counts.csv,0aab92c92d619213d58616f070edf6a5c1e51f14,rq3_evidence
 P4d1003da8adb,rq3_evidence | errors | Gold value (conf.) | Other | value,7,150,fixed150 confirmation,matched replay,items,results/gold_evidence/correction/diagnostics/error-counts.csv,0aab92c92d619213d58616f070edf6a5c1e51f14,rq3_evidence
+T-A-split-1-0-0,A-split row 1 | Desired offsets | term 1,1,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-1-0-1,A-split row 1 | Desired offsets | term 2,4,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-1-0-2,A-split row 1 | Desired offsets | term 3,8,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-1-1-0,A-split row 1 | Fallback order | term 1,2,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-1-1-1,A-split row 1 | Fallback order | term 2,3,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-1-1-2,A-split row 1 | Fallback order | term 3,6,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-1-1-3,A-split row 1 | Fallback order | term 4,7,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-1-1-4,A-split row 1 | Fallback order | term 5,9,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-1-1-5,A-split row 1 | Fallback order | term 6,0,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-2-0-0,A-split row 2 | Desired offsets | term 1,1,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-2-0-1,A-split row 2 | Desired offsets | term 2,4,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-2-0-2,A-split row 2 | Desired offsets | term 3,8,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-2-1-0,A-split row 2 | Fallback order | term 1,2,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-2-1-1,A-split row 2 | Fallback order | term 2,3,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-2-1-2,A-split row 2 | Fallback order | term 3,6,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-2-1-3,A-split row 2 | Fallback order | term 4,7,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-2-1-4,A-split row 2 | Fallback order | term 5,9,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-2-1-5,A-split row 2 | Fallback order | term 6,0,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-3-0-0,A-split row 3 | Desired offsets | term 1,1,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-3-0-1,A-split row 3 | Desired offsets | term 2,4,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-3-0-2,A-split row 3 | Desired offsets | term 3,8,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-3-1-0,A-split row 3 | Fallback order | term 1,2,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-3-1-1,A-split row 3 | Fallback order | term 2,3,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-3-1-2,A-split row 3 | Fallback order | term 3,6,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-3-1-3,A-split row 3 | Fallback order | term 4,7,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-3-1-4,A-split row 3 | Fallback order | term 5,9,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-A-split-3-1-5,A-split row 3 | Fallback order | term 6,0,1,Configuration,confirmation sampling,positions,report/data/A-split.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,A-split
+T-T1-resources-19-0-0,T1-resources row 19 | Visible / head / step | term 1,102,1,Configuration,matched replay,positions,report/data/T1-resources.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,T1-resources
+T-T1-resources-20-0-0,T1-resources row 20 | Visible / head / step | term 1,467,1,Configuration,matched replay,positions,report/data/T1-resources.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,T1-resources
+T-T1-resources-21-0-0,T1-resources row 21 | Visible / head / step | term 1,130,1,Configuration,matched replay,positions,report/data/T1-resources.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,T1-resources
+T-T1-resources-22-0-0,T1-resources row 22 | Visible / head / step | term 1,143,1,Configuration,matched replay,positions,report/data/T1-resources.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,T1-resources
+T-T1-resources-31-1-0,T1-resources row 31 | Prompt KV GiB | term 1,18,1,Configuration,Oracle,GiB,report/data/T1-resources.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,T1-resources
+T-T1-resources-32-1-0,T1-resources row 32 | Prompt KV GiB | term 1,18,1,Configuration,Oracle,GiB,report/data/T1-resources.csv,ca14be03c4330d4d48d5497341692e7b85dc8cf0,T1-resources

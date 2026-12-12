@@ -1,0 +1,144 @@
+id,value,meaning
+M00472,18.0,FullKV / native / T + g / Dense | Prompt KV GiB
+M00473,36,FullKV / native / T + g / Dense | Dense layers
+M00474,0,FullKV / native / T + g / Dense | Extrema GiB
+M00475,0,FullKV / native / T + g / Dense | ID MiB¹
+M00476,0.28125,Random KV Drop / native / B + g / Once; compact GQA | Prompt KV GiB
+M00477,0,Random KV Drop / native / B + g / Once; compact GQA | Dense layers
+M00478,0,Random KV Drop / native / B + g / Once; compact GQA | Extrema GiB
+M00479,0,Random KV Drop / native / B + g / Once; compact GQA | ID MiB¹
+M00480,0.28125,StreamingLLM / native / ≤ B / Rolling sink + recent | Prompt KV GiB
+M00481,0,StreamingLLM / native / ≤ B / Rolling sink + recent | Dense layers
+M00482,0,StreamingLLM / native / ≤ B / Rolling sink + recent | Extrema GiB
+M00483,0,StreamingLLM / native / ≤ B / Rolling sink + recent | ID MiB¹
+M00484,1.125,SnapKV / native / B + g / Once; expanded heads | Prompt KV GiB
+M00485,0,SnapKV / native / B + g / Once; expanded heads | Dense layers
+M00486,0,SnapKV / native / B + g / Once; expanded heads | Extrema GiB
+M00487,17.71875,SnapKV / native / B + g / Once; expanded heads | ID MiB¹
+M00488,18.0,Quest p8 / native / ≤ B on sparse layers / Per step; gather | Prompt KV GiB
+M00489,2,Quest p8 / native / ≤ B on sparse layers / Per step; gather | Dense layers
+M00490,2.125,Quest p8 / native / ≤ B on sparse layers / Per step; gather | Extrema GiB
+M00491,2.125,Quest p8 / native / ≤ B on sparse layers / Per step; gather | ID MiB¹
+M00492,18.0,Quest p16 / native / ≤ B on sparse layers / Per step; gather | Prompt KV GiB
+M00493,2,Quest p16 / native / ≤ B on sparse layers / Per step; gather | Dense layers
+M00494,1.0625,Quest p16 / native / ≤ B on sparse layers / Per step; gather | Extrema GiB
+M00495,1.0625,Quest p16 / native / ≤ B on sparse layers / Per step; gather | ID MiB¹
+M00496,18.0,All-visible / matched replay / T + g / Dense | Prompt KV GiB
+M00497,36,All-visible / matched replay / T + g / Dense | Dense layers
+M00498,0,All-visible / matched replay / T + g / Dense | Extrema GiB
+M00499,0,All-visible / matched replay / T + g / Dense | ID MiB¹
+M00500,18.0,Correct / Original / matched replay / M + g / Once; static mask | Prompt KV GiB
+M00501,0,Correct / Original / matched replay / M + g / Once; static mask | Dense layers
+M00502,0,Correct / Original / matched replay / M + g / Once; static mask | Extrema GiB
+M00503,16.875,Correct / Original / matched replay / M + g / Once; static mask | ID MiB¹
+M00504,18.0,Blind / matched replay / M + g / Once; static mask | Prompt KV GiB
+M00505,0,Blind / matched replay / M + g / Once; static mask | Dense layers
+M00506,0,Blind / matched replay / M + g / Once; static mask | Extrema GiB
+M00507,16.875,Blind / matched replay / M + g / Once; static mask | ID MiB¹
+M00508,18.0,Mismatched / matched replay / M + g / Once; static mask | Prompt KV GiB
+M00509,0,Mismatched / matched replay / M + g / Once; static mask | Dense layers
+M00510,0,Mismatched / matched replay / M + g / Once; static mask | Extrema GiB
+M00511,16.875,Mismatched / matched replay / M + g / Once; static mask | ID MiB¹
+M00512,18.0,Value Gold / repeat / matched replay / M + g / Once; static mask | Prompt KV GiB
+M00513,0,Value Gold / repeat / matched replay / M + g / Once; static mask | Dense layers
+M00514,0,Value Gold / repeat / matched replay / M + g / Once; static mask | Extrema GiB
+M00515,16.875,Value Gold / repeat / matched replay / M + g / Once; static mask | ID MiB¹
+M00516,18.0,Matched Random / matched replay / M + g / Once; static mask | Prompt KV GiB
+M00517,0,Matched Random / matched replay / M + g / Once; static mask | Dense layers
+M00518,0,Matched Random / matched replay / M + g / Once; static mask | Extrema GiB
+M00519,16.875,Matched Random / matched replay / M + g / Once; static mask | ID MiB¹
+M00520,18.0,Document Gold / Random / matched replay / M + g / Once; static mask | Prompt KV GiB
+M00521,0,Document Gold / Random / matched replay / M + g / Once; static mask | Dense layers
+M00522,0,Document Gold / Random / matched replay / M + g / Once; static mask | Extrema GiB
+M00523,16.875,Document Gold / Random / matched replay / M + g / Once; static mask | ID MiB¹
+M00524,18.0,Whole-needle Gold / matched replay / M + g / Once; static mask | Prompt KV GiB
+M00525,0,Whole-needle Gold / matched replay / M + g / Once; static mask | Dense layers
+M00526,0,Whole-needle Gold / matched replay / M + g / Once; static mask | Extrema GiB
+M00527,16.875,Whole-needle Gold / matched replay / M + g / Once; static mask | ID MiB¹
+M00528,18.0,Gold + Random context / matched replay / M + g / Once; static mask | Prompt KV GiB
+M00529,0,Gold + Random context / matched replay / M + g / Once; static mask | Dense layers
+M00530,0,Gold + Random context / matched replay / M + g / Once; static mask | Extrema GiB
+M00531,16.875,Gold + Random context / matched replay / M + g / Once; static mask | ID MiB¹
+M00532,18.0,Gold + Snap + prefix / matched replay / M + g / Once; static mask | Prompt KV GiB
+M00533,0,Gold + Snap + prefix / matched replay / M + g / Once; static mask | Dense layers
+M00534,0,Gold + Snap + prefix / matched replay / M + g / Once; static mask | Extrema GiB
+M00535,16.875,Gold + Snap + prefix / matched replay / M + g / Once; static mask | ID MiB¹
+M00536,18.0,Correct + prefix / matched replay / M + g / Once; static mask | Prompt KV GiB
+M00537,0,Correct + prefix / matched replay / M + g / Once; static mask | Dense layers
+M00538,0,Correct + prefix / matched replay / M + g / Once; static mask | Extrema GiB
+M00539,16.875,Correct + prefix / matched replay / M + g / Once; static mask | ID MiB¹
+M00540,18.0,"Correct, layers 0–1 dense / matched replay / M + g / Once; static mask | Prompt KV GiB"
+M00541,2,"Correct, layers 0–1 dense / matched replay / M + g / Once; static mask | Dense layers"
+M00542,0,"Correct, layers 0–1 dense / matched replay / M + g / Once; static mask | Extrema GiB"
+M00543,16.875,"Correct, layers 0–1 dense / matched replay / M + g / Once; static mask | ID MiB¹"
+M00544,18.0,Gold only / qa_1 min / matched replay / 102 + g / Once; annotated mask | Prompt KV GiB
+T-T1-resources-19-0-0,102,T1-resources row 19 | Visible / head / step | term 1
+M00545,0,Gold only / qa_1 min / matched replay / 102 + g / Once; annotated mask | Dense layers
+M00546,0,Gold only / qa_1 min / matched replay / 102 + g / Once; annotated mask | Extrema GiB
+M00547,0.896484375,Gold only / qa_1 min / matched replay / 102 + g / Once; annotated mask | ID MiB¹
+M00548,18.0,Gold only / qa_1 max / matched replay / 467 + g / Once; annotated mask | Prompt KV GiB
+T-T1-resources-20-0-0,467,T1-resources row 20 | Visible / head / step | term 1
+M00549,0,Gold only / qa_1 max / matched replay / 467 + g / Once; annotated mask | Dense layers
+M00550,0,Gold only / qa_1 max / matched replay / 467 + g / Once; annotated mask | Extrema GiB
+M00551,4.1044921875,Gold only / qa_1 max / matched replay / 467 + g / Once; annotated mask | ID MiB¹
+M00552,18.0,Gold only / multikey-3 min / matched replay / 130 + g / Once; annotated mask | Prompt KV GiB
+T-T1-resources-21-0-0,130,T1-resources row 21 | Visible / head / step | term 1
+M00553,0,Gold only / multikey-3 min / matched replay / 130 + g / Once; annotated mask | Dense layers
+M00554,0,Gold only / multikey-3 min / matched replay / 130 + g / Once; annotated mask | Extrema GiB
+M00555,1.142578125,Gold only / multikey-3 min / matched replay / 130 + g / Once; annotated mask | ID MiB¹
+M00556,18.0,Gold only / multikey-3 max / matched replay / 143 + g / Once; annotated mask | Prompt KV GiB
+T-T1-resources-22-0-0,143,T1-resources row 22 | Visible / head / step | term 1
+M00557,0,Gold only / multikey-3 max / matched replay / 143 + g / Once; annotated mask | Dense layers
+M00558,0,Gold only / multikey-3 max / matched replay / 143 + g / Once; annotated mask | Extrema GiB
+M00559,1.2568359375,Gold only / multikey-3 max / matched replay / 143 + g / Once; annotated mask | ID MiB¹
+M00560,18.0,Quest p8 Dynamic / matched replay / M − underfill + g / Per step | Prompt KV GiB
+M00561,2,Quest p8 Dynamic / matched replay / M − underfill + g / Per step | Dense layers
+M00562,2.1247406005859375,Quest p8 Dynamic / matched replay / M − underfill + g / Per step | Extrema GiB
+M00563,1.9755859375,Quest p8 Dynamic / matched replay / M − underfill + g / Per step | ID MiB¹
+M00564,18.0,Quest p8 Frozen / matched replay / M − underfill + g / Once; frozen | Prompt KV GiB
+M00565,2,Quest p8 Frozen / matched replay / M − underfill + g / Once; frozen | Dense layers
+M00566,2.1247406005859375,Quest p8 Frozen / matched replay / M − underfill + g / Once; frozen | Extrema GiB
+M00567,1.9755859375,Quest p8 Frozen / matched replay / M − underfill + g / Once; frozen | ID MiB¹
+M00568,18.0,Quest p16 Dynamic / matched replay / M − underfill + g / Per step | Prompt KV GiB
+M00569,2,Quest p16 Dynamic / matched replay / M − underfill + g / Per step | Dense layers
+M00570,1.0623703002929688,Quest p16 Dynamic / matched replay / M − underfill + g / Per step | Extrema GiB
+M00571,0.98779296875,Quest p16 Dynamic / matched replay / M − underfill + g / Per step | ID MiB¹
+M00572,1.0546875,Physical Snap / E0 diagnostic / M + g / Once; compact expanded | Prompt KV GiB
+M00573,0,Physical Snap / E0 diagnostic / M + g / Once; compact expanded | Dense layers
+M00574,0,Physical Snap / E0 diagnostic / M + g / Once; compact expanded | Extrema GiB
+M00575,16.875,Physical Snap / E0 diagnostic / M + g / Once; compact expanded | ID MiB¹
+M00576,18.0,Quest p8 gather / E0 diagnostic / M − underfill + g / Per step; gather | Prompt KV GiB
+M00577,2,Quest p8 gather / E0 diagnostic / M − underfill + g / Per step; gather | Dense layers
+M00578,2.1247406005859375,Quest p8 gather / E0 diagnostic / M − underfill + g / Per step; gather | Extrema GiB
+M00579,1.9755859375,Quest p8 gather / E0 diagnostic / M − underfill + g / Per step; gather | ID MiB¹
+M00580,18.0,Dense reference / E0 diagnostic / T + g / Dense | Prompt KV GiB
+M00581,36,Dense reference / E0 diagnostic / T + g / Dense | Dense layers
+M00582,0,Dense reference / E0 diagnostic / T + g / Dense | Extrema GiB
+M00583,0,Dense reference / E0 diagnostic / T + g / Dense | ID MiB¹
+M00584,18.0,Needle present / removed / E0 smoke / M + g / Once; static mask | Prompt KV GiB
+M00585,0,Needle present / removed / E0 smoke / M + g / Once; static mask | Dense layers
+M00586,0,Needle present / removed / E0 smoke / M + g / Once; static mask | Extrema GiB
+M00587,16.875,Needle present / removed / E0 smoke / M + g / Once; static mask | ID MiB¹
+M00588,18.0,Gold in-place / Oracle / V + g / Shared static bias | Prompt KV GiB
+M00589,0,Gold in-place / Oracle / V + g / Shared static bias | Dense layers
+M00590,0,Gold in-place / Oracle / V + g / Shared static bias | Extrema GiB
+M00591,0,Gold in-place / Oracle / V + g / Shared static bias | ID MiB¹
+T-T1-resources-31-1-0,18,T1-resources row 31 | Prompt KV GiB | term 1
+M00592,36,Gold token reprefill / Oracle / 18 × V/T / V + g / Once; dense on reduced prompt | Dense layers
+M00593,0,Gold token reprefill / Oracle / 18 × V/T / V + g / Once; dense on reduced prompt | Extrema GiB
+M00594,0,Gold token reprefill / Oracle / 18 × V/T / V + g / Once; dense on reduced prompt | ID MiB¹
+T-T1-resources-32-1-0,18,T1-resources row 32 | Prompt KV GiB | term 1
+M00595,36,Gold answer only / Oracle / 18 × R/T / R + g / Once; rebuild and retokenize | Dense layers
+M00596,0,Gold answer only / Oracle / 18 × R/T / R + g / Once; rebuild and retokenize | Extrema GiB
+M00597,0,Gold answer only / Oracle / 18 × R/T / R + g / Once; rebuild and retokenize | ID MiB¹
+M00598,131072,Prompt positions | Value
+M00599,2048,Native quota | Value
+M00600,1920,Replay prompt quota | Value
+M00601,36,Decoder layers | Value
+M00602,0.25,Oracle shared BF16 bias MiB | Value
+M00603,32,Query heads | Value
+M00604,8,GQA KV heads | Value
+M00605,128,Head dimension | Value
+M00606,2,BF16 bytes/element | Value
+M00607,128,Replay generated reserve | Value
+M00608,32,Protected Snap tail | Value

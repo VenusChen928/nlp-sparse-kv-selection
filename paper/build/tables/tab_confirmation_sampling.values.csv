@@ -1,0 +1,40 @@
+id,value,meaning
+M01549,500,"multikey-2 / 1, 4, 8 / 2, 3, 6, 7, 9, 0 | Pool"
+M01550,150,"multikey-2 / 1, 4, 8 / 2, 3, 6, 7, 9, 0 | Accepted"
+M01551,0,"multikey-2 / 1, 4, 8 / 2, 3, 6, 7, 9, 0 | Replacements"
+M01552,0,"multikey-2 / 1, 4, 8 / 2, 3, 6, 7, 9, 0 | Missing"
+T-A-split-1-0-0,1,A-split row 1 | Desired offsets | term 1
+T-A-split-1-0-1,4,A-split row 1 | Desired offsets | term 2
+T-A-split-1-0-2,8,A-split row 1 | Desired offsets | term 3
+T-A-split-1-1-0,2,A-split row 1 | Fallback order | term 1
+T-A-split-1-1-1,3,A-split row 1 | Fallback order | term 2
+T-A-split-1-1-2,6,A-split row 1 | Fallback order | term 3
+T-A-split-1-1-3,7,A-split row 1 | Fallback order | term 4
+T-A-split-1-1-4,9,A-split row 1 | Fallback order | term 5
+T-A-split-1-1-5,0,A-split row 1 | Fallback order | term 6
+M01553,500,"multivalue / 1, 4, 8 / 2, 3, 6, 7, 9, 0 | Pool"
+M01554,150,"multivalue / 1, 4, 8 / 2, 3, 6, 7, 9, 0 | Accepted"
+M01555,29,"multivalue / 1, 4, 8 / 2, 3, 6, 7, 9, 0 | Replacements"
+M01556,0,"multivalue / 1, 4, 8 / 2, 3, 6, 7, 9, 0 | Missing"
+T-A-split-2-0-0,1,A-split row 2 | Desired offsets | term 1
+T-A-split-2-0-1,4,A-split row 2 | Desired offsets | term 2
+T-A-split-2-0-2,8,A-split row 2 | Desired offsets | term 3
+T-A-split-2-1-0,2,A-split row 2 | Fallback order | term 1
+T-A-split-2-1-1,3,A-split row 2 | Fallback order | term 2
+T-A-split-2-1-2,6,A-split row 2 | Fallback order | term 3
+T-A-split-2-1-3,7,A-split row 2 | Fallback order | term 4
+T-A-split-2-1-4,9,A-split row 2 | Fallback order | term 5
+T-A-split-2-1-5,0,A-split row 2 | Fallback order | term 6
+M01557,500,"multikey-3 / 1, 4, 8 / 2, 3, 6, 7, 9, 0 | Pool"
+M01558,150,"multikey-3 / 1, 4, 8 / 2, 3, 6, 7, 9, 0 | Accepted"
+M01559,0,"multikey-3 / 1, 4, 8 / 2, 3, 6, 7, 9, 0 | Replacements"
+M01560,0,"multikey-3 / 1, 4, 8 / 2, 3, 6, 7, 9, 0 | Missing"
+T-A-split-3-0-0,1,A-split row 3 | Desired offsets | term 1
+T-A-split-3-0-1,4,A-split row 3 | Desired offsets | term 2
+T-A-split-3-0-2,8,A-split row 3 | Desired offsets | term 3
+T-A-split-3-1-0,2,A-split row 3 | Fallback order | term 1
+T-A-split-3-1-1,3,A-split row 3 | Fallback order | term 2
+T-A-split-3-1-2,6,A-split row 3 | Fallback order | term 3
+T-A-split-3-1-3,7,A-split row 3 | Fallback order | term 4
+T-A-split-3-1-4,9,A-split row 3 | Fallback order | term 5
+T-A-split-3-1-5,0,A-split row 3 | Fallback order | term 6

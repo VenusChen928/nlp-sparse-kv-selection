@@ -1,0 +1,121 @@
+id,value,meaning
+M01254,96.0,multikey-2 / FullKV / all_visible | Native
+M01255,96.0,multikey-2 / FullKV / all_visible | Replay
+M01256,0.0,multikey-2 / FullKV / all_visible | Δ
+M01257,0,multikey-2 / FullKV / all_visible | Higher
+M01258,0,multikey-2 / FullKV / all_visible | Lower
+M01259,50,multikey-2 / FullKV / all_visible | Tied
+M01261,30.0,multikey-2 / SnapKV / snap_correct | Native
+M01262,28.0,multikey-2 / SnapKV / snap_correct | Replay
+M01263,-2.0,multikey-2 / SnapKV / snap_correct | Δ
+M01264,3,multikey-2 / SnapKV / snap_correct | Higher
+M01265,4,multikey-2 / SnapKV / snap_correct | Lower
+M01266,43,multikey-2 / SnapKV / snap_correct | Tied
+M01268,94.0,multikey-2 / Quest p8 / quest8 | Native
+M01269,94.0,multikey-2 / Quest p8 / quest8 | Replay
+M01270,0.0,multikey-2 / Quest p8 / quest8 | Δ
+M01271,0,multikey-2 / Quest p8 / quest8 | Higher
+M01272,0,multikey-2 / Quest p8 / quest8 | Lower
+M01273,50,multikey-2 / Quest p8 / quest8 | Tied
+M01275,100.0,multivalue / FullKV / all_visible | Native
+M01276,100.0,multivalue / FullKV / all_visible | Replay
+M01277,0.0,multivalue / FullKV / all_visible | Δ
+M01278,0,multivalue / FullKV / all_visible | Higher
+M01279,0,multivalue / FullKV / all_visible | Lower
+M01280,50,multivalue / FullKV / all_visible | Tied
+M01282,77.0,multivalue / SnapKV / snap_correct | Native
+M01283,77.5,multivalue / SnapKV / snap_correct | Replay
+M01284,0.5,multivalue / SnapKV / snap_correct | Δ
+M01285,5,multivalue / SnapKV / snap_correct | Higher
+M01286,7,multivalue / SnapKV / snap_correct | Lower
+M01287,38,multivalue / SnapKV / snap_correct | Tied
+M01289,100.0,multivalue / Quest p8 / quest8 | Native
+M01290,100.0,multivalue / Quest p8 / quest8 | Replay
+M01291,0.0,multivalue / Quest p8 / quest8 | Δ
+M01292,0,multivalue / Quest p8 / quest8 | Higher
+M01293,0,multivalue / Quest p8 / quest8 | Lower
+M01294,50,multivalue / Quest p8 / quest8 | Tied
+M01296,100.0,multikey-3 / FullKV / all_visible | Native
+M01297,100.0,multikey-3 / FullKV / all_visible | Replay
+M01298,0.0,multikey-3 / FullKV / all_visible | Δ
+M01299,0,multikey-3 / FullKV / all_visible | Higher
+M01300,0,multikey-3 / FullKV / all_visible | Lower
+M01301,50,multikey-3 / FullKV / all_visible | Tied
+M01303,4.0,multikey-3 / SnapKV / snap_correct | Native
+M01304,2.0,multikey-3 / SnapKV / snap_correct | Replay
+M01305,-2.0,multikey-3 / SnapKV / snap_correct | Δ
+M01306,0,multikey-3 / SnapKV / snap_correct | Higher
+M01307,1,multikey-3 / SnapKV / snap_correct | Lower
+M01308,49,multikey-3 / SnapKV / snap_correct | Tied
+M01310,48.0,multikey-3 / Quest p8 / quest8 | Native
+M01311,46.0,multikey-3 / Quest p8 / quest8 | Replay
+M01312,-2.0,multikey-3 / Quest p8 / quest8 | Δ
+M01313,1,multikey-3 / Quest p8 / quest8 | Higher
+M01314,2,multikey-3 / Quest p8 / quest8 | Lower
+M01315,47,multikey-3 / Quest p8 / quest8 | Tied
+M01317,100.0,single-3 / FullKV / all_visible | Native
+M01318,100.0,single-3 / FullKV / all_visible | Replay
+M01319,0.0,single-3 / FullKV / all_visible | Δ
+M01320,0,single-3 / FullKV / all_visible | Higher
+M01321,0,single-3 / FullKV / all_visible | Lower
+M01322,50,single-3 / FullKV / all_visible | Tied
+M01324,4.0,single-3 / SnapKV / snap_correct | Native
+M01325,2.0,single-3 / SnapKV / snap_correct | Replay
+M01326,-2.0,single-3 / SnapKV / snap_correct | Δ
+M01327,0,single-3 / SnapKV / snap_correct | Higher
+M01328,1,single-3 / SnapKV / snap_correct | Lower
+M01329,49,single-3 / SnapKV / snap_correct | Tied
+M01331,100.0,single-3 / Quest p8 / quest8 | Native
+M01332,100.0,single-3 / Quest p8 / quest8 | Replay
+M01333,0.0,single-3 / Quest p8 / quest8 | Δ
+M01334,0,single-3 / Quest p8 / quest8 | Higher
+M01335,0,single-3 / Quest p8 / quest8 | Lower
+M01336,50,single-3 / Quest p8 / quest8 | Tied
+M01338,31.0,cwe / FullKV / all_visible | Native
+M01339,31.0,cwe / FullKV / all_visible | Replay
+M01340,0.0,cwe / FullKV / all_visible | Δ
+M01341,2,cwe / FullKV / all_visible | Higher
+M01342,2,cwe / FullKV / all_visible | Lower
+M01343,46,cwe / FullKV / all_visible | Tied
+M01345,10.4,cwe / SnapKV / snap_correct | Native
+M01346,10.0,cwe / SnapKV / snap_correct | Replay
+M01347,-0.4,cwe / SnapKV / snap_correct | Δ
+M01348,4,cwe / SnapKV / snap_correct | Higher
+M01349,6,cwe / SnapKV / snap_correct | Lower
+M01350,40,cwe / SnapKV / snap_correct | Tied
+M01352,32.8,cwe / Quest p8 / quest8 | Native
+M01353,30.6,cwe / Quest p8 / quest8 | Replay
+M01354,-2.2,cwe / Quest p8 / quest8 | Δ
+M01355,5,cwe / Quest p8 / quest8 | Higher
+M01356,11,cwe / Quest p8 / quest8 | Lower
+M01357,34,cwe / Quest p8 / quest8 | Tied
+M01359,52.0,qa_1 / FullKV / all_visible | Native
+M01360,50.0,qa_1 / FullKV / all_visible | Replay
+M01361,-2.0,qa_1 / FullKV / all_visible | Δ
+M01362,0,qa_1 / FullKV / all_visible | Higher
+M01363,1,qa_1 / FullKV / all_visible | Lower
+M01364,49,qa_1 / FullKV / all_visible | Tied
+M01366,48.0,qa_1 / SnapKV / snap_correct | Native
+M01367,44.0,qa_1 / SnapKV / snap_correct | Replay
+M01368,-4.0,qa_1 / SnapKV / snap_correct | Δ
+M01369,0,qa_1 / SnapKV / snap_correct | Higher
+M01370,2,qa_1 / SnapKV / snap_correct | Lower
+M01371,48,qa_1 / SnapKV / snap_correct | Tied
+M01373,50.0,qa_1 / Quest p8 / quest8 | Native
+M01374,48.0,qa_1 / Quest p8 / quest8 | Replay
+M01375,-2.0,qa_1 / Quest p8 / quest8 | Δ
+M01376,0,qa_1 / Quest p8 / quest8 | Higher
+M01377,1,qa_1 / Quest p8 / quest8 | Lower
+M01378,49,qa_1 / Quest p8 / quest8 | Tied
+M01380,8.0,multikey-3 / Quest p16 / quest16 | Native
+M01381,10.0,multikey-3 / Quest p16 / quest16 | Replay
+M01382,2.0,multikey-3 / Quest p16 / quest16 | Δ
+M01383,1,multikey-3 / Quest p16 / quest16 | Higher
+M01384,0,multikey-3 / Quest p16 / quest16 | Lower
+M01385,49,multikey-3 / Quest p16 / quest16 | Tied
+M01387,100.0,single-3 / Quest p16 / quest16 | Native
+M01388,100.0,single-3 / Quest p16 / quest16 | Replay
+M01389,0.0,single-3 / Quest p16 / quest16 | Δ
+M01390,0,single-3 / Quest p16 / quest16 | Higher
+M01391,0,single-3 / Quest p16 / quest16 | Lower
+M01392,50,single-3 / Quest p16 / quest16 | Tied

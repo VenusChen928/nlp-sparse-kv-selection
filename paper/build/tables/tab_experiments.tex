@@ -1,0 +1,28 @@
+\begin{table}[htbp]\centering
+\begingroup\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.08}
+% TODO authors — 128K matched replay except the historical gold in-place diagnostic. D = development, C = confirmation. Holm-5 is confirmatory on confirmation, Dev. expl. means development exploratory, Post hoc means post hoc exploratory. The published five-arm panel reuses earlier arms.
+\caption{\textit{TODO authors}}\label{tab:experiments}
+\begin{tabularx}{\linewidth}{@{}XXXXXXX@{}}
+\toprule
+ID / element & Host & Arms & Tasks & Split / $n$ & Status & Exhibit \\
+\midrule
+\midrule \multicolumn{7}{@{}l}{\textit{RQ1 — scoring signal}} \\
+E1a / Signal & SnapKV & True / blind & MK-2 & D 50 / C 150 & Holm-5 & Fig.~\ref{fig:rq1} \\
+E1b / Signal & SnapKV & True / mismatched & MK-2 & D 50 / C 150 & Holm-5 & Fig.~\ref{fig:rq1} \\
+E1 / Signal & SnapKV & True / blind & CWE, QA-1 & D 50 & Dev. expl. & Fig.~\ref{fig:rq1} \\
+\midrule \multicolumn{7}{@{}l}{\textit{RQ2 — timing and unit}} \\
+E2 / Timing & Quest & Per-step / frozen & Multi-value & D 50 / C 150 & Holm-5 & Fig.~\ref{fig:rq2-timing} \\
+E2 / Timing & Quest & Per-step / frozen & QA-1 & D 50 & Dev. expl. & Fig.~\ref{fig:rq2-timing} \\
+X1 / Timing & Quest, SnapKV & Frozen / per-step / SnapKV & Single-3, MK-2, MK-3 & D 50 & Post hoc & Fig.~\ref{fig:rq2-timing} \\
+X3 / Access & SnapKV & Original / dense early layers & Single-3, MK-2 & D 50 & Post hoc & Fig.~\ref{fig:rq2-timing} \\
+E3 / Unit & Quest & 8- / 16-token pages & MK-3 & D 50 / C 150 & Holm-5 & Fig.~\ref{fig:rq2-unit} \\
+E3 / Unit & Quest & 8- / 16-token pages & Single-3 & D 50 & Dev. expl. & Fig.~\ref{fig:rq2-unit} \\
+\midrule \multicolumn{7}{@{}l}{\textit{RQ3 — evidence and surrounding context}} \\
+E5* / Evidence & SnapKV & + gold value / + random tokens & MK-3 & D 50 / C 150 & Holm-5 & Fig.~\ref{fig:rq3} \\
+Five-arm / Context & SnapKV & Original, gold, prefix, random, gold only & MK-3, QA-1 & D 50 & Post hoc & Fig.~\ref{fig:rq3} \\
+Prefix / Prefix & SnapKV & Gold + prefix / random context & MK-3, QA-1 & D 50 & Post hoc & Fig.~\ref{fig:rq3} \\
+In-place / Access & Oracle & Annotated mask / replay reference & QA-1 & D 50 & Post hoc & Fig.~\ref{fig:rq3} \\
+\bottomrule
+\end{tabularx}
+\endgroup
+\end{table}

@@ -1,0 +1,58 @@
+id,value,meaning
+M00229,28.0,E1a Correct − Blind / multikey-2 | D Δ
+M00230,16.0,E1a Correct − Blind / multikey-2 | D Low
+M00231,40.0,E1a Correct − Blind / multikey-2 | D High
+M00233,0.00029997000299970003,E1a Correct − Blind / multikey-2 | D Holm p
+M00238,26.0,E1a Correct − Blind / multikey-2 | C Δ
+M00239,19.333333333333332,E1a Correct − Blind / multikey-2 | C Low
+M00240,33.333333333333336,E1a Correct − Blind / multikey-2 | C High
+M00242,1.0913936421275139e-11,E1a Correct − Blind / multikey-2 | C Holm p
+M00243,39,E1a Correct − Blind / multikey-2 | C W
+M00244,0,E1a Correct − Blind / multikey-2 | C L
+M00245,111,E1a Correct − Blind / multikey-2 | C T
+M00247,28.0,E1b Correct − Mismatch / multikey-2 | D Δ
+M00248,16.0,E1b Correct − Mismatch / multikey-2 | D Low
+M00249,40.0,E1b Correct − Mismatch / multikey-2 | D High
+M00251,0.00029997000299970003,E1b Correct − Mismatch / multikey-2 | D Holm p
+M00256,26.0,E1b Correct − Mismatch / multikey-2 | C Δ
+M00257,19.333333333333332,E1b Correct − Mismatch / multikey-2 | C Low
+M00258,33.333333333333336,E1b Correct − Mismatch / multikey-2 | C High
+M00260,1.0913936421275139e-11,E1b Correct − Mismatch / multikey-2 | C Holm p
+M00261,39,E1b Correct − Mismatch / multikey-2 | C W
+M00262,0,E1b Correct − Mismatch / multikey-2 | C L
+M00263,111,E1b Correct − Mismatch / multikey-2 | C T
+M00265,63.0,E2 Dynamic − Frozen / multivalue | D Δ
+M00266,55.0,E2 Dynamic − Frozen / multivalue | D Low
+M00267,71.0,E2 Dynamic − Frozen / multivalue | D High
+M00269,0.00029997000299970003,E2 Dynamic − Frozen / multivalue | D Holm p
+M00274,60.833333333333336,E2 Dynamic − Frozen / multivalue | C Δ
+M00275,55.666666666666664,E2 Dynamic − Frozen / multivalue | C Low
+M00276,65.83333333333333,E2 Dynamic − Frozen / multivalue | C High
+M00278,9.999000099990002e-05,E2 Dynamic − Frozen / multivalue | C Holm p
+M00279,137,E2 Dynamic − Frozen / multivalue | C W
+M00280,0,E2 Dynamic − Frozen / multivalue | C L
+M00281,13,E2 Dynamic − Frozen / multivalue | C T
+M00283,36.0,E3 p8 − p16 / multikey-3 | D Δ
+M00284,22.0,E3 p8 − p16 / multikey-3 | D Low
+M00285,50.0,E3 p8 − p16 / multikey-3 | D High
+M00287,0.00016021728515625,E3 p8 − p16 / multikey-3 | D Holm p
+M00292,45.333333333333336,E3 p8 − p16 / multikey-3 | C Δ
+M00293,36.666666666666664,E3 p8 − p16 / multikey-3 | C Low
+M00294,53.333333333333336,E3 p8 − p16 / multikey-3 | C High
+M00296,4.453699236663111e-18,E3 p8 − p16 / multikey-3 | C Holm p
+M00297,70,E3 p8 − p16 / multikey-3 | C W
+M00298,2,E3 p8 − p16 / multikey-3 | C L
+M00299,78,E3 p8 − p16 / multikey-3 | C T
+M00301,68.0,E5* Gold − Random / multikey-3 | D Δ
+M00302,54.0,E5* Gold − Random / multikey-3 | D Low
+M00303,80.0,E5* Gold − Random / multikey-3 | D High
+M00305,5.820766091346741e-10,E5* Gold − Random / multikey-3 | D Holm p
+M00310,60.666666666666664,E5* Gold − Random / multikey-3 | C Δ
+M00311,52.666666666666664,E5* Gold − Random / multikey-3 | C Low
+M00312,68.66666666666667,E5* Gold − Random / multikey-3 | C High
+M00314,4.0389678347315804e-27,E5* Gold − Random / multikey-3 | C Holm p
+M00315,91,E5* Gold − Random / multikey-3 | C W
+M00316,0,E5* Gold − Random / multikey-3 | C L
+M00317,59,E5* Gold − Random / multikey-3 | C T
+M00228,50,E1a Correct − Blind / multikey-2 | D n
+M00237,150,E1a Correct − Blind / multikey-2 | C n
