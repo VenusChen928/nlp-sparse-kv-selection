@@ -21,6 +21,30 @@ FINAL_PREFIX = "snap_gold_corrected_prefix"
 CORRECTION = "gold_evidence/correction/"
 MK = "niah_multikey_3"
 SINGLE = "niah_single_3"
+QA_CERTIFICATES = "results/gold_evidence/final-prefix/mask-certificates.json"
+
+
+def qa1_filler_ranges():
+    rows = json.loads((ROOT/QA_CERTIFICATES).read_bytes())["qa_1"]
+    sizes = {"G+Random": [], "Snap+Gold+prefix": [], "extra instruction tokens": []}
+    assert [r["pos"] for r in rows] == list(range(50))
+    for r in rows:
+        (lo, hi), = r["gold_spans"]
+        assert r["prefix_end"] <= lo < hi <= r["context_end"] <= r["cut"] <= r["n"]-32
+        document = r["context_end"] - r["prefix_end"] - (hi-lo)
+        extra = r["cut"] - r["context_end"]
+        sizes["G+Random"].append(document)
+        sizes["Snap+Gold+prefix"].append(document + extra)
+        sizes["extra instruction tokens"].append(extra)
+    return {name: (min(values), max(values)) for name, values in sizes.items()}
+
+
+def qa1_filler_note():
+    ranges = {name: f"{low:,}–{high:,}" for name, (low, high) in qa1_filler_ranges().items()}
+    return (f"On QA-1, both arms fix the gold document, opening prefix and final 32 tokens, and G+Random "
+            f"samples from {ranges['G+Random']} non-gold document positions per item. Snap+Gold+prefix can "
+            f"retain positions from a pool of {ranges['Snap+Gold+prefix']}, including {ranges['extra instruction tokens']} "
+            "extra tokens of the answer-format instruction before the question, whose text lies outside both pools.")
 
 
 def csvread(path):

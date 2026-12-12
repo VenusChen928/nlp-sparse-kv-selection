@@ -2,6 +2,7 @@
 import argparse
 import csv
 from pathlib import Path
+from report_inputs import qa1_filler_note
 
 ROOT = Path(__file__).resolve().parents[1]
 DEV = "Descriptive development comparison"
@@ -97,8 +98,11 @@ def claims(report):
              "A zero observed difference on this panel does not establish equivalence."),
             ("Gold + Random",f"Random surrounding context outscored Snap-selected context with the complete prefix visible in both arms on {t}.",
              "The two arms match gold, prefix, protected tail and prompt width. Their remaining positions follow different selection rules.")):
-            add(claim,"RQ3 final prefix control",table("T-exploratory",{"Task":t,"Left":new,"Right":right},
-                "Left score","Right score","W","L","T","Exact p"),POST,t+" at 128K, RULER_50 development.",limit)
+            ids = table("T-exploratory",{"Task":t,"Left":new,"Right":right},"Left score","Right score","W","L","T","Exact p")
+            if t == "qa_1" and right == "Gold + Random":
+                limit = qa1_filler_note()
+                ids.extend(k for k,r in ledger.items() if r["meaning"].startswith("QA-1 filler pool / "))
+            add(claim,"RQ3 final prefix control",ids,POST,t+" at 128K, RULER_50 development.",limit)
     add("The QA-1 in-place oracle scored higher than the all-visible replay anchor.","RQ3 oracle",
         table("T-family-QA-CWE-128K",{"Task":"qa_1","Method or oracle":"gold inplace mask"},"FullKV","Method score","Mean Δ"),
         "Descriptive annotated diagnostic","Same QA-1 development items at 128K.",

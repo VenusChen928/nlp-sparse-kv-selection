@@ -4,7 +4,7 @@ from pathlib import Path
 
 from report_inputs import ROOT, Inputs, audit_exchange
 from report_book import Book, rel, result
-from report_inputs import DEV, CONF, REPLAY, NATIVE, CORRECTION
+from report_inputs import DEV, CONF, REPLAY, NATIVE, CORRECTION, QA_CERTIFICATES, qa1_filler_ranges
 from report_panels import panels, pair_tables, cases
 from report_tables import appendices, resources, family_tables
 from check_report_values import check
@@ -55,6 +55,9 @@ def main():
     accounting = final+"slurm-accounting.csv"
     seconds = sum(int(r["elapsed_seconds"]) for r in result(accounting))
     book.reference("Final prefix / allocated H100-hours",seconds/3600,100,DEV,REPLAY,rel(accounting),"H100-hours")
+    for pool, bounds in qa1_filler_ranges().items():
+        for endpoint, value in zip(("minimum","maximum"),bounds,strict=True):
+            book.reference(f"QA-1 filler pool / {pool} / {endpoint}",value,50,DEV,REPLAY,QA_CERTIFICATES,"eligible positions")
     check(book)
     book.finish()
     print(f"Bound {write_claims(book.out)} factual claims to the verified ledger.", flush=True)

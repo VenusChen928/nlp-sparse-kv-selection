@@ -510,3 +510,9 @@ M02590,Final prefix / niah_multikey_3 / full_prefix_heads,57600
 M02591,Final prefix / niah_multikey_3 / prompt_tokens_per_head,1920
 M02592,Final prefix / niah_multikey_3 / full_gold_and_wrong,16
 M02593,Final prefix / allocated H100-hours,0.9302777777777778
+M02594,QA-1 filler pool / G+Random / minimum,126573
+M02595,QA-1 filler pool / G+Random / maximum,130896
+M02596,QA-1 filler pool / Snap+Gold+prefix / minimum,126582
+M02597,QA-1 filler pool / Snap+Gold+prefix / maximum,130907
+M02598,QA-1 filler pool / extra instruction tokens / minimum,4
+M02599,QA-1 filler pool / extra instruction tokens / maximum,21

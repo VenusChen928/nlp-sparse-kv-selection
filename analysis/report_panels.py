@@ -7,7 +7,7 @@ import numpy as np
 
 from classify_native_failures import evidence, NUMBER
 from matched_development import paired
-from report_inputs import DEV, CONF, REPLAY, NATIVE, SINGLE, MK, RESTORED, FINAL_PREFIX, CORRECTION, name, dumpcsv
+from report_inputs import DEV, CONF, REPLAY, NATIVE, SINGLE, MK, RESTORED, FINAL_PREFIX, CORRECTION, name, dumpcsv, qa1_filler_note
 from report_book import result, rel
 
 M2="niah_multikey_2"
@@ -148,7 +148,7 @@ def pair_tables(b,inp):
         rows.append(([task(t),"Document" if t=="qa_1" else "Whole needle",50,*scores],50,DEV,REPLAY,source))
     b.table("T-RQ3","RQ3   /   evidence and surrounding content","Post hoc  /  development  /  128K matched replay  /  official scores",
             ["Task","Gold unit","n",*[label(a) for a in RQ3_ARMS]],rows,
-            "Snap + Gold + prefix restores the complete opening after corrected Gold. Gold + Random and Gold only also include the complete prefix. All ten pairings per task appear in T-exploratory.")
+            qa1_filler_note() + " Gold only also fixes the full prefix. See T-exploratory for all ten pairings per task.")
 
 
 def pairrow(inp,group,t,a,other):
