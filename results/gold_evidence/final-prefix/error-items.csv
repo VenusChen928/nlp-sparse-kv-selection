@@ -1,0 +1,44 @@
+task,arm,subset_position,category,repeated_raw_output
+qa_1,snap_gold_corrected_prefix,1,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,3,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,4,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,7,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,10,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_gold_corrected_prefix,12,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,13,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_gold_corrected_prefix,17,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,18,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,19,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,21,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,22,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,24,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_gold_corrected_prefix,25,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,26,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,29,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,30,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,31,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,32,standalone QA phrase absent verbatim after normalization,0
+qa_1,snap_gold_corrected_prefix,35,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_gold_corrected_prefix,36,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,38,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,39,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,40,standalone phrase occurs in a document but misses accepted references,0
+qa_1,snap_gold_corrected_prefix,41,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,43,free text misses the official QA references; no unique extractive value assigned,0
+qa_1,snap_gold_corrected_prefix,46,free text misses the official QA references; no unique extractive value assigned,0
+niah_multikey_3,snap_gold_corrected_prefix,7,repeated output,1
+niah_multikey_3,snap_gold_corrected_prefix,8,repeated output,1
+niah_multikey_3,snap_gold_corrected_prefix,12,repeated output,1
+niah_multikey_3,snap_gold_corrected_prefix,14,repeated output,1
+niah_multikey_3,snap_gold_corrected_prefix,15,repeated output,1
+niah_multikey_3,snap_gold_corrected_prefix,16,repeated output,1
+niah_multikey_3,snap_gold_corrected_prefix,17,other,0
+niah_multikey_3,snap_gold_corrected_prefix,18,repeated output,1
+niah_multikey_3,snap_gold_corrected_prefix,23,repeated output,1
+niah_multikey_3,snap_gold_corrected_prefix,24,repeated output,1
+niah_multikey_3,snap_gold_corrected_prefix,25,repeated output,1
+niah_multikey_3,snap_gold_corrected_prefix,27,other,0
+niah_multikey_3,snap_gold_corrected_prefix,30,repeated output,1
+niah_multikey_3,snap_gold_corrected_prefix,39,repeated output,1
+niah_multikey_3,snap_gold_corrected_prefix,45,repeated output,1
+niah_multikey_3,snap_gold_corrected_prefix,46,repeated output,1

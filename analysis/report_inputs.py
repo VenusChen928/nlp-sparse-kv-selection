@@ -17,6 +17,7 @@ REPLAY = "matched replay"
 NATIVE = "native"
 GOLD = "snap_gold_prefix"
 RESTORED = "corrected_gold"
+FINAL_PREFIX = "snap_gold_corrected_prefix"
 CORRECTION = "gold_evidence/correction/"
 MK = "niah_multikey_3"
 SINGLE = "niah_single_3"
@@ -40,6 +41,9 @@ def digest(path):
 
 
 def name(task, arm, split):
+    if arm == FINAL_PREFIX:
+        assert split == DEV and task in (MK, "qa_1")
+        return [f"dev-rq3prefix-20261212-{task}-{arm}"]
     if arm == RESTORED:
         assert split == DEV and task in (MK, "qa_1")
         unit = "snap_gold_needle" if task == MK else "snap_gold"

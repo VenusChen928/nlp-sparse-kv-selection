@@ -1,0 +1,40 @@
+[
+  {
+    "run_id": "dev-rq3prefix-20261212-qa_1-snap_gold_corrected_prefix",
+    "job_id": "26369564_0",
+    "split": "RULER_50_development",
+    "protocol": "unified_replay",
+    "data_sha256": "bcee4f2a2f3b975a64a96bc42b6bf408014e1a3b59d09458d4b4a84e05188a99",
+    "manifest_sha256": "f20eba7a498551cb2a12b5b803d3860383cdb5cb541ab4b0f6fd5cbc663141a9",
+    "code_revision": "7ea987e650b28ea7dabbf0428a55b06ce4f52f2e",
+    "config_sha256": "1f59e0536d59ab1f13071c28460264ad64c26139226e35dd00bc5428928fff52",
+    "mask_certificate_sha256": "89cfbb3dbd5ed3ea3b802989dd5d0eb430d225adf58cf9173af6c47573b21fd1",
+    "retained_files": {
+      "config.json": "1f59e0536d59ab1f13071c28460264ad64c26139226e35dd00bc5428928fff52",
+      "items.jsonl": "341f5e548a847b3610f332219e501f33347f960da669dd69d268c160dbb45ad8",
+      "official/item_scores.csv": "64514fbddca3c706da9e0c14095a0ba2c0e923356926b27b6e8e72f64ecafd9e",
+      "official/submission.csv": "0b0e566024dc59ad8b0dc18a2593dd86e10b5cd8558b597f666a01b6aa9af0af",
+      "official/qa_1.jsonl": "27081bd3b9906e105db1e102b20e84e24865d5f9bf0ce6df5435af72d0baddb4",
+      "official/summary-qa_1.csv": "c71b0bef01ed445725461a6e38891e69737cc3e433e85e4d4dc72889afe9b742"
+    }
+  },
+  {
+    "run_id": "dev-rq3prefix-20261212-niah_multikey_3-snap_gold_corrected_prefix",
+    "job_id": "26369564_1",
+    "split": "RULER_50_development",
+    "protocol": "unified_replay",
+    "data_sha256": "5f47a0929b92421ec4b48b2ef4980f21120da8e5695507d7d347f147d8fe0c58",
+    "manifest_sha256": "f20eba7a498551cb2a12b5b803d3860383cdb5cb541ab4b0f6fd5cbc663141a9",
+    "code_revision": "7ea987e650b28ea7dabbf0428a55b06ce4f52f2e",
+    "config_sha256": "fdf0e74b84d3eccd3cb26980bffd16ac59e01ac44a5171963e8106d35452aaff",
+    "mask_certificate_sha256": "89cfbb3dbd5ed3ea3b802989dd5d0eb430d225adf58cf9173af6c47573b21fd1",
+    "retained_files": {
+      "config.json": "fdf0e74b84d3eccd3cb26980bffd16ac59e01ac44a5171963e8106d35452aaff",
+      "items.jsonl": "3c3c43d4d52f256345a4da9df9fe2d51d5798abab69898bc5f0de2ff6e83e480",
+      "official/item_scores.csv": "d24b01e5a4fb70ec4fc1144b262aab2db93b17a059dbb0c491ce9a479c4cab56",
+      "official/submission.csv": "071fbcea0425b648623d9a34a6b14ebc54be8a79302724afd1383d6f542b797b",
+      "official/niah_multikey_3.jsonl": "b0beecaa6c4555bc1c564a1a8e2741a7ddb924caa4e81bedfd5fad72a823d5ec",
+      "official/summary-niah_multikey_3.csv": "fa9d0f138673c2242bb621d880e3ffe6c3339ae9d6822ceaf79da4720aa0820d"
+    }
+  }
+]
