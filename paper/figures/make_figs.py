@@ -124,8 +124,11 @@ def primary_effects(v):
 
 
 def rq1_signal(v):
-    fig,(a,b,c)=plt.subplots(1,3,figsize=(style.TEXT_WIDTH,2.18),gridspec_kw={"width_ratios":[1,.95,1.12]})
-    fig.subplots_adjust(left=.095,right=.975,top=.88,bottom=.36,wspace=.99)
+    fig=plt.figure(figsize=(style.TEXT_WIDTH,3.48))
+    grid=fig.add_gridspec(2,2,left=.16,right=.975,top=.92,bottom=.13,
+                          hspace=.95,wspace=1.40,width_ratios=[1.05,1])
+    a,b,c,legend=[fig.add_subplot(cell) for cell in grid]
+    legend.axis("off")
     dn,cn=[int(v.get("sample","split",k)) for k in ("D","C")]
     arms=["Correct","Blind","Mismatched"]
     for i,arm in enumerate(arms):
@@ -134,12 +137,13 @@ def rq1_signal(v):
             value,lo,hi=v.interval("score",arm,split)
             a.bar(i+dx,value,.35,color=col if split=="Dev" else "white",edgecolor=col)
             a.errorbar(i+dx,value,yerr=[[max(0,value-lo)],[max(0,hi-value)]],fmt="none",ecolor="black",lw=.7)
-    a.set(xticks=range(3),xticklabels=["True","Blind","Mism."],ylim=(0,100),ylabel="Accuracy (%)")
-    a.legend(handles=[Patch(fc=C["snap"],label=f"Dev, n={dn}"),Patch(fc="white",ec=C["snap"],label=f"Conf, n={cn}")],loc="upper right",borderpad=.1,handlelength=.7)
+    a.set(xticks=range(3),xticklabels=["True","Blind","Mismatched"],ylim=(0,100),ylabel="Accuracy (%), multikey-2")
     keys=[("cwe","Dev"),("qa_1","Dev"),("niah_multikey_2","Dev"),("niah_multikey_2","Conf")]
     for i,(t,s) in enumerate(keys):
         point(b,i,v.interval("effects",t,s),"black","s" if s=="Conf" else "o",s=="Dev")
-    axis(b,range(4),["CWE","QA-1","MK-2 dev","MK-2 conf"],"True − blind (points)")
+    axis(b,range(4),["CWE, development","QA-1, development","multikey-2, development","multikey-2, confirmation"],"True − blind (points)")
+    b.set_xlim(left=0)
+    b.axvline(0,color="black",lw=.8,clip_on=False)
     cats=["Assigned donor","Other needle","Absent number","No full number"]
     cols=[ERR["distractor"],ERR["other_needle"],ERR["absent"],ERR["nofull"]]
     for i,k in enumerate(arms[::-1]):
@@ -149,10 +153,13 @@ def rq1_signal(v):
             c.barh(i,n,left=left,height=.6,color=col,edgecolor="white",lw=.4)
             left+=n
     c.set_xlim(0,150)
-    axis(c,range(3),["Mism.","Blind","True"],"Conf. wrong answers")
+    axis(c,range(3),["Mismatched","Blind","True"],"Wrong answers, confirmation")
     for ax,l in zip((a,b,c),"abc"): tag(ax,l)
-    fig.legend(handles=[Patch(fc=col,label=lab) for col,lab in zip(cols,["Assigned donor’s value","Other needle’s value","Absent number","No complete number"])],
-               ncol=2,loc="lower center")
+    legend.legend(handles=[
+        Patch(fc=C["snap"],label=f"development set (n = {dn})"),
+        Patch(fc="white",ec=C["snap"],label=f"confirmation set (n = {cn})"),
+        *[Patch(fc=col,label=lab) for col,lab in zip(cols,["Assigned donor’s value","Other needle’s value","Absent number","No complete number"])]],
+        loc="center right",borderaxespad=0)
     v.save(fig)
 
 
