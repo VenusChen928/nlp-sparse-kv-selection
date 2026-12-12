@@ -158,11 +158,11 @@ def rq1_signal(v):
 
 def rq2_timing(v):
     fig=plt.figure(figsize=(style.TEXT_WIDTH,3.10))
-    g=fig.add_gridspec(2,2,left=.14,right=.98,bottom=.15,top=.85,wspace=.96,hspace=.86,width_ratios=[1.08,1])
+    g=fig.add_gridspec(2,2,left=.14,right=.98,bottom=.15,top=.85,wspace=1.85,hspace=.86,width_ratios=[1,.90])
     a,b,c=fig.add_subplot(g[:,0]),fig.add_subplot(g[0,1]),fig.add_subplot(g[1,1])
     tasks=TASKS[:5]
     specs=[("Snap Correct","SnapKV",C["snap"],"o"),("Quest frozen","Frozen",C["quest_alt"],"s"),
-           ("Quest dynamic","Per-step",C["quest"],"o"),("Snap dense","SnapKV + dense 0–1",C["snap"],"o")]
+           ("Quest dynamic","Per-step",C["quest"],"o"),("Snap dense","SnapKV + dense layers 0–1",C["snap"],"o")]
     for yi,t in enumerate(tasks[::-1]):
         for j,(key,_,col,mk) in enumerate(specs):
             if key=="Snap dense" and t not in tasks[:2]: continue
@@ -171,11 +171,13 @@ def rq2_timing(v):
     names=["Frozen · missed","Frozen · both emitted","Per-step"]
     for i,k in enumerate(names):
         point(b,i,v.interval("emission",k,"IQR"),C["quest" if i==2 else "quest_alt"])
-    axis(b,range(3),[f"{s} ({int(v.get('emission',k,'IQR','n'))})" for s,k in zip(["Missed","Both","Per-step"],names)],"Visible at emission (%)")
+    axis(b,range(3),[f"{s} ({int(v.get('emission',k,'IQR','n'))})" for s,k in zip(["Frozen, missed","Frozen, both emitted","Per-step, all emitted"],names)],"Visible at emission (%)")
     for i,(arm,label,col,mk) in enumerate(specs[:3]):
         for j,clock in enumerate(("First","Across")):
-            point(c,j+.19*(1-i),v.interval("visibility",arm,clock),col,mk)
-    axis(c,[0,1],["First","Across"],"Complete target (%)")
+            point(c,1-j+.19*(1-i),v.interval("visibility",arm,clock),col,mk)
+    axis(c,[0,1],["Across","First"],"Heads with complete target (%), single-3")
+    c.xaxis.set_label_coords(1,-.40)
+    c.xaxis.label.set_horizontalalignment("right")
     for ax,l in zip((a,b,c),"abc"): tag(ax,l)
     fig.legend(handles=[handle(label,col,mk,key=="Snap dense") for key,label,col,mk in specs],loc="upper center",ncol=4)
     v.save(fig)
