@@ -27,7 +27,7 @@ def check(repo,build):
         assert float(r["value"])==values[r["id"]],r
     tables=sorted((build/"tables").glob("*.values.csv"))
     names={"elements","experiments","primary","rq3","design","native_full","anchors","e5_versions",
-           "oracle_budget","resources","controls","confirmation_sampling"}
+           "composition","oracle_budget","resources","controls","confirmation_sampling"}
     assert {p.name for p in tables}=={"tab_"+name+".values.csv" for name in names}
     for path in tables:
         for r in read(path):

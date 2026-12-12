@@ -191,6 +191,50 @@ def design(t):
            ["Element","Evidence","Scope","Design implication"],"lXXX",body)
 
 
+def composition(t):
+    measures = {
+        "niah_multikey_3": [
+            ("distractor_fraction", "Fraction in distractor key or value positions"),
+            ("complete_sentences", "Complete distractor sentences per head"),
+            ("complete_values", "Complete distractor values per head"),
+            ("mean_run", "Mean contiguous filler run length (tokens)")],
+        "qa_1": [
+            ("distinct_documents", "Distinct non-gold documents per head"),
+            ("bm25_top5_fraction", "Fraction in the five highest-ranked non-gold documents (BM25)"),
+            ("mean_run", "Mean contiguous filler run length (tokens)")],
+    }
+    conditions = [
+        ("Original", "SnapKV"), ("Snap+Gold", "SnapKV + gold"),
+        ("Snap+Gold+prefix", "SnapKV + gold + prefix"),
+        ("G+Random", "Gold + random context"), ("G-only", "Gold only")]
+    ids = {r["meaning"]: k for k, r in t.ledger.items() if r["asset"] == "A1 composition"}
+    def interval(key, fields):
+        values = [t.number(ids[key+" | "+field], ".4f" if fraction else ".3f") for field in fields]
+        return f"{values[0]} [{values[1]}, {values[2]}]"
+    body = []
+    for raw, metrics in measures.items():
+        for metric, label in metrics:
+            fraction = "fraction" in metric
+            body.append(group(task(raw)+" --- "+label, 4)+"*")
+            for condition, display in conditions:
+                key = f"{raw} / {condition} / {metric}"
+                quartiles = interval(key, ("median", "q1", "q3")) if key+" | median" in ids else "—"
+                delta = p = ""
+                if condition == "Snap+Gold+prefix":
+                    pair = f"{raw} / {metric} / summary"
+                    delta = interval(pair, ("median", "ci_low", "ci_high"))
+                    p = t.number(ids[pair+" | exact_p"], "p")
+                body.append(line(display, quartiles, delta, p)+("*" if condition != "G-only" else ""))
+    t.save("tab_composition", "app:composition",
+           "Seven pre-declared exploratory measures on development items. Item means average heads. "
+           "Paired difference is SnapKV + gold + prefix minus gold + random context. "
+           "Give the paired bootstrap interval. Group p compares these differences for random-only wins "
+           "and all other items (unadjusted exact two-sided rank-sum). Empty filler makes fractions "
+           "and run lengths undefined; count measures are zero.",
+           ["Condition", "Median [Q1, Q3]", r"Paired difference [95\% CI]", "Group $p$"],
+           "lrrr", body, True)
+
+
 def native(t):
     lengths=[4096,8192,16384,32768,65536,131072]
     methods=["FullKV","Random KV Drop","StreamingLLM postprefill","SnapKV","Quest p8","Quest p16"]
@@ -268,4 +312,4 @@ if __name__=="__main__":
     p.add_argument("--out",type=Path,required=True)
     a=p.parse_args()
     tables=Tables(a.repo.resolve(),a.out)
-    for f in (elements,experiments,primary,rq3,design,native,appendices): f(tables)
+    for f in (elements,experiments,primary,rq3,design,composition,native,appendices): f(tables)
