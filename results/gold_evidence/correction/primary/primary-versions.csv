@@ -1,0 +1,21 @@
+family_version,stage,experiment,task,length,left,right,n,wins,losses,ties,left_mean,right_mean,delta_points,ci95_low,ci95_high,test,p,p_holm
+historical_high_rank,development,E1,niah_multikey_2,131072,snap_correct,snap_blind,50,14,0,36,28.0,0.0,28.0,16.0,40.0,exact McNemar,0.0001220703125,0.00039996000399960006
+registered_low_rank,development,E1,niah_multikey_2,131072,snap_correct,snap_blind,50,14,0,36,28.0,0.0,28.0,16.0,40.0,exact McNemar,0.0001220703125,0.00029997000299970003
+historical_high_rank,development,E1,niah_multikey_2,131072,snap_correct,snap_mismatched,50,14,0,36,28.0,0.0,28.0,16.0,40.0,exact McNemar,0.0001220703125,0.00039996000399960006
+registered_low_rank,development,E1,niah_multikey_2,131072,snap_correct,snap_mismatched,50,14,0,36,28.0,0.0,28.0,16.0,40.0,exact McNemar,0.0001220703125,0.00029997000299970003
+historical_high_rank,development,E2,niah_multivalue,131072,quest8,quest_frozen,50,47,0,3,100.0,37.0,63.0,55.0,71.0,paired sign permutation,9.999000099990002e-05,0.00039996000399960006
+registered_low_rank,development,E2,niah_multivalue,131072,quest8,quest_frozen,50,47,0,3,100.0,37.0,63.0,55.0,71.0,paired sign permutation,9.999000099990002e-05,0.00029997000299970003
+historical_high_rank,development,E3,niah_multikey_3,131072,quest8,quest16,50,19,1,30,46.0,10.0,36.0,22.0,50.0,exact McNemar,4.00543212890625e-05,0.0002002716064453125
+registered_low_rank,development,E3,niah_multikey_3,131072,quest8,quest16,50,19,1,30,46.0,10.0,36.0,22.0,50.0,exact McNemar,4.00543212890625e-05,0.00016021728515625
+historical_high_rank,development,E5,niah_multikey_3,131072,snap_gold,snap_random,50,7,0,43,14.0,0.0,14.0,6.0,24.0,exact McNemar,0.015625,0.015625
+registered_low_rank,development,E5,niah_multikey_3,131072,snap_gold,snap_random,50,34,0,16,70.0,2.0,68.0,54.0,80.0,exact McNemar,1.1641532182693481e-10,5.820766091346741e-10
+historical_high_rank,confirmation,E1,niah_multikey_2,131072,snap_correct,snap_blind,150,39,0,111,26.0,0.0,26.0,19.333333333333332,33.333333333333336,exact McNemar,3.637978807091713e-12,1.4551915228366852e-11
+registered_low_rank,confirmation,E1,niah_multikey_2,131072,snap_correct,snap_blind,150,39,0,111,26.0,0.0,26.0,19.333333333333332,33.333333333333336,exact McNemar,3.637978807091713e-12,1.0913936421275139e-11
+historical_high_rank,confirmation,E1,niah_multikey_2,131072,snap_correct,snap_mismatched,150,39,0,111,26.0,0.0,26.0,19.333333333333332,33.333333333333336,exact McNemar,3.637978807091713e-12,1.4551915228366852e-11
+registered_low_rank,confirmation,E1,niah_multikey_2,131072,snap_correct,snap_mismatched,150,39,0,111,26.0,0.0,26.0,19.333333333333332,33.333333333333336,exact McNemar,3.637978807091713e-12,1.0913936421275139e-11
+historical_high_rank,confirmation,E2,niah_multivalue,131072,quest8,quest_frozen,150,137,0,13,99.66666666666667,38.833333333333336,60.833333333333336,55.666666666666664,65.83333333333333,paired sign permutation,9.999000099990002e-05,9.999000099990002e-05
+registered_low_rank,confirmation,E2,niah_multivalue,131072,quest8,quest_frozen,150,137,0,13,99.66666666666667,38.833333333333336,60.833333333333336,55.666666666666664,65.83333333333333,paired sign permutation,9.999000099990002e-05,9.999000099990002e-05
+historical_high_rank,confirmation,E3,niah_multikey_3,131072,quest8,quest16,150,70,2,78,51.333333333333336,6.0,45.333333333333336,36.666666666666664,53.333333333333336,exact McNemar,1.1134248091657778e-18,5.567124045828889e-18
+registered_low_rank,confirmation,E3,niah_multikey_3,131072,quest8,quest16,150,70,2,78,51.333333333333336,6.0,45.333333333333336,36.666666666666664,53.333333333333336,exact McNemar,1.1134248091657778e-18,4.453699236663111e-18
+historical_high_rank,confirmation,E5,niah_multikey_3,131072,snap_gold,snap_random,150,20,0,130,13.333333333333334,0.0,13.333333333333334,8.0,18.666666666666668,exact McNemar,1.9073486328125e-06,3.814697265625e-06
+registered_low_rank,confirmation,E5,niah_multikey_3,131072,snap_gold,snap_random,150,91,0,59,61.333333333333336,0.6666666666666666,60.666666666666664,52.666666666666664,68.66666666666667,exact McNemar,8.077935669463161e-28,4.0389678347315804e-27

@@ -1,0 +1,33 @@
+task,field,unit,n,median,maximum,total
+niah_multikey_3,wrong,one layer/head/item,57600,31.0,35,1703577
+niah_multikey_3,wrong,sum over layer/heads per item,50,34412.0,38203,1703577
+niah_multikey_3,still_absent_x4,one layer/head/item,57600,28.0,35,1449136
+niah_multikey_3,still_absent_x4,sum over layer/heads per item,50,29429.0,33109,1449136
+niah_multikey_3,wrong_key,one layer/head/item,57600,0.0,32,188204
+niah_multikey_3,wrong_key,sum over layer/heads per item,50,3730.0,4616,188204
+niah_multikey_3,wrong_value,one layer/head/item,57600,0.0,32,210764
+niah_multikey_3,wrong_value,sum over layer/heads per item,50,4204.0,5431,210764
+niah_multikey_3,wrong_doc,one layer/head/item,57600,0.0,0,0
+niah_multikey_3,wrong_doc,sum over layer/heads per item,50,0.0,0,0
+niah_multikey_3,still_absent_key,one layer/head/item,57600,0.0,32,188204
+niah_multikey_3,still_absent_key,sum over layer/heads per item,50,3730.0,4616,188204
+niah_multikey_3,still_absent_value,one layer/head/item,57600,0.0,32,210764
+niah_multikey_3,still_absent_value,sum over layer/heads per item,50,4204.0,5431,210764
+niah_multikey_3,still_absent_doc,one layer/head/item,57600,0.0,0,0
+niah_multikey_3,still_absent_doc,sum over layer/heads per item,50,0.0,0,0
+qa_1,wrong,one layer/head/item,57600,102.0,404,6113650
+qa_1,wrong,sum over layer/heads per item,50,109354.0,440659,6113650
+qa_1,still_absent_x4,one layer/head/item,57600,93.0,404,5679896
+qa_1,still_absent_x4,sum over layer/heads per item,50,102710.0,424054,5679896
+qa_1,wrong_key,one layer/head/item,57600,0.0,0,0
+qa_1,wrong_key,sum over layer/heads per item,50,0.0,0,0
+qa_1,wrong_value,one layer/head/item,57600,0.0,0,0
+qa_1,wrong_value,sum over layer/heads per item,50,0.0,0,0
+qa_1,wrong_doc,one layer/head/item,57600,83.0,404,5182010
+qa_1,wrong_doc,sum over layer/heads per item,50,91764.5,413411,5182010
+qa_1,still_absent_key,one layer/head/item,57600,0.0,0,0
+qa_1,still_absent_key,sum over layer/heads per item,50,0.0,0,0
+qa_1,still_absent_value,one layer/head/item,57600,0.0,0,0
+qa_1,still_absent_value,sum over layer/heads per item,50,0.0,0,0
+qa_1,still_absent_doc,one layer/head/item,57600,82.5,404,5176059
+qa_1,still_absent_doc,sum over layer/heads per item,50,91648.0,413011,5176059

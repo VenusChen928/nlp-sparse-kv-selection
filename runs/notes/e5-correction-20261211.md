@@ -41,3 +41,9 @@ Logs use `artifacts/e5-correction-20261211/slurm_log/26315307_<index>.{out,err}`
 squeue -r -j 26315307
 sacct -X --array -j 26315307 --format=JobID,State,Elapsed,ExitCode,Reason
 ```
+
+## Completion on December 12
+
+Array 26315307 completed all ten elements with exit code 0:0. All 500 generations received official item scores. The last element ended at 00:23:43 New York time on December 12. The allocation totaled 21,387 H100-seconds (5.94 H100-hours). [Slurm accounting](../../results/gold_evidence/correction/slurm-accounting.csv) · [Run revisions, inputs and output hashes](../../results/gold_evidence/correction/diagnostics/run-sources.json)
+
+The frozen driver verified paired identities and the other four contrasts, then recomputed the five-test family within each split. The independent mask audit verified the same Original and eviction hashes in both E5 arms on 200 paired items. All 115,200 development layer/head/item comparisons across the two RQ3 tasks have the same width for corrected Snap+Gold and G+Random. [Primary families and prior versions](../../results/gold_evidence/correction/primary/primary-versions.csv) · [Head-width checks](../../results/gold_evidence/correction/diagnostics/rq3-widths.csv) · [Prefix counts](../../results/gold_evidence/correction/diagnostics/prefix.csv)

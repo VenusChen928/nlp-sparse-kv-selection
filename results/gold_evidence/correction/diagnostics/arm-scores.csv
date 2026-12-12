@@ -1,0 +1,7 @@
+split,task,arm,n,official_score,correct,wrong,full_target_and_wrong,first_and_across_full_pct,cap_hits
+RULER_50_development,niah_multikey_3,snap_gold,50,70.0,35,15,15,100.0,46
+RULER_50_development,niah_multikey_3,snap_random,50,2.0,1,49,0,1.3767361111111112,50
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,150,61.333333333333336,92,58,58,100.0,142
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,150,0.6666666666666666,1,149,0,1.5162037037037037,150
+RULER_50_development,niah_multikey_3,snap_gold_needle,50,68.0,34,16,16,100.0,45
+RULER_50_development,qa_1,snap_gold,50,46.0,23,27,27,100.0,14

@@ -1,0 +1,315 @@
+split,task,arm,subset_position,category,repeated_raw_output
+RULER_50_development,niah_multikey_3,snap_gold,7,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold,8,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold,12,other,0
+RULER_50_development,niah_multikey_3,snap_gold,14,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold,16,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold,17,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold,18,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold,23,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold,24,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold,25,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold,27,other,0
+RULER_50_development,niah_multikey_3,snap_gold,30,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold,39,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold,45,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold,46,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,0,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,1,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,2,true value prefix,1
+RULER_50_development,niah_multikey_3,snap_random,3,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,4,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,5,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,6,true value prefix,1
+RULER_50_development,niah_multikey_3,snap_random,7,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,8,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,9,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,10,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,11,true value prefix,0
+RULER_50_development,niah_multikey_3,snap_random,12,other,0
+RULER_50_development,niah_multikey_3,snap_random,14,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,15,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,16,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,17,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,18,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,19,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,20,other,0
+RULER_50_development,niah_multikey_3,snap_random,21,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,22,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,23,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,24,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,25,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,26,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,27,other,0
+RULER_50_development,niah_multikey_3,snap_random,28,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,29,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,30,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,31,true value prefix,0
+RULER_50_development,niah_multikey_3,snap_random,32,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,33,other,0
+RULER_50_development,niah_multikey_3,snap_random,34,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,35,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,36,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,37,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,38,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,39,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,40,true value prefix,1
+RULER_50_development,niah_multikey_3,snap_random,41,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,42,true value prefix,1
+RULER_50_development,niah_multikey_3,snap_random,43,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,44,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,45,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,46,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,47,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,48,repeated output,1
+RULER_50_development,niah_multikey_3,snap_random,49,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,1,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,2,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,4,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,5,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,9,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,10,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,14,other,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,22,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,30,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,31,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,33,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,34,other,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,36,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,37,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,41,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,46,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,49,other,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,51,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,52,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,53,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,54,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,55,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,59,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,61,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,63,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,72,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,74,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,76,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,83,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,89,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,90,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,94,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,96,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,98,other,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,101,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,102,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,104,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,106,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,107,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,108,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,109,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,111,other,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,114,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,116,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,120,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,121,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,122,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,126,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,131,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,134,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,136,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,137,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,138,other,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,141,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,142,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,144,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,147,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,149,other,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,0,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,1,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,2,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,3,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,4,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,5,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,6,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,7,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,8,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,9,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,10,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,11,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,12,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,13,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,14,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,15,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,16,other,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,17,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,18,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,19,true value prefix,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,20,other,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,21,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,22,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,23,true value prefix,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,24,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,25,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,26,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,27,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,28,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,29,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,30,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,31,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,32,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,33,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,34,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,35,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,36,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,37,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,38,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,39,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,40,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,41,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,42,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,43,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,44,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,45,other,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,46,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,47,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,48,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,49,other,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,50,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,51,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,52,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,53,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,54,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,55,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,56,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,57,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,58,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,59,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,60,true value prefix,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,61,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,62,other,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,63,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,64,true value prefix,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,65,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,66,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,67,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,68,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,69,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,70,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,71,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,72,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,73,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,74,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,75,other,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,76,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,77,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,78,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,79,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,80,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,81,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,82,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,83,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,84,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,85,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,86,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,87,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,88,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,89,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,90,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,91,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,92,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,93,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,94,true value prefix,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,95,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,96,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,97,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,98,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,99,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,100,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,101,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,102,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,103,other,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,104,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,106,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,107,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,108,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,109,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,110,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,111,other,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,112,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,113,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,114,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,115,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,116,other,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,117,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,118,other,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,119,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,120,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,121,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,122,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,123,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,124,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,125,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,126,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,127,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,128,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,129,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,130,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,131,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,132,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,133,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,134,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,135,true value prefix,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,136,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,137,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,138,other,0
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,139,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,140,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,141,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,142,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,143,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,144,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,145,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,146,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,147,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,148,repeated output,1
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,149,other,0
+RULER_50_development,niah_multikey_3,snap_gold_needle,7,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold_needle,8,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold_needle,12,other,0
+RULER_50_development,niah_multikey_3,snap_gold_needle,14,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold_needle,16,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold_needle,17,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold_needle,18,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold_needle,23,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold_needle,24,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold_needle,25,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold_needle,27,other,0
+RULER_50_development,niah_multikey_3,snap_gold_needle,30,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold_needle,35,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold_needle,39,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold_needle,45,repeated output,1
+RULER_50_development,niah_multikey_3,snap_gold_needle,46,repeated output,1
+RULER_50_development,qa_1,snap_gold,1,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,3,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,4,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,7,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,10,standalone phrase occurs in a document but misses accepted references,0
+RULER_50_development,qa_1,snap_gold,12,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,13,standalone phrase occurs in a document but misses accepted references,0
+RULER_50_development,qa_1,snap_gold,17,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,18,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,19,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,21,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,22,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,24,standalone phrase occurs in a document but misses accepted references,0
+RULER_50_development,qa_1,snap_gold,25,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,26,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,29,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,30,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,31,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,32,standalone QA phrase absent verbatim after normalization,0
+RULER_50_development,qa_1,snap_gold,35,standalone phrase occurs in a document but misses accepted references,0
+RULER_50_development,qa_1,snap_gold,36,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,38,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,39,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,40,standalone phrase occurs in a document but misses accepted references,0
+RULER_50_development,qa_1,snap_gold,41,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,43,free text misses the official QA references; no unique extractive value assigned,0
+RULER_50_development,qa_1,snap_gold,46,free text misses the official QA references; no unique extractive value assigned,0

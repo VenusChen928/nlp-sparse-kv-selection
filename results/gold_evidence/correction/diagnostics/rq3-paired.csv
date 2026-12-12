@@ -1,0 +1,13 @@
+split,task,length,left,right,n,wins,losses,ties,left_mean,right_mean,delta_points,ci95_low,ci95_high,mcnemar_exact_p
+RULER_50_development,niah_multikey_3,131072,Original,Snap+Gold (corrected),50,0,33,17,2.0,68.0,-66.0,-78.0,-52.0,2.3283064365386963e-10
+RULER_50_development,niah_multikey_3,131072,Original,G+Random,50,0,44,6,2.0,90.0,-88.0,-96.0,-78.0,1.1368683772161603e-13
+RULER_50_development,niah_multikey_3,131072,Original,G-only,50,0,39,11,2.0,80.0,-78.0,-88.0,-66.0,3.637978807091713e-12
+RULER_50_development,niah_multikey_3,131072,Snap+Gold (corrected),G+Random,50,2,13,35,68.0,90.0,-22.0,-36.0,-8.0,0.00738525390625
+RULER_50_development,niah_multikey_3,131072,Snap+Gold (corrected),G-only,50,6,12,32,68.0,80.0,-12.0,-28.0,4.0,0.237884521484375
+RULER_50_development,niah_multikey_3,131072,G+Random,G-only,50,5,0,45,90.0,80.0,10.0,2.0,18.0,0.0625
+RULER_50_development,qa_1,131072,Original,Snap+Gold (corrected),50,0,1,49,44.0,46.0,-2.0,-6.0,0.0,1.0
+RULER_50_development,qa_1,131072,Original,G+Random,50,0,14,36,44.0,72.0,-28.0,-40.0,-16.0,0.0001220703125
+RULER_50_development,qa_1,131072,Original,G-only,50,0,14,36,44.0,72.0,-28.0,-40.0,-16.0,0.0001220703125
+RULER_50_development,qa_1,131072,Snap+Gold (corrected),G+Random,50,0,13,37,46.0,72.0,-26.0,-38.0,-14.0,0.000244140625
+RULER_50_development,qa_1,131072,Snap+Gold (corrected),G-only,50,0,13,37,46.0,72.0,-26.0,-38.0,-14.0,0.000244140625
+RULER_50_development,qa_1,131072,G+Random,G-only,50,1,1,48,72.0,72.0,0.0,-6.0,6.0,1.0

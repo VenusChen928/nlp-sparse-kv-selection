@@ -1,0 +1,16 @@
+split,task,arm,category,count
+RULER_50_development,niah_multikey_3,snap_gold,other,2
+RULER_50_development,niah_multikey_3,snap_gold,repeated output,13
+RULER_50_development,niah_multikey_3,snap_gold_needle,other,2
+RULER_50_development,niah_multikey_3,snap_gold_needle,repeated output,14
+RULER_50_development,niah_multikey_3,snap_random,other,4
+RULER_50_development,niah_multikey_3,snap_random,repeated output,39
+RULER_50_development,niah_multikey_3,snap_random,true value prefix,6
+RULER_50_development,qa_1,snap_gold,free text misses the official QA references; no unique extractive value assigned,21
+RULER_50_development,qa_1,snap_gold,standalone QA phrase absent verbatim after normalization,1
+RULER_50_development,qa_1,snap_gold,standalone phrase occurs in a document but misses accepted references,5
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,other,7
+RULER_fixed150_confirmation,niah_multikey_3,snap_gold,repeated output,51
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,other,12
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,repeated output,108
+RULER_fixed150_confirmation,niah_multikey_3,snap_random,true value prefix,29
