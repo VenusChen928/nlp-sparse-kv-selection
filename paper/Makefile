@@ -4,35 +4,35 @@ export SOURCE_DATE_EPOCH := 1797033600
 export FORCE_SOURCE_DATE := 1
 BUILD := $(CURDIR)/build
 WORK := $(REPO_ROOT)/artifacts/paper/tex
+VALUES := $(REPO_ROOT)/artifacts/paper/panel-registry
 .PHONY: all figures tables preview check overleaf
 ifeq ($(PAPER_CONTAINER),)
 all figures tables preview check overleaf:
 	@./cpu.sh make --no-print-directory PAPER_CONTAINER=1 REPO="$(REPO_ROOT)" $@
 else
-all: preview check
-NAMES := native primary_effects rq1_signal rq2_timing rq2_unit rq3_evidence
-PLOTS := $(foreach n,$(NAMES),$(foreach ext,pdf png values.csv,$(BUILD)/figures/fig_$(n).$(ext)))
-figures: $(PLOTS)
-$(PLOTS) &: figures/make_figs.py figures/style.py $(REPO_ROOT)/results/paper/figure-values.csv
-	python figures/make_figs.py --repo "$(REPO_ROOT)" --out "$(BUILD)/figures"
+all: check
+figures:
+	@python prepare_values.py --repo "$(REPO_ROOT)" --out "$(VALUES)"
+	@cmp "$(VALUES)/panel-numbers.csv" panel-numbers.csv
+	@python figures/make_figs.py --values "$(VALUES)/figure-values.csv" --out "$(BUILD)/figures"
 tables:
-	python tables/make_tables.py --repo "$(REPO_ROOT)" --out "$(BUILD)/tables"
+	@python tables/make_tables.py --repo "$(REPO_ROOT)" --out "$(BUILD)/tables"
 preview: figures tables
-	mkdir -p "$(WORK)/preview"
-	pdflatex -halt-on-error -interaction=batchmode -output-directory="$(WORK)/preview" preview.tex
-	pdflatex -halt-on-error -interaction=batchmode -output-directory="$(WORK)/preview" preview.tex
-	python check_pdfs.py --figures "$(BUILD)/figures" --document "$(WORK)/preview/preview.pdf" --log "$(WORK)/preview/preview.log"
-	cp "$(WORK)/preview/preview.pdf" preview.pdf
+	@mkdir -p "$(WORK)/preview"
+	@set -e; export TEXINPUTS=".:./overleaf:"; for job in preview preview_v2; do \
+	  for pass in 1 2; do pdflatex -interaction=batchmode -halt-on-error -output-directory="$(WORK)/preview" "$$job.tex" >/dev/null || { tail -30 "$(WORK)/preview/$$job.log"; exit 1; }; done; \
+	  cp "$(WORK)/preview/$$job.pdf" "$$job.pdf"; \
+	done
+	@python render_table_pngs.py --figure-preview preview_v2.pdf --work "$(WORK)/preview/png" --output "$(BUILD)/previews"
 check: preview
-	python check_values.py --repo "$(REPO_ROOT)" --build "$(BUILD)"
+	@python check_values.py --repo "$(REPO_ROOT)" --build "$(BUILD)"
+	@python check_pdfs.py --figures "$(BUILD)/figures" --document preview.pdf --log "$(WORK)/preview/preview.log" --log "$(WORK)/preview/preview_v2.log"
 overleaf: all
-	python package_overleaf.py --paper "$(CURDIR)" --build "$(BUILD)" --out "$(CURDIR)/overleaf.zip"
+	@python package_overleaf.py --paper "$(CURDIR)" --build "$(BUILD)" --out "$(CURDIR)/overleaf.zip"
 	@set -eu; upload=$$(mktemp -d "$(WORK)/upload.XXXXXXXX"); \
-	  unzip -q overleaf.zip -d "$$upload"; \
-	  cd "$$upload"; \
-	  pdflatex -halt-on-error -interaction=batchmode main.tex; \
-	  pdflatex -halt-on-error -interaction=batchmode main.tex; \
-	  python "$(CURDIR)/check_pdfs.py" --figures "$$upload/figures" --document "$$upload/main.pdf" --log "$$upload/main.log"; \
+	  unzip -q overleaf.zip -d "$$upload"; cd "$$upload"; \
+	  for pass in 1 2; do pdflatex -halt-on-error -interaction=batchmode main.tex >/dev/null || { tail -30 main.log; exit 1; }; done; \
+	  python "$(CURDIR)/check_pdfs.py" --figures figures --document main.pdf --log main.log; \
 	  python "$(CURDIR)/render_table_pngs.py" --upload "$$upload" --work "$$upload/table-previews" --output "$(BUILD)/tables"; \
-	  echo "Verified upload: $$upload"
+	  echo "Verified clean Overleaf build: $$upload"
 endif

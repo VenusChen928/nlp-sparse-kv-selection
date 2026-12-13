@@ -1,4 +1,24 @@
 id,value,meaning
+M02493,28.0,E1 / niah_multikey_2 / snap_correct / official score
+M02492,0.0,E1 / niah_multikey_2 / snap_blind / official score
+M02493,28.0,E1 / niah_multikey_2 / snap_correct / official score
+M02494,0.0,E1 / niah_multikey_2 / snap_mismatched / official score
+M02495,100.0,E2 / niah_multivalue / quest8 / official score
+M02496,37.0,E2 / niah_multivalue / quest_frozen / official score
+M02497,46.0,E3 / niah_multikey_3 / quest8 / official score
+M02498,10.0,E3 / niah_multikey_3 / quest16 / official score
+M02499,70.0,E5 / niah_multikey_3 / snap_gold / official score
+M02500,2.0,E5 / niah_multikey_3 / snap_random / official score
+M02503,26.0,E1 / niah_multikey_2 / snap_correct / official score
+M02502,0.0,E1 / niah_multikey_2 / snap_blind / official score
+M02503,26.0,E1 / niah_multikey_2 / snap_correct / official score
+M02504,0.0,E1 / niah_multikey_2 / snap_mismatched / official score
+M02505,99.66666666666667,E2 / niah_multivalue / quest8 / official score
+M02506,38.833333333333336,E2 / niah_multivalue / quest_frozen / official score
+M02507,51.333333333333336,E3 / niah_multikey_3 / quest8 / official score
+M02508,6.0,E3 / niah_multikey_3 / quest16 / official score
+M02509,61.333333333333336,E5 / niah_multikey_3 / snap_gold / official score
+M02510,0.6666666666666666,E5 / niah_multikey_3 / snap_random / official score
 M00229,28.0,E1a Correct − Blind / multikey-2 | D Δ
 M00230,16.0,E1a Correct − Blind / multikey-2 | D Low
 M00231,40.0,E1a Correct − Blind / multikey-2 | D High

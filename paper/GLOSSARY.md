@@ -6,15 +6,16 @@
 | Random KV Drop | Seeded random-window dropping after dense prefill |
 | StreamingLLM | Post-prefill sink and recent window |
 | SnapKV | Original Snap Correct in matched replay |
-| Quest | Extrema-based page selection |
+| Quest | Native extrema-based selection with the default 16-token pages in the main figure |
+| Quest p8 / Quest p16 | The two page sizes in controlled comparisons and the native appendix table |
 | true / blind / mismatched question | Snap Correct / Blind / Mismatched scoring suffix |
 | per-step / frozen selection | Quest Dynamic / Frozen |
 | 8- / 16-token pages | Quest p8 / p16 |
 | + gold value | Corrected E5 value insertion |
 | + gold sentence | Corrected whole-needle insertion |
 | + gold document | Corrected QA document insertion |
-| + random tokens | E5 matched random replacement |
-| + gold + prefix | Corrected task-specific gold followed by full prefix restoration |
+| + random replacement | Corrected matched random-token replacement (“+ random tokens” in the tables) |
+| Gold + SnapKV context | Corrected task-specific gold followed by full prefix restoration (“SnapKV + gold + prefix” in the tables) |
 | Gold only | G-only |
 | Gold + random context | G+Random |
 | In-place oracle | Historical variable-width annotated mask |

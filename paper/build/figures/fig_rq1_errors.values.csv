@@ -1,0 +1,13 @@
+figure,row,series,role,value,id
+rq1_errors,Correct,Assigned donor,value,0.0,M00131
+rq1_errors,Correct,Other needle,value,1.0,M00132
+rq1_errors,Correct,Absent number,value,93.0,M00133
+rq1_errors,Correct,No full number,value,17.0,M00134
+rq1_errors,Blind,Assigned donor,value,2.0,M00136
+rq1_errors,Blind,Other needle,value,6.0,M00137
+rq1_errors,Blind,Absent number,value,128.0,M00138
+rq1_errors,Blind,No full number,value,14.0,M00139
+rq1_errors,Mismatched,Assigned donor,value,4.0,M00141
+rq1_errors,Mismatched,Other needle,value,3.0,M00142
+rq1_errors,Mismatched,Absent number,value,137.0,M00143
+rq1_errors,Mismatched,No full number,value,6.0,M00144

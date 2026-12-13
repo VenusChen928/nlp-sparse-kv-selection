@@ -1,57 +1,63 @@
-"""Render self-contained table previews using the accepted PDF's numbering and cross-references."""
+"""Render figure pages or caption-free tabular fragments at their manuscript dimensions."""
 import argparse
 import re
 import subprocess
 from pathlib import Path
 
-from PIL import Image, ImageChops
+from PIL import Image, ImageChops, ImageOps
 
 
-def render(upload, work, output):
-    preamble = (upload / "main.tex").read_text().split(r"\begin{document}")[0]
-    labels = [line for line in (upload / "main.aux").read_text().splitlines()
-              if line.startswith(r"\newlabel{")]
-    numbers = dict(re.match(r"\\newlabel\{([^}]+)\}\{\{([^}]*)", line).groups() for line in labels)
-    for source in sorted((upload / "tables").glob("tab_*.tex")):
-        folder = work / source.stem
+def raster(pdf, work):
+    work.mkdir(parents=True, exist_ok=True)
+    subprocess.run(["pdftoppm", "-r", "190", "-png", str(pdf), str(work/"page")], check=True)
+    images = []
+    for path in sorted(work.glob("page-*.png")):
+        with Image.open(path) as page:
+            page = page.convert("RGB")
+        box = ImageChops.difference(page, Image.new("RGB", page.size, "white")).getbbox()
+        if box:
+            images.append(ImageOps.expand(page.crop(box), border=16, fill="white"))
+    return images
+
+
+def tables(upload, work, out):
+    preamble = (upload/"main.tex").read_text().split(r"\begin{document}")[0]
+    labels = re.findall(r"\\newlabel\{([^}]+)\}\{\{([^}]*)", (upload/"main.aux").read_text())
+    refs = [rf"\expandafter\def\csname r@{key}\endcsname{{{{{number}}}{{}}}}" for key, number in labels]
+    for source in sorted((upload/"tables").glob("tab_*.tex")):
+        if "_cont" in source.stem:
+            continue
+        folder = work/source.stem
         folder.mkdir(parents=True, exist_ok=True)
-        key = re.search(r"\\label\{([^}]+)\}", source.read_text())[1]
-        job = folder / "table.tex"
-        job.write_text("\n".join([
-            preamble, r"\begin{document}", r"\pagestyle{empty}",
-            # Only figure/table numbers are referenced by the tables.
-            *[rf"\expandafter\def\csname r@{name}\endcsname{{{{{number}}}{{}}}}"
-              for name, number in numbers.items() if name != key],
-            rf"\setcounter{{table}}{{{int(numbers[key])-1}}}",
-            rf"\input{{tables/{source.name}}}", r"\end{document}"]))
-        for _ in range(2):
-            subprocess.run(["pdflatex", "-halt-on-error", "-interaction=batchmode",
-                            f"-output-directory={folder}", str(job)], cwd=upload,
-                           check=True, stdout=subprocess.DEVNULL)
-        log = (folder / "table.log").read_text()
-        if "Overfull \\hbox" in log or "undefined references" in log:
-            raise ValueError(f"Check table preview log in {folder}")
-        subprocess.run(["pdftoppm", "-r", "175", "-png", str(folder / "table.pdf"),
-                        str(folder / "page")], check=True)
-        pages = []
-        for path in sorted(folder.glob("page-*.png")):
-            with Image.open(path) as image:
-                im = image.convert("RGB")
-            bounds = ImageChops.difference(im, Image.new("RGB", im.size, "white")).getbbox()
-            if bounds:
-                pages.append(im.crop(bounds))
-        canvas = Image.new("RGB", (max(p.width for p in pages)+40,
-                                   sum(p.height for p in pages)+24*(len(pages)+1)), "white")
-        y = 24
-        for page in pages:
-            canvas.paste(page, ((canvas.width-page.width)//2, y))
-            y += page.height+24
-        canvas.save(output / (source.stem+".png"), optimize=True)
+        parts = [source, *sorted(source.parent.glob(source.stem+"_cont*.tex"))]
+        body = [rf"\noindent\begin{{minipage}}{{\linewidth}}\centering\tablebody{{{p.stem}}}\end{{minipage}}\clearpage"
+                for p in parts]
+        job = folder/"table.tex"
+        job.write_text("\n".join([preamble, r"\begin{document}\pagestyle{empty}", *refs, *body, r"\end{document}"]))
+        subprocess.run(["pdflatex", "-halt-on-error", "-interaction=batchmode", f"-output-directory={folder}",
+                        str(job)], cwd=upload, stdout=subprocess.DEVNULL, check=True)
+        pages = raster(folder/"table.pdf", folder)
+        assert len(pages) == len(parts)
+        img = Image.new("RGB", (max(p.width for p in pages), sum(p.height for p in pages)), "white")
+        y = 0
+        for part in pages:
+            img.paste(part, ((img.width-part.width)//2, y))
+            y += part.height
+        img.save(out/(source.stem+".png"), optimize=True)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    for arg in ("upload", "work", "output"):
-        parser.add_argument("--"+arg, type=Path, required=True)
+    group = parser.add_mutually_exclusive_group(required=True)
+    group.add_argument("--upload", type=Path)
+    group.add_argument("--figure-preview", type=Path)
+    for field in ("work", "output"):
+        parser.add_argument("--"+field, type=Path, required=True)
     a = parser.parse_args()
-    render(a.upload.resolve(), a.work.resolve(), a.output.resolve())
+    a.output.mkdir(parents=True, exist_ok=True)
+    if a.upload:
+        tables(a.upload.resolve(), a.work.resolve(), a.output)
+    else:
+        names = ["native", "rq1", "rq2a", "rq2b", "rq3", "primary_effects", "rq3_errors", "rq2a_single3"]
+        for name, page in zip(names, raster(a.figure_preview, a.work), strict=True):
+            page.save(a.output / f"fig_{name}.png", optimize=True)

@@ -1,0 +1,31 @@
+figure,row,series,role,value,id
+native_length,4K,FullKV,value,92.9208,M00001
+native_length,8K,FullKV,value,92.49,M00002
+native_length,16K,FullKV,value,93.0308,M00003
+native_length,32K,FullKV,value,91.3715,M00004
+native_length,64K,FullKV,value,90.3231,M00005
+native_length,128K,FullKV,value,84.4254,M00006
+native_length,4K,Random KV Drop,value,60.6308,M00007
+native_length,8K,Random KV Drop,value,37.4177,M00008
+native_length,16K,Random KV Drop,value,26.7485,M00009
+native_length,32K,Random KV Drop,value,17.2438,M00010
+native_length,64K,Random KV Drop,value,15.39,M00011
+native_length,128K,Random KV Drop,value,10.5054,M00012
+native_length,4K,StreamingLLM postprefill,value,64.8208,M00013
+native_length,8K,StreamingLLM postprefill,value,39.2792,M00014
+native_length,16K,StreamingLLM postprefill,value,27.2869,M00015
+native_length,32K,StreamingLLM postprefill,value,21.1,M00016
+native_length,64K,StreamingLLM postprefill,value,15.6977,M00017
+native_length,128K,StreamingLLM postprefill,value,11.3077,M00018
+native_length,4K,SnapKV,value,92.6462,M00019
+native_length,8K,SnapKV,value,87.9792,M00020
+native_length,16K,SnapKV,value,83.0977,M00021
+native_length,32K,SnapKV,value,77.2923,M00022
+native_length,64K,SnapKV,value,68.9254,M00023
+native_length,128K,SnapKV,value,59.3285,M00024
+native_length,4K,Quest p16,value,92.7823,M00031
+native_length,8K,Quest p16,value,91.9562,M00032
+native_length,16K,Quest p16,value,92.5923,M00033
+native_length,32K,Quest p16,value,89.9562,M00034
+native_length,64K,Quest p16,value,85.4823,M00035
+native_length,128K,Quest p16,value,75.1054,M00036

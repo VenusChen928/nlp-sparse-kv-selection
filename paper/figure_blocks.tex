@@ -1,0 +1,108 @@
+% Load once in the preamble, then place a named block at its manuscript location.
+
+\newcommand{\NativeFigure}{%
+  \begin{figure}[htbp]\centering
+    % Native access. Equal weight across 13 tasks. Quest uses 16-token pages. Bold tasks enter matched replay.
+    \includegraphics[width=5.5in]{figures/fig_native_legend.pdf}\par\smallskip
+    \begin{subfigure}[t]{2.7in}\centering
+      \includegraphics[width=\linewidth]{figures/fig_native_length.pdf}
+      \caption{Macro-average by length}\label{fig:native-length}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[t]{2.7in}\centering
+      \includegraphics[width=\linewidth]{figures/fig_native_heatmap.pdf}
+      \caption{Scores at 128K}\label{fig:native-heatmap}
+    \end{subfigure}%
+    \caption{}% caption written by the authors
+    \label{fig:native}
+  \end{figure}}
+
+\newcommand{\SignalFigure}{%
+  \begin{figure}[htbp]\centering
+    % Development head shares (log scale), confirmation counts. Donor is the assigned mismatched question's target.
+    \begin{subfigure}[t]{2.7in}\centering
+      \includegraphics[width=\linewidth]{figures/fig_rq1_access.pdf}
+      \caption{Complete visibility on multikey-2}\label{fig:rq1-access}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[t]{2.7in}\centering
+      \includegraphics[width=\linewidth]{figures/fig_rq1_errors.pdf}
+      \caption{Wrong answers on multikey-2}\label{fig:rq1-errors}
+    \end{subfigure}%
+    \caption{}% caption written by the authors
+    \label{fig:rq1}
+  \end{figure}}
+
+\newcommand{\TimingFigure}{%
+  \begin{figure}[htbp]\centering
+    % Development scores: Wilson or item-bootstrap 95% intervals. Paired emission cohorts: 74 shared emissions on each method's own clock; 125 frozen misses on the per-step clock. Endpoints are cohort medians.
+    \includegraphics[width=5.5in]{figures/fig_rq2a_legend.pdf}\par\smallskip
+    \begin{subfigure}[t]{2.7in}\centering
+      \includegraphics[width=\linewidth]{figures/fig_rq2a_scores.pdf}
+      \caption{Development scores}\label{fig:rq2a-scores}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[t]{2.7in}\centering
+      \includegraphics[width=\linewidth]{figures/fig_rq2a_emission.pdf}
+      \caption{Visibility at emission on multivalue}\label{fig:rq2a-emission}
+    \end{subfigure}%
+    \caption{}% caption written by the authors
+    \label{fig:rq2-timing}
+  \end{figure}}
+
+\newcommand{\UnitFigure}{%
+  \begin{figure}[htbp]\centering
+    % Development multikey-3. Complete-target visibility uses a logarithmic scale. Distractor-share intervals resample items.
+    \includegraphics[width=5.5in]{figures/fig_rq2b_legend.pdf}\par\smallskip
+    \begin{subfigure}[t]{1.8in}\centering
+      \includegraphics[width=\linewidth]{figures/fig_rq2b_complete.pdf}
+      \caption{Complete target}\label{fig:rq2b-complete}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[t]{1.8in}\centering
+      \includegraphics[width=\linewidth]{figures/fig_rq2b_coverage.pdf}
+      \caption{Token coverage}\label{fig:rq2b-coverage}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[t]{1.8in}\centering
+      \includegraphics[width=\linewidth]{figures/fig_rq2b_distractor.pdf}
+      \caption{Distractor share}\label{fig:rq2b-distractor}
+    \end{subfigure}%
+    \caption{}% caption written by the authors
+    \label{fig:rq2-unit}
+  \end{figure}}
+
+\newcommand{\EvidenceFigure}{%
+  \begin{figure}[htbp]\centering
+    % Wilson 95% intervals. FullKV is all-visible matched replay. Gold + SnapKV context restores the complete prefix. Gold only has variable width.
+    \includegraphics[width=5.5in]{figures/fig_rq3_legend.pdf}\par\smallskip
+    \begin{subfigure}[t]{2.7in}\centering
+      \includegraphics[width=\linewidth]{figures/fig_rq3_multikey3.pdf}
+      \caption{Evidence edits on multikey-3}\label{fig:rq3-multikey3}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[t]{2.7in}\centering
+      \includegraphics[width=\linewidth]{figures/fig_rq3_qa1.pdf}
+      \caption{Evidence edits on QA-1}\label{fig:rq3-qa1}
+    \end{subfigure}%
+    \caption{}% caption written by the authors
+    \label{fig:rq3}
+  \end{figure}}
+
+\newcommand{\EffectsFigure}{%
+  \begin{figure}[htbp]\centering
+    % Five registered contrasts. Development open; confirmation filled. Paired item bootstrap 95% intervals.
+    \includegraphics[width=5.5in]{figures/fig_primary_effects.pdf}
+    \caption{}% caption written by the authors
+    \label{app:primary-effects}
+  \end{figure}}
+
+\newcommand{\ErrorFormsFigure}{%
+  \begin{figure}[htbp]\centering
+    % Multikey-3 wrong-answer denominators, top to bottom: 58, 16, 10 and 5.
+    \includegraphics[width=5.5in]{figures/fig_rq3_errors.pdf}
+    \caption{}% caption written by the authors
+    \label{app:error-forms}
+  \end{figure}}
+
+\newcommand{\SingleThreeFigure}{%
+  \begin{figure}[htbp]\centering
+    % Single-3, development. First step and within-item mean across steps. Intervals resample items.
+    \includegraphics[width=5.5in]{figures/fig_rq2a_single3.pdf}
+    \caption{}% caption written by the authors
+    \label{app:single3}
+  \end{figure}}

@@ -1,0 +1,23 @@
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Condition & Median [Q1, Q3] & Paired difference [95\% CI] & Group $p$ \\
+\midrule \multicolumn{4}{@{}l}{\textit{QA-1 --- Distinct non-gold documents per head}} \\*
+SnapKV & 200.4757 [190.2459, 207.1395] &  &  \\*
+SnapKV + gold & 192.7795 [181.8411, 200.8954] &  &  \\*
+SnapKV + gold + prefix & 192.1949 [181.1348, 200.2923] & -453.8659 [-457.7187, -451.2535] & 0.694 \\*
+Gold + random context & 647.2266 [643.7185, 652.2880] &  &  \\*
+Gold only & 0.0000 [0.0000, 0.0000] &  &  \\
+\midrule \multicolumn{4}{@{}l}{\textit{QA-1 --- Fraction in the five highest-ranked non-gold documents (BM25)}} \\*
+SnapKV & 0.0151 [0.0090, 0.0248] &  &  \\*
+SnapKV + gold & 0.0152 [0.0089, 0.0250] &  &  \\*
+SnapKV + gold + prefix & 0.0152 [0.0089, 0.0250] & 0.0091 [0.0046, 0.0133] & 0.470 \\*
+Gold + random context & 0.0061 [0.0049, 0.0071] &  &  \\*
+Gold only & — &  &  \\
+\midrule \multicolumn{4}{@{}l}{\textit{QA-1 --- Mean contiguous filler run length (tokens)}} \\*
+SnapKV & 6.3222 [6.2678, 6.3865] &  &  \\*
+SnapKV + gold & 6.2741 [6.2030, 6.3389] &  &  \\*
+SnapKV + gold + prefix & 6.2618 [6.1939, 6.3319] & 5.2481 [5.2084, 5.2750] & 0.983 \\*
+Gold + random context & 1.0137 [1.0134, 1.0139] &  &  \\*
+Gold only & — &  &  \\
+\bottomrule
+\end{tabular}

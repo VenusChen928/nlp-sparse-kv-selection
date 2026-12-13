@@ -1,0 +1,7 @@
+figure,row,series,role,value,id
+rq1_access,True,Target,value,2.5104166666666665,M01417
+rq1_access,True,Donor,value,4.826388888888889,V2-donor-true
+rq1_access,Blind,Target,value,0.043402777777777776,M01502
+rq1_access,Blind,Donor,value,6.357638888888889,V2-donor-blind
+rq1_access,Mismatched,Target,value,0.05381944444444445,M01507
+rq1_access,Mismatched,Donor,value,13.111111111111112,V2-donor-mismatched

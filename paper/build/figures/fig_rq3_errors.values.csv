@@ -1,0 +1,13 @@
+figure,row,series,role,value,id
+rq3_errors,Gold value (conf.),Repetition,value,87.93103448275862,Pf4837f9f7d52
+rq3_errors,Gold value (conf.),True prefix,value,0.0,Pb6ff93c6b48e
+rq3_errors,Gold value (conf.),Other,value,12.068965517241379,Pf927b296883f
+rq3_errors,Snap + Gold (corrected),Repetition,value,87.5,P4d028127165d
+rq3_errors,Snap + Gold (corrected),True prefix,value,0.0,P3ea282d82476
+rq3_errors,Snap + Gold (corrected),Other,value,12.5,P360c581a2abd
+rq3_errors,Gold only,Repetition,value,0.0,P10024b1a13cb
+rq3_errors,Gold only,True prefix,value,10.0,P5d62b746bf9f
+rq3_errors,Gold only,Other,value,90.0,Pcbc97a5c0cb2
+rq3_errors,Gold + Random,Repetition,value,40.0,Pffa92331394c
+rq3_errors,Gold + Random,True prefix,value,0.0,P6fbc32afa57c
+rq3_errors,Gold + Random,Other,value,60.0,Pc274f66afd1a

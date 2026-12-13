@@ -1,0 +1,12 @@
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.65in}>{\raggedright\arraybackslash}p{0.89in}>{\raggedright\arraybackslash}p{0.47in}>{\raggedright\arraybackslash}p{0.79in}>{\raggedright\arraybackslash}p{0.61in}>{\raggedright\arraybackslash}p{0.67in}>{\raggedright\arraybackslash}p{0.58in}>{\raggedright\arraybackslash}p{0.43in}@{}}
+\toprule
+Element & Comparison & Host & Conditions & Tasks & Split & Status & Exhibit \\
+\midrule
+Unit & \PageComparison & Quest & 8- / 16-token pages & multikey-3 & development set ($n = 50$); confirmation set ($n = 150$) & registered test & Fig.~\ref{fig:rq2-unit} \\
+Unit & \PageComparison & Quest & 8- / 16-token pages & single-3 & development set ($n = 50$) & exploratory & Sec.~\ref{sec:unit} \\
+Evidence & \EvidenceRestoration & SnapKV & gold vs. random replacement & multikey-3 & development set ($n = 50$); confirmation set ($n = 150$) & registered test & Fig.~\ref{fig:rq3} \\
+Surrounding context & \ContextComparison & SnapKV & SnapKV; gold inside SnapKV's selection with / without full prefix; gold only; gold + random context & multikey-3, QA-1 & development set ($n = 50$) & exploratory & Table~\ref{tab:rq3} \\
+Surrounding context & \ContextComparison & SnapKV & gold inside SnapKV's selection with full prefix / gold + random context & multikey-3, QA-1 & development set ($n = 50$) & exploratory & Table~\ref{app:composition} \\
+Control & Gold in-place diagnostic & Oracle & gold in-place / FullKV & QA-1 & development set ($n = 50$) & exploratory & Table~\ref{app:oracle-budget} \\
+\bottomrule
+\end{tabular}

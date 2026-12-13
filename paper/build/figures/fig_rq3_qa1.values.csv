@@ -1,0 +1,19 @@
+figure,row,series,role,value,id
+rq3_qa1,qa_1,Original,value,44.0,M00463
+rq3_qa1,qa_1,Original,low,31.161987210235342,Pbd74eb8aa28f
+rq3_qa1,qa_1,Original,high,57.69421319985648,Paffb3d1b6a28
+rq3_qa1,qa_1,Snap + Gold (corrected),value,46.0,M00464
+rq3_qa1,qa_1,Snap + Gold (corrected),low,32.96943460178263,P1d0ea0db6451
+rq3_qa1,qa_1,Snap + Gold (corrected),high,59.601365671611916,P3f9c3c1a5cad
+rq3_qa1,qa_1,Gold + Random,value,72.0,M00465
+rq3_qa1,qa_1,Gold + Random,low,58.33461285401034,P7e8b0b591508
+rq3_qa1,qa_1,Gold + Random,high,82.52598564231963,P37c2676ec1d5
+rq3_qa1,qa_1,Gold only,value,72.0,M00466
+rq3_qa1,qa_1,Gold only,low,58.33461285401034,P66bb30cbee21
+rq3_qa1,qa_1,Gold only,high,82.52598564231963,P0c5f0ff1e3ca
+rq3_qa1,qa_1,FullKV,value,50.0,P094383593a4f
+rq3_qa1,qa_1,FullKV,low,36.64428641233285,P8ecd994d2135
+rq3_qa1,qa_1,FullKV,high,63.35571358766714,P614004f7c5ed
+rq3_qa1,qa_1,Snap + Gold + prefix,value,46.0,M02581
+rq3_qa1,qa_1,Snap + Gold + prefix,low,32.96943460178263,P8b9a629c38e6
+rq3_qa1,qa_1,Snap + Gold + prefix,high,59.601365671611916,P7d1117f1728c

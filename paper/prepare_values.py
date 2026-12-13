@@ -252,9 +252,17 @@ def rq3(d):
 
 def main():
     p=argparse.ArgumentParser()
-    for k in ("repo","runs","out"):
+    p.add_argument("--runs", type=Path, help="Retained run root for rebuilding the historical registry")
+    for k in ("repo","out"):
         p.add_argument("--"+k,type=Path,required=True)
     a=p.parse_args()
+    if a.runs is None:
+        from panel_values import FIELDS as PANEL_FIELDS, prepare
+        points, extra = prepare(a.repo.resolve())
+        a.out.mkdir(parents=True, exist_ok=True)
+        write(a.out/"figure-values.csv", points, PANEL_FIELDS)
+        write(a.out/"panel-numbers.csv", extra, FIELDS)
+        return
     d=Data(a.repo.resolve(),a.runs.resolve())
     for r in measurements(d.repo):
         r["source_commit"]=revision(r["source_file"])

@@ -1,0 +1,10 @@
+id,meaning,value,n,dataset,protocol,unit,source_file,source_commit,asset
+V2-donor-true,rq1_access | True | Donor,4.826388888888889,50,RULER_50 development,matched replay,percent of heads,results/matched_development/mechanisms.json,5e534b5839f9d12d88d13cdaa1c4ed075ca6f83f,rq1_access
+V2-donor-blind,rq1_access | Blind | Donor,6.357638888888889,50,RULER_50 development,matched replay,percent of heads,results/matched_development/mechanisms.json,5e534b5839f9d12d88d13cdaa1c4ed075ca6f83f,rq1_access
+V2-donor-mismatched,rq1_access | Mismatched | Donor,13.111111111111112,50,RULER_50 development,matched replay,percent of heads,results/matched_development/mechanisms.json,5e534b5839f9d12d88d13cdaa1c4ed075ca6f83f,rq1_access
+V2-coverage-p8-first,rq2b_coverage | First | p8,2.668848287302467,50,RULER_50 development,matched replay,percent of target tokens,results/matched_development/arms.csv,5e534b5839f9d12d88d13cdaa1c4ed075ca6f83f,rq2b_coverage
+V2-coverage-p8-across,rq2b_coverage | Across | p8,6.605516139941747,50,RULER_50 development,matched replay,percent of target tokens,results/matched_development/arms.csv,5e534b5839f9d12d88d13cdaa1c4ed075ca6f83f,rq2b_coverage
+V2-coverage-p16-first,rq2b_coverage | First | p16,3.4466488773256962,50,RULER_50 development,matched replay,percent of target tokens,results/matched_development/arms.csv,5e534b5839f9d12d88d13cdaa1c4ed075ca6f83f,rq2b_coverage
+V2-coverage-p16-across,rq2b_coverage | Across | p16,4.274065893762191,50,RULER_50 development,matched replay,percent of target tokens,results/matched_development/arms.csv,5e534b5839f9d12d88d13cdaa1c4ed075ca6f83f,rq2b_coverage
+V2-emission-both,rq2a_emission | Both emitted | Per-step,25.41360294117647,74,RULER_50 development,matched replay,median percent of sparse heads,results/matched_development/multivalue-emission/events.csv,2a3af34d564f978bdbf69fe401285cbd0819b56b,rq2a_emission
+V2-emission-missed,rq2a_emission | Frozen missed | Per-step,23.161764705882355,125,RULER_50 development,matched replay,median percent of sparse heads,results/matched_development/multivalue-emission/events.csv,2a3af34d564f978bdbf69fe401285cbd0819b56b,rq2a_emission

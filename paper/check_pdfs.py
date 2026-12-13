@@ -6,7 +6,10 @@ import unicodedata
 from pathlib import Path
 
 
-FIGURES = {"native", "primary_effects", "rq1_signal", "rq2_timing", "rq2_unit", "rq3_evidence"}
+from figures.style import FULL, LEGENDS, PANELS, ROWS
+
+SIZES = {"fig_" + panel: ROWS[row][:2] for row, panels in PANELS.items() for panel in panels}
+SIZES.update({"fig_" + name: (FULL, .25) for name in LEGENDS})
 FORBIDDEN = re.compile(
     r"\b(?:E[0-5][ab]?\b\*?|X[1-5]\b|3a\b|MK\s*-\s*[23]\b|D\s*/\s*C\b|"
     r"Holm\s*-\s*5\b|Dev\.\s*expl\.?|Dev\.|Conf\.|post[\s-]+hoc\b|"
@@ -39,19 +42,33 @@ def check_text(document):
 
 def check_figures(directory):
     paths = sorted(directory.glob("*.pdf"))
-    if {p.stem for p in paths} != {"fig_" + name for name in FIGURES}:
+    if {p.stem for p in paths} != set(SIZES):
         raise ValueError(f"{directory}: missing or unexpected figure PDF")
     for path in paths:
         info = subprocess.check_output(["pdfinfo", str(path)], text=True)
-        width = float(re.search(r"Page size:\s*([\d.]+) x", info)[1]) / 72
-        expected = 2.65 if path.stem == "fig_rq2_unit" else 5.5
-        if abs(width - expected) > .05:
-            raise ValueError(f"{path}: width {width:.3f} in, expected {expected:.2f}")
+        match = re.search(r"Page size:\s*([\d.]+) x ([\d.]+) pts", info)
+        inches = tuple(float(x)/72 for x in match.groups())
+        if any(abs(a-b) > .001 for a,b in zip(inches, SIZES[path.stem])):
+            raise ValueError(f"{path}: actual {inches}, designed {SIZES[path.stem]}")
         fonts = subprocess.check_output(["pdffonts", str(path)], text=True).splitlines()[2:]
         if not fonts or not all("LiberationSans" in row and
-                                re.search(r"(?:TrueType|Type 1C?)\s+\S+\s+yes\s+", row) for row in fonts):
+                                re.search(r"TrueType\s+\S+\s+yes\s+", row) for row in fonts):
             raise ValueError(f"{path}: unexpected font inventory {fonts}")
-        print(f"{path.name}: {width:.3f} in, embedded fonts")
+    print(f"{len(paths)} PDFs: design dimensions verified (1.8, 2.7 or 5.5 in wide); embedded Liberation Sans TrueType.")
+
+
+def check_placements(log, name):
+    # pdftex.def records the actual requested width/height, in TeX points.
+    entries = re.findall(r"File: [^\n]*?/?(fig_\w+)\.pdf Graphic file.*?Requested size: ([\d.]+)pt x ([\d.]+)pt", log, re.S)
+    found = {}
+    for panel, width, height in entries:
+        measured = (float(width)/72.27, float(height)/72.27)
+        if panel in found or any(abs(a-b) > .001 for a,b in zip(measured, SIZES[panel])):
+            raise ValueError(f"Unexpected placement of {panel}: {measured}")
+        found[panel] = measured
+    if found.keys() != SIZES.keys():
+        raise ValueError(f"Unverified PDF placements: {SIZES.keys()-found.keys()}")
+    print(f"{name}: {len(found)} LaTeX placements at design size.")
 
 
 if __name__ == "__main__":
@@ -63,8 +80,13 @@ if __name__ == "__main__":
     check_figures(args.figures)
     check_text(args.document)
     for path in args.log:
-        lines = path.read_text(errors="replace").splitlines()
-        failures = [s for s in lines if "Overfull \\hbox" in s or "undefined references" in s
+        raw = path.read_text(errors="replace")
+        check_placements(raw, path.stem+".pdf")
+        lines = raw.splitlines()
+        failures = [s for s in lines if "Overfull " in s or "Float too large" in s or "undefined references" in s
                     or re.search(r"LaTeX Warning: Reference .* undefined", s)]
         if failures:
             raise ValueError(f"{path}: {failures}")
+
+    if args.log:
+        print("No overfull boxes, oversized floats or undefined references.")

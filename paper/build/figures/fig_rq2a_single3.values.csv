@@ -1,0 +1,19 @@
+figure,row,series,role,value,id
+rq2a_single3,Snap Correct,First,value,2.828125,M00150
+rq2a_single3,Snap Correct,First,low,2.4114583333333335,P64a58346da9b
+rq2a_single3,Snap Correct,First,high,3.2795138888888893,P7377a884d226
+rq2a_single3,Snap Correct,Across,value,2.828124999999999,M00151
+rq2a_single3,Snap Correct,Across,low,2.4114583333333335,Pa5debcf22932
+rq2a_single3,Snap Correct,Across,high,3.2795138888888893,P3d365bb71c13
+rq2a_single3,Quest frozen,First,value,2.391544117647059,M00153
+rq2a_single3,Quest frozen,First,low,1.9466911764705883,P6d6de5a95713
+rq2a_single3,Quest frozen,First,high,2.8713235294117645,P0f7ff8082442
+rq2a_single3,Quest frozen,Across,value,2.391544117647059,M00154
+rq2a_single3,Quest frozen,Across,low,1.9466911764705883,P078ca7ee54ab
+rq2a_single3,Quest frozen,Across,high,2.8713235294117645,Pad55fc3ad438
+rq2a_single3,Quest dynamic,First,value,2.391544117647059,M00156
+rq2a_single3,Quest dynamic,First,low,1.9466911764705883,Pa86507bb066d
+rq2a_single3,Quest dynamic,First,high,2.8713235294117645,P40ddea1ad703
+rq2a_single3,Quest dynamic,Across,value,7.524146605006229,M00157
+rq2a_single3,Quest dynamic,Across,low,6.819012145665135,P347c0082e34b
+rq2a_single3,Quest dynamic,Across,high,8.259386361020747,P879aa0baa8b2

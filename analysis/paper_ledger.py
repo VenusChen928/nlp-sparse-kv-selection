@@ -11,6 +11,8 @@ def supplement():
         path=ROOT/"results/paper"/name
         with path.open(newline="") as stream:
             rows.extend(csv.DictReader(stream))
+    with (ROOT/"paper/panel-numbers.csv").open(newline="") as stream:
+        rows.extend(csv.DictReader(stream))
     return rows
 
 

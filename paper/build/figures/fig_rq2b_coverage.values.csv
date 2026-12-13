@@ -1,0 +1,5 @@
+figure,row,series,role,value,id
+rq2b_coverage,First,p8,value,2.668848287302467,V2-coverage-p8-first
+rq2b_coverage,Across,p8,value,6.605516139941747,V2-coverage-p8-across
+rq2b_coverage,First,p16,value,3.4466488773256962,V2-coverage-p16-first
+rq2b_coverage,Across,p16,value,4.274065893762191,V2-coverage-p16-across

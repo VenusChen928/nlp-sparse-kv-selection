@@ -1,0 +1,5 @@
+figure,row,series,role,value,id
+rq2a_emission,Both emitted,Frozen,value,17.325367647058822,P73ab9b7b6bc3
+rq2a_emission,Both emitted,Per-step,value,25.41360294117647,V2-emission-both
+rq2a_emission,Frozen missed,Frozen,value,11.580882352941178,Pd098cd15c086
+rq2a_emission,Frozen missed,Per-step,value,23.161764705882355,V2-emission-missed

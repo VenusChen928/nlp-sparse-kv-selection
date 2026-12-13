@@ -1,0 +1,27 @@
+\begin{tabular}{@{}p{1.16in}rp{.90in}rrrp{.97in}@{}}
+\toprule
+Condition & KV GiB & Visible & Dense & Extrema & ID MiB & Frequency \\
+\midrule \multicolumn{7}{@{}l}{\textit{Replay qualification check}} \\
+SnapKV, compact cache & 1.0547 & M + g & 0 & 0.0000 & 16.8750 & Once, compact expanded \\
+Quest, 8-token pages, gathered cache & 18.0000 & M $-$ underfill + g & 2 & 2.1247 & 1.9756 & Per step, gather \\
+FullKV & 18.0000 & T + g & 36 & 0.0000 & 0.0000 & Dense \\
+\midrule \multicolumn{7}{@{}l}{\textit{Replay qualification check}} \\
+Target sentence present / removed & 18.0000 & M + g & 0 & 0.0000 & 16.8750 & Once, static mask \\
+\midrule \multicolumn{7}{@{}l}{\textit{Oracle}} \\
+Gold in-place & 18.0000 & V + g & 0 & 0.0000 & 0.0000 & Shared static bias \\
+Gold token reprefill & 18 $\times$ V/T & V + g & 36 & 0.0000 & 0.0000 & Once, dense on reduced prompt \\
+Gold answer only & 18 $\times$ R/T & R + g & 36 & 0.0000 & 0.0000 & Once, rebuild and retokenize \\
+\midrule \multicolumn{7}{@{}l}{\textit{Nominal geometry}} \\
+\multicolumn{4}{l}{Prompt positions} & \multicolumn{3}{r}{131072.00} \\
+\multicolumn{4}{l}{Native quota} & \multicolumn{3}{r}{2048.00} \\
+\multicolumn{4}{l}{Replay prompt quota} & \multicolumn{3}{r}{1920.00} \\
+\multicolumn{4}{l}{Decoder layers} & \multicolumn{3}{r}{36.00} \\
+\multicolumn{4}{l}{Oracle shared BF16 bias MiB} & \multicolumn{3}{r}{0.25} \\
+\multicolumn{4}{l}{Query heads} & \multicolumn{3}{r}{32.00} \\
+\multicolumn{4}{l}{GQA KV heads} & \multicolumn{3}{r}{8.00} \\
+\multicolumn{4}{l}{Head dimension} & \multicolumn{3}{r}{128.00} \\
+\multicolumn{4}{l}{BF16 bytes/element} & \multicolumn{3}{r}{2.00} \\
+\multicolumn{4}{l}{Replay generated reserve} & \multicolumn{3}{r}{128.00} \\
+\multicolumn{4}{l}{Protected SnapKV tail} & \multicolumn{3}{r}{32.00} \\
+\bottomrule
+\end{tabular}

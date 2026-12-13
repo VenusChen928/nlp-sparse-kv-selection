@@ -1,21 +1,15 @@
-\begin{table}[htbp]\centering
-\begingroup\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.08}
-% TODO authors — Five registered pairs, matched replay. Development and confirmation have separate Holm families. Report paired percentile 95% intervals, W/L/T orientation, exact McNemar or paired sign permutation for partial credit, and corrected E5 identity reuse.
-\caption{\textit{TODO authors}}\label{tab:primary}
 \begin{tabular}{@{}llrrrrr@{}}
 \toprule
 \multicolumn{2}{l}{} & \multicolumn{2}{c}{development set ($n = 50$)} & \multicolumn{3}{c}{confirmation set ($n = 150$)} \\
-\midrule
-Contrast & Task & $\Delta$ [95\% CI] & $p_{\rm Holm}$ & $\Delta$ [95\% CI] & $p_{\rm Holm}$ & W/L/T \\
+\cmidrule(lr){3-4}\cmidrule(l){5-7}
+Contrast & Task & \shortstack[r]{Left / right score\\$\Delta$ [95\% CI]} & $p_{\rm Holm}$ & \shortstack[r]{Left / right score\\$\Delta$ [95\% CI]} & $p_{\rm Holm}$ & W/L/T \\
 \midrule \multicolumn{7}{@{}l}{\textit{RQ1 — scoring signal (SnapKV)}} \\
-True $-$ blind & multikey-2 & +28 [16, 40] & $3\times 10^{-4}$ & +26.0 [19.3, 33.3] & $1\times 10^{-11}$ & 39/0/111 \\
-True $-$ mismatched & multikey-2 & +28 [16, 40] & $3\times 10^{-4}$ & +26.0 [19.3, 33.3] & $1\times 10^{-11}$ & 39/0/111 \\
+True $-$ blind & multikey-2 & \shortstack[r]{28.0 / 0.0\\+28.0 [16.0, 40.0]} & $3\times 10^{-4}$ & \shortstack[r]{26.0 / 0.0\\+26.0 [19.3, 33.3]} & $1\times 10^{-11}$ & 39/0/111 \\
+True $-$ mismatched & multikey-2 & \shortstack[r]{28.0 / 0.0\\+28.0 [16.0, 40.0]} & $3\times 10^{-4}$ & \shortstack[r]{26.0 / 0.0\\+26.0 [19.3, 33.3]} & $1\times 10^{-11}$ & 39/0/111 \\
 \midrule \multicolumn{7}{@{}l}{\textit{RQ2 — timing and unit (Quest)}} \\
-Per-step $-$ frozen & multivalue & +63.0 [55.0, 71.0] & $3\times 10^{-4}$ & +60.8 [55.7, 65.8] & $1\times 10^{-4}$ & 137/0/13 \\
-8- $-$ 16-token pages & multikey-3 & +36 [22, 50] & $2\times 10^{-4}$ & +45.3 [36.7, 53.3] & $4\times 10^{-18}$ & 70/2/78 \\
+Per-step $-$ frozen & multivalue & \shortstack[r]{100.0 / 37.0\\+63.0 [55.0, 71.0]} & $3\times 10^{-4}$ & \shortstack[r]{99.7 / 38.8\\+60.8 [55.7, 65.8]} & $1\times 10^{-4}$ & 137/0/13 \\
+8- $-$ 16-token pages & multikey-3 & \shortstack[r]{46.0 / 10.0\\+36.0 [22.0, 50.0]} & $2\times 10^{-4}$ & \shortstack[r]{51.3 / 6.0\\+45.3 [36.7, 53.3]} & $4\times 10^{-18}$ & 70/2/78 \\
 \midrule \multicolumn{7}{@{}l}{\textit{RQ3 — evidence (SnapKV)}} \\
-Gold $-$ random tokens & multikey-3 & +68 [54, 80] & $6\times 10^{-10}$ & +60.7 [52.7, 68.7] & $4\times 10^{-27}$ & 91/0/59 \\
+Gold $-$ random & multikey-3 & \shortstack[r]{70.0 / 2.0\\+68.0 [54.0, 80.0]} & $6\times 10^{-10}$ & \shortstack[r]{61.3 / 0.7\\+60.7 [52.7, 68.7]} & $4\times 10^{-27}$ & 91/0/59 \\
 \bottomrule
 \end{tabular}
-\endgroup
-\end{table}

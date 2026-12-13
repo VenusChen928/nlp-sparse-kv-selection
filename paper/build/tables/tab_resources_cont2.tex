@@ -1,0 +1,25 @@
+\begin{tabular}{@{}p{1.16in}rp{.90in}rrrp{.97in}@{}}
+\toprule
+Condition & KV GiB & Visible & Dense & Extrema & ID MiB & Frequency \\
+\midrule \multicolumn{7}{@{}l}{\textit{matched replay}} \\
+FullKV & 18.0000 & T + g & 36 & 0.0000 & 0.0000 & Dense \\
+SnapKV, true question & 18.0000 & M + g & 0 & 0.0000 & 16.8750 & Once, static mask \\
+SnapKV, blind question & 18.0000 & M + g & 0 & 0.0000 & 16.8750 & Once, static mask \\
+SnapKV, mismatched question & 18.0000 & M + g & 0 & 0.0000 & 16.8750 & Once, static mask \\
+SnapKV + gold value & 18.0000 & M + g & 0 & 0.0000 & 16.8750 & Once, static mask \\
+SnapKV + random tokens & 18.0000 & M + g & 0 & 0.0000 & 16.8750 & Once, static mask \\
+SnapKV + gold document / random tokens & 18.0000 & M + g & 0 & 0.0000 & 16.8750 & Once, static mask \\
+SnapKV + gold sentence & 18.0000 & M + g & 0 & 0.0000 & 16.8750 & Once, static mask \\
+Gold + random context & 18.0000 & M + g & 0 & 0.0000 & 16.8750 & Once, static mask \\
+SnapKV + gold + prefix & 18.0000 & M + g & 0 & 0.0000 & 16.8750 & Once, static mask \\
+SnapKV + prefix & 18.0000 & M + g & 0 & 0.0000 & 16.8750 & Once, static mask \\
+SnapKV + dense layers 0--1 & 18.0000 & M + g & 2 & 0.0000 & 16.8750 & Once, static mask \\
+Gold only / QA-1 min & 18.0000 & 102 + g & 0 & 0.0000 & 0.8965 & Once, annotated mask \\
+Gold only / QA-1 max & 18.0000 & 467 + g & 0 & 0.0000 & 4.1045 & Once, annotated mask \\
+Gold only / multikey-3 min & 18.0000 & 130 + g & 0 & 0.0000 & 1.1426 & Once, annotated mask \\
+Gold only / multikey-3 max & 18.0000 & 143 + g & 0 & 0.0000 & 1.2568 & Once, annotated mask \\
+Quest, 8-token pages, per-step selection & 18.0000 & M $-$ underfill + g & 2 & 2.1247 & 1.9756 & Per step \\
+Quest, 8-token pages, frozen selection & 18.0000 & M $-$ underfill + g & 2 & 2.1247 & 1.9756 & Once, frozen \\
+Quest, 16-token pages, per-step selection & 18.0000 & M $-$ underfill + g & 2 & 1.0624 & 0.9878 & Per step \\
+\bottomrule
+\end{tabular}

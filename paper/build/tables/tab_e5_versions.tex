@@ -1,19 +1,12 @@
-\begin{table}[htbp]\centering
-\begingroup\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.08}
-% TODO authors — The correction followed inspection of the original results and reused the same confirmation items. Report gold value versus random replacement and both five-test families.
-\caption{\textit{TODO authors}}\label{app:e5-versions}
 \begin{tabular}{@{}lrrrrr@{}}
 \toprule
 Eviction order & Gold & Random & $\Delta$ [95\% CI] & $p_{\rm Holm}$ & W/L/T \\
-\midrule
 \midrule \multicolumn{6}{@{}l}{\textit{Original vs. corrected eviction order}} \\
 \midrule \multicolumn{6}{@{}l}{\textit{development set ($n = 50$)}} \\
-original order (highest ranks evicted) & 14 & 0 & 14 [6, 24] & 0.016 & 7/0/43 \\
-corrected order (lowest ranks evicted) & 70 & 2 & 68 [54, 80] & $6\times 10^{-10}$ & 34/0/16 \\
+original order (highest ranks evicted) & 14.0 & 0.0 & 14.0 [6.0, 24.0] & 0.016 & 7/0/43 \\
+corrected order (lowest ranks evicted) & 70.0 & 2.0 & 68.0 [54.0, 80.0] & $6\times 10^{-10}$ & 34/0/16 \\
 \midrule \multicolumn{6}{@{}l}{\textit{confirmation set ($n = 150$)}} \\
 original order (highest ranks evicted) & 13.3 & 0.0 & 13.3 [8.0, 18.7] & $4\times 10^{-6}$ & 20/0/130 \\
 corrected order (lowest ranks evicted) & 61.3 & 0.7 & 60.7 [52.7, 68.7] & $4\times 10^{-27}$ & 91/0/59 \\
 \bottomrule
 \end{tabular}
-\endgroup
-\end{table}

@@ -1,23 +1,32 @@
 \documentclass[10pt]{article}
+\usepackage[preprint]{neurips_2026}
+\usepackage{amsmath,booktabs,graphicx,array,placeins,subcaption}
 \ifdefined\PaperPreview
-  \usepackage[letterpaper,textwidth=5.5in,textheight=9in,top=1in]{geometry}
-  \usepackage{times}
   \def\AssetRoot{build}
   \input{overleaf/macros}
 \else
-  \usepackage[preprint]{neurips_2026}
   \IfFileExists{tables/tab_elements.tex}{\def\AssetRoot{.}}{\def\AssetRoot{../build}}
   \input{macros}
 \fi
-\usepackage{amsmath,booktabs,graphicx,tabularx,array,longtable,placeins}
-\usepackage[font=small,labelfont=bf]{caption}
-\renewcommand{\tabularxcolumn}[1]{>{\raggedright\arraybackslash}p{#1}}
-\newcommand{\exhibit}[3][]{%
-  \begin{figure}[htbp]\centering
-    \includegraphics[#1]{\AssetRoot/figures/#2.pdf}
-    \caption{\textit{TODO authors}}\label{#3}
-  \end{figure}}
-\newcommand{\papertable}[1]{\input{\AssetRoot/tables/#1.tex}}
+\graphicspath{{\AssetRoot/}}
+\IfFileExists{figure_blocks.tex}{\input{figure_blocks}}{\input{../figure_blocks}}
+\newcommand{\tablebody}[1]{%
+  \small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.03}%
+  \input{\AssetRoot/tables/#1.tex}}
+\newcommand{\papertable}[2]{%
+  \begin{table}[htbp]\centering
+    \caption{}% caption written by the authors
+    \label{#2}\tablebody{#1}
+  \end{table}%
+  \tablecontinuation{#1}{2}}
+\newcommand{\tablecontinuation}[2]{%
+  \IfFileExists{\AssetRoot/tables/#1_cont#2.tex}{%
+    \begin{table}[htbp]\ContinuedFloat\centering
+      \caption[]{}% caption written by the authors
+      \tablebody{#1_cont#2}
+    \end{table}%
+    \tablecontinuation{#1}{\the\numexpr#2+1\relax}}{}}
+
 \title{What Makes Sparse KV Selection Effective in Long-Context LLMs?}
 \author{\textit{TODO authors}}
 \date{}
@@ -28,88 +37,92 @@
 \end{abstract}
 \section{Introduction}
 % TODO authors
-\section{Related Work}
+\section{Related work and native baselines}
 % TODO authors
-\section{Selection Elements and Intervention Design}
+\subsection{Selection elements}
 % TODO authors
-\papertable{tab_elements}
-\FloatBarrier
-\section{Setup}
-% TODO authors — describe the completed native RULER_50 reproductions and matched replay;
-% name the split, task identities, selection protocol and Holm family.
-\FloatBarrier
-\section{Results}
-% TODO authors
+% Caption facts: native access after dense prefill, cache fate and dense decoding layers.
+\papertable{tab_elements}{tab:elements}
 \subsection{Native baselines}
 % TODO authors
-% Caption TODO — six native methods, thirteen-task macro at each length and six matched tasks
-% at 128K. Random KV Drop and StreamingLLM appear only in (a). Give native access protocols; item-stratified macro bootstrap, Wilson and partial-credit intervals.
-\exhibit{fig_native}{fig:native}
+\NativeFigure
 \FloatBarrier
-\subsection{RQ1: Scoring signal}
+\section{Matched replay and intervention design}
 % TODO authors
-% Caption TODO — true, blind and mismatched question; development filled and confirmation hollow;
-% paired true-minus-blind bootstrap; confirmation error counts by generated answer form.
-\exhibit{fig_rq1_signal}{fig:rq1}
-\papertable{tab_primary}
+% Caption facts: evidence, scope and author-supplied design implications.
+% Filler measures are medians of item means in the development set.
+\papertable{tab_design}{tab:design}
 \FloatBarrier
-\subsection{RQ2: Selection timing and unit}
+\section{Controlled comparisons}
+\subsection{Scoring signal}\label{sec:signal}
 % TODO authors
-% Caption TODO — SnapKV, frozen and per-step Quest; dense-early-layer control with open markers; official partial-credit
-% intervals; emission medians and quartiles on the 200/74/125 value cohorts and their clocks;
-% single-3 sparse-head first-step and within-item across-step means.
-\exhibit{fig_rq2_timing}{fig:rq2-timing}
-% Caption TODO — development circles, confirmation hollow diamonds; matched 8-/16-token pages;
-% first-replay and across-step distractor share; single-3 has no labeled distractors.
-\exhibit[width=0.48\linewidth]{fig_rq2_unit}{fig:rq2-unit}
+\SignalFigure
+% Caption facts: left and right scores over paired items, percentile intervals,
+% confirmation W/L/T orientation, separate five-test Holm families, exact binary
+% or partial-credit permutation test, reuse of confirmation items after correction.
+\papertable{tab_primary}{tab:primary}
 \FloatBarrier
-\subsection{RQ3: Evidence and surrounding context}
+\subsection{Selection timing}
 % TODO authors
-% Caption TODO — corrected gold value, sentence and document restoration; Wilson intervals.
-% SnapKV + gold with the prefix restored has the same development scores (68 on multikey-3,
-% 46 on QA-1). Gold only has variable width. Give the oracle budget and error shares
-% among wrong answers; row counts are the denominators.
-\exhibit{fig_rq3_evidence}{fig:rq3}
+\TimingFigure
 \FloatBarrier
-\section{Discussion and Limitations}
+\subsection{Selection granularity}\label{sec:unit}
 % TODO authors
-\papertable{tab_design}
+\UnitFigure
 \FloatBarrier
-\section{Conclusion}\label{sec:conclusion}
-% TODO authors
-% TODO authors — add citations and enable the bibliography when references.bib is populated.
-% \bibliographystyle{plainnat}
-% \bibliography{references}
-\clearpage
-\appendix
-\section{Registered effects}\label{app:registered-effects}
-% TODO authors
-% Caption TODO — five registered contrasts; development circles and confirmation squares;
-% within-item paired bootstrap 95% intervals and confirmation wins, losses and ties.
-\exhibit{fig_primary_effects}{app:primary-effects}
-\FloatBarrier
-\section{Comparisons}
-% TODO authors
-\papertable{tab_experiments}
 \section{Evidence and surrounding context}
 % TODO authors
-\papertable{tab_rq3}
+\EvidenceFigure
 \FloatBarrier
-\papertable{tab_composition}
-\papertable{tab_e5_versions}
-\FloatBarrier
-\section{Native access and matched replay}
+\section{Discussion and limitations}
 % TODO authors
-\papertable{tab_native_full}
-\papertable{tab_anchors}
-\FloatBarrier
-\section{Oracle budget and resource accounting}
+\section{Conclusion}\label{sec:conclusion}
 % TODO authors
-\papertable{tab_oracle_budget}
-\FloatBarrier
-\papertable{tab_resources}
-\section{Confirmation sampling}
+% \bibliographystyle{plainnat}
+% \bibliography{references}
+
+\clearpage
+\appendix
+\section{Setup and comparisons}
 % TODO authors
-\papertable{tab_confirmation_sampling}
+% Caption facts: matched replay and annotation diagnostics, tasks, split and registration.
+\papertable{tab_experiments}{tab:experiments}
+% Caption facts: systematic offsets, deterministic fallback and multivalue replacements.
+\papertable{tab_confirmation_sampling}{app:confirmation-sampling}
 \FloatBarrier
+\section{Native scores}
+% TODO authors
+% Caption facts: native access, six lengths and configurations, equally weighted task means.
+\papertable{tab_native_full}{app:native}
+% Caption facts: paired development items, increases/decreases/ties relative to native access.
+\papertable{tab_anchors}{app:anchors}
+\FloatBarrier
+\section{Registered effects}\label{app:registered-effects}
+% TODO authors
+\EffectsFigure
+\FloatBarrier
+\section{Evidence and surrounding context}
+% TODO authors
+\ErrorFormsFigure
+% Caption facts: complete sentence/document, oriented W/L/T, unadjusted exact p.
+\papertable{tab_rq3}{tab:rq3}
+% Caption facts: item means across heads, prefix-restored minus random context,
+% paired median bootstrap interval and exact unadjusted rank-sum test comparing
+% random-only wins with the other items. Empty filler leaves fractions and runs undefined.
+\papertable{tab_composition}{app:composition}
+% Caption: the eviction correction followed inspection of the first results
+% and reused the same confirmation items.
+\papertable{tab_e5_versions}{app:e5-versions}
+\FloatBarrier
+\section{Budget and resources}
+% TODO authors
+% Caption facts: realized prompt width, count above the replay cap and maximum excess.
+\papertable{tab_oracle_budget}{app:oracle-budget}
+% Caption facts: nominal storage, head visibility, dense layers and selection frequency.
+% Define T, B, M, g, V and R.
+\papertable{tab_resources}{app:resources}
+\FloatBarrier
+\section{Case A}
+% TODO authors
+\SingleThreeFigure
 \end{document}

@@ -1,62 +1,12 @@
-\begingroup\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.08}
-% TODO authors — T1 nominal physical KV GiB, per-head visible slots, dense layers, extrema GiB, index MiB and refresh frequency. Define T, B, M, g, V and R. No runtime measurements.
-\begin{longtable}{@{}p{1.16in}rp{.90in}rrrp{.97in}@{}}
-\caption{\textit{TODO authors}}\label{app:resources} \\
+\begin{tabular}{@{}p{1.16in}rp{.90in}rrrp{.97in}@{}}
 \toprule
 Condition & KV GiB & Visible & Dense & Extrema & ID MiB & Frequency \\
-\midrule\endfirsthead
-\toprule
-Condition & KV GiB & Visible & Dense & Extrema & ID MiB & Frequency \\
-\midrule\endhead
-\bottomrule\endfoot
 \midrule \multicolumn{7}{@{}l}{\textit{native}} \\
-FullKV & 18 & T + g & 36 & 0 & 0 & Dense \\
-Random KV Drop & 0.2812 & B + g & 0 & 0 & 0 & Once, compact GQA \\
-StreamingLLM & 0.2812 & $\leq$ B & 0 & 0 & 0 & Rolling sink + recent \\
-SnapKV & 1.125 & B + g & 0 & 0 & 17.72 & Once, expanded heads \\
-Quest p8 & 18 & $\leq$ B on sparse layers & 2 & 2.125 & 2.125 & Per step, gather \\
-Quest p16 & 18 & $\leq$ B on sparse layers & 2 & 1.062 & 1.062 & Per step, gather \\
-\midrule \multicolumn{7}{@{}l}{\textit{matched replay}} \\
-FullKV & 18 & T + g & 36 & 0 & 0 & Dense \\
-SnapKV, true question & 18 & M + g & 0 & 0 & 16.88 & Once, static mask \\
-SnapKV, blind question & 18 & M + g & 0 & 0 & 16.88 & Once, static mask \\
-SnapKV, mismatched question & 18 & M + g & 0 & 0 & 16.88 & Once, static mask \\
-SnapKV + gold value & 18 & M + g & 0 & 0 & 16.88 & Once, static mask \\
-SnapKV + random tokens & 18 & M + g & 0 & 0 & 16.88 & Once, static mask \\
-SnapKV + gold document / random tokens & 18 & M + g & 0 & 0 & 16.88 & Once, static mask \\
-SnapKV + gold sentence & 18 & M + g & 0 & 0 & 16.88 & Once, static mask \\
-Gold + random context & 18 & M + g & 0 & 0 & 16.88 & Once, static mask \\
-SnapKV + gold + prefix & 18 & M + g & 0 & 0 & 16.88 & Once, static mask \\
-SnapKV + prefix & 18 & M + g & 0 & 0 & 16.88 & Once, static mask \\
-SnapKV + dense layers 0--1 & 18 & M + g & 2 & 0 & 16.88 & Once, static mask \\
-Gold only / QA-1 min & 18 & 102 + g & 0 & 0 & 0.8965 & Once, annotated mask \\
-Gold only / QA-1 max & 18 & 467 + g & 0 & 0 & 4.104 & Once, annotated mask \\
-Gold only / multikey-3 min & 18 & 130 + g & 0 & 0 & 1.143 & Once, annotated mask \\
-Gold only / multikey-3 max & 18 & 143 + g & 0 & 0 & 1.257 & Once, annotated mask \\
-Quest, 8-token pages, per-step selection & 18 & M $-$ underfill + g & 2 & 2.125 & 1.976 & Per step \\
-Quest, 8-token pages, frozen selection & 18 & M $-$ underfill + g & 2 & 2.125 & 1.976 & Once, frozen \\
-Quest, 16-token pages, per-step selection & 18 & M $-$ underfill + g & 2 & 1.062 & 0.9878 & Per step \\
-\midrule \multicolumn{7}{@{}l}{\textit{Replay qualification check}} \\
-SnapKV, compact cache & 1.055 & M + g & 0 & 0 & 16.88 & Once, compact expanded \\
-Quest, 8-token pages, gathered cache & 18 & M $-$ underfill + g & 2 & 2.125 & 1.976 & Per step, gather \\
-FullKV & 18 & T + g & 36 & 0 & 0 & Dense \\
-\midrule \multicolumn{7}{@{}l}{\textit{Replay qualification check}} \\
-Target sentence present / removed & 18 & M + g & 0 & 0 & 16.88 & Once, static mask \\
-\midrule \multicolumn{7}{@{}l}{\textit{Oracle}} \\
-Gold in-place & 18 & V + g & 0 & 0 & 0 & Shared static bias \\
-Gold token reprefill & 18 $\times$ V/T & V + g & 36 & 0 & 0 & Once, dense on reduced prompt \\
-Gold answer only & 18 $\times$ R/T & R + g & 36 & 0 & 0 & Once, rebuild and retokenize \\
-\midrule \multicolumn{7}{@{}l}{\textit{Nominal geometry}} \\
-\multicolumn{4}{l}{Prompt positions} & \multicolumn{3}{l}{131072} \\
-\multicolumn{4}{l}{Native quota} & \multicolumn{3}{l}{2048} \\
-\multicolumn{4}{l}{Replay prompt quota} & \multicolumn{3}{l}{1920} \\
-\multicolumn{4}{l}{Decoder layers} & \multicolumn{3}{l}{36} \\
-\multicolumn{4}{l}{Oracle shared BF16 bias MiB} & \multicolumn{3}{l}{0.25} \\
-\multicolumn{4}{l}{Query heads} & \multicolumn{3}{l}{32} \\
-\multicolumn{4}{l}{GQA KV heads} & \multicolumn{3}{l}{8} \\
-\multicolumn{4}{l}{Head dimension} & \multicolumn{3}{l}{128} \\
-\multicolumn{4}{l}{BF16 bytes/element} & \multicolumn{3}{l}{2} \\
-\multicolumn{4}{l}{Replay generated reserve} & \multicolumn{3}{l}{128} \\
-\multicolumn{4}{l}{Protected SnapKV tail} & \multicolumn{3}{l}{32} \\
-\end{longtable}
-\endgroup
+FullKV & 18.0000 & T + g & 36 & 0.0000 & 0.0000 & Dense \\
+Random KV Drop & 0.2812 & B + g & 0 & 0.0000 & 0.0000 & Once, compact GQA \\
+StreamingLLM & 0.2812 & $\leq$ B & 0 & 0.0000 & 0.0000 & Rolling sink + recent \\
+SnapKV & 1.1250 & B + g & 0 & 0.0000 & 17.7188 & Once, expanded heads \\
+Quest p8 & 18.0000 & $\leq$ B on sparse layers & 2 & 2.1250 & 2.1250 & Per step, gather \\
+Quest p16 & 18.0000 & $\leq$ B on sparse layers & 2 & 1.0625 & 1.0625 & Per step, gather \\
+\bottomrule
+\end{tabular}

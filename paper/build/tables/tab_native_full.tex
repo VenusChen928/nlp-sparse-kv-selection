@@ -1,33 +1,36 @@
-\begin{table}[htbp]\centering
-\begingroup\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.08}
-% TODO authors — Official native scores at 128K and equal-task macro-averages at six lengths. The full 468 cells are in results/ruler_baselines/scores_by_task_length.csv.
-\caption{\textit{TODO authors}}\label{app:native}
 \begin{tabular}{@{}lrrrrrr@{}}
 \toprule
-Task / length & FullKV & Random KV Drop & StreamingLLM & SnapKV & Quest p8 & Quest p16 \\
-\midrule
-\midrule \multicolumn{7}{@{}l}{\textit{Native access at 128K}} \\
-single-1 & 100 & 0 & 2 & 100 & 100 & 100 \\
-single-2 & 100 & 0 & 4 & 98 & 100 & 100 \\
-single-3 & 100 & 4 & 0 & 4 & 100 & 100 \\
-multikey-1 & 98 & 0 & 2 & 98 & 98 & 98 \\
-multikey-2 & 96 & 0 & 0 & 30 & 94 & 92 \\
-multikey-3 & 100 & 2 & 0 & 4 & 48 & 8 \\
-multivalue & 100.0 & 1.5 & 1.5 & 77.0 & 100.0 & 97.0 \\
-multiquery & 98.0 & 1.0 & 2.5 & 96.0 & 98.5 & 96.5 \\
-vt & 93.2 & 2.0 & 2.4 & 95.2 & 94.0 & 93.2 \\
-CWE & 31.0 & 5.4 & 4.6 & 10.4 & 32.8 & 21.0 \\
-fwe & 83.3 & 74.7 & 76.0 & 62.7 & 74.0 & 78.7 \\
-QA-1 & 52 & 26 & 22 & 48 & 50 & 52 \\
-QA-2 & 46 & 20 & 30 & 48 & 50 & 40 \\
-\midrule \multicolumn{7}{@{}l}{\textit{Macro-average across all tasks by context length}} \\
-4K & 92.9 & 60.6 & 64.8 & 92.6 & 92.8 & 92.8 \\
-8K & 92.5 & 37.4 & 39.3 & 88.0 & 92.1 & 92.0 \\
-16K & 93.0 & 26.7 & 27.3 & 83.1 & 92.8 & 92.6 \\
-32K & 91.4 & 17.2 & 21.1 & 77.3 & 90.2 & 90.0 \\
-64K & 90.3 & 15.4 & 15.7 & 68.9 & 89.3 & 85.5 \\
-128K & 84.4 & 10.5 & 11.3 & 59.3 & 79.9 & 75.1 \\
+Task & 4K & 8K & 16K & 32K & 64K & 128K \\
+\midrule \multicolumn{7}{@{}l}{\textit{FullKV}} \\
+% Source: results/ruler_baselines/scores_by_task_length.csv (468 task cells).
+single-1 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 \\
+single-2 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 \\
+single-3 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 \\
+multikey-1 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 98.0 \\
+multikey-2 & 100.0 & 100.0 & 100.0 & 100.0 & 98.0 & 96.0 \\
+multikey-3 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 \\
+multivalue & 99.5 & 99.5 & 100.0 & 100.0 & 99.5 & 100.0 \\
+multiquery & 100.0 & 100.0 & 100.0 & 99.5 & 99.5 & 98.0 \\
+VT & 100.0 & 100.0 & 100.0 & 100.0 & 99.6 & 93.2 \\
+CWE & 99.8 & 96.2 & 93.4 & 85.0 & 65.6 & 31.0 \\
+FWE & 68.7 & 84.7 & 94.0 & 85.3 & 98.0 & 83.3 \\
+QA-1 & 74.0 & 62.0 & 62.0 & 54.0 & 56.0 & 52.0 \\
+QA-2 & 66.0 & 60.0 & 60.0 & 64.0 & 58.0 & 46.0 \\
+Macro-average & 92.9 & 92.5 & 93.0 & 91.4 & 90.3 & 84.4 \\
+\midrule \multicolumn{7}{@{}l}{\textit{Random KV Drop}} \\
+single-1 & 50.0 & 22.0 & 8.0 & 8.0 & 2.0 & 0.0 \\
+single-2 & 44.0 & 32.0 & 12.0 & 4.0 & 4.0 & 0.0 \\
+single-3 & 46.0 & 30.0 & 10.0 & 4.0 & 0.0 & 4.0 \\
+multikey-1 & 54.0 & 22.0 & 16.0 & 4.0 & 2.0 & 0.0 \\
+multikey-2 & 62.0 & 12.0 & 14.0 & 2.0 & 2.0 & 0.0 \\
+multikey-3 & 74.0 & 32.0 & 10.0 & 2.0 & 4.0 & 2.0 \\
+multivalue & 53.0 & 29.5 & 14.0 & 4.5 & 4.0 & 1.5 \\
+multiquery & 58.0 & 29.0 & 14.0 & 5.0 & 4.0 & 1.0 \\
+VT & 62.0 & 33.6 & 16.4 & 9.6 & 2.4 & 2.0 \\
+CWE & 95.2 & 75.0 & 56.0 & 32.4 & 15.0 & 5.4 \\
+FWE & 72.0 & 83.3 & 93.3 & 88.7 & 94.7 & 74.7 \\
+QA-1 & 62.0 & 44.0 & 50.0 & 30.0 & 30.0 & 26.0 \\
+QA-2 & 56.0 & 42.0 & 34.0 & 30.0 & 36.0 & 20.0 \\
+Macro-average & 60.6 & 37.4 & 26.7 & 17.2 & 15.4 & 10.5 \\
 \bottomrule
 \end{tabular}
-\endgroup
-\end{table}

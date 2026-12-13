@@ -1,0 +1,28 @@
+figure,row,series,role,value,id
+rq3_multikey3,multikey-3,Original,value,2.0,M00468
+rq3_multikey3,multikey-3,Original,low,0.35391680889764604,P0cf7a2b9bf00
+rq3_multikey3,multikey-3,Original,high,10.495686471836953,Pb49f4d463133
+rq3_multikey3,multikey-3,Snap + Gold (corrected),value,68.0,M00469
+rq3_multikey3,multikey-3,Snap + Gold (corrected),low,54.18944286372393,Pd882c7a55c20
+rq3_multikey3,multikey-3,Snap + Gold (corrected),high,79.24195590600061,P6370aaad2ee6
+rq3_multikey3,multikey-3,Gold + Random,value,90.0,M00470
+rq3_multikey3,multikey-3,Gold + Random,low,78.63950966521162,P2421a922e6a7
+rq3_multikey3,multikey-3,Gold + Random,high,95.65248760084289,P7f1324564bc1
+rq3_multikey3,multikey-3,Gold only,value,80.0,M00471
+rq3_multikey3,multikey-3,Gold only,low,66.96262789551477,P0a1fb7bb8a84
+rq3_multikey3,multikey-3,Gold only,high,88.75637005402612,Pdb1721e2892c
+rq3_multikey3,multikey-3,Gold development,value,70.0,M01715
+rq3_multikey3,multikey-3,Gold development,low,56.2493877226366,P732fd41e095e
+rq3_multikey3,multikey-3,Gold development,high,80.89661091039063,P40638f2c0d0a
+rq3_multikey3,multikey-3,Random development,value,2.0,M01716
+rq3_multikey3,multikey-3,Random development,low,0.35391680889764604,P3052ff9bc68c
+rq3_multikey3,multikey-3,Random development,high,10.495686471836953,Pd42d44c952e8
+rq3_multikey3,multikey-3,Gold confirmation,value,61.333333333333336,M01737
+rq3_multikey3,multikey-3,Gold confirmation,low,53.349642944521406,Pc3b03793dab8
+rq3_multikey3,multikey-3,Gold confirmation,high,68.75101123484232,P0c8a00bf6c7b
+rq3_multikey3,multikey-3,Random confirmation,value,0.6666666666666666,M01738
+rq3_multikey3,multikey-3,Random confirmation,low,0.11777710231334511,P5f6fd9813ee3
+rq3_multikey3,multikey-3,Random confirmation,high,3.6793752933975674,Pcb30de41d146
+rq3_multikey3,multikey-3,Snap + Gold + prefix,value,68.0,M02582
+rq3_multikey3,multikey-3,Snap + Gold + prefix,low,54.18944286372393,P70c1d896fc0c
+rq3_multikey3,multikey-3,Snap + Gold + prefix,high,79.24195590600061,Pb73e9861cfc7
