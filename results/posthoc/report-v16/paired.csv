@@ -1,0 +1,4 @@
+task,left,right,n,wins,losses,ties,left_mean,right_mean,delta_points,ci95_low,ci95_high,test,raw_p
+qa_1,snap_g_random,all_visible,50,11,0,39,72.0,50.0,22.0,12.0,34.0,two-sided exact McNemar,0.0009765625
+qa_1,snap_g_only,all_visible,50,11,0,39,72.0,50.0,22.0,10.0,34.0,two-sided exact McNemar,0.0009765625
+niah_multivalue,quest_frozen,snap_correct,50,3,38,9,37.0,77.5,-40.5,-50.0,-30.5,two-sided paired sign-flip,9.999000099990002e-05
