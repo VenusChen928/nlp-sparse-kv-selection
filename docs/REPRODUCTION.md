@@ -11,7 +11,7 @@ From the repository root, verify the source files and score the submitted predic
 python analysis/verify_ruler_baselines.py
 ```
 
-On the project cluster, run the Python command in the project environment:
+On the project cluster, run the Python command in the project environment.
 
 ```bash
 PROJECT_DIR="$PWD/baselines" REQUIRE_MODEL_PATH=0 \
@@ -39,16 +39,18 @@ The cluster launcher uses the external Singularity image and read-only `kvrouter
 
 The supporting gold diagnostic includes the three oracle entry points, token-selection and evidence-label logic, and the panel summarizer. To rerun it, supply explicit data, QA source-label, model, FullKV reference and output paths to the oracle runner. The paired compact results are already available for discussion. [Oracle code](../baselines/context_routing/oracle_ceiling/) · [QA label files at the source pin](https://github.com/VenusChen928/kv-compress-baselines/tree/6ea19a630660f57e2ecea036857adc89d2497b43/RULER/data/qa_sources) · [Diagnostic results](../results/gold_evidence/oracle_summary.md)
 
-## Source provenance and submission
+## Verification environment
 
-`baselines/` contains ordinary Git files exported from the commit in the [source manifest](../provenance/upstream.json). The [source inventory](../provenance/native_source.sha256) records each file's path and SHA-256. The pin identifies the implementation supplied with this project. Each result has its own native run ID, configuration and [input/export checksums](../provenance/ruler_baseline_inputs.sha256). NVIDIA's evaluator retains its [license](../baselines/RULER/data/official/tools/nvidia_ruler_main_38da79d/LICENSE).
+The [complete CPU gate](../README.md#verify-on-cpu) runs in the pinned environment above with pytest 8.3.5. Use a full Git checkout with tags for the [layout check](../analysis/check_layout.py). The [compact package verifier](../analysis/verify_submission.py) also runs in the extracted archive without a Git checkout. It checks the two five-test families, exploratory pairs, numeric ledger, claims and public configuration hashes.
 
-Treat the snapshot as fixed. Develop matched-replay code in `kv_selection/` and place its experiment settings next to the relevant question in `experiments/`. If a future experiment needs another upstream file, read it from an explicit Git commit, record its path and digest, and review the change in this repository. The native code, protocols and result tables travel together in a source archive:
+On the cluster, start one CPU shell from the repository root. The wrapper changes to the baseline directory, so return to the checkout before running the commands.
 
 ```bash
-mkdir -p artifacts/submission
-git archive --format=zip --prefix=nlp-sparse-kv-selection/ \
-  --output="artifacts/submission/nlp-sparse-kv-selection-$(git rev-parse --short HEAD).zip" HEAD
+export STUDY_ROOT="$PWD" PROJECT_DIR="$PWD/baselines" REQUIRE_MODEL_PATH=0
+baselines/infra/hpc/run.sh --no-nv bash
+cd "$STUDY_ROOT"
 ```
 
-The ZIP contains all tracked files at that revision, including subsequent experiment code and figures once committed. For offline score verification, the ZIP alone supplies the predictions and metric. For native inference, also provide the checkpoint and prepared inputs. The workspace's separate `artifacts/submission/ruler50-4k-128k-inputs.tar.gz` contains the 78 development JSONLs and their benchmark manifest. Extract it into an empty directory and point `DATA_ROOT` there. Its adjacent `.tar.gz.sha256` verifies the archive; `ruler50-4k-128k-inputs.sha256` verifies the extracted cells. Large inputs, original run logs and container images have separate storage. The repository and data bundle contain no fresh confirmation outcomes.
+If pytest is absent from the read-only overlay, install it into a local directory in that shell with `python -m pip install --target "$PWD/artifacts/test-deps" pytest==8.3.5` and run `export PYTHONPATH="$PWD/artifacts/test-deps"`. Set `OPENBLAS_NUM_THREADS=1` and `OMP_NUM_THREADS=1` for serial CPU work. Run `make -C paper check` from the host using the [paper wrapper](../paper/README.md), or use `PAPER_CONTAINER=1` with the documented dependencies available inside the container.
+
+The [native source inventory](../provenance/native_source.sha256) pins the baseline implementation. [Input and export checksums](../provenance/ruler_baseline_inputs.sha256) identify the recorded runs. Confirmation outcomes are included in the [corrected results](../results/gold_evidence/correction/primary/confirmation/). The [redacted configurations](../provenance/run_configs/) and [registry](../provenance/runs/registry.tsv) record inputs and code revisions at execution time. Keep private logs, model weights and raw prompts outside distributed packages.
