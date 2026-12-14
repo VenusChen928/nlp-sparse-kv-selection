@@ -12,7 +12,7 @@ DS-GA 1011 · Qwen3-4B-Instruct-2507 · RULER official scores (0–100)
 ## Writing and reproduction
 
 - [Figure and table index](exhibits/README.md) · [Claim-to-evidence index](exhibits/claims.csv) · [Numerical ledger](exhibits/numbers.csv)
-- [Final experiment status](WORKSPACE_PLAN.md) · [Run registry](runs/registry.tsv) · [Decision history](protocol/decisions.md)
+- [Final experiment status](archive/WORKSPACE_PLAN.md) · [Run registry](runs/registry.tsv) · [Decision history](protocol/decisions.md)
 - [Frozen design](protocol/FINAL_PROJECT_PLAN.md) · [Benchmark and scoring](protocol/BENCHMARK_AND_SCORING.md) · [Source and input manifest](provenance/upstream.json)
 - [CPU reproduction](docs/REPRODUCTION.md) · [Redacted run configurations](provenance/run_configs/REDACTION.md)
 

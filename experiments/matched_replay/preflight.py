@@ -131,7 +131,7 @@ def verify(config):
     assert sha(config["metric"]) == inputs["official_metric"]["sha256"]
     assert sha(ROOT/"experiments/ALIGNMENT.md") == config["alignment_sha256"]
     if dev:
-        assert sha(ROOT/"WORKSPACE_PLAN.md") == config["plan_sha256"]
+        assert sha(ROOT/"archive/WORKSPACE_PLAN.md") == config["plan_sha256"]
         if (task, config["arms"][0]) == ("niah_single_3","snap_correct"):
             assert sha(ROOT/"results/failure_analysis/single3_snap_uuid_errors.csv") == config["native_errors_sha256"]
     for name,digest in config["code_files"].items():
@@ -219,7 +219,7 @@ def prepare(task, run_id, data, model, output, experiment, arm=None, schedule=No
              final_token_position="actual_prompt_tokens-1",snap_protection="final_32_original_prompt_positions",
              quest_mandatory="last_aligned_16_block_valid_prompt_and_all_generated")
     if experiment == DEV:
-        c.update(array_index=CELLS.index((task,arm)),plan_sha256=sha(ROOT/"WORKSPACE_PLAN.md"))
+        c.update(array_index=CELLS.index((task,arm)),plan_sha256=sha(ROOT/"archive/WORKSPACE_PLAN.md"))
         if (task,arm) == ("niah_single_3","snap_correct"):
             c["native_errors_sha256"] = sha(ROOT/"results/failure_analysis/single3_snap_uuid_errors.csv")
     if schedule is not None:

@@ -82,7 +82,7 @@ def resolve(i, revision):
     cfg.update(run_id=rid, parent_run_id=prior.name, parent_config_sha256=parent_sha, output=str(output),
                evaluation_root=str(output / "official"), array_index=i, array_concurrency=10, dependency_rule=None,
                code_revision=revision, code_files={name:sha(ROOT / name) for name in paths},
-               plan_sha256=sha(ROOT / "WORKSPACE_PLAN.md"), eviction_policy=POLICY,
+               plan_sha256=sha(ROOT / "archive/WORKSPACE_PLAN.md"), eviction_policy=POLICY,
                historical_audit_sha256=sha(HISTORICAL), geometry_sha256=sha(GEOMETRY))
     return cfg
 
@@ -93,7 +93,7 @@ def validate(cfg):
 
 def prepare(data, output):
     assert data.resolve() == INPUT and output.resolve() == BATCH
-    assert not git("status", "--porcelain", "--", "baselines","kv_selection", "experiments", "analysis", "protocol", "results", "WORKSPACE_PLAN.md")
+    assert not git("status", "--porcelain", "--", "baselines","kv_selection", "experiments", "analysis", "protocol", "results", "archive/WORKSPACE_PLAN.md")
     revision = git("rev-parse", "HEAD")
     configs = [resolve(i, revision) for i in range(len(PARENTS))]
     assert len({c["run_id"] for c in configs}) == 10 and sum(c["n"] for c in configs) == 500

@@ -73,7 +73,7 @@ Each cell below gives **wall seconds / peak allocated GiB / peak reserved GiB** 
 | Needle present | 21.65 / 35.21 / 38.00 | 21.78 / 35.19 / 38.19 |
 | Needle removed | 21.11 / 35.21 / 38.00 | 22.33 / 35.19 / 38.19 |
 
-The 20 arm/item timers sum to 420.39 seconds. Slurm charged 469 seconds on one H100 (0.1303 GPU-hours), including 48.61 seconds outside these timers. The 28-cell development panel still carries its 9.73 GPU-hour native timing proxy. QA-1 and multivalue or CWE must supply instrumented short- and long-output timings before updating the projection. [Current matrix and timing basis](../../WORKSPACE_PLAN.md#matched-replay-run-matrix)
+The 20 arm/item timers sum to 420.39 seconds. Slurm charged 469 seconds on one H100 (0.1303 GPU-hours), including 48.61 seconds outside these timers. The 28-cell development panel still carries its 9.73 GPU-hour native timing proxy. QA-1 and multivalue or CWE must supply instrumented short- and long-output timings before updating the projection. [Current matrix and timing basis](../../archive/WORKSPACE_PLAN.md#matched-replay-run-matrix)
 
 ## Proposed qualification tolerances for author review
 

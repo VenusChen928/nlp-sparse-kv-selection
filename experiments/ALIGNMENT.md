@@ -1,6 +1,6 @@
 # Matched replay alignment · December 8, 2026
 
-The restored development matrix has six tasks and 28 cells of 50. E0 covers five diagnostic tasks at two to three items per cell. The first H100 run is an unscored smoke test. The authors adopted the post-smoke qualification rules recorded below. Formal development depends on separate author approval of the E0 report. P1 and P2 are outside the approved panel. All fresh-150 entries below are conditional on analysis freeze and the authors' December 10 decision. [Frozen design and amendment](../protocol/FINAL_PROJECT_PLAN.md) · [Decision record](../protocol/decisions.md) · [Current matrix](../WORKSPACE_PLAN.md#matched-replay-run-matrix)
+The restored development matrix has six tasks and 28 cells of 50. E0 covers five diagnostic tasks at two to three items per cell. The first H100 run is an unscored smoke test. The authors adopted the post-smoke qualification rules recorded below. Formal development depends on separate author approval of the E0 report. P1 and P2 are outside the approved panel. All fresh-150 entries below are conditional on analysis freeze and the authors' December 10 decision. [Frozen design and amendment](../protocol/FINAL_PROJECT_PLAN.md) · [Decision record](../protocol/decisions.md) · [Current matrix](../archive/WORKSPACE_PLAN.md#matched-replay-run-matrix)
 
 ## Shared contract
 
@@ -94,7 +94,7 @@ Before any sbatch call, send the authors a short configuration report in Chinese
 
 ## Panel cross-check
 
-The E0 array indices are 0 multikey-2, 1 multikey-3, 2 multivalue, 3 CWE and 4 QA-1. The current pilot uses index 0. The next E0 request includes index 4 for short answers and index 2 or 3 for longer answers, with per-item H100 wall seconds and peak allocated/reserved GiB. The five-task E0 list qualifies mechanisms and estimates cost. The n=50 development matrix also includes single-3. Its 18 anchors and ten additional cells total 28. E3 uses multikey-3 and single-3. CWE has one non-anchor arm, Snap Blind. New frozen arms, tasks and contrasts require prior author confirmation and a dated amendment. [Current matrix](../WORKSPACE_PLAN.md#matched-replay-run-matrix)
+The E0 array indices are 0 multikey-2, 1 multikey-3, 2 multivalue, 3 CWE and 4 QA-1. The current pilot uses index 0. The next E0 request includes index 4 for short answers and index 2 or 3 for longer answers, with per-item H100 wall seconds and peak allocated/reserved GiB. The five-task E0 list qualifies mechanisms and estimates cost. The n=50 development matrix also includes single-3. Its 18 anchors and ten additional cells total 28. E3 uses multikey-3 and single-3. CWE has one non-anchor arm, Snap Blind. New frozen arms, tasks and contrasts require prior author confirmation and a dated amendment. [Current matrix](../archive/WORKSPACE_PLAN.md#matched-replay-run-matrix)
 
 ## Qualification configuration · December 8
 

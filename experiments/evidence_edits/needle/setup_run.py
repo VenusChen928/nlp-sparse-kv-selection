@@ -55,7 +55,7 @@ def resolve(index, revision):
     cfg.update(run_id=rid, arms=[arm], output=str(out), evaluation_root=str(out / "official"),
                array_index=index, array_concurrency=2, code_revision=revision,
                code_files={name:sha(ROOT / name) for name in paths}, estimated_h100_seconds=2184,
-               plan_sha256=sha(ROOT / "WORKSPACE_PLAN.md"), alignment_sha256=sha(ROOT / "experiments/ALIGNMENT.md"),
+               plan_sha256=sha(ROOT / "archive/WORKSPACE_PLAN.md"), alignment_sha256=sha(ROOT / "experiments/ALIGNMENT.md"),
                parent_run_id=PARENT, parent_config_sha256=meta["config_sha256"], parent_items_sha256=meta["traces_sha256"],
                fit_sha256=sha(FIT), diagnostic="value-only logging repeat" if index == 0 else "nested whole-needle restoration")
     return cfg

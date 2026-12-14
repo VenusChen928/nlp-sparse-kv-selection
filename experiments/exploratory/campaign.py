@@ -77,7 +77,7 @@ def resolve(stage, i, revision, data):
                          control_traces_sha256=sha(control / "items.jsonl"))
     c.update(run_id=rid, arms=[arm], output=str(out), evaluation_root=str(out/"official"), posthoc_stage=stage,
              code_revision=revision, array_index=i, parent_run_id=parent, parent_config_sha256=meta["config_sha256"],
-             code_files={f:sha(ROOT/f) for f in sorted(files)}, plan_sha256=sha(ROOT/"WORKSPACE_PLAN.md"),
+             code_files={f:sha(ROOT/f) for f in sorted(files)}, plan_sha256=sha(ROOT/"archive/WORKSPACE_PLAN.md"),
              array_concurrency=4 if stage == "x45" else 9,time_limit="02:00:00",dependency_rule=None, post_hoc_exploratory=True)
     return c
 

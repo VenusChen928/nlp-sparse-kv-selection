@@ -56,7 +56,7 @@ def prepare(runs, output):
         cfg.update(run_id=rid, parent_run_id=pid, parent_config_sha256=digest, experiment="Matched development",
                    arms=["snap_gold_corrected_prefix"], output=str(runs/rid), evaluation_root=str(runs/rid/"official"),
                    array_index=i, array_concurrency=2, dependency_rule=None, code_revision=revision,
-                   code_files={name:sha(ROOT/name) for name in paths}, plan_sha256=sha(ROOT/"WORKSPACE_PLAN.md"),
+                   code_files={name:sha(ROOT/name) for name in paths}, plan_sha256=sha(ROOT/"archive/WORKSPACE_PLAN.md"),
                    parent_items_sha256=pins[pid]["retained_files"]["items.jsonl"],
                    diagnostic="Corrected Gold with the complete common RQ3 prefix",
                    estimated_h100_seconds=(1266 if task == "qa_1" else 2266), mask_certificate_sha256=sha(CERT))

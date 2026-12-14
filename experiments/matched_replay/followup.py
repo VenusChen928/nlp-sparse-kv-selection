@@ -44,7 +44,7 @@ def resolved(i,revision):
                evaluation_root=str(out/"official"), code_revision=revision, code_files={f:sha(ROOT/f) for f in files},
                array_index=i, item_positions=positions, label_positions=positions, dependency_rule=None,
                parent_run_id=template["run_id"], parent_config_sha256=sha(Path(template["output"])/"config.json"),
-               plan_sha256=sha(ROOT/"WORKSPACE_PLAN.md"))
+               plan_sha256=sha(ROOT/"archive/WORKSPACE_PLAN.md"))
     if qa:
         cfg.update(restoration_policy="eligible_document_prefix", document_fit_sha256=sha(QA_BUDGET))
         with QA_BUDGET.open() as f:
@@ -80,7 +80,7 @@ def verify_followup(cfg):
 def prepare(data,output):
     if data.resolve()!=INPUT or output.resolve()!=BATCH:
         raise ValueError("Use the registered input and campaign roots")
-    if git("status","--porcelain","--","baselines","kv_selection","experiments","protocol","manifests","analysis","WORKSPACE_PLAN.md",str(QA_BUDGET)):
+    if git("status","--porcelain","--","baselines","kv_selection","experiments","protocol","manifests","analysis","archive/WORKSPACE_PLAN.md",str(QA_BUDGET)):
         raise ValueError("Commit the reviewed implementation and inputs before dispatch")
     revision=git("rev-parse","HEAD")
     configs=[resolved(i,revision) for i in range(len(MAP))]

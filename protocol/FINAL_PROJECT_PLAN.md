@@ -145,13 +145,13 @@ distractor exposure; F5 E5 rescue/remaining-error breakdown; T2 outcome -> desig
 
 ## Amendment 2026-12-08
 
-The authors moved the exploratory E3 Quest p8/p16 contrast to cwe and removed niah_single_3 from all matched runs. The primary E3 task is niah_multikey_3. The amended base development panel has five tasks and 25 cells of 50 items. The original frozen text above records the design before this amendment. [Decision and rationale](decisions.md) · [Current matrix](../WORKSPACE_PLAN.md#matched-replay-run-matrix)
+The authors moved the exploratory E3 Quest p8/p16 contrast to cwe and removed niah_single_3 from all matched runs. The primary E3 task is niah_multikey_3. The amended base development panel has five tasks and 25 cells of 50 items. The original frozen text above records the design before this amendment. [Decision and rationale](decisions.md) · [Current matrix](../archive/WORKSPACE_PLAN.md#matched-replay-run-matrix)
 
 The authors subsequently adopted the common 128-position generation reserve. SnapKV has 1,888 voted and 32 protected prompt positions. The two-item H100 smoke run precedes the proposal and author approval of qualification tolerances. [Budget and scoring amendment](decisions.md)
 
 ### Later amendment 2026-12-08 · Frozen RQ2 contrast restored
 
-The authors restored the original E3 contrast on niah_single_3 and all four development cells on that task. CWE retains its three anchors and Snap Blind. The current matrix again has six tasks and 28 cells. The earlier CWE amendment above records an intervening design that produced no formal development runs. [Decision history](decisions.md) · [Current run matrix](../WORKSPACE_PLAN.md#matched-replay-run-matrix)
+The authors restored the original E3 contrast on niah_single_3 and all four development cells on that task. CWE retains its three anchors and Snap Blind. The current matrix again has six tasks and 28 cells. The earlier CWE amendment above records an intervening design that produced no formal development runs. [Decision history](decisions.md) · [Current run matrix](../archive/WORKSPACE_PLAN.md#matched-replay-run-matrix)
 
 ### Qualification amendment 2026-12-08
 
