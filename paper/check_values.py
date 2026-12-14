@@ -69,7 +69,7 @@ def check(repo,build):
         assert all(token not in fragment for token in (r"\caption",r"\label",r"\textbf",r"\begin{table}")),path
     print(f"Verified {len(actual)} plotted quantities in {len(set(r['figure'] for r in actual))} panels, "
           f"{len(tables)} table ledgers and {len(new)} v2 panel bindings.")
-    print("Appendix B: 468 native task scores and 36 macro-averages.")
+    print("Table 4 (Appendix A): 468 native task scores and 36 macro-averages.")
     print(f"Report v16: {len(audit)} ledger-bound observations and {len(plotted)} Figure 1 source rows verified.")
 
 

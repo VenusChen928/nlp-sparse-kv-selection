@@ -51,3 +51,34 @@ The archived [status log](../archive/WORKSPACE_PLAN.md) retains the exact bytes 
 The old Overleaf skeleton, style, macros, empty bibliography, upload notes, both preview sources, rendered proofs, upload ZIP and upload packager remain available in the [original paper directory](https://github.com/VenusChen928/nlp-sparse-kv-selection/tree/report-final-20261214/paper). The [current figures and tables](../paper/README.md) are checked independently. The selection audit at line 221 now cites the unpublished materials collectively. The package verifier checks both the original audit digest in the source ledger and the exact SHA-256 of the public edition. Course instructions, proposal and instructor feedback are retained locally on the cluster and are no longer distributed in the current checkout.
 
 The [split archive](../provenance/splits/fresh150-128k/SUPERSEDED.md) documents the retired seed-42 cohort. Only [fixed positions](../provenance/splits/fixed150-128k/manifest.json) entered confirmation. See the [result index](../results/README.md) for the corrected and historical families.
+
+## Privacy and retired draft inputs
+
+Phase 0 removed the cluster account from the current tree without rewriting older commits. The seven submit scripts and preflight read `SLURM_ACCOUNT` from the environment. Two notes and the alignment document use `<slurm-account>`. The 159 configuration files from the former submission archive have the same byte substitution. [Original and public SHA-256 values](../provenance/run_configs/REDACTION.md) can be checked against the [registry](../provenance/runs/registry.tsv) by restoring the value in memory. Original configuration files stay outside the repository. Rebuild a compact public package under `artifacts/`.
+
+The seven retired inputs (Q1–Q7) are available from [the report snapshot](https://github.com/VenusChen928/nlp-sparse-kv-selection/tree/report-final-20261214/paper). They are `paper/overleaf/README.md`, `paper/overleaf/macros.tex`, `paper/overleaf/main.tex`, `paper/overleaf/neurips_2026.sty`, `paper/overleaf/references.bib`, `paper/preview.tex` and `paper/preview_v2.tex`. For example, inspect a file with `git show report-final-20261214:paper/preview.tex`. The [figure blocks](../paper/figure_blocks.tex) remain available.
+
+## Protected result links
+
+[Commit 3977320](https://github.com/VenusChen928/nlp-sparse-kv-selection/commit/3977320858ce2e17c238977854dcb3745bc2271b) changed 18 relative link destinations in seven existing result documents. Each pair below is relative to the document in the first column. The link text, surrounding bytes, fragment identifiers and destinations under `artifacts/` are unchanged. The only new result file is the [reader index](../results/README.md).
+
+| Document and line | Previous destination | Current destination |
+|---|---|---|
+| [results/gold_evidence/eviction-audit/README.md#L3](../results/gold_evidence/eviction-audit/README.md#L3) | `../../../src/native/snapkv/common/policy.py` | [`../../../baselines/snapkv/common/policy.py`](../baselines/snapkv/common/policy.py) |
+| [results/gold_evidence/eviction-audit/README.md#L3](../results/gold_evidence/eviction-audit/README.md#L3) | `../../../docs/KV_SELECTION_AUDIT.md` | [`../../../docs/design/KV_SELECTION_AUDIT.md`](../docs/design/KV_SELECTION_AUDIT.md) |
+| [results/gold_evidence/eviction-audit/README.md#L34](../results/gold_evidence/eviction-audit/README.md#L34) | `../../../experiments/gold_evidence/correction/check_inputs.py` | [`../../../experiments/evidence_edits/correction/check_inputs.py`](../experiments/evidence_edits/correction/check_inputs.py) |
+| [results/gold_evidence/paired-audit/README.md#L14](../results/gold_evidence/paired-audit/README.md#L14) | `../../../protocol/decisions.md` | [`../../../docs/design/decisions.md`](../docs/design/decisions.md) |
+| [results/matched_confirmation/REPORT.md#L9](../results/matched_confirmation/REPORT.md#L9) | `../../runs/registry.tsv` | [`../../provenance/runs/registry.tsv`](../provenance/runs/registry.tsv) |
+| [results/matched_confirmation/REPORT.md#L18](../results/matched_confirmation/REPORT.md#L18) | `../../protocol/decisions.md` | [`../../docs/design/decisions.md`](../docs/design/decisions.md) |
+| [results/matched_confirmation/REPORT.md#L18](../results/matched_confirmation/REPORT.md#L18) | `../../manifests/fixed150-128k/manifest.json` | [`../../provenance/splits/fixed150-128k/manifest.json`](../provenance/splits/fixed150-128k/manifest.json) |
+| [results/matched_development/REPORT.md#L88](../results/matched_development/REPORT.md#L88) | `../../runs/registry.tsv` | [`../../provenance/runs/registry.tsv`](../provenance/runs/registry.tsv) |
+| [results/matched_development/REPORT.md#L100](../results/matched_development/REPORT.md#L100) | `../../protocol/decisions.md` | [`../../docs/design/decisions.md`](../docs/design/decisions.md) |
+| [results/matched_development/REPORT.md#L100](../results/matched_development/REPORT.md#L100) | `../../protocol/FINAL_PROJECT_PLAN.md` | [`../../docs/design/FINAL_PROJECT_PLAN.md`](../docs/design/FINAL_PROJECT_PLAN.md) |
+| [results/matched_development/REPORT.md#L106](../results/matched_development/REPORT.md#L106) | `../../runs/notes/matched-h100-20261209.md` | [`../../provenance/runs/notes/matched-h100-20261209.md`](../provenance/runs/notes/matched-h100-20261209.md) |
+| [results/posthoc/README.md#L5](../results/posthoc/README.md#L5) | `../../protocol/decisions.md` | [`../../docs/design/decisions.md`](../docs/design/decisions.md) |
+| [results/posthoc/README.md#L39](../results/posthoc/README.md#L39) | `../../protocol/decisions.md` | [`../../docs/design/decisions.md`](../docs/design/decisions.md) |
+| [results/posthoc/README.md#L39](../results/posthoc/README.md#L39) | `../../WORKSPACE_PLAN.md` | [`../../archive/WORKSPACE_PLAN.md`](../archive/WORKSPACE_PLAN.md) |
+| [results/posthoc/REPORT.md#L3](../results/posthoc/REPORT.md#L3) | `../../report/tables/T-RQ3.pdf` | [`../../exhibits/tables/T-RQ3.pdf`](../exhibits/tables/T-RQ3.pdf) |
+| [results/posthoc/REPORT.md#L11](../results/posthoc/REPORT.md#L11) | `../../runs/notes/posthoc-20261211.md` | [`../../provenance/runs/notes/posthoc-20261211.md`](../provenance/runs/notes/posthoc-20261211.md) |
+| [results/posthoc/REPORT.md#L11](../results/posthoc/REPORT.md#L11) | `../../runs/registry.tsv` | [`../../provenance/runs/registry.tsv`](../provenance/runs/registry.tsv) |
+| [results/posthoc/prefix/REPORT.md#L9](../results/posthoc/prefix/REPORT.md#L9) | `../../../runs/notes/posthoc-prefix-20261211.md` | [`../../../provenance/runs/notes/posthoc-prefix-20261211.md`](../provenance/runs/notes/posthoc-prefix-20261211.md) |
