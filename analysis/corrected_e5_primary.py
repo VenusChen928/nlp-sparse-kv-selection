@@ -6,6 +6,7 @@ from pathlib import Path
 import subprocess
 import sys
 import tempfile
+from layout import translate
 
 ROOT = Path(__file__).resolve().parents[1]
 FREEZE = "8f0c947db8de3bbb79a918921c0128a88415ea1d"
@@ -35,8 +36,12 @@ def run(input_root, output):
         stage = Path(workspace)
         for directory in ("analysis", "results/matched_development", "export"):
             (stage / directory).mkdir(parents=True)
-        for link in ("src", "experiments", "manifests", "provenance", "runs"):
-            (stage / link).symlink_to(ROOT / link, target_is_directory=True)
+        # The frozen scripts import their peers using the original directory tree.
+        for folder in ("baselines", "kv_selection", "experiments/e0_replay",
+                       "manifests", "provenance", "runs"):
+            link = stage / translate(folder, reverse=True)
+            link.parent.mkdir(parents=True, exist_ok=True)
+            link.symlink_to(ROOT / folder, target_is_directory=True)
         for name in ("primary_tests.py", "matched_development.py", "seal_confirmation.py"):
             rel = f"analysis/{name}"
             (stage / rel).write_bytes(subprocess.check_output(["git", "-C", str(ROOT), "show", f"{FREEZE}:{rel}"]))

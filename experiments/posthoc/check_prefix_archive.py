@@ -8,7 +8,7 @@ import sys
 import numpy as np
 
 from campaign import ROOT, MK3, GEOMETRY, sha
-sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT))
 from kv_selection.posthoc_masks import whole_from_value
 from kv_selection.prefix_masks import restore_prefix
 

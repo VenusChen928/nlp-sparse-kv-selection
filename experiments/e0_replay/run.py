@@ -10,7 +10,7 @@ from matrix import MATCHED
 from preflight import ROOT, NATIVE, verify, register, sha
 from qualification import REFERENCES, check_budget, finish, official_scores
 
-sys.path[:0] = [str(ROOT/"src"), str(NATIVE)]
+sys.path[:0] = [str(ROOT), str(NATIVE)]
 
 
 def prepared_items(c, rows, tok):

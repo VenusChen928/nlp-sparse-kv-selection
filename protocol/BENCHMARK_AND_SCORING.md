@@ -22,11 +22,11 @@ The [source protocol snapshot](../provenance/source_docs/RULER_50_BASELINE_PROTO
 
 | Configuration | Entry point |
 |---|---|
-| FullKV | [Full-cache generation](../src/native/fullkv/run_ruler.py) |
-| Random KV Drop | [Fixed-2048 drop](../src/native/kvdrop/fixed2048/run_ruler.py) |
-| StreamingLLM | [Post-prefill fixed-2048 retention](../src/native/streamingLLM/postprefill/fixed2048/run_ruler.py) |
-| SnapKV | [Fixed-2048 selection](../src/native/snapkv/fixed2048/run_ruler.py) |
-| Quest | [Page size 8](../src/native/quest/fixed2048/full_prefill/page8/run_ruler.py) · [Page size 16](../src/native/quest/fixed2048/full_prefill/page16/run_ruler.py) |
+| FullKV | [Full-cache generation](../baselines/fullkv/run_ruler.py) |
+| Random KV Drop | [Fixed-2048 drop](../baselines/kvdrop/fixed2048/run_ruler.py) |
+| StreamingLLM | [Post-prefill fixed-2048 retention](../baselines/streamingLLM/postprefill/fixed2048/run_ruler.py) |
+| SnapKV | [Fixed-2048 selection](../baselines/snapkv/fixed2048/run_ruler.py) |
+| Quest | [Page size 8](../baselines/quest/fixed2048/full_prefill/page8/run_ruler.py) · [Page size 16](../baselines/quest/fixed2048/full_prefill/page16/run_ruler.py) |
 
 | Component | Contract |
 |---|---|
@@ -49,7 +49,7 @@ The published CSVs can be read directly from a clone. To verify or regenerate th
 STUDY_ROOT="$PWD"
 LEGACY_ROOT=/scratch/yc7009/projects/kv_baselines
 MODEL_ROOT=/scratch/yc7009/models/Qwen3-4B-Instruct-2507
-PROJECT_DIR="$STUDY_ROOT/src/native" REQUIRE_MODEL_PATH=0 "$STUDY_ROOT/src/native/infra/hpc/python.sh" "$STUDY_ROOT/analysis/export_ruler_baselines.py" --legacy-root "$LEGACY_ROOT"
+PROJECT_DIR="$STUDY_ROOT/baselines" REQUIRE_MODEL_PATH=0 "$STUDY_ROOT/baselines/infra/hpc/python.sh" "$STUDY_ROOT/analysis/export_ruler_baselines.py" --legacy-root "$LEGACY_ROOT"
 (cd "$MODEL_ROOT" && sha256sum -c "$STUDY_ROOT/provenance/model.sha256" --quiet)
 ```
 

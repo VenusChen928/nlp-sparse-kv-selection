@@ -111,7 +111,7 @@ def elements(t):
     heads=["Method","Scoring signal","Selection timing","Selection unit","Unselected KV","Dense layers"]
     body=[]
     for name,vals,sources in methods:
-        body.extend("% "+name+" — "+col+" — src/native/"+src for col,src in zip(heads[1:],sources))
+        body.extend("% "+name+" — "+col+" — baselines/"+src for col,src in zip(heads[1:],sources))
         body.append(line(name,*vals))
     body.append(group("Additional methods",6))
     for name in ("H2O","TOVA","PyramidKV","InfLLM"): body.append(line(name,*([TODO]*5)))

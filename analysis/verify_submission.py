@@ -7,6 +7,7 @@ from pathlib import Path
 
 import numpy as np
 
+from layout import source_path
 from build_claims import claims
 from matched_development import paired
 from primary_tests import PRIMARY, holm, sign_permutation
@@ -85,7 +86,7 @@ def verify():
                 if r["sha256"] != ALIGNMENT_ORIGINAL:
                     raise ValueError("Unexpected alignment source digest")
                 continue
-            with (ROOT/r["source_file"]).open("rb") as stream:
+            with source_path(r["source_file"]).open("rb") as stream:
                 assert hashlib.file_digest(stream,"sha256").hexdigest()==r["sha256"], r["source_file"]
     print(f"Verified two five-test families, {n_pairs} exploratory pairs, all {len(csvread(report/'numbers.csv'))} ledger entries and {len(claims(report))} claims.")
 

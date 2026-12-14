@@ -3,7 +3,7 @@
 set -euo pipefail
 root=$(cd "$(dirname "$0")/.." && pwd)
 campaign="$root/artifacts/matched-h100-20261208b"
-export PROJECT_DIR="$root/src/native"
+export PROJECT_DIR="$root/baselines"
 py="$PROJECT_DIR/infra/hpc/python.sh"
 driver="$root/experiments/e0_replay/batch.py"
 case "${1:?use preview or submit}" in

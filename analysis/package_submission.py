@@ -12,9 +12,9 @@ import zipfile
 from verify_run_configs import CONFIGS, verify_files
 
 ROOT = Path(__file__).resolve().parents[1]
-PATHS = ("pytest.ini","analysis","src","experiments","scripts","tests","results","report/data","report/claims.csv",
+PATHS = ("pytest.ini","analysis","baselines","kv_selection","experiments","scripts","tests","results","report/data","report/claims.csv",
          "report/numbers.csv","protocol","provenance","manifests","runs","WORKSPACE_PLAN.md",
-         "docs/KV_SELECTION_AUDIT.md","docs/REPRODUCTION.md","paper/panel-numbers.csv","README.md")
+         "docs/LAYOUT.md","docs/KV_SELECTION_AUDIT.md","docs/REPRODUCTION.md","paper/panel-numbers.csv","README.md")
 
 
 def package(revision, output):

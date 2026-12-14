@@ -10,7 +10,7 @@ case "$1" in
   *) exit 2 ;;
 esac
 batch="$root/artifacts/posthoc-$1-20261211"
-export PROJECT_DIR="$root/src/native"
+export PROJECT_DIR="$root/baselines"
 py="$PROJECT_DIR/infra/hpc/python.sh"
 case "$2" in
   prepare)

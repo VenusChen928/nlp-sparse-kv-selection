@@ -11,7 +11,7 @@ import sys
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[3]
-sys.path[:0] = [str(ROOT), str(ROOT/"src"), str(ROOT/"src/native")]
+sys.path[:0] = [str(ROOT), str(ROOT/"baselines")]
 from experiments.gold_evidence.final_prefix.masks import masks
 from kv_selection.posthoc_masks import common_mask, selection
 

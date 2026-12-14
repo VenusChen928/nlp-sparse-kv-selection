@@ -10,7 +10,7 @@ import numpy as np
 from transformers import AutoTokenizer
 
 from seal_confirmation import ROOT, TASKS, KEY, identity, verified_rows
-sys.path[:0] = [str(ROOT/"src"), str(ROOT/"src/native")]
+sys.path[:0] = [str(ROOT), str(ROOT/"baselines")]
 from kv_selection.evidence import MODE, ids_hash
 from RULER.pred_pipeline.inference import build_ruler_prompt
 

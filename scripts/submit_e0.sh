@@ -13,7 +13,7 @@ case "$stage" in
   panel) indices=(1 2 3 4); array='1-4%2'; experiment='E0 qualification' ;;
   *) exit 2 ;;
 esac
-export PROJECT_DIR="$study/src/native" MODEL_PATH="$model"
+export PROJECT_DIR="$study/baselines" MODEL_PATH="$model"
 source "$PROJECT_DIR/infra/hpc/config.sh"
 dir="$output/$batch-$stage"
 if [[ "$mode" == preview ]]; then

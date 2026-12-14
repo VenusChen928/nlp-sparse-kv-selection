@@ -8,7 +8,7 @@ import numpy as np
 import torch
 
 from campaign import ROOT
-sys.path[:0] = [str(ROOT / "src"), str(ROOT / "src/native")]
+sys.path[:0] = [str(ROOT), str(ROOT / "baselines")]
 from kv_selection.replay import Replay, exchange
 from kv_selection.posthoc_masks import whole_from_value
 from snapkv.common.policy import select_snapkv_indices

@@ -5,7 +5,7 @@ from types import SimpleNamespace
 import unittest
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path[:0] = [str(ROOT / "src"), str(ROOT / "src/native")]
+sys.path[:0] = [str(ROOT), str(ROOT / "baselines")]
 import torch
 from kv_selection.replay import Replay
 

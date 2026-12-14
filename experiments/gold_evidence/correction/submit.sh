@@ -2,7 +2,7 @@
 set -euo pipefail
 root=$(git rev-parse --show-toplevel)
 batch="$root/artifacts/e5-correction-20261211"
-export PROJECT_DIR="$root/src/native"
+export PROJECT_DIR="$root/baselines"
 py="$PROJECT_DIR/infra/hpc/python.sh"
 case "$1" in
   prepare)

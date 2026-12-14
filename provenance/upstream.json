@@ -4,7 +4,7 @@
   "upstream_git": "https://github.com/VenusChen928/kv-compress-baselines",
   "upstream_commit": "6ea19a630660f57e2ecea036857adc89d2497b43",
   "native_bundle": {
-    "source_directory": "src/native",
+    "source_directory": "baselines",
     "source_checksums": "provenance/native_source.sha256",
     "benchmark_manifest_copy": "provenance/ruler50_manifest.json",
     "guide": "docs/REPRODUCTION.md",

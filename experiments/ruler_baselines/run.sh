@@ -14,7 +14,7 @@ if [[ ! $run_id =~ ^[a-zA-Z0-9_][a-zA-Z0-9._-]*$ ]]; then
   exit 2
 fi
 study_dir=$(cd "$(dirname "$0")/../.." && pwd -P)
-export PROJECT_DIR="$study_dir/src/native"
+export PROJECT_DIR="$study_dir/baselines"
 runner="$PROJECT_DIR/infra/hpc/run.sh"
 run_dir="$study_dir/artifacts/ruler_baselines/$method/$run_id"
 if [[ ${DATA_ROOT:-} != /* || ! -d ${DATA_ROOT:-} ]]; then

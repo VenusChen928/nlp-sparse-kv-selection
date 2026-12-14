@@ -37,7 +37,7 @@ def prepare(runs, output):
         raise ValueError("Already dispatched")
     output.mkdir(exist_ok=True)
     (output / "slurm_log").mkdir(exist_ok=True)
-    assert not git("status","--porcelain","--","src","experiments","protocol","results/gold_evidence/final-prefix")
+    assert not git("status","--porcelain","--","baselines","kv_selection","experiments","protocol","results/gold_evidence/final-prefix")
     pins = {r["run_id"]:r for r in json.loads(SOURCES.read_bytes())}
     with (ROOT/"runs/registry.tsv").open() as f:
         registry = {r["run_id"]:r for r in csv.DictReader(f,delimiter="\t")}
@@ -51,7 +51,7 @@ def prepare(runs, output):
         cfg = json.loads(pcfg.read_bytes())
         rid = f"dev-rq3prefix-20261212-{task}-snap_gold_corrected_prefix"
         revision = git("rev-parse","HEAD")
-        paths = [name for folder in ("src", "experiments/e0_replay","experiments/gold_evidence/final_prefix")
+        paths = [name for folder in ("baselines","kv_selection", "experiments/e0_replay","experiments/gold_evidence/final_prefix")
                  for name in git("ls-files",folder).splitlines()]
         cfg.update(run_id=rid, parent_run_id=pid, parent_config_sha256=digest, experiment="Matched development",
                    arms=["snap_gold_corrected_prefix"], output=str(runs/rid), evaluation_root=str(runs/rid/"official"),

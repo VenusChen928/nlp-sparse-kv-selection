@@ -11,7 +11,7 @@ import torch
 
 from campaign import GEOMETRY, HISTORICAL, ROOT, validate
 
-sys.path[:0] = [str(ROOT / "src"), str(ROOT / "src/native"), str(ROOT / "experiments/e0_replay")]
+sys.path[:0] = [str(ROOT), str(ROOT / "baselines"), str(ROOT / "experiments/e0_replay")]
 from kv_selection.posthoc_masks import summarize_prefix, whole_from_value
 from kv_selection.prefix_masks import restore_prefix
 from kv_selection.replay import Replay, exchange_positions

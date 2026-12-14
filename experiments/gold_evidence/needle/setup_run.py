@@ -50,7 +50,7 @@ def resolve(index, revision):
     paths = sorted({*cfg["code_files"], *(str(p.relative_to(ROOT)) for p in HERE.glob("*.py")),
                     str((HERE / "job.sh").relative_to(ROOT))})
     for name in paths:
-        if name.startswith("src/native/"):
+        if name.startswith("baselines/"):
             assert sha(ROOT / name) == cfg["code_files"][name], name
     cfg.update(run_id=rid, arms=[arm], output=str(out), evaluation_root=str(out / "official"),
                array_index=index, array_concurrency=2, code_revision=revision,
@@ -71,7 +71,7 @@ def main():
     parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
     assert args.output.resolve().parent == ROOT / "artifacts"
-    assert not git("status", "--porcelain", "--", "src", "experiments", "scripts", str(FIT), "protocol")
+    assert not git("status", "--porcelain", "--", "baselines","kv_selection", "experiments", "scripts", str(FIT), "protocol")
     configs = [resolve(i, git("rev-parse", "HEAD")) for i in range(len(ARMS))]
     assert args.input.resolve() == Path(configs[0]["data_root"])
     assert not any(Path(c["output"]).exists() for c in configs)

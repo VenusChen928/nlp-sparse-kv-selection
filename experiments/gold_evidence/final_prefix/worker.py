@@ -9,7 +9,7 @@ import torch
 
 from campaign import CERT, ROOT, validate
 from masks import masks
-sys.path[:0] = [str(ROOT/"src"), str(ROOT/"src/native"), str(ROOT/"experiments/e0_replay")]
+sys.path[:0] = [str(ROOT), str(ROOT/"baselines"), str(ROOT/"experiments/e0_replay")]
 from kv_selection.replay import Replay
 from preflight import register
 from run import run

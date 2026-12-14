@@ -26,7 +26,7 @@ def verify():
     tasks = manifest["datasets_requested"]
     positions = {(cell["dataset"], cell["context_length"]): cell["source_positions"]
                  for cell in manifest["files"]}
-    metric_file = PROJECT / "src/native" / records["official_metric"]["path"]
+    metric_file = PROJECT / "baselines" / records["official_metric"]["path"]
     metrics = runpy.run_path(str(metric_file))["TASKS"]
     task_specs = yaml.safe_load((metric_file.parents[2] / "synthetic.yaml").read_text())
     run_ids = {method: Path(records[key]["path"]).parent.name for method, key in BASELINES.items()}

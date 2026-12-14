@@ -71,9 +71,9 @@ def resolve(i, revision):
     assert sha(cfg["evaluator"]) == pins["official_evaluator"] and sha(cfg["metric"]) == pins["official_metric"]
     assert sha(Path(cfg["qa_root"]) / "squad_gold.json") == pins["qa1_document_labels"]
     for name, h in cfg["code_files"].items():
-        if name.startswith("src/native/"):
+        if name.startswith("baselines/"):
             assert sha(ROOT / name) == h
-    paths = sorted({*cfg["code_files"], "src/kv_selection/prefix_masks.py", "src/kv_selection/posthoc_masks.py",
+    paths = sorted({*cfg["code_files"], "kv_selection/prefix_masks.py", "kv_selection/posthoc_masks.py",
                     *(str(p.relative_to(ROOT)) for p in HERE.iterdir() if p.suffix in (".sh", ".py"))})
     split = "confirm" if fresh else "dev"
     chunk = f"-s{(i-2)%3}" if fresh else ""
@@ -93,7 +93,7 @@ def validate(cfg):
 
 def prepare(data, output):
     assert data.resolve() == INPUT and output.resolve() == BATCH
-    assert not git("status", "--porcelain", "--", "src", "experiments", "analysis", "protocol", "results", "WORKSPACE_PLAN.md")
+    assert not git("status", "--porcelain", "--", "baselines","kv_selection", "experiments", "analysis", "protocol", "results", "WORKSPACE_PLAN.md")
     revision = git("rev-parse", "HEAD")
     configs = [resolve(i, revision) for i in range(len(PARENTS))]
     assert len({c["run_id"] for c in configs}) == 10 and sum(c["n"] for c in configs) == 500

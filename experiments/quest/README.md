@@ -7,4 +7,4 @@
 | Completed | E3 compared p8 with p16 on multikey-3 on both splits and single-3 on development. The estimator was Quest extrema. | [F4](../../report/figures/F4-granularity.pdf) |
 | Skipped | E4 would have deepened one element after E3 already supplied the primary contrast and its control. | [Decision record](../../protocol/decisions.md) |
 
-All comparisons used 128K matched replay. [Native Quest implementation](../../src/native/quest/)
+All comparisons used 128K matched replay. [Native Quest implementation](../../baselines/quest/)

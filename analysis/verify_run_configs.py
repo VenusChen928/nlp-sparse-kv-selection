@@ -8,6 +8,8 @@ import os
 from pathlib import Path
 import re
 
+from layout import GUIDE, translate
+
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIGS = "provenance/run_configs"
@@ -55,7 +57,14 @@ def verify_files(read, config_paths, account=None):
         cfg = json.loads(data)
         if cfg["run_id"] != rid or cfg["account"] != MARKER.decode():
             raise ValueError(f"Invalid run ID or account field: {rid}")
-    verify_bytes(ALIGNMENT, read(ALIGNMENT), ALIGNMENT_ORIGINAL, ALIGNMENT_PUBLIC, account)
+    # Reverse only moved relative link paths before comparing with the published pin.
+    guide = read(GUIDE)
+    def original_link(match):
+        target = translate(match[1].decode(), reverse=True, guide=guide)
+        return target.encode()
+
+    alignment = re.sub(rb"(?<=\]\(\.\./)([^)#]+)", original_link, read(ALIGNMENT))
+    verify_bytes(ALIGNMENT, alignment, ALIGNMENT_ORIGINAL, ALIGNMENT_PUBLIC, account)
     return len(registry)
 
 

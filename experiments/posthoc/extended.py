@@ -8,7 +8,7 @@ import numpy as np
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 from campaign import GEOMETRY, ROOT, SINGLE, SINGLE_PREFIX, sha
-sys.path[:0] = [str(ROOT/"src"), str(ROOT/"src/native")]
+sys.path[:0] = [str(ROOT), str(ROOT/"baselines")]
 from kv_selection.posthoc_masks import selection, summarize_prefix
 from kv_selection.replay import Replay, exchange
 from qualification import official_scores

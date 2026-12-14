@@ -12,7 +12,7 @@ import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 ROOT=Path(__file__).resolve().parents[3]
-sys.path[:0]=[str(ROOT/"src"),str(ROOT/"src/native"),str(ROOT/"experiments/e0_replay")]
+sys.path[:0]=[str(ROOT),str(ROOT/"baselines"),str(ROOT/"experiments/e0_replay")]
 from kv_selection.evidence import prepare_item
 from kv_selection.replay import Replay, exchange
 from preflight import register, sha

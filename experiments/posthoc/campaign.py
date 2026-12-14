@@ -54,12 +54,12 @@ def resolve(stage, i, revision, data):
         assert all(base[k] == c[k] for k in ("quest_dense_layers","quest_default_page","quest_estimator","quest_mandatory","budget","reserve","prompt_limit","replay","sparse_backend"))
         c["quest_page_sizes"] = {"quest_frozen":8}
     else:
-        files.update(["experiments/posthoc/extended.py","src/kv_selection/posthoc_masks.py"])
+        files.update(["experiments/posthoc/extended.py","kv_selection/posthoc_masks.py"])
         if arm in ("snap_g_only","snap_g_random"):
             c["geometry_sha256"] = sha(GEOMETRY)
             c["random_seed"] = 42
         if stage == "x45":
-            files.update(["experiments/posthoc/prefix_replay.py", "src/kv_selection/prefix_masks.py"])
+            files.update(["experiments/posthoc/prefix_replay.py", "kv_selection/prefix_masks.py"])
             c["geometry_sha256"] = sha(SINGLE_PREFIX if task == SINGLE else GEOMETRY)
             assert sha(path.parent / "items.jsonl") == meta["traces_sha256"]
             c["parent_traces_sha256"] = meta["traces_sha256"]
@@ -84,7 +84,7 @@ def resolve(stage, i, revision, data):
 
 def prepare(stage,data,output):
     assert output.resolve() == batch(stage)
-    paths = ["experiments/posthoc", "src", "protocol/decisions.md"]
+    paths = ["experiments/posthoc", "baselines","kv_selection", "protocol/decisions.md"]
     if stage in ("x23", "x45"):
         paths.append(str(GEOMETRY))
     if stage == "x45":

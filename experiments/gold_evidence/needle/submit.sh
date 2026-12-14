@@ -3,7 +3,7 @@ set -euo pipefail
 root=$(git rev-parse --show-toplevel)
 batch="$root/artifacts/e5-needle-h100-20261210"
 exp="$root/experiments/gold_evidence/needle"
-export PROJECT_DIR="$root/src/native"
+export PROJECT_DIR="$root/baselines"
 py="$PROJECT_DIR/infra/hpc/python.sh"
 case "${1:?use prepare or submit}" in
   prepare)

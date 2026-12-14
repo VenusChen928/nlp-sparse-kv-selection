@@ -80,7 +80,7 @@ def verify_followup(cfg):
 def prepare(data,output):
     if data.resolve()!=INPUT or output.resolve()!=BATCH:
         raise ValueError("Use the registered input and campaign roots")
-    if git("status","--porcelain","--","src","scripts","experiments","protocol","manifests","analysis","WORKSPACE_PLAN.md",str(QA_BUDGET)):
+    if git("status","--porcelain","--","baselines","kv_selection","scripts","experiments","protocol","manifests","analysis","WORKSPACE_PLAN.md",str(QA_BUDGET)):
         raise ValueError("Commit the reviewed implementation and inputs before dispatch")
     revision=git("rev-parse","HEAD")
     configs=[resolved(i,revision) for i in range(len(MAP))]

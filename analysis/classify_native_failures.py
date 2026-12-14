@@ -134,7 +134,7 @@ def analyze(data, predictions, output):
     src = {r["use"]:r for r in provenance["files"]}
     assert data.resolve() == (Path(provenance["local_roots_at_audit"]["LEGACY_ROOT"])/"RULER/data/RULER_50").resolve()
     assert digest == src["benchmark_subset_manifest"]["sha256"] == sha(data/"manifest.json")
-    metric_path = PROJECT/"src/native"/src["official_metric"]["path"]
+    metric_path = PROJECT/"baselines"/src["official_metric"]["path"]
     assert sha(metric_path) == src["official_metric"]["sha256"]
     metrics = runpy.run_path(str(metric_path))["TASKS"]
     specs = yaml.safe_load((metric_path.parents[2]/"synthetic.yaml").read_text())

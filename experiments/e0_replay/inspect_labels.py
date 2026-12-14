@@ -8,7 +8,7 @@ from pathlib import Path
 import sys
 from preflight import ROOT, NATIVE, sha
 
-sys.path[:0] = [str(ROOT/"src"), str(NATIVE)]
+sys.path[:0] = [str(ROOT), str(NATIVE)]
 from kv_selection.evidence import prepare_item
 from transformers import AutoTokenizer
 
@@ -18,7 +18,7 @@ def inspect(config_path):
     assert c["experiment"] in ("E0","E0 smoke") and c["split"]=="RULER_50_development"
     assert Path(c["output"])==config_path.parent
     f=Path(c["data_root"])/c["task"]/"131072.jsonl"
-    assert sha(f)==c["data_sha256"] and sha(ROOT/"src/kv_selection/evidence.py")==c["code_files"]["src/kv_selection/evidence.py"]
+    assert sha(f)==c["data_sha256"] and sha(ROOT/"kv_selection/evidence.py")==c["code_files"]["kv_selection/evidence.py"]
     tok=AutoTokenizer.from_pretrained(c["tokenizer_root"],local_files_only=True)
     out=Path(c["output"])/"cpu_label_review.jsonl.gz"
     with f.open() as data, gzip.open(out,"xt") as audit:

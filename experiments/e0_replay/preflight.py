@@ -16,7 +16,7 @@ from functools import lru_cache
 from matrix import CELLS, DEV, EXTRAS, MATCHED
 
 ROOT = Path(__file__).resolve().parents[2]
-NATIVE = ROOT / "src/native"
+NATIVE = ROOT / "baselines"
 sys.path.insert(0,str(NATIVE))
 from RULER.pred_pipeline.official_settings import RULER_MAX_NEW_TOKENS
 
@@ -187,7 +187,7 @@ def prepare(task, run_id, data, model, output, experiment, arm=None, schedule=No
     if not account:
         raise ValueError("set SLURM_ACCOUNT")
     # Pin the actual source files to the revision before creating any run.
-    paths = ["src","scripts","experiments","tests","protocol","provenance"]
+    paths = ["baselines","kv_selection","scripts","experiments","tests","protocol","provenance"]
     if git("status","--porcelain","--",*paths):
         raise ValueError("commit the run implementation and protocol first")
     c = spec(task, experiment, arm)
@@ -195,7 +195,7 @@ def prepare(task, run_id, data, model, output, experiment, arm=None, schedule=No
     cell, = [x for x in json.loads(manifest.read_text())["files"] if x["dataset"]==task and x["context_length"]==131072]
     qroot = Path(data).parent/"qa_sources"
     evalroot = NATIVE/"RULER/data/official/tools/nvidia_ruler_main_38da79d/scripts/eval"
-    files = git("ls-files","src/kv_selection","src/native","scripts","experiments/e0_replay","tests").splitlines()
+    files = git("ls-files","kv_selection","baselines","scripts","experiments/e0_replay","tests").splitlines()
     expected_data = Path(json.loads((ROOT/"provenance/upstream.json").read_text())["local_roots_at_audit"]["LEGACY_ROOT"])/"RULER/data/RULER_50"
     assert Path(data).resolve() == expected_data.resolve()
     positions = set(c["item_positions"] + c["label_positions"])

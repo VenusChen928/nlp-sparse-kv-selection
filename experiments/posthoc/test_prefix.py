@@ -8,7 +8,7 @@ import torch
 
 from campaign import ROOT
 import sys
-sys.path[:0] = [str(ROOT / "src"), str(ROOT / "src/native")]
+sys.path[:0] = [str(ROOT), str(ROOT / "baselines")]
 from kv_selection.prefix_masks import restore_prefix
 from kv_selection.replay import Replay
 from prefix_replay import PrefixReplay

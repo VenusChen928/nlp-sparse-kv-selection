@@ -15,7 +15,7 @@ NATIVE_METHODS=["FullKV","Random KV Drop","StreamingLLM postprefill","SnapKV","Q
 def family_tables(b):
     meta=json.loads((ROOT/"provenance/upstream.json").read_bytes())
     metricpath=next(x for x in meta["files"] if x["use"]=="official_metric")
-    constants=ROOT/"src/native"/metricpath["path"]
+    constants=ROOT/"baselines"/metricpath["path"]
     assert digest(constants)==metricpath["sha256"]
     metrics=runpy.run_path(str(constants))["TASKS"]
     specs=yaml.safe_load((constants.parents[2]/"synthetic.yaml").read_text())
@@ -70,18 +70,18 @@ def resources(b):
     def add(a,proto,capacity,visible,dense,meta,selection,freq,src2):
         rows.append(([a,proto,capacity,visible,dense,meta,selection,freq],1,nominal,proto,both(src,aud,src2)))
     qual="E0 diagnostic"
-    add("FullKV",NATIVE,kv(T,K),"T + g",L,0,0,"Dense","src/native/fullkv/README.md" if (ROOT/"src/native/fullkv/README.md").exists() else aud)
-    add("Random KV Drop",NATIVE,kv(B,K),"B + g",0,0,0,"Once; compact GQA","src/native/kvdrop/common/kvdrop_utils.py")
-    add("StreamingLLM",NATIVE,kv(B,K),"≤ B",0,0,0,"Rolling sink + recent","src/native/streamingLLM/common/generation.py")
-    add("SnapKV",NATIVE,kv(B,H),"B + g",0,0,ids(B-32,L),"Once; expanded heads","src/native/snapkv/common/qwen3_snapkv.py")
+    add("FullKV",NATIVE,kv(T,K),"T + g",L,0,0,"Dense","baselines/fullkv/README.md" if (ROOT/"baselines/fullkv/README.md").exists() else aud)
+    add("Random KV Drop",NATIVE,kv(B,K),"B + g",0,0,0,"Once; compact GQA","baselines/kvdrop/common/kvdrop_utils.py")
+    add("StreamingLLM",NATIVE,kv(B,K),"≤ B",0,0,0,"Rolling sink + recent","baselines/streamingLLM/common/generation.py")
+    add("SnapKV",NATIVE,kv(B,H),"B + g",0,0,ids(B-32,L),"Once; expanded heads","baselines/snapkv/common/qwen3_snapkv.py")
     for p in (8,16):
         meta=2*(L-2)*K*D*2*(T//p)/2**30
-        add(f"Quest p{p}",NATIVE,kv(T,K),"≤ B on sparse layers",2,meta,ids(B//p,L-2),"Per step; gather","src/native/quest/common/qwen3_quest.py")
-    add("All-visible",REPLAY,kv(T,K),"T + g",L,0,0,"Dense","src/kv_selection/replay.py")
+        add(f"Quest p{p}",NATIVE,kv(T,K),"≤ B on sparse layers",2,meta,ids(B//p,L-2),"Per step; gather","baselines/quest/common/qwen3_quest.py")
+    add("All-visible",REPLAY,kv(T,K),"T + g",L,0,0,"Dense","kv_selection/replay.py")
     for arm in ["Correct / Original","Blind","Mismatched","Value Gold / repeat","Matched Random","Document Gold / Random",
                 "Whole-needle Gold","Gold + Random context","Gold + Snap + prefix","Correct + prefix",
                 "Correct, layers 0–1 dense"]:
-        add(arm,REPLAY,kv(T,K),"M + g",2 if "dense" in arm else 0,0,ids(M,L),"Once; static mask","src/kv_selection/replay.py")
+        add(arm,REPLAY,kv(T,K),"M + g",2 if "dense" in arm else 0,0,ids(M,L),"Once; static mask","kv_selection/replay.py")
     for t in ("qa_1",MK):
         geometry=json.loads((ROOT/"results/posthoc/x2-geometry.json").read_bytes())[t]
         counts=[r["fixed_count"] for r in geometry]
@@ -92,13 +92,13 @@ def resources(b):
         hist=T-16
         meta=2*(L-2)*K*D*2*(hist//p)/2**30
         add(f"Quest p{p} "+("Frozen" if "Once" in freq else "Dynamic"),REPLAY,kv(T,K),"M − underfill + g",2,meta,
-            ids((M-16)//p,L-2),freq,"src/kv_selection/replay.py")
-    add("Physical Snap",qual,kv(M,H),"M + g",0,0,ids(M,L),"Once; compact expanded","src/kv_selection/replay.py")
+            ids((M-16)//p,L-2),freq,"kv_selection/replay.py")
+    add("Physical Snap",qual,kv(M,H),"M + g",0,0,ids(M,L),"Once; compact expanded","kv_selection/replay.py")
     add("Quest p8 gather",qual,kv(T,K),"M − underfill + g",2,2*(L-2)*K*D*2*((T-16)//8)/2**30,
-        ids((M-16)//8,L-2),"Per step; gather","src/kv_selection/replay.py")
-    add("Dense reference",qual,kv(T,K),"T + g",L,0,0,"Dense","src/kv_selection/replay.py")
-    add("Needle present / removed","E0 smoke",kv(T,K),"M + g",0,0,ids(M,L),"Once; static mask","src/kv_selection/replay.py")
-    oracle="src/native/context_routing/oracle_ceiling/"
+        ids((M-16)//8,L-2),"Per step; gather","kv_selection/replay.py")
+    add("Dense reference",qual,kv(T,K),"T + g",L,0,0,"Dense","kv_selection/replay.py")
+    add("Needle present / removed","E0 smoke",kv(T,K),"M + g",0,0,ids(M,L),"Once; static mask","kv_selection/replay.py")
+    oracle="baselines/context_routing/oracle_ceiling/"
     add("Gold in-place","Oracle",kv(T,K),"V + g",0,0,0,"Shared static bias",oracle+"gold_inplace_mask/generation.py")
     add("Gold token reprefill","Oracle","18 × V/T","V + g",L,0,0,"Once; dense on reduced prompt",oracle+"gold_token_reprefill/generation.py")
     add("Gold answer only","Oracle","18 × R/T","R + g",L,0,0,"Once; rebuild and retokenize",oracle+"gold_answer_only/generation.py")

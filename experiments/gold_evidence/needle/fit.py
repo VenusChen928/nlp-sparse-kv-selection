@@ -8,7 +8,7 @@ from pathlib import Path
 import sys
 
 ROOT=Path(__file__).resolve().parents[3]
-sys.path[:0]=[str(ROOT/"src"),str(ROOT/"src/native"),str(ROOT/"experiments/e0_replay")]
+sys.path[:0]=[str(ROOT),str(ROOT/"baselines"),str(ROOT/"experiments/e0_replay")]
 from preflight import sha
 from kv_selection.evidence import ids_hash, NEEDLE, QUESTION_KEY, MODE
 from RULER.pred_pipeline.inference import build_ruler_prompt

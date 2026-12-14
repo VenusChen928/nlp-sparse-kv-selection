@@ -9,7 +9,7 @@ import sys
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT))
 from masks import masks, check
 
 TASKS = ("qa_1", "niah_multikey_3")

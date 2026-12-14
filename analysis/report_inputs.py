@@ -8,6 +8,7 @@ from pathlib import Path
 import subprocess
 
 import numpy as np
+from layout import translate
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "23b1e2bb44ab4588cf93e69a901b67c41266d62b"
@@ -176,7 +177,8 @@ def audit_exchange(inputs):
         for rid in name(MK,arm,split):
             folder=inputs.runs/rid
             cfg=json.loads(inputs.raw(rid,"config.json").read_bytes())
-            for f in ("src/kv_selection/replay.py","src/native/snapkv/common/policy.py"):
+            for current in ("kv_selection/replay.py","baselines/snapkv/common/policy.py"):
+                f = translate(current, reverse=True)
                 code=subprocess.check_output(["git","-C",str(ROOT),"show",cfg["code_revision"]+":"+f])
                 assert hashlib.sha256(code).hexdigest()==cfg["code_files"][f]
                 if f.endswith("/replay.py"):

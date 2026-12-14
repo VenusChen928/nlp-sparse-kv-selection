@@ -55,13 +55,13 @@ def compare(task, length, method, run_id, reference, ref_run, ref, scores, examp
 
 
 def analyze(legacy,out):
-    panel_file=ROOT/"src/native/context_routing/oracle_ceiling/analysis/official_eval/panels/oracle_panel_v1.json"
+    panel_file=ROOT/"baselines/context_routing/oracle_ceiling/analysis/official_eval/panels/oracle_panel_v1.json"
     panel=json.loads(panel_file.read_bytes())
     manifest=ROOT/"provenance/ruler50_manifest.json"
     cells={(c["dataset"],c["context_length"]):c for c in json.loads(manifest.read_bytes())["files"]}
     upstream=json.loads((ROOT/"provenance/upstream.json").read_bytes())
     pins={r["use"]:r for r in upstream["files"]}
-    constants=ROOT/"src/native"/pins["official_metric"]["path"]
+    constants=ROOT/"baselines"/pins["official_metric"]["path"]
     assert sha(constants)==pins["official_metric"]["sha256"]
     metrics=runpy.run_path(str(constants))["TASKS"]
     spec=yaml.safe_load((constants.parents[2]/"synthetic.yaml").read_text())

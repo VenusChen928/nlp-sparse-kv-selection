@@ -7,7 +7,7 @@ import sys
 
 import numpy as np
 from campaign import ROOT, sha
-sys.path.insert(0,str(ROOT/"src"))
+sys.path.insert(0,str(ROOT))
 from kv_selection.posthoc_masks import common_mask, positions, selection
 
 

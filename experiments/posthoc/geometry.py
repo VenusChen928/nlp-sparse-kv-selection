@@ -10,7 +10,7 @@ import sys
 import numpy as np
 from transformers import AutoTokenizer
 from campaign import ROOT, MK3, sha
-sys.path[:0] = [str(ROOT/"src"), str(ROOT/"src/native")]
+sys.path[:0] = [str(ROOT), str(ROOT/"baselines")]
 from kv_selection.evidence import ids_hash, MODE, NEEDLE, QUESTION_KEY
 from kv_selection.posthoc_masks import common_mask, positions, summarize_prefix, whole_from_value
 from context_routing.oracle_ceiling.common.evidence import build_evidence_bundle, _document_blocks

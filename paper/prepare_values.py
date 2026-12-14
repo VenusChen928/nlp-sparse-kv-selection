@@ -103,7 +103,7 @@ class Data:
 
 def native(d):
     # Apply the pinned official metric to each retained, already postprocessed prediction.
-    base=d.repo/"src/native/RULER/data/official/tools/nvidia_ruler_main_38da79d/scripts"
+    base=d.repo/"baselines/RULER/data/official/tools/nvidia_ruler_main_38da79d/scripts"
     metrics=runpy.run_path(str(base/"eval/synthetic/constants.py"))["TASKS"]
     specs=yaml.safe_load((base/"synthetic.yaml").read_text())
     predictions=d.repo/"results/ruler_baselines/predictions"
