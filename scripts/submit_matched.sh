@@ -27,7 +27,7 @@ for stage in e0 dev; do
   # Slurm accepts one initial time per array. Set per-element limits while
   # held, then release the development array with its master dependency intact.
   max_time=$(while IFS=$'\t' read -r idx task cfg; do jq -r .time_limit "$cfg"; done < "$dir/tasks.tsv" | sort | tail -1)
-  receipt=$(sbatch --parsable --hold "${dependency[@]}" --account=torch_pr_637_tandon_advanced \
+  receipt=$(sbatch --parsable --hold "${dependency[@]}" --account="${SLURM_ACCOUNT:?set SLURM_ACCOUNT}" \
     --partition=h100_tandon --gres=gpu:1 --nodes=1 --ntasks=1 --cpus-per-task=8 --mem=128G \
     --time="$max_time" --array="$array" --chdir="$root" --job-name="kv-matched-$stage" \
     --output="$dir/slurm_log/%A_%a.out" --error="$dir/slurm_log/%A_%a.err" \

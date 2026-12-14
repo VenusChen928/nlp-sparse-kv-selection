@@ -12,7 +12,7 @@ case "${1:?use prepare or submit}" in
     test -s "$batch/tasks.tsv"
     test "$(wc -l < "$batch/tasks.tsv")" -eq 29
     mkdir "$batch/dispatch-claim"
-    receipt=$(sbatch --parsable --account=torch_pr_637_tandon_advanced --partition=h100_tandon \
+    receipt=$(sbatch --parsable --account="${SLURM_ACCOUNT:?set SLURM_ACCOUNT}" --partition=h100_tandon \
       --gres=gpu:1 --nodes=1 --ntasks=1 --cpus-per-task=8 --mem=128G --time=02:00:00 \
       --array='0-28%10' --chdir="$root" --job-name=kv-confirm-qa \
       --output="$batch/slurm_log/%A_%a.out" --error="$batch/slurm_log/%A_%a.err" \

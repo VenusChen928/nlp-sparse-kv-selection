@@ -2,7 +2,7 @@
 
 ## E0 qualification · pending submission approval
 
-One H100 80 GB, 8 CPUs, 128 GiB host RAM and two hours per element, partition `h100_tandon`, account `torch_pr_637_tandon_advanced`. Array `1-4%2` limits simultaneous GPUs to two. Each task has six common conditions: dense reference, all-visible replay, Snap Correct mask, physical SnapKV, Quest p8 Dynamic mask and matched gather. The sparse experimental arms in both batches apply masks. Physical and gather conditions are qualification checks. Each item is paired across every condition in its task.
+One H100 80 GB, 8 CPUs, 128 GiB host RAM and two hours per element, partition `h100_tandon`, account `<slurm-account>`. Array `1-4%2` limits simultaneous GPUs to two. Each task has six common conditions: dense reference, all-visible replay, Snap Correct mask, physical SnapKV, Quest p8 Dynamic mask and matched gather. The sparse experimental arms in both batches apply masks. Physical and gather conditions are qualification checks. Each item is paired across every condition in its task.
 
 | Array | Task | Dev subset positions | Cap | Additional conditions | Generations |
 |---:|---|---|---:|---|---:|

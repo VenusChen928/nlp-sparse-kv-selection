@@ -14,6 +14,8 @@ DS-GA 1011 · Qwen3-4B-Instruct-2507 · RULER official scores (0–100)
 - [Figure and table index](report/README.md) · [Claim-to-evidence index](report/claims.csv) · [Numerical ledger](report/numbers.csv)
 - [Final experiment status](WORKSPACE_PLAN.md) · [Run registry](runs/registry.tsv) · [Decision history](protocol/decisions.md)
 - [Frozen design](protocol/FINAL_PROJECT_PLAN.md) · [Benchmark and scoring](protocol/BENCHMARK_AND_SCORING.md) · [Source and input manifest](provenance/upstream.json)
-- [CPU reproduction](docs/REPRODUCTION.md) · [Submission package](submission/code_bundle.zip) · [Package inventory](submission/code_bundle_manifest.tsv)
+- [CPU reproduction](docs/REPRODUCTION.md) · [Redacted run configurations](provenance/run_configs/REDACTION.md)
+
+Build the compact package with `python analysis/package_submission.py --revision HEAD --output artifacts/submission/code_bundle.zip`. Extract it into an empty directory and run `python analysis/verify_submission.py` from that directory to check the packaged measurements and run configurations.
 
 The confirmation split uses disjoint fixed positions from the same official pool. Corrected E5 reuses the confirmation identities evaluated under the original rank-direction defect. Both elements of the final full-prefix development control completed official scoring in array 26369564. [Sampling](report/tables/A-split.pdf) · [Final control](experiments/gold_evidence/README.md)

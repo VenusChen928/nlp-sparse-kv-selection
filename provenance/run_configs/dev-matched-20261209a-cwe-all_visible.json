@@ -1,0 +1,510 @@
+{
+  "account": "<slurm-account>",
+  "alignment_sha256": "5bb175b4d2e74ff248bd458e7954c8c2644d5fc6be4d5d7bb9461c1720f7d655",
+  "arms": [
+    "all_visible"
+  ],
+  "array_concurrency": 10,
+  "array_index": 12,
+  "backend": "sdpa_dense",
+  "budget": 2048,
+  "cap": 120,
+  "caps": {
+    "cwe": 120,
+    "niah_multikey_2": 128,
+    "niah_multikey_3": 128,
+    "niah_multivalue": 128,
+    "niah_single_3": 128,
+    "qa_1": 32
+  },
+  "code_files": {
+    "experiments/e0_replay/batch.py": "fa1c154c6ba8c22b0eab5025348c1f3fe260d4198d4959402d535a93353b24f8",
+    "experiments/e0_replay/check_preview.py": "ecbf1f9b6972e9cfe4950c46e9cc47416f1b6f6c70265b3d5280868f125b7266",
+    "experiments/e0_replay/inspect_labels.py": "2082dcf20f371eb0373ef427572e12b1ac7c536f860a547bfb4aa91160b681a5",
+    "experiments/e0_replay/job.sh": "741f509bf06819649d7d7a35e23556bf97dad25e91a8f34b513c205ed3fe050d",
+    "experiments/e0_replay/matrix.py": "f9f2d96b2349d71a150c041e2726636e24ae18ca7b92e22fdf902bcf77399fdc",
+    "experiments/e0_replay/preflight.py": "a5043fcfd90be843a152979961a5ca8210f691f48314cc204db4fa73d7583508",
+    "experiments/e0_replay/qualification.py": "adb2f8db5cb30712d56d95352ffede4a96fbefcaa39f526db0550bdd75022966",
+    "experiments/e0_replay/render.py": "0176a97b5027a475bd030abe1aa1e80565b0bf76004892b86e5dcee0acb6c02d",
+    "experiments/e0_replay/run.py": "fcb3e0e2330f856df574361978c9f156b64eb93790ad1ccb37f33c1a16c2f9d1",
+    "experiments/e0_replay/single3.py": "6cd773ae7687a8556dd76274a0fb68de590821631379737511c0c69d05480104",
+    "experiments/e0_replay/summarize.py": "d026cd781d32859fe8638a301fccca2eed3204b7d12b14399b76229dd0212a21",
+    "scripts/submit_e0.sh": "9dd8fef7b2f2665bbcd149dff7dc184ff9dfbf093ef7f037d97b8e26a75c13f4",
+    "scripts/submit_matched.sh": "b8b476c58af7c66975781c24fec2db5f1c309a324b282d7be2f8e1baa6660ac8",
+    "src/kv_selection/evidence.py": "866e497d31513f2a176697a92e9877d339341354e3ad0f7c597fef8f3d1b593c",
+    "src/kv_selection/replay.py": "a56d13afbe071c932d38acba15545ab3c4450206ef19925999aee32dc28f8345",
+    "src/kv_selection/visibility.py": "71c63918d8f9555e73db2f1ae9c0530de592234f1982976ae774590b1d7a9435",
+    "src/native/RULER/__init__.py": "ecf37706767c8652ae79d7d11318ccea702c98dc1732792d0acc501c89bc0d1f",
+    "src/native/RULER/data/RULER_50/tools/prepare_ruler_benchmark.py": "c732b49215480080aafe5213a817da1606d361e8fcaec3562d89662090ef2ab4",
+    "src/native/RULER/data/RULER_50/tools/validate_ruler_benchmark.py": "95f4539e53341375c4e2d9171763a9494834e4c088f684d4ecd85a44df071991",
+    "src/native/RULER/data/official/tools/nvidia_ruler_main_38da79d/LICENSE": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+    "src/native/RULER/data/official/tools/nvidia_ruler_main_38da79d/scripts/eval/evaluate.py": "b9a5fcbded7209663d97670496c74dbcd6358ddbe3d9887a0c5f0c4f974bfe1c",
+    "src/native/RULER/data/official/tools/nvidia_ruler_main_38da79d/scripts/eval/synthetic/constants.py": "6740467c17b8dc06b6b30f4f97e54ce8de81db0dd879f1538d0b6b5727f4bd5f",
+    "src/native/RULER/data/official/tools/nvidia_ruler_main_38da79d/scripts/synthetic.yaml": "34bc71dcacdc41a829a170f04b528fbf48d62c616338005ab4991680fbf8cb0b",
+    "src/native/RULER/evaluation/compat/nemo/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src/native/RULER/evaluation/compat/nemo/collections/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src/native/RULER/evaluation/compat/nemo/collections/asr/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src/native/RULER/evaluation/compat/nemo/collections/asr/parts/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src/native/RULER/evaluation/compat/nemo/collections/asr/parts/utils/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src/native/RULER/evaluation/compat/nemo/collections/asr/parts/utils/manifest_utils.py": "ac2f03076057ba39782aa8ee558971e4963dfb27c38ff025a6b007aa5bbcf493",
+    "src/native/RULER/evaluation/compat/nltk.py": "af24aaadcd54163f24c6e1ce5de575c9eae18e10e252ab58d4f11dbf9ed7799d",
+    "src/native/RULER/evaluation/export_predictions.py": "a8188d4eaf1149b3845f4c22c65f7d18519dac432ea54d040afa5ec3413d7285",
+    "src/native/RULER/evaluation/run_eval.sh": "a980cd366427cafe89054244d025c1900fe5a028d22771ee9b47056e98f1ef5f",
+    "src/native/RULER/pred_pipeline/__init__.py": "889511cd0280085e947c33ce911e8c5d3396326ccfce47499c6bd34454373f6e",
+    "src/native/RULER/pred_pipeline/inference.py": "1846f6571286c884c375c839bd0c4641b4b1a969fbcb73a921454dc9e986569d",
+    "src/native/RULER/pred_pipeline/io.py": "f5c213e0d3a320a02e3bd5b384b57f4559fc491efae345d78bb072212a41e4af",
+    "src/native/RULER/pred_pipeline/official_settings.py": "66210a895c95155fa8e6b2b99cd9bdb7582fdc2b5d57ed3cdfc46e5a7741799a",
+    "src/native/RULER/pred_pipeline/scoring.py": "c3b595cee6ff3bab5060d663e3644491c7f2f95bcf25d81dadd3869fd0817a1c",
+    "src/native/context_routing/__init__.py": "fd3a739c860563fed71fc72a7fce0d49c4a4aeee7b4d7611445ae9baefd23002",
+    "src/native/context_routing/common/__init__.py": "e24943f582f8389429453c371884f54a4e476e279fb743251794623243584cbd",
+    "src/native/context_routing/common/token_selection.py": "74e26cfb7f2a6519566fb780f547c539ec0d416fc2d0d1c2a761b206d5069249",
+    "src/native/context_routing/oracle_ceiling/__init__.py": "42cb17327c26c2c9608869a76c530f35e137086505b5d6f7403b8bd89dbf745c",
+    "src/native/context_routing/oracle_ceiling/analysis/official_eval/panels/oracle_panel_v1.json": "35d628fcbd9ca38422e1da9338db0ad939ea5653b074c7bbfdab3f14046c4e78",
+    "src/native/context_routing/oracle_ceiling/analysis/official_eval/references/fullkv_oracle_panel_v1.csv": "6bca50a44e7bb5152c9a6d4436d57e2a2a7c09edcf6d6977cc002559ae7d4db4",
+    "src/native/context_routing/oracle_ceiling/analysis/official_eval/summarize.py": "5a1d32aa154fa9104c1fb2de96bc5157da158e3b7497ad7f235bfc1d3951648a",
+    "src/native/context_routing/oracle_ceiling/common/__init__.py": "81187a0074745e975859f8856ea92bca4e97a8f15e13c598d3ba2381d5829478",
+    "src/native/context_routing/oracle_ceiling/common/evidence.py": "fdcc2bd29b398fc9d5f44f354e88b6e86bca724d4f61d5561ee01181b015c45a",
+    "src/native/context_routing/oracle_ceiling/common/protocol.py": "4852296471e94a7319a2be637dad7f241e22e9db6c87f34890803825167e2b94",
+    "src/native/context_routing/oracle_ceiling/common/runner.py": "c1754c2e9890d727c9d6d30b93b6b36810a9253c7f6c245c1d3028fa1591b1fd",
+    "src/native/context_routing/oracle_ceiling/gold_answer_only/__init__.py": "2a43229ae7295dd8274e107c5344ab741650ab3be4f2cbf4c3497ab0b2ed1859",
+    "src/native/context_routing/oracle_ceiling/gold_answer_only/generation.py": "844c5728357d36180b5e0c20e415a7c92cf1ce79e3da7d7ffae7e8fcde7000c6",
+    "src/native/context_routing/oracle_ceiling/gold_answer_only/mechanism.py": "6abcd2fec13e03abf2c0ebee67a47f25aa2b931423c64a60091ce69c30d1aaa1",
+    "src/native/context_routing/oracle_ceiling/gold_answer_only/run.py": "831f2519a8200cdcbef38592bb7bed747fe901b43b3e7cf6adf00bb1c0d9ea1a",
+    "src/native/context_routing/oracle_ceiling/gold_inplace_mask/__init__.py": "9ee5014fda750ebdaafa0bd43ba0518df29bee0f6f74e23ffee6a3f70e5b46d4",
+    "src/native/context_routing/oracle_ceiling/gold_inplace_mask/generation.py": "acdb2e3a5b1224fa724fb101c8ab55ca789f80746076f599183857e5bd883049",
+    "src/native/context_routing/oracle_ceiling/gold_inplace_mask/inplace_mask.py": "ecb0a97dcebe2d8209d48452ce0c83bf35c10ad58836caa2b2ac78196b10fdc3",
+    "src/native/context_routing/oracle_ceiling/gold_inplace_mask/mechanism.py": "5648f46b494b5056b02fd58a9ee1abd7e4f04ef6e9e3aea27e8abd58dfeec659",
+    "src/native/context_routing/oracle_ceiling/gold_inplace_mask/run.py": "5ba0b6ca9223a52a28c5105d86642d301360e65b17b2bf30bc180e3d8c038557",
+    "src/native/context_routing/oracle_ceiling/gold_token_reprefill/__init__.py": "9fe814a69ab9da0c32d2aa42331d70b0819d526e88e628ad704ab3e66654e29d",
+    "src/native/context_routing/oracle_ceiling/gold_token_reprefill/generation.py": "b57c442e9212c79cf8dd19cde3765b43e7668ad7df730cfe9ed5ec989bbc8329",
+    "src/native/context_routing/oracle_ceiling/gold_token_reprefill/mechanism.py": "7248954505e408e1c471ac1fa307890a88f12e96b2c59d85febb0cc69d627635",
+    "src/native/context_routing/oracle_ceiling/gold_token_reprefill/run.py": "fdbe02202fe48542483c423ee5f21dd0b1f8932cfac7387b81cc29a64e839ddc",
+    "src/native/context_routing/runtime/__init__.py": "2414722c10c23cbefe645520c02f565a1a5f4b92a0067943a00ddba878c2ec95",
+    "src/native/context_routing/runtime/token_selection.py": "7a5203239f433238ae7d6fdaa81e04f22bbeb94a3d6787de99438de7ef94e0b0",
+    "src/native/fullkv/run_ruler.py": "5db55fc43748f76c33fec7ac610944ec274ff4dda29aeac367964ee5c3c3568a",
+    "src/native/infra/hpc/config.sh": "a07fc7962956a0d3ac9a65839fac34c59ccefff161f88131dccccba45c66d75a",
+    "src/native/infra/hpc/python.sh": "66244622303ed3346a3fb249eb1044d0383cd4d318fd36286bfd78e65c86b5f2",
+    "src/native/infra/hpc/run.sh": "4500841100a69a47377f638a77ae5d96b94c3e587ccbcbd0af91ed1cce7e9aa4",
+    "src/native/kvdrop/common/drop_utils.py": "366621e99c34e7f19ba8b90623df0fea56950bf2ee61cbcf781d39331df1c5ea",
+    "src/native/kvdrop/common/kvdrop_utils.py": "7cfb7a058c1e62d96dd714ebec0762e18b9f879114f35332fd7f138aac3758a4",
+    "src/native/kvdrop/common/runner.py": "166907752edd03e3cdbc3c28175ea13b62cfdc511068772fe9c46acaf25244bc",
+    "src/native/kvdrop/fixed2048/run_ruler.py": "c563c3170b5e8f8ad0a664878e903d6cae9894b51bb4cc05efbe8055ab1439d5",
+    "src/native/quest/__init__.py": "2b0d5faf5b001e16ccd02387c7511b55171d380876921b4e2ec671f9607d4d8c",
+    "src/native/quest/common/__init__.py": "c600acfe358ebdbb19f6bdf293bdf3a695b6d8a1404e39a7338c9861fb24e0a8",
+    "src/native/quest/common/generation.py": "8185de8bb1f77824ec522d54bb8b181a39e891cd70a71fa8db012e26b9c5d7e9",
+    "src/native/quest/common/metadata.py": "4d8ad175385a53678bb7e11b6f4232c4828487896c4cec4a4a96c4359f18b2bf",
+    "src/native/quest/common/page_policy.py": "d5552f48b3b77f0a27ed492f46252ee961703de61255e3bdba83117b127ca028",
+    "src/native/quest/common/prompt_partition.py": "0f4c938a7762718eedfc184354b504c728166d13a69d885ea54333b932b96d0e",
+    "src/native/quest/common/qwen3_quest.py": "1851bdee2b17302cd997f693d6e9e55e1b9a0cf644ea532f844b9ec908bdd796",
+    "src/native/quest/common/runner.py": "26fded6707907117af92b91442d79b9a9d9eccd8e671c9d69273bdb6a57e13ad",
+    "src/native/quest/fixed2048/full_prefill/page16/run_ruler.py": "d28436b483363bd44dd059231e561cfeac986c592a18ca3094c5eba1037e493b",
+    "src/native/quest/fixed2048/full_prefill/page8/run_ruler.py": "91bfa9bf0d572b49800efa00a45582aac09d1efd20aa76d91c6708b4fe9c4e1f",
+    "src/native/quest/tests/test_metadata.py": "b3ba34e7718d44ed59eac346a2d67202e8d0508bd8fddd5a2640bc8dd20b6b93",
+    "src/native/quest/tests/test_page_policy.py": "3353f4433f46ae84d4697c2f734540662762748b27bb728026203ea568e4f4e8",
+    "src/native/snapkv/__init__.py": "1b63a8e0520c3d67c5ef54e1615a1212ed47bf550a1daf383c2adba873a263dd",
+    "src/native/snapkv/common/__init__.py": "16776585cd066c943e7f218227ac8ae014b4ed3ffedd64ca5ed17723fdfb3e0a",
+    "src/native/snapkv/common/generation.py": "ed8adbb8f8591592ad39cdcf7b9ad1e160b7e8cf0584a13bdae07246da6fdce3",
+    "src/native/snapkv/common/policy.py": "6e8f60749de3a70dc5d28026f97f06068d6851d9cf0ceb81028f2f042056e76a",
+    "src/native/snapkv/common/qwen3_snapkv.py": "14199093b194444fd794fc8368039617ebf667431743985eb787a5a98b79c1da",
+    "src/native/snapkv/common/runner.py": "050f5e9ae6584460b914cbcc6398989f31272bf9cb91f83dce033b59cc383cfa",
+    "src/native/snapkv/fixed2048/run_ruler.py": "a6dde7257cd2c130a47d830cb0b974149315d52dc534b007d395920401236feb",
+    "src/native/snapkv/tests/test_policy.py": "cbae30c484c953af5dda013675e3873df201b2eff0d82bef03b95542db557ceb",
+    "src/native/streamingLLM/common/__init__.py": "33bf0dd8e03f0c9014cd6a3f195d32011a363a569b7f1a6e056f01a0fd9ddd73",
+    "src/native/streamingLLM/common/cache_policy.py": "eb13c4b931504adb5be101483ea951f9b6157a71fffc8acaa0ff6f7ff1cdf48a",
+    "src/native/streamingLLM/common/generation.py": "e1fc2e0434c031c0743d50cdf5f9c0d8facc93c53231fcefe5b07cda1c85918c",
+    "src/native/streamingLLM/common/qwen3_pos_shift.py": "7f0faea42abd713eab187c9a5be4c916e7dd746989f60a021d367ed8c13d7d57",
+    "src/native/streamingLLM/common/runner.py": "6ca9771398e024b856155a6ab2a35106456ef6be95b58832543777c7c3663336",
+    "src/native/streamingLLM/postprefill/fixed2048/run_ruler.py": "6f3b34aedff8b7696798d8bb304b7eee7638866355f2e14f1ec1d9471f171c06",
+    "src/native/streamingLLM/tests/test_cache_policy.py": "95812325fc8343eca50ed12a474b2de0e36cff4ebd66d582eadc2868c9172932",
+    "tests/test_e0_application.py": "4d447bf53173616dbd8e11b7f17cbc4926e48431f7b26919cce18304d1695031",
+    "tests/test_e0_qualification.py": "0ba30544cc4e8a98e6cf8ac795bd4386f6d328031044abe4060e99d18811566e",
+    "tests/test_e0_visibility.py": "7459ed7c329b6b85a29b8bce5e2621a0099ae98998812594545ee0c940b28451"
+  },
+  "code_revision": "0acd9de008e43f429314a327495214b2b2967c47",
+  "container_env": "kvrouter",
+  "container_overlay": "/scratch/yc7009/kv_baselines_env/overlay-50G-10M.ext3",
+  "container_sif": "/scratch/yc7009/kv_baselines_env/cuda12.1.1-cudnn8.9.0-devel-ubuntu22.04.2.sif",
+  "cpus_per_task": 8,
+  "data_root": "/scratch/yc7009/projects/kv_baselines/RULER/data/RULER_50",
+  "data_sha256": "6d9b92a08b52df0a0d67e8456f53d65b2164bed9b095fd5c8dc49625da72c27b",
+  "decoding": "greedy",
+  "dependency_rule": null,
+  "dtype": "bfloat16",
+  "estimated_h100_seconds": 1073.03,
+  "evaluation_root": "/scratch/yc7009/projects/nlp-sparse-kv-selection/artifacts/dev-matched-20261209a-cwe-all_visible/official",
+  "evaluator": "/scratch/yc7009/projects/nlp-sparse-kv-selection/src/native/RULER/data/official/tools/nvidia_ruler_main_38da79d/scripts/eval/evaluate.py",
+  "experiment": "Matched development",
+  "final_token_position": "actual_prompt_tokens-1",
+  "formal_tolerances": null,
+  "generation_prompt": "true_prompt_ids_sha256",
+  "gpu": "h100:1",
+  "host_memory_gib": 128,
+  "input_identities": {
+    "0": [
+      5,
+      "d26198289df01ff5a52d42767c93e08bf1b3ecbec2b204bc6305efc4c600068e"
+    ],
+    "1": [
+      15,
+      "a3091704df480f2154f0f13727b211a0529096cd08275f8045068aec84f60d6a"
+    ],
+    "10": [
+      105,
+      "9fb2bda02057990cf50e83edbd755d144a44877199e1c624970324c6758bd31e"
+    ],
+    "11": [
+      115,
+      "ea0fc98d327f70e50c0f88473a82204db0649807a945315423a3c50cec37282e"
+    ],
+    "12": [
+      125,
+      "c9478d6f6fac8fa227fbc968ab2ad921253d708c279827611601eebab495a546"
+    ],
+    "13": [
+      135,
+      "7f6c46def6b936b476a639fa6df4be9a7a034ffeb5ded2c63e7d76d3702a972c"
+    ],
+    "14": [
+      145,
+      "dc11a2af82b03fe460687730e69c23e85b9a3d7016384f16166d27e41cf0937c"
+    ],
+    "15": [
+      155,
+      "28759d40b598e694e2c18949d32795673bd84b1927eead3fc7701d1fbd6c5264"
+    ],
+    "16": [
+      165,
+      "194d6ef1351a74094b1c4408fbf95b51183beecefc0aed4e9c13a3aed454af00"
+    ],
+    "17": [
+      175,
+      "da530d0ac402b7f134e5e05c0980f99bceb8c6d1dd532ae287d235f142786656"
+    ],
+    "18": [
+      185,
+      "ce57e1fe6910a0c722006bb1aa085b61bd662e40aad78822f48c7781e5531b2a"
+    ],
+    "19": [
+      195,
+      "195c95140d714d0b59496c4ebdeb036fac3b1a4cccc4798147f4c4eb27fbb010"
+    ],
+    "2": [
+      25,
+      "9e404808e23963a295d9160508b964e6206823dfb6d048d7deb8c2a23db43157"
+    ],
+    "20": [
+      205,
+      "66b2df9dccf7829cdac61da52cb0e636e23bb708d2fd31cbb623239449287151"
+    ],
+    "21": [
+      215,
+      "4c41ea461a5a5aff0c6d05e0832b270b118d69851976fbb456099efc8195b125"
+    ],
+    "22": [
+      225,
+      "6e3c3d9c5f774b4c3ec6e22e8340fc7cb27e53337aedc3aaa3b73844cc26b144"
+    ],
+    "23": [
+      235,
+      "fb05b7d5101dcb5ed42b82db952a204c6b9c3fa33715237bd1f82378fe70d23c"
+    ],
+    "24": [
+      245,
+      "2edcc351f7715786e8ab820478b89fb81c0e7b429bad9981fb60802dec64979e"
+    ],
+    "25": [
+      255,
+      "c8c2a11fd19a9e5bd88832c8ca1f248e735b7a8ea46fe1397eb70b702ab96f03"
+    ],
+    "26": [
+      265,
+      "03464d6fb0931c4317347c1afc2c1b00e67d95bd6589602f83fff176013698ff"
+    ],
+    "27": [
+      275,
+      "30186cd9813529be20a6d978a1564b37ce90ec2f39eb4cc432a6229fc1926535"
+    ],
+    "28": [
+      285,
+      "4f03266bf22fec03a60adf9d70146454cd57ea0c7a474fc04b9fc1f328835ea3"
+    ],
+    "29": [
+      295,
+      "1501828ae20076ec48c90d463b005e9769d0629c6b8d33de2f9449042a19b2fa"
+    ],
+    "3": [
+      35,
+      "2792cc1e4c8d0054b1b1cd48faf3531fb1851edb35f0d54777e9b3b53ba45ae3"
+    ],
+    "30": [
+      305,
+      "a54cd8521adbe215d7b904b47ee8cdb230037731e47610b5cd160c02ca343106"
+    ],
+    "31": [
+      315,
+      "7b08ad68aab6f850c24e2a044d200f92b9a0f134bfb2b4b1a32dc8f37612fe2b"
+    ],
+    "32": [
+      325,
+      "c398032960164a1bee681cb3fe41fca11cfb873f0a953e6b39bab3b6cc7b63cb"
+    ],
+    "33": [
+      335,
+      "1a940cd9014912f8a5fb70cc3fd353604bfb18b14a24d820ff23867d278d28f1"
+    ],
+    "34": [
+      345,
+      "ed5e1f7336870ca50e734f9d21f7728ebde1112cc5066b316f0d292c4ce8d176"
+    ],
+    "35": [
+      355,
+      "808b94a2405fa284c72e898885ceb05287e988e4846f9a182c76c9a6f311e8d4"
+    ],
+    "36": [
+      365,
+      "e32e8dac6d2ebca15e9dfba76c8e8a80f855a4c4ce2040a409386f8becec4f18"
+    ],
+    "37": [
+      375,
+      "9ff6ec20e054c7ce0c396824483f0ea5ca55bb24ff9eee5577e51a27e6ab503a"
+    ],
+    "38": [
+      385,
+      "ff5386f11055e8acb22f5165cd42294d41394edaf2a85256711a1846a814954a"
+    ],
+    "39": [
+      395,
+      "24ae4dab1cbabe31cb426700634514e5bfbfde937662d0f59e7d7218d771ba99"
+    ],
+    "4": [
+      45,
+      "55a2414e90497fe515e1e5ed59ca1685bc88dabb753e901465516a6067e05d65"
+    ],
+    "40": [
+      405,
+      "1cf0388ac0e7906a780abe5b23266630e9cbabde416595fe6496785093631221"
+    ],
+    "41": [
+      415,
+      "2a8a4292e8d14f07db6ac3c21f72b40b209970400e987a6737d1852d42e33063"
+    ],
+    "42": [
+      425,
+      "ab4c3deeb6b928e3b731375145a16d5091d8e9bf7f1d441024d2b68d3c63a341"
+    ],
+    "43": [
+      435,
+      "cd3736d8d2eebba981c1a18d72cc1c14ad18fcae133ec97aed4d5634da3b2cf6"
+    ],
+    "44": [
+      445,
+      "ddf8be52376a4ec24ee0323507ce2d9666103ce013d24879fccf152c811a7d40"
+    ],
+    "45": [
+      455,
+      "1e92e38624b0cf612a9cdbc04142bb306bc89e74e92ee9887c615c276b4cd883"
+    ],
+    "46": [
+      465,
+      "5cda28641947b07eecf5b42ef66a3a274cfa4d83e51567775125f6f8eb50929c"
+    ],
+    "47": [
+      475,
+      "d39130baddc71d5786a302acccd5750c62fa8c4a96fa327722a936acf09e23ec"
+    ],
+    "48": [
+      485,
+      "ba5f754e8b32dce17d3a8762338178e81de7060bf40fbe767e298012284feb48"
+    ],
+    "49": [
+      495,
+      "b0d2bff7bedad90dc5423065cc1719b07013fc8bd2643447770c26ecf952a8aa"
+    ],
+    "5": [
+      55,
+      "d8a7e43bfb362b9def5181b5f297f42bdc7f11cc2cef278a39270bfc13be0b5c"
+    ],
+    "6": [
+      65,
+      "a5ac14bdf9d8261b288498401e5e6bddec3a88f4a1bc1aefe9b5b0ec485de3a8"
+    ],
+    "7": [
+      75,
+      "8c291cf9aed163d8dec27af770c143687b88683ec4d22ed29a4748e8c290ae22"
+    ],
+    "8": [
+      85,
+      "00092cfc6d4cc5e960bdcfbfbfae14a9d828da1097ea1a3be39efa3c4ad7e75e"
+    ],
+    "9": [
+      95,
+      "eee63f1c6074a2a39e5352d670fabc56cd4fc0193f2ded0a38881cc635e59414"
+    ]
+  },
+  "item_positions": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "label_n": 50,
+  "label_positions": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "length": 131072,
+  "manifest_sha256": "f20eba7a498551cb2a12b5b803d3860383cdb5cb541ab4b0f6fd5cbc663141a9",
+  "metric": "/scratch/yc7009/projects/nlp-sparse-kv-selection/src/native/RULER/data/official/tools/nvidia_ruler_main_38da79d/scripts/eval/synthetic/constants.py",
+  "model": "Qwen3-4B-Instruct-2507",
+  "model_files": {
+    "config.json": "5beea1a4a34c62782bfb2f911c606741a3bab8f92d80a118fa053c28af12e8ba",
+    "generation_config.json": "835fffe355c9438e7a25be099b3fccaa98350b83451f9fd2d99512e74f1ade48",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "model-00001-of-00003.safetensors": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+    "model-00002-of-00003.safetensors": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+    "model-00003-of-00003.safetensors": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d",
+    "model.safetensors.index.json": "d6c42883a895dfef5b0080ed2116a1bcd764f558406b98923d675978a1abf29c",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "a62ff0a2472a0fa1b8eaabcb57c59b58afa42a22831dc141400b6e0cf2b65ce3",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "model_manifest_sha256": "6958d98aa1e49f18927df0448465f08e9f7048784b6af11b10638fd13a627a33",
+  "model_root": "/scratch/yc7009/models/Qwen3-4B-Instruct-2507",
+  "n": 50,
+  "output": "/scratch/yc7009/projects/nlp-sparse-kv-selection/artifacts/dev-matched-20261209a-cwe-all_visible",
+  "partition": "h100_tandon",
+  "plan_sha256": "d9a7370710490ae637167f5e961dd1a9fb6c0ac9ae853c4887361a632da482f5",
+  "prompt_limit": 1920,
+  "prompt_mode": "chat_with_answer_prefix",
+  "protocol": "unified_replay",
+  "qa_root": "/scratch/yc7009/projects/kv_baselines/RULER/data/qa_sources",
+  "quest_default_page": 8,
+  "quest_dense_layers": [
+    0,
+    1
+  ],
+  "quest_estimator": "extrema",
+  "quest_mandatory": "last_aligned_16_block_valid_prompt_and_all_generated",
+  "quest_page_sizes": {},
+  "question_scaffold": "dense",
+  "replay": "crop_one_replay_last",
+  "reserve": 128,
+  "rope": "original",
+  "run_id": "dev-matched-20261209a-cwe-all_visible",
+  "score": "official_per_item",
+  "seed": 42,
+  "snap_kernel": 5,
+  "snap_pool": "avgpool",
+  "snap_protected": 32,
+  "snap_protection": "final_32_original_prompt_positions",
+  "snap_selection": "per_query_head",
+  "snap_voted": 1888,
+  "snap_window": 32,
+  "sparse_backend": "mask",
+  "split": "RULER_50_development",
+  "task": "cwe",
+  "tasks": [
+    "niah_multikey_2",
+    "niah_multivalue",
+    "niah_multikey_3",
+    "niah_single_3",
+    "cwe",
+    "qa_1"
+  ],
+  "time_limit": "02:00:00",
+  "tokenizer_root": "/scratch/yc7009/models/Qwen3-4B-Instruct-2507"
+}

@@ -183,6 +183,9 @@ def register(c, status, job="-", create=False):
 def prepare(task, run_id, data, model, output, experiment, arm=None, schedule=None):
     if not re.fullmatch(r"(e0|dev)-[a-z0-9_-]+", run_id) or Path(output) != ROOT/"artifacts"/run_id:
         raise ValueError("invalid run destination")
+    account = os.environ.get("SLURM_ACCOUNT")
+    if not account:
+        raise ValueError("set SLURM_ACCOUNT")
     # Pin the actual source files to the revision before creating any run.
     paths = ["src","scripts","experiments","tests","protocol","provenance"]
     if git("status","--porcelain","--",*paths):
@@ -209,7 +212,7 @@ def prepare(task, run_id, data, model, output, experiment, arm=None, schedule=No
              model_manifest_sha256=sha(ROOT/"provenance/model.sha256"),model_files=model_files(),
              cap=c["caps"][task],n=len(c["item_positions"]),label_n=len(c["label_positions"]),evaluator=str(evalroot/"evaluate.py"),
              metric=str(evalroot/"synthetic/constants.py"),evaluation_root=str(Path(output)/"official"),
-             backend="sdpa_dense",partition="h100_tandon",account="torch_pr_637_tandon_advanced",
+             backend="sdpa_dense",partition="h100_tandon",account=account,
              gpu="h100:1",cpus_per_task=8,host_memory_gib=128,time_limit="02:00:00",
              array_index=c["tasks"].index(task),container_sif=os.environ["SIF_PATH"],container_overlay=os.environ["OVERLAY_PATH"],
              container_env="kvrouter",quest_page_sizes={a:16 if a=="quest16" else 8 for a in c["arms"] if a.startswith("quest")},
@@ -221,7 +224,7 @@ def prepare(task, run_id, data, model, output, experiment, arm=None, schedule=No
             c["native_errors_sha256"] = sha(ROOT/"results/failure_analysis/single3_snap_uuid_errors.csv")
     if schedule is not None:
         c.update(schedule)
-    print(dump(c),flush=True)
+    print(dump(dict(c, account="<slurm-account>")),flush=True)
     verify(c)
     register(c,"preflight_verified",create=True)
     (Path(output)/"preflight.txt").write_text("Resolved config printed. ALIGNMENT.md diff empty. All verified checks passed. Unique run ID reserved.\n")

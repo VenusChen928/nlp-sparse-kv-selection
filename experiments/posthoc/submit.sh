@@ -20,7 +20,7 @@ case "$2" in
     test "$(wc -l < "$batch/tasks.tsv")" -eq "$((last+1))"
     test "$(date +%s)" -lt "$(TZ=America/New_York date -d "$cutoff" +%s)"
     mkdir "$batch/dispatch-claim"
-    receipt=$(sbatch --parsable --account=torch_pr_637_tandon_advanced --partition=h100_tandon \
+    receipt=$(sbatch --parsable --account="${SLURM_ACCOUNT:?set SLURM_ACCOUNT}" --partition=h100_tandon \
       --gres=gpu:1 --nodes=1 --ntasks=1 --cpus-per-task=8 --mem=128G --time=02:00:00 \
       --array="0-$last%$cap" --chdir="$root" --job-name="kv-$1" \
       --output="$batch/slurm_log/%A_%a.out" --error="$batch/slurm_log/%A_%a.err" \

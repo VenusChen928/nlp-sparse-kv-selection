@@ -3,20 +3,21 @@ import argparse
 import csv
 import hashlib
 import io
-import json
 from pathlib import Path
 import subprocess
 import tarfile
 import tempfile
 import zipfile
 
+from verify_run_configs import CONFIGS, verify_files
+
 ROOT = Path(__file__).resolve().parents[1]
 PATHS = ("analysis","src","experiments","scripts","tests","results","report/data","report/claims.csv",
          "report/numbers.csv","protocol","provenance","manifests","runs","WORKSPACE_PLAN.md",
-         "docs/KV_SELECTION_AUDIT.md","docs/REPRODUCTION.md","submission/README.md")
+         "docs/KV_SELECTION_AUDIT.md","docs/REPRODUCTION.md","README.md")
 
 
-def package(revision, runs, output):
+def package(revision, output):
     cmd = ["git","-C",str(ROOT)]
     revision = subprocess.check_output([*cmd,"rev-parse","--verify",revision+"^{commit}"],text=True).strip()
     tar = subprocess.check_output([*cmd,"archive","--format=tar",revision,"--",*PATHS])
@@ -26,17 +27,9 @@ def package(revision, runs, output):
             if item.isdir():
                 continue
             assert item.isfile(), item.name
-            path = item.name if item.name!="submission/README.md" else "README.md"
-            entries[path] = (archive.extractfile(item).read(),bool(item.mode & 0o111))
-    registry = csv.DictReader(io.StringIO(entries["runs/registry.tsv"][0].decode()),delimiter="\t")
-    for r in registry:
-        rid = r["run_id"]
-        assert Path(rid).name == rid and rid
-        data = (runs/rid/"config.json").read_bytes()
-        assert hashlib.sha256(data).hexdigest() == r["config_sha256"],rid
-        cfg = json.loads(data)
-        assert cfg["run_id"] == rid
-        entries[f"configs/resolved/{rid}.json"] = (data,False)
+            entries[item.name] = (archive.extractfile(item).read(),bool(item.mode & 0o111))
+    configs = [p for p in entries if p.startswith(CONFIGS + "/") and p.endswith(".json")]
+    verify_files(lambda name: entries[name][0], configs)
     output.parent.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(dir=output.parent) as scratch:
         tmp = Path(scratch)/output.name
@@ -62,7 +55,6 @@ def package(revision, runs, output):
 if __name__=="__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--revision",required=True)
-    p.add_argument("--runs",required=True,type=Path)
     p.add_argument("--output",required=True,type=Path)
     a=p.parse_args()
-    package(a.revision,a.runs.resolve(),a.output.resolve())
+    package(a.revision,a.output.resolve())

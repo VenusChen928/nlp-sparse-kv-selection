@@ -13,6 +13,7 @@ from primary_tests import PRIMARY, holm, sign_permutation
 from report_book import Book
 from report_inputs import ROOT, csvread
 from verify_ruler_baselines import verify as verify_native
+from verify_run_configs import ALIGNMENT, ALIGNMENT_ORIGINAL, verify as verify_configs
 
 
 def group_items():
@@ -65,6 +66,8 @@ def check_exploratory(groups):
 
 def verify():
     report = ROOT/"report"
+    n_configs = verify_configs(ROOT)
+    print(f"Verified {n_configs} redacted run configurations against the registry and digest table.")
     verify_native()
     groups = group_items()
     check_primary(groups)
@@ -76,6 +79,11 @@ def verify():
     with (ROOT/"report/data/source-digests.csv").open() as f:
         for r in csv.DictReader(f):
             if r["source_file"].startswith("artifacts/"):
+                continue
+            if r["source_file"] == ALIGNMENT:
+                # verify_configs checks the exact public replacement of this source.
+                if r["sha256"] != ALIGNMENT_ORIGINAL:
+                    raise ValueError("Unexpected alignment source digest")
                 continue
             with (ROOT/r["source_file"]).open("rb") as stream:
                 assert hashlib.file_digest(stream,"sha256").hexdigest()==r["sha256"], r["source_file"]
