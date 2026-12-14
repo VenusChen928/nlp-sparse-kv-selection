@@ -74,11 +74,12 @@ def check_placements(log, name):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--figures", required=True, type=Path)
-    parser.add_argument("--document", required=True, type=Path)
+    parser.add_argument("--document", type=Path)
     parser.add_argument("--log", action="append", default=[], type=Path)
     args = parser.parse_args()
     check_figures(args.figures)
-    check_text(args.document)
+    if args.document:
+        check_text(args.document)
     for path in args.log:
         raw = path.read_text(errors="replace")
         check_placements(raw, path.stem+".pdf")

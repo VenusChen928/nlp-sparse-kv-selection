@@ -1,11 +1,13 @@
-# Paper exhibits
+# Figures, tables and numerical checks
 
-Run `make -C paper check` to build the manuscript preview and the eight-page figure proof in the pinned CPU container. Run `make -C paper overleaf` for the upload archive, a clean pdfLaTeX compilation of its contents, and the table PNGs. The HPC wrapper uses the pinned Matplotlib installation in `artifacts/paper/site` and Poppler in `artifacts/paper/poppler`. On a fresh installation of the HPC image, use the pinned Python to install `matplotlib==3.9.4` and `numpy<2` under that site directory and extract the Jammy poppler-utils and libpoppler118 packages under the Poppler directory.
+The authors distribute the manuscript separately. This directory contains the panel PDFs and PNGs, the tables and the data each plot or table consumes.
 
-- `preview_v2.pdf` shows one composed figure per page at print size. `build/previews/` contains the same eight figures as PNGs.
-- `build/figures/` contains individual panel PDFs, PNGs and their consumed value rows. Shared legends have PDF and PNG files.
-- `figure_blocks.tex` defines the figures and editable subcaptions. The manuscript sets all main captions and table labels. The fragments in `build/tables/` contain booktabs tables. Files ending in `_cont2` and `_cont3` continue the same numbered table.
-- `preview.pdf` includes the tables and the empty manuscript sections. The Overleaf archive includes the NeurIPS style and figure blocks.
+Run `make -C paper check` to validate the tracked files without regenerating them. The check compares unrounded values and IDs with the ledger and verifies the panel PDF inventory, dimensions and embedded fonts. The cluster wrapper uses the pinned CPU container, Matplotlib 3.9.4 and NumPy <2 under `artifacts/paper/site`, and Poppler under `artifacts/paper/poppler`. With these tools already installed, use `make -C paper PAPER_CONTAINER=1 check`.
+
+- [Panel files](build/figures/) include a values CSV for each data panel. The four shared legends have no data rows. [Figure blocks](figure_blocks.tex) show how the panels fit together.
+- [Table files](build/tables/) include values CSVs, PNGs and TeX fragments. Continuations use the same table ledger. The comparison worksheet includes unverified placeholders for methods outside this study.
+- `make -C paper figures` and `make -C paper tables` are explicit rebuilds. Use a disposable checkout for them. To rasterize tables from a separately supplied compiled upload, `render_table_pngs.py --upload DIR --work WORK --output OUTPUT` expects the upload's main TeX file, auxiliary labels and tables directory.
+
 
 ## Reproducing the values
 
