@@ -2,7 +2,7 @@
 
 All exhibits have a vector PDF and a PNG. The CSV files retain full precision. D denotes RULER_50 development and C denotes fixed-position confirmation. The matched experiments use 128K context. [Number ledger](numbers.csv) · [Source files, revisions and SHA-256 digests](data/source-digests.csv)
 
-**E5 correction completed on December 12.** The primary table and F5 use the registered low-score exchange. The appendix preserves the historical high-score exchange and its X4 follow-up. Both E5 implementations used the same confirmation items. [Frozen five-test families](../results/gold_evidence/correction/primary/primary-versions.csv) · [Decision](../docs/design/decisions.md)
+**E5 correction completed on December 12.** The primary table and F5 use the registered low-score exchange. The working exhibits preserve the historical high-score exchange. X4 and X5 were omitted from the final report and are retained for disclosure. Both E5 implementations used the same confirmation items. [Frozen five-test families](../results/gold_evidence/correction/primary/primary-versions.csv) · [Decision](../docs/design/decisions.md)
 
 ## Figures
 

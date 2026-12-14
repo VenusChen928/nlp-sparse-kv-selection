@@ -159,11 +159,17 @@ def old_paths():
 
 def markdown():
     errors = []
-    links = skipped = 0
+    links = skipped = historical = 0
+    snapshot = set(git("ls-tree", "-rt", "--name-only", SNAPSHOT).decode().splitlines())
     documents = git("ls-files", "*.md").decode().splitlines()
     for name in documents:
         original = translate(name, reverse=True)
-        for raw in TARGET.findall((ROOT / name).read_bytes()):
+        data = (ROOT / name).read_bytes()
+        archived_log = name == "archive/WORKSPACE_PLAN.md"
+        if archived_log:
+            # Resolve the original relative links in the published checkout.
+            assert data == git("show", f"{SNAPSHOT}:{original}"), name
+        for raw in TARGET.findall(data):
             url = urlsplit(raw.decode())
             if url.scheme or url.netloc:
                 continue
@@ -171,10 +177,16 @@ def markdown():
             if any(resolve(doc, path).startswith("artifacts/") for doc in (name, original)):
                 skipped += 1
                 continue
+            if archived_log:
+                historical += 1
+                if resolve(original, path) not in snapshot:
+                    errors.append((f"{SNAPSHOT}:{original}", path))
+                continue
             links += 1
             if not (ROOT / resolve(name, path)).exists():
                 errors.append((name, path))
-    print(f"{len(documents)} Markdown files, {links} relative paths, {skipped} ignored artifact links, "
+    print(f"{len(documents)} Markdown files, {links} current paths, "
+          f"{historical} status log paths at {SNAPSHOT}, {skipped} ignored artifact links, "
           f"{len(errors)} missing targets.")
     if errors:
         raise SystemExit(str(errors))

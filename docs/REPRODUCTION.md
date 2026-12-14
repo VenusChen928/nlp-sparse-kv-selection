@@ -54,3 +54,19 @@ cd "$STUDY_ROOT"
 If pytest is absent from the read-only overlay, install it into a local directory in that shell with `python -m pip install --target "$PWD/artifacts/test-deps" pytest==8.3.5` and run `export PYTHONPATH="$PWD/artifacts/test-deps"`. Set `OPENBLAS_NUM_THREADS=1` and `OMP_NUM_THREADS=1` for serial CPU work. Run `make -C paper check` from the host using the [paper wrapper](../paper/README.md), or use `PAPER_CONTAINER=1` with the documented dependencies available inside the container.
 
 The [native source inventory](../provenance/native_source.sha256) pins the baseline implementation. [Input and export checksums](../provenance/ruler_baseline_inputs.sha256) identify the recorded runs. Confirmation outcomes are included in the [corrected results](../results/gold_evidence/correction/primary/confirmation/). The [redacted configurations](../provenance/run_configs/) and [registry](../provenance/runs/registry.tsv) record inputs and code revisions at execution time. Keep private logs, model weights and raw prompts outside distributed packages.
+
+## Maintainer checks
+
+Set `PRIVATE_ACCOUNT_FILE` to a file outside the repository containing only the original account value. From the repository root, verify the registry hashes by restoring the value in memory. The Git scan must find zero matches.
+
+```bash
+export SLURM_ACCOUNT="$(cat "$PRIVATE_ACCOUNT_FILE")"
+python analysis/verify_run_configs.py --restore
+if git grep -qF "${SLURM_ACCOUNT:?empty account}" HEAD --; then
+  echo "Account found in HEAD" >&2
+  exit 1
+else
+  test "$?" -eq 1
+fi
+unset SLURM_ACCOUNT
+```

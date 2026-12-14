@@ -10,7 +10,7 @@ All five findings use **128K matched replay**. **C** denotes 150 confirmation it
 
 1. **Scoring question (C).** On multikey-2, SnapKV scored **26.0 points higher** with the real question than with either a neutral or a mismatched question. [Paired tests](results/gold_evidence/correction/primary/confirmation/primary.csv)
 2. **Selection timing (C).** On multivalue, refreshing Quest pages at every step scored **60.8 points higher** than freezing the first selection. **Exploratory (D).** Freezing eliminated most or all of Quest’s lead over SnapKV on four retrieval tasks. [Task scores](results/posthoc/prefix/static-versus-refresh.csv)
-3. **Page size (C).** On multikey-3, 8-token pages scored **45.3 points higher** than 16-token pages. **Mechanism (D).** Smaller pages selected fewer competing key–value pairs from the first step and covered more target tokens across steps. [Distractors](paper/build/figures/fig_rq2b_distractor.values.csv) · [Coverage](paper/build/figures/fig_rq2b_coverage.values.csv)
+3. **Page size (C).** On multikey-3, 8-token pages scored **45.3 points higher** than 16-token pages. **Access (D).** Smaller pages selected fewer competing key–value pairs from the first step and covered more target tokens across steps. [Distractors](paper/build/figures/fig_rq2b_distractor.values.csv) · [Coverage](paper/build/figures/fig_rq2b_coverage.values.csv)
 4. **Restoring evidence (C).** Restoring the missing value in SnapKV raised the multikey-3 score from **0.67** with random replacement to **61.33**. Even with the full value visible to every head, **58 of 150** answers were wrong. [Confirmation reuse after the eviction-order correction](docs/design/decisions.md#2026-12-11--correct-reversed-e5-eviction-rank) · [Visibility and scores](results/gold_evidence/correction/diagnostics/arm-scores.csv)
 5. **Surrounding context (D).** With annotated evidence fixed, random surrounding tokens beat SnapKV-selected tokens by **22.0 points** on multikey-3 and **26.0 points** on QA-1. On QA-1 they also beat FullKV, **72 vs 50**. [Context pairs](results/gold_evidence/final-prefix/paired.csv) · [FullKV comparison](results/posthoc/report-v16/paired.csv)
 
@@ -18,13 +18,15 @@ All five findings use **128K matched replay**. **C** denotes 150 confirmation it
 
 | Report section | Question | Code folder | Result files | Internal ID |
 |---|---|---|---|---|
-| §2.1 and Figure 1 | Which tasks separate the native policies? | [Native launcher](experiments/baselines/) | [Task scores](results/ruler_baselines/scores_by_task_length.csv) · [Means](results/ruler_baselines/scores_by_length.csv) | Native |
-| §3.2 | Does replay meet its qualification rules? | [Replay](experiments/matched_replay/) | [Qualification](experiments/matched_replay/E0_REPORT.md) | E0 |
-| §4 and Figure 2 | Does the selector need the question? | [Scoring controls](experiments/matched_replay/) | [Confirmation](results/gold_evidence/correction/primary/confirmation/primary.csv) | E1 |
-| Figure 3 | When should pages be selected? | [Replay](experiments/matched_replay/) · [Extension](experiments/exploratory/) | [Frozen and refreshed scores](results/posthoc/prefix/static-versus-refresh.csv) · [Emission](results/matched_development/multivalue-emission/summary.csv) | E2, X1 |
-| Figure 4 | How fine should the pages be? | [Page controls](experiments/matched_replay/) | [Primary tests](results/gold_evidence/correction/primary/confirmation/primary.csv) · [Mechanisms](results/matched_development/mechanisms.json) | E3, E4 skipped |
-| Figure 5 | Is visibility sufficient? What else does the cache contain? | [Evidence edits](experiments/evidence_edits/) · [Context controls](experiments/exploratory/) | [Restoration](results/gold_evidence/correction/diagnostics/arm-scores.csv) · [Composition](results/gold_evidence/composition/paired.csv) | E5, X2 |
-| Appendix | What did the dense-layer and earlier prefix checks show? | [Exploratory controls](experiments/exploratory/) | [Development](results/posthoc/paired.csv) · [Superseded results](results/README.md#superseded-results) | X3, X4, X5 |
+| §2.3, Figure 1 · Appendix A, Table 4 | Which tasks separate the native policies? | [Native launcher](experiments/baselines/) | [Complete task scores](results/ruler_baselines/scores_by_task_length.csv) · [Means](results/ruler_baselines/scores_by_length.csv) | Native |
+| §3.1 · Appendix B, Table 5 | Does replay qualify, and how does it compare with native access? | [Replay](experiments/matched_replay/) | [Qualification](experiments/matched_replay/E0_REPORT.md) · [Native versus replay](results/matched_development/native-replay.csv) | E0 |
+| §4.1, Figure 2 | Does the selector need the question? | [Scoring controls](experiments/matched_replay/) | [Confirmation](results/gold_evidence/correction/primary/confirmation/primary.csv) | E1 |
+| §4.2, Figure 3 | When should pages be selected? | [Replay](experiments/matched_replay/) · [Extension](experiments/exploratory/) | [Frozen and refreshed scores](results/posthoc/prefix/static-versus-refresh.csv) · [Emission](results/matched_development/multivalue-emission/summary.csv) | E2, X1 |
+| §4.2, Figure 3 | Does keeping the first two layers dense change the result? | [Dense-layer control](experiments/exploratory/) | [Development pairs](results/posthoc/paired.csv) | X3 |
+| §4.3, Figure 4 | How fine should the pages be? | [Page controls](experiments/matched_replay/) | [Primary tests](results/gold_evidence/correction/primary/confirmation/primary.csv) · [Access statistics](results/matched_development/mechanisms.json) | E3, E4 skipped |
+| §5.1, Figure 5a | Does restoring the missing value or the whole sentence suffice? | [Evidence restoration](experiments/evidence_edits/correction/) · [Whole sentence](experiments/evidence_edits/needle/) | [Visibility and scores](results/gold_evidence/correction/diagnostics/arm-scores.csv) | E5 |
+| §5.2, Figure 5 · Appendix C | How do the surrounding tokens affect answers with evidence fixed? | [Context edits](experiments/exploratory/) · [Final prefix control](experiments/evidence_edits/final_prefix/) | [Prefix pairs](results/gold_evidence/final-prefix/paired.csv) · [Composition](results/gold_evidence/composition/paired.csv) · [Cases](exhibits/data/cases-verbatim.csv) | X2 and final prefix control |
+| Omitted from the final report, retained for disclosure | Which earlier checks were superseded? | [Historical controls](experiments/exploratory/) | [Superseded results](results/README.md#superseded-results) | X4, X5 |
 
 ## Repository layout
 
@@ -57,19 +59,7 @@ python -m zipfile -e artifacts/verification/code_bundle.zip "$bundle"
 python analysis/verify_run_configs.py
 ```
 
-The public configuration check uses the [redaction ledger](provenance/run_configs/REDACTION.md). Maintainers with the original private value in a local file can additionally check the registry hashes in memory and scan the tracked revision. The scan below expects Git to find zero matches.
-
-```bash
-export SLURM_ACCOUNT="$(cat "$PRIVATE_ACCOUNT_FILE")"
-python analysis/verify_run_configs.py --restore
-if git grep -qF "${SLURM_ACCOUNT:?empty account}" HEAD --; then
-  echo "Account found in HEAD" >&2
-  exit 1
-else
-  test "$?" -eq 1
-fi
-unset SLURM_ACCOUNT
-```
+The public configuration check uses the [redaction ledger](provenance/run_configs/REDACTION.md).
 
 [Native GPU reproduction](docs/REPRODUCTION.md#reproduce-native-inference) documents the original setup.
 
@@ -83,4 +73,4 @@ The [frozen plan](docs/design/FINAL_PROJECT_PLAN.md) and [scoring protocol](docs
 
 ## Course and citation
 
-This study was completed for NYU DS-GA 1011. Cite the project team, *What Makes Sparse KV Selection Effective in Long-Context LLMs?*, DS-GA 1011 (2026), [report snapshot](https://github.com/VenusChen928/nlp-sparse-kv-selection/tree/report-final-20261214). Include the ledger ID or result row for any number you quote.
+This study was completed for NYU DS-GA 1011. Cite Yueyao Chen, *What Makes Sparse KV Selection Effective in Long-Context LLMs?*, DS-GA 1011 (2026), [report snapshot](https://github.com/VenusChen928/nlp-sparse-kv-selection/tree/report-final-20261214). Include the ledger ID or result row for any number you quote.
