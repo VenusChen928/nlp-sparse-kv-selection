@@ -37,9 +37,9 @@ def prepare(runs, output):
         raise ValueError("Already dispatched")
     output.mkdir(exist_ok=True)
     (output / "slurm_log").mkdir(exist_ok=True)
-    assert not git("status","--porcelain","--","baselines","kv_selection","experiments","protocol","results/gold_evidence/final-prefix")
+    assert not git("status","--porcelain","--","baselines","kv_selection","experiments","docs/design","results/gold_evidence/final-prefix")
     pins = {r["run_id"]:r for r in json.loads(SOURCES.read_bytes())}
-    with (ROOT/"runs/registry.tsv").open() as f:
+    with (ROOT/"provenance/runs/registry.tsv").open() as f:
         registry = {r["run_id"]:r for r in csv.DictReader(f,delimiter="\t")}
     tasks = []
     for i, task in enumerate(TASKS):

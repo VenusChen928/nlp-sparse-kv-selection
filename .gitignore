@@ -7,4 +7,4 @@ __pycache__/
 .ipynb_checkpoints/
 slurm-*.out
 
-/runs/registry.lock
+/provenance/runs/registry.lock

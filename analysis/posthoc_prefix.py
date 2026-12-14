@@ -23,7 +23,7 @@ def average(group, key):
 
 
 def analyze(root, out):
-    with (ROOT / "runs/registry.tsv").open() as f:
+    with (ROOT / "provenance/runs/registry.tsv").open() as f:
         registry = {r["run_id"]: r for r in csv.DictReader(f, delimiter="\t")}
     if any(registry.get(rid_for(t, a), {}).get("status") != "official_scored" for t, a in CELLS):
         raise ValueError("All four prefix elements must complete official scoring before analysis.")

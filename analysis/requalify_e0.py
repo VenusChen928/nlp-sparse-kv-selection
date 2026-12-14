@@ -47,7 +47,7 @@ def main():
     p.add_argument("table", type=Path)
     p.add_argument("output", type=Path)
     args = p.parse_args()
-    with (ROOT / "runs/registry.tsv").open() as f:
+    with (ROOT / "provenance/runs/registry.tsv").open() as f:
         registry = {r["run_id"]: r for r in csv.DictReader(f, delimiter="\t")}
     with args.table.open() as f:
         results = [readjudicate(Path(path), registry[Path(path).parent.name])

@@ -42,7 +42,7 @@ def csvrows(path):
 
 def read_completed(root):
     ids = ["dev-e5needle-20261210a-" + TASK + "-" + a for a in ARMS]
-    with (ROOT / "runs/registry.tsv").open() as f:
+    with (ROOT / "provenance/runs/registry.tsv").open() as f:
         registry = {r["run_id"]:r for r in csv.DictReader(f, delimiter="\t") if r["run_id"] in ids}
     if not all(r in registry and registry[r]["status"] == "official_scored" for r in ids):
         raise RuntimeError("Both development elements must finish official evaluation first.")

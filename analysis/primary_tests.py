@@ -35,12 +35,12 @@ def primary(stage, table, output):
     n = 150 if fresh else 50
     size = 27 if fresh else 9
     split = SPLIT if fresh else "RULER_50_development"
-    manifest = ROOT/"manifests"/NAME/"manifest.json" if fresh else ROOT/"provenance/ruler50_manifest.json"
+    manifest = ROOT/"provenance/splits"/NAME/"manifest.json" if fresh else ROOT/"provenance/ruler50_manifest.json"
     manifest_sha = sha(manifest)
     if fresh:
         freeze = json.loads(manifest.read_text())
     dev_prov = {r["run_id"]:r for r in json.loads((ROOT/"results/matched_development/provenance.json").read_text())["runs"]}
-    with (ROOT/"runs/registry.tsv").open() as f:
+    with (ROOT/"provenance/runs/registry.tsv").open() as f:
         registry = {r["run_id"]:r for r in csv.DictReader(f,delimiter="\t")}
     with table.open() as f:
         entries = list(csv.reader(f,delimiter="\t"))

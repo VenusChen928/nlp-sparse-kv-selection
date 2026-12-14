@@ -12,8 +12,8 @@ DS-GA 1011 · Qwen3-4B-Instruct-2507 · RULER official scores (0–100)
 ## Writing and reproduction
 
 - [Figure and table index](exhibits/README.md) · [Claim-to-evidence index](exhibits/claims.csv) · [Numerical ledger](exhibits/numbers.csv)
-- [Final experiment status](archive/WORKSPACE_PLAN.md) · [Run registry](runs/registry.tsv) · [Decision history](protocol/decisions.md)
-- [Frozen design](protocol/FINAL_PROJECT_PLAN.md) · [Benchmark and scoring](protocol/BENCHMARK_AND_SCORING.md) · [Source and input manifest](provenance/upstream.json)
+- [Final experiment status](archive/WORKSPACE_PLAN.md) · [Run registry](provenance/runs/registry.tsv) · [Decision history](docs/design/decisions.md)
+- [Frozen design](docs/design/FINAL_PROJECT_PLAN.md) · [Benchmark and scoring](docs/design/BENCHMARK_AND_SCORING.md) · [Source and input manifest](provenance/upstream.json)
 - [CPU reproduction](docs/REPRODUCTION.md) · [Redacted run configurations](provenance/run_configs/REDACTION.md)
 
 Build the compact package with `python analysis/package_submission.py --revision HEAD --output artifacts/submission/code_bundle.zip`. Extract it into an empty directory and run `python analysis/verify_submission.py` from that directory to check the packaged measurements and run configurations.

@@ -65,7 +65,7 @@ def resources(b):
     T=131072; B=2048; M=1920
     def kv(width,heads): return 2*L*width*heads*D*2/2**30
     def ids(width,layers): return width*layers*H*8/2**20
-    src=str(cfgpath.relative_to(ROOT)); aud="docs/KV_SELECTION_AUDIT.md"
+    src=str(cfgpath.relative_to(ROOT)); aud="docs/design/KV_SELECTION_AUDIT.md"
     nominal="Nominal 128K geometry"; rows=[]
     def add(a,proto,capacity,visible,dense,meta,selection,freq,src2):
         rows.append(([a,proto,capacity,visible,dense,meta,selection,freq],1,nominal,proto,both(src,aud,src2)))
@@ -123,7 +123,7 @@ def appendices(b,inp,audit):
             ["Task","Native method","Replay arm","n","Native","Replay","Δ","Higher","Lower","Tied"],rr)
     b.table("T2-skeleton","T2   /   Elements and evidence","Author worksheet",
             ["Element","Supporting evidence (experiment and numbers)","Scope and limitations"],
-            [([k,"",""],"",DEV,REPLAY,"protocol/FINAL_PROJECT_PLAN.md") for k in
+            [([k,"",""],"",DEV,REPLAY,"docs/design/FINAL_PROJECT_PLAN.md") for k in
              ("Query signal","Reselection timing","Granularity","Surrounding content composition","Sink protection (implementation)")])
     path="artifacts/matched-h100-20261209/e0_readjudication.json"
     inp.files[ROOT/path]=(digest(ROOT/path),"0acd9de008e43f429314a327495214b2b2967c47")
@@ -152,7 +152,7 @@ def appendices(b,inp,audit):
     b.table("A-development","Development matrix   /   all 28 cells","RULER_50 development  /  128K  /  matched replay",
             ["Task","Arm","n","Score","Cap hits","Target full, first %","Target full, across %"],devrows,
             "E5 uses the corrected low-rank exchange. Coverage uses annotated target spans and the sparse layers of each policy. FullKV is fully visible. Cap hits are counts.")
-    src="manifests/fixed150-128k/manifest.json"; manifest=json.loads((ROOT/src).read_bytes())
+    src="provenance/splits/fixed150-128k/manifest.json"; manifest=json.loads((ROOT/src).read_bytes())
     rows=[]
     for t,panel in manifest["panels"].items():
         subs=[r for r in manifest["substitutions"] if r["task"]==t]

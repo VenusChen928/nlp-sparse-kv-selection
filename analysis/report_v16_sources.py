@@ -137,7 +137,7 @@ def main():
 
     paths = {str(p.relative_to(repo)): dict(sha256=h, code_revision=rev)
              for p,(h,rev) in inputs.files.items()}
-    for rel in ("runs/registry.tsv", "provenance/upstream.json", "results/ruler_baselines/scores_by_length.csv"):
+    for rel in ("provenance/runs/registry.tsv", "provenance/upstream.json", "results/ruler_baselines/scores_by_length.csv"):
         paths[rel] = dict(sha256=sha(repo/rel))
     paths.update({p:dict(sha256=h) for p,h in upstream.items()})
     outputs = {}
@@ -146,7 +146,7 @@ def main():
             deps = ["provenance/upstream.json", "results/ruler_baselines/scores_by_length.csv", *upstream]
         else:
             candidates = pair_files if file.startswith("paired") else set(inputs.files)-set(pair_files)
-            deps = ["runs/registry.tsv", *sorted(str(p.relative_to(repo)) for p in candidates)]
+            deps = ["provenance/runs/registry.tsv", *sorted(str(p.relative_to(repo)) for p in candidates)]
         outputs[file] = dict(sha256=sha(out/file), sources=deps, seed=SEED if file=="paired.csv" else None)
     dumpjson(out/"provenance.json", dict(commit=version(repo), seed=SEED, draws=DRAWS,
              split=DEV, length=131072, statistical_status="exploratory, outside the registered five-test family",

@@ -26,7 +26,7 @@ def summarize(run, output):
     cfg = json.loads((run/"config.json").read_text())
     assert (cfg["task"],cfg["array_index"],cfg["arms"],cfg["n"]) == ("niah_single_3",10,["snap_correct"],50)
     assert cfg["protocol"]=="unified_replay" and sha(native)==cfg["native_errors_sha256"]
-    with (ROOT/"runs/registry.tsv").open() as f:
+    with (ROOT/"provenance/runs/registry.tsv").open() as f:
         entry, = [r for r in csv.DictReader(f,delimiter="\t") if r["run_id"]==cfg["run_id"]]
     assert entry["config_sha256"]==sha(run/"config.json") and entry["status"]=="official_scored"
     with native.open() as f:

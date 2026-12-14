@@ -8,7 +8,7 @@ from matched_development import ROOT, paired, read_run, sha, write_table
 
 
 def summarize(table,oracle_items,output):
-    with (ROOT/"runs/registry.tsv").open() as f:
+    with (ROOT/"provenance/runs/registry.tsv").open() as f:
         reg={r["run_id"]:r for r in csv.DictReader(f,delimiter="\t")}
     with table.open() as f:
         tasks=list(csv.reader(f,delimiter="\t"))

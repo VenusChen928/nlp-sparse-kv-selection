@@ -84,7 +84,7 @@ def resolve(stage, i, revision, data):
 
 def prepare(stage,data,output):
     assert output.resolve() == batch(stage)
-    paths = ["experiments/exploratory", "baselines","kv_selection", "protocol/decisions.md"]
+    paths = ["experiments/exploratory", "baselines","kv_selection", "docs/design/decisions.md"]
     if stage in ("x23", "x45"):
         paths.append(str(GEOMETRY))
     if stage == "x45":

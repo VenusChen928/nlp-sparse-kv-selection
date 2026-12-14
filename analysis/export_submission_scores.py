@@ -19,7 +19,7 @@ def export(runs, output):
             path = f"artifacts/{r['run_id']}/{filename}"
             assert path not in sources or sources[path] == sha
             sources[path] = sha
-    with (ROOT/"runs/registry.tsv").open() as registry:
+    with (ROOT/"provenance/runs/registry.tsv").open() as registry:
         for record in csv.DictReader(registry,delimiter="\t"):
             sources[f"artifacts/{record['run_id']}/config.json"] = record["config_sha256"]
     for catalog, trace_key in (("matched_development", "traces_sha256"), ("posthoc", "trace_sha256")):

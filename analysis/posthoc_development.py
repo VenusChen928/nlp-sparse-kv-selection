@@ -88,7 +88,7 @@ def load_run(root,t,a,registry,geometry):
 
 
 def analyze(root, out):
-    with (ROOT/"runs/registry.tsv").open() as f:
+    with (ROOT/"provenance/runs/registry.tsv").open() as f:
         registry={r["run_id"]:r for r in csv.DictReader(f,delimiter="\t")}
     if any(registry.get(rid_for(t,a),{}).get("status")!="official_scored" for t,a in NEW):
         raise ValueError("The nine post hoc elements have not all completed official scoring.")

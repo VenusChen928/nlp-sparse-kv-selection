@@ -2,7 +2,7 @@
 
 All exhibits have a vector PDF and a PNG. The CSV files retain full precision. D denotes RULER_50 development and C denotes fixed-position confirmation. The matched experiments use 128K context. [Number ledger](numbers.csv) · [Source files, revisions and SHA-256 digests](data/source-digests.csv)
 
-**E5 correction completed on December 12.** The primary table and F5 use the registered low-score exchange. The appendix preserves the historical high-score exchange and its X4 follow-up. Both E5 implementations used the same confirmation items. [Frozen five-test families](../results/gold_evidence/correction/primary/primary-versions.csv) · [Decision](../protocol/decisions.md)
+**E5 correction completed on December 12.** The primary table and F5 use the registered low-score exchange. The appendix preserves the historical high-score exchange and its X4 follow-up. Both E5 implementations used the same confirmation items. [Frozen five-test families](../results/gold_evidence/correction/primary/primary-versions.csv) · [Decision](../docs/design/decisions.md)
 
 ## Figures
 
@@ -60,7 +60,7 @@ F3 uses RULER_50 development for every score and visibility panel. The confirmat
 
 ## Measurement and reproduction
 
-- **E5.** The official row compares value Gold with equal-count random non-gold insertions after identical low-rank evictions. The original four raw contrasts and intervals are unchanged. Holm was recomputed over all five tests separately for development and confirmation. The appendix records both E5 versions and hash-verified prefix coverage. [Run record](../runs/notes/e5-correction-20261211.md)
+- **E5.** The official row compares value Gold with equal-count random non-gold insertions after identical low-rank evictions. The original four raw contrasts and intervals are unchanged. Holm was recomputed over all five tests separately for development and confirmation. The appendix records both E5 versions and hash-verified prefix coverage. [Run record](../provenance/runs/notes/e5-correction-20261211.md)
 - **RQ3.** Corrected Snap + Gold uses the native prefix ranks. The final control extends that mask to the complete prefix, matching G+Random on gold, prefix, final 32 positions and prompt width. QA-1 and multikey-3 scored 46 and 68 with the extension, versus 72 and 90 with random surrounding context. G-only has a smaller mask. [All paired comparisons](data/T-exploratory.csv) · [Full-prefix mask audit](../results/gold_evidence/final-prefix/arm-scores.csv)
 - **Resource units.** T1 uses nominal BF16 tensor geometry at 131,072 positions after dense prefill. Native Snap compresses expanded heads. Matched mask replay keeps the full GQA cache. Page extrema and one selector-ID list are counted separately. Allocator overhead, auxiliary logging copies, weights, latency and throughput are outside these logical counts.
 - **Ledger.** Every numeric result plotted or printed in a table has a ledger binding. Display rounding occurs after the renderer checks full precision. The ledger also includes all native task-by-length scores and primary arm means. Identifiers, accepted answer strings, axis ticks and verbatim model output are labels. SHA-256 for the visibility archive wildcard is the digest of the sorted member-file digests. [Figure bindings](data/figure-data.csv) · [Table bindings](data/table-bindings.csv) · [Additional numerical references](data/reference-values.csv)
@@ -72,4 +72,4 @@ From the repository root on the HPC login node, use the pinned Python environmen
 analysis/build_report_assets.sh "$PWD/artifacts" "$PWD/report"
 ```
 
-[Claim-to-evidence index](claims.csv) links each factual statement to ledger IDs, its statistical status and its limits. The full-prefix control completed on both development tasks. The RQ3 displays include all five arms. [Verified run record](../runs/notes/rq3-prefix-20261212.md)
+[Claim-to-evidence index](claims.csv) links each factual statement to ledger IDs, its statistical status and its limits. The full-prefix control completed on both development tasks. The RQ3 displays include all five arms. [Verified run record](../provenance/runs/notes/rq3-prefix-20261212.md)

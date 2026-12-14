@@ -16,7 +16,7 @@ PRIMARY_ARMS = [
     ("niah_multikey_3","snap_random")]
 MAP = [(t,a,s) for t,a in PRIMARY_ARMS for s in range(3)] + [("qa_1","snap_gold",0),("qa_1","snap_random",0)]
 INPUT = ROOT/"artifacts/inputs/fixed150-128k"
-MANIFEST = ROOT/"manifests/fixed150-128k/manifest.json"
+MANIFEST = ROOT/"provenance/splits/fixed150-128k/manifest.json"
 BATCH = ROOT/"artifacts/matched-h100-20261210"
 QA_BUDGET = ROOT/"results/gold_evidence/qa1-document-fit.csv"
 
@@ -80,7 +80,7 @@ def verify_followup(cfg):
 def prepare(data,output):
     if data.resolve()!=INPUT or output.resolve()!=BATCH:
         raise ValueError("Use the registered input and campaign roots")
-    if git("status","--porcelain","--","baselines","kv_selection","experiments","protocol","manifests","analysis","archive/WORKSPACE_PLAN.md",str(QA_BUDGET)):
+    if git("status","--porcelain","--","baselines","kv_selection","experiments","docs/design","provenance/splits","analysis","archive/WORKSPACE_PLAN.md",str(QA_BUDGET)):
         raise ValueError("Commit the reviewed implementation and inputs before dispatch")
     revision=git("rev-parse","HEAD")
     configs=[resolved(i,revision) for i in range(len(MAP))]
@@ -90,7 +90,7 @@ def prepare(data,output):
     if (output/"dispatch-claim").exists():
         raise ValueError("This campaign already has a dispatch claim")
     (output/"slurm_log").mkdir(exist_ok=True)
-    with (ROOT/"runs/registry.tsv").open() as registry:
+    with (ROOT/"provenance/runs/registry.tsv").open() as registry:
         registered={r["run_id"]:r for r in csv.DictReader(registry,delimiter="\t")}
     with NamedTemporaryFile("w",dir=output,delete=False) as f:
         for c in configs:

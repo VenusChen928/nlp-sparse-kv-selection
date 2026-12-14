@@ -17,6 +17,11 @@ from verify_ruler_baselines import verify as verify_native
 from verify_run_configs import ALIGNMENT, ALIGNMENT_ORIGINAL, verify as verify_configs
 
 
+# The ledger pins the original audit. Verify its relocated public edition separately.
+AUDIT_ORIGINAL = "2a92ae35c6cde2b01b9e3b7e144c4d30b6f61ebb85dab453a38a5010e132f008"
+AUDIT_CURRENT = "667c3a992d911d1cf117addc903c87748166c8f503b03bb2653f73d9c70fb2cf"
+
+
 def group_items():
     groups = defaultdict(dict)
     for r in csvread(ROOT/"results/scoring/paired-items.csv"):
@@ -86,8 +91,14 @@ def verify():
                 if r["sha256"] != ALIGNMENT_ORIGINAL:
                     raise ValueError("Unexpected alignment source digest")
                 continue
-            with source_path(r["source_file"]).open("rb") as stream:
-                assert hashlib.file_digest(stream,"sha256").hexdigest()==r["sha256"], r["source_file"]
+            path = source_path(r["source_file"])
+            expected = r["sha256"]
+            if path == ROOT / "docs/design/KV_SELECTION_AUDIT.md":
+                if expected != AUDIT_ORIGINAL:
+                    raise ValueError("Unexpected audit source digest")
+                expected = AUDIT_CURRENT
+            with path.open("rb") as stream:
+                assert hashlib.file_digest(stream,"sha256").hexdigest()==expected, r["source_file"]
     print(f"Verified two five-test families, {n_pairs} exploratory pairs, all {len(csvread(report/'numbers.csv'))} ledger entries and {len(claims(report))} claims.")
 
 

@@ -148,7 +148,7 @@ FIELDS = "run_id experiment arm split config_sha256 manifest_sha256 code_revisio
 
 
 def register(c, status, job="-", create=False):
-    path = ROOT/"runs/registry.tsv"
+    path = ROOT/"provenance/runs/registry.tsv"
     with path.with_suffix(".lock").open("a") as lock:
         fcntl.flock(lock,fcntl.LOCK_EX)
         with path.open() as f:
@@ -187,7 +187,7 @@ def prepare(task, run_id, data, model, output, experiment, arm=None, schedule=No
     if not account:
         raise ValueError("set SLURM_ACCOUNT")
     # Pin the actual source files to the revision before creating any run.
-    paths = ["baselines","kv_selection","experiments","tests","protocol","provenance"]
+    paths = ["baselines","kv_selection","experiments","tests","docs/design","provenance"]
     if git("status","--porcelain","--",*paths):
         raise ValueError("commit the run implementation and protocol first")
     c = spec(task, experiment, arm)

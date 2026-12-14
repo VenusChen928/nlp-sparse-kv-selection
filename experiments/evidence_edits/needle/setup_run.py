@@ -71,7 +71,7 @@ def main():
     parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
     assert args.output.resolve().parent == ROOT / "artifacts"
-    assert not git("status", "--porcelain", "--", "baselines","kv_selection", "experiments", str(FIT), "protocol")
+    assert not git("status", "--porcelain", "--", "baselines","kv_selection", "experiments", str(FIT), "docs/design")
     configs = [resolve(i, git("rev-parse", "HEAD")) for i in range(len(ARMS))]
     assert args.input.resolve() == Path(configs[0]["data_root"])
     assert not any(Path(c["output"]).exists() for c in configs)

@@ -83,7 +83,7 @@ def name(task, arm, split):
 class Inputs:
     def __init__(self, runs):
         self.runs = runs
-        with (ROOT/"runs/registry.tsv").open() as f:
+        with (ROOT/"provenance/runs/registry.tsv").open() as f:
             self.registry = {r["run_id"]:r for r in csv.DictReader(f, delimiter="\t")}
         self.files = {}
 

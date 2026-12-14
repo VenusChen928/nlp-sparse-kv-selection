@@ -1,6 +1,6 @@
 # Reproducing the RULER baselines
 
-The team evaluated six native configurations on the same 3,900 RULER_50 examples. A clone contains the inference and evaluation code, the six effective run configurations, the paired predictions with accepted answers, and the two score tables for Figure 1. [Native protocol](../protocol/BENCHMARK_AND_SCORING.md) · [Run configurations](../provenance/native_configs/) · [Results](../results/ruler_baselines/)
+The team evaluated six native configurations on the same 3,900 RULER_50 examples. A clone contains the inference and evaluation code, the six effective run configurations, the paired predictions with accepted answers, and the two score tables for Figure 1. [Native protocol](../docs/design/BENCHMARK_AND_SCORING.md) · [Run configurations](../provenance/native_configs/) · [Results](../results/ruler_baselines/)
 
 ## Check the results on CPU
 
@@ -18,7 +18,7 @@ PROJECT_DIR="$PWD/baselines" REQUIRE_MODEL_PATH=0 \
   baselines/infra/hpc/python.sh "$PWD/analysis/verify_ruler_baselines.py"
 ```
 
-The verifier reads each task's postprocessed predictions and reference answers, checks sample positions against the prepared benchmark manifest, applies NVIDIA's task-specific metric, and compares 468 cell scores and 36 length means with the tables. The deeper audit of prompt hashes and raw official exports is available separately. [Verifier](../analysis/verify_ruler_baselines.py) · [Prediction files](../results/ruler_baselines/predictions/) · [Source-export audit](../protocol/BENCHMARK_AND_SCORING.md#verify-the-baseline-tables-from-source-exports)
+The verifier reads each task's postprocessed predictions and reference answers, checks sample positions against the prepared benchmark manifest, applies NVIDIA's task-specific metric, and compares 468 cell scores and 36 length means with the tables. The deeper audit of prompt hashes and raw official exports is available separately. [Verifier](../analysis/verify_ruler_baselines.py) · [Prediction files](../results/ruler_baselines/predictions/) · [Source-export audit](../docs/design/BENCHMARK_AND_SCORING.md#verify-the-baseline-tables-from-source-exports)
 
 ## Reproduce native inference
 
@@ -33,7 +33,7 @@ experiments/baselines/run.sh predict quest8 niah_multikey_3 131072 quest8-multik
 experiments/baselines/run.sh score   quest8 niah_multikey_3 131072 quest8-multikey3-check
 ```
 
-`run.sh` accepts `fullkv`, `random`, `streaming`, `snapkv`, `quest8` and `quest16`. It sets the recorded per-task generation limits and method-specific flags, and writes predictions and official evaluations under `artifacts/ruler_baselines/<method>/<run-id>/`. Use the same task list, length list and run ID for prediction and evaluation. Use a distinct ID for a different run. The packaged Python entry points and the official evaluator can also be called directly from `baselines/` in an equivalent environment with explicit input and output paths. [Launcher and flags](../experiments/baselines/run.sh) · [Entrypoints by method](../protocol/BENCHMARK_AND_SCORING.md#native-implementations-and-shared-settings)
+`run.sh` accepts `fullkv`, `random`, `streaming`, `snapkv`, `quest8` and `quest16`. It sets the recorded per-task generation limits and method-specific flags, and writes predictions and official evaluations under `artifacts/ruler_baselines/<method>/<run-id>/`. Use the same task list, length list and run ID for prediction and evaluation. Use a distinct ID for a different run. The packaged Python entry points and the official evaluator can also be called directly from `baselines/` in an equivalent environment with explicit input and output paths. [Launcher and flags](../experiments/baselines/run.sh) · [Entrypoints by method](../docs/design/BENCHMARK_AND_SCORING.md#native-implementations-and-shared-settings)
 
 The cluster launcher uses the external Singularity image and read-only `kvrouter` overlay. For a different installation set `SIF_PATH` and `OVERLAY_PATH` to their absolute paths and make the data and model visible inside the container. The environment used for the packaging checks reported Python 3.11.15, PyTorch 2.5.1+cu121, Transformers 4.57.6, Accelerate 1.14.0, NumPy 2.4.6, pandas 3.0.3 and PyYAML 6.0.3. [Runtime settings](../baselines/infra/hpc/config.sh)
 

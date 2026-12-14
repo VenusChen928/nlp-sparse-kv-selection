@@ -83,7 +83,7 @@ def config_paths(stage):
 
 
 def check():
-    with (ROOT/"runs/registry.tsv").open() as f:
+    with (ROOT/"provenance/runs/registry.tsv").open() as f:
         rows = list(csv.DictReader(f,delimiter="\t"))
     for stage in STAGES:
         configs = list(config_paths(stage))

@@ -18,7 +18,7 @@ def roster(path):
 
 
 def run(input_root, output):
-    with (ROOT / "runs/registry.tsv").open() as f:
+    with (ROOT / "provenance/runs/registry.tsv").open() as f:
         registry = {r["run_id"]:r for r in csv.DictReader(f, delimiter="\t")}
     batch = roster(input_root / "e5-correction-20261211/tasks.tsv")
     assert len(batch) == 10 and {int(i) for i, *_ in batch} == set(range(10))
@@ -38,7 +38,7 @@ def run(input_root, output):
             (stage / directory).mkdir(parents=True)
         # The frozen scripts import their peers using the original directory tree.
         for folder in ("baselines", "kv_selection", "experiments/matched_replay",
-                       "manifests", "provenance", "runs"):
+                       "provenance/splits", "provenance", "provenance/runs"):
             link = stage / translate(folder, reverse=True)
             link.parent.mkdir(parents=True, exist_ok=True)
             link.symlink_to(ROOT / folder, target_is_directory=True)

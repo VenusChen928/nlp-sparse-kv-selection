@@ -50,7 +50,7 @@ def read_items(folder, registry):
 def run(runs, output):
     if output.exists():
         raise FileExistsError(output)
-    with (ROOT / "runs/registry.tsv").open() as f:
+    with (ROOT / "provenance/runs/registry.tsv").open() as f:
         registry = {r["run_id"]:r for r in csv.DictReader(f, delimiter="\t")}
     batch = roster(runs / "e5-correction-20261211/tasks.tsv")
     assert sorted(int(i) for i, *_ in batch) == list(range(10))

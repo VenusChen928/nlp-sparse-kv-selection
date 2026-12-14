@@ -1,7 +1,7 @@
 # What Makes Sparse KV Selection Effective in Long-Context LLMs?
 ## Matched-replay implementation audit · December 8, 2026
 
-This audit evaluated several candidate designs in the source checkout. The [frozen experiment plan](../protocol/FINAL_PROJECT_PLAN.md) specifies the adopted arms and tests. The [workspace guide](../WORKSPACE_PLAN.md#repository-layout) gives their locations in this repository. File and line citations in the audit identify the reviewed source revision.
+This audit evaluated several candidate designs in the source checkout. The [frozen experiment plan](FINAL_PROJECT_PLAN.md) specifies the adopted arms and tests. The [workspace guide](../../archive/WORKSPACE_PLAN.md#repository-layout) gives their locations in this repository. File and line citations in the audit identify the reviewed source revision.
 
 **Verdict — go with changes.** A course-sized study can cover the three proposed RQs with four paired comparisons. Test the scoring question and refresh policy for RQ1, page size under one fixed scoring rule for RQ2, and matched gold replacement for RQ3. Use further estimator comparisons only when they help explain an observed failure. The gating issues are the first-token boundary, the meaning of “2048” and the independence of the confirmation set. The existing corpus, official evaluator and physical SnapKV implementation provide the necessary references. Production-budget parity is still open. [P, S, Q, D, V, Z]
 

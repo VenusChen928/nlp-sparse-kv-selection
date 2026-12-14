@@ -2,7 +2,7 @@
 
 Each file is named `<run_id>.json`. The original bytes came from the resolved
 configurations in the submission ZIP at tag `report-final-20261214`. The
-original SHA-256 is the unchanged `config_sha256` in `runs/registry.tsv`.
+original SHA-256 is the unchanged `config_sha256` in `provenance/runs/registry.tsv`.
 
 Each original contains the same Slurm account exactly once, in the top-level
 `account` field. Each public file replaces those literal bytes with

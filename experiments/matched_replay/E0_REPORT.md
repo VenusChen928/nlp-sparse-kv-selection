@@ -4,7 +4,7 @@
 
 ## Run and input identity
 
-Run `e0-smoke-h100-20261208b-niah_multikey_2`, Slurm array element `25999160_0`, completed with exit code 0 on one NVIDIA H100 80GB. The pinned container loaded Qwen3-4B-Instruct-2507 and its tokenizer from the same checkpoint. Seed 42, BF16, greedy, true chat prompt with answer prefix, cap 128. The five earlier H200 requests were cancelled while pending with zero GPU allocation. One H100 preview was superseded before dispatch. Each attempt has a separate registry entry. [Registry](../../runs/registry.tsv) · [Smoke run note](../../runs/notes/e0-smoke-h100-20261208b.md) · [Resolved configuration](../../artifacts/e0-smoke-h100-20261208b-niah_multikey_2/config.json)
+Run `e0-smoke-h100-20261208b-niah_multikey_2`, Slurm array element `25999160_0`, completed with exit code 0 on one NVIDIA H100 80GB. The pinned container loaded Qwen3-4B-Instruct-2507 and its tokenizer from the same checkpoint. Seed 42, BF16, greedy, true chat prompt with answer prefix, cap 128. The five earlier H200 requests were cancelled while pending with zero GPU allocation. One H100 preview was superseded before dispatch. Each attempt has a separate registry entry. [Registry](../../provenance/runs/registry.tsv) · [Smoke run note](../../provenance/runs/notes/e0-smoke-h100-20261208b.md) · [Resolved configuration](../../artifacts/e0-smoke-h100-20261208b-niah_multikey_2/config.json)
 
 | Input or output | Verified identity |
 |---|---|
@@ -16,7 +16,7 @@ Run `e0-smoke-h100-20261208b-niah_multikey_2`, Slurm array element `25999160_0`,
 | Raw 20 item-by-arm records SHA-256 | `c2a07aefd1e048686c5ad3e22df408da54b4005ca2a810b9f3f9c107930b140a` |
 | Positions / source indices / actual prompt lengths | 0 / 234552 / 130915 tokens and 1 / 145745 / 130836 tokens |
 
-The preflight printed the resolved configuration, checked the arm specification and input hashes before submission, and repeated the integrity checks on the worker. The accepted pilot predates the restoration of the full development matrix. Both versions specify the same multikey-2 pilot arms. [Printed preflight](../../artifacts/e0-smoke-h100-20261208b-pilot/preview-0.log) · [Matrix decisions](../../protocol/decisions.md)
+The preflight printed the resolved configuration, checked the arm specification and input hashes before submission, and repeated the integrity checks on the worker. The accepted pilot predates the restoration of the full development matrix. Both versions specify the same multikey-2 pilot arms. [Printed preflight](../../artifacts/e0-smoke-h100-20261208b-pilot/preview-0.log) · [Matrix decisions](../../docs/design/decisions.md)
 
 ## Status of the nine checks
 
@@ -88,4 +88,4 @@ The author decision on these tolerances precedes a separately previewed qualific
 
 ### Author decision after the smoke
 
-On December 8 the authors amended and adopted the proposal above. Positions and budgets have zero tolerance. Output differences receive a strict reference-margin test, and finite logit threshold crossings trigger inspection. The four-task qualification array is pending separate submission approval. [Adopted qualification rules](../../protocol/decisions.md)
+On December 8 the authors amended and adopted the proposal above. Positions and budgets have zero tolerance. Output differences receive a strict reference-margin test, and finite logit threshold crossings trigger inspection. The four-task qualification array is pending separate submission approval. [Adopted qualification rules](../../docs/design/decisions.md)

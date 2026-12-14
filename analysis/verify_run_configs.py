@@ -13,7 +13,7 @@ from layout import GUIDE, translate
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIGS = "provenance/run_configs"
-REGISTRY = "runs/registry.tsv"
+REGISTRY = "provenance/runs/registry.tsv"
 MARKER = b"<slurm-account>"
 ALIGNMENT = "experiments/ALIGNMENT.md"
 ALIGNMENT_ORIGINAL = "5bb175b4d2e74ff248bd458e7954c8c2644d5fc6be4d5d7bb9461c1720f7d655"

@@ -13,8 +13,8 @@ from verify_run_configs import CONFIGS, verify_files
 
 ROOT = Path(__file__).resolve().parents[1]
 PATHS = ("pytest.ini","analysis","baselines","kv_selection","experiments","tests","results","exhibits/data","exhibits/claims.csv",
-         "exhibits/numbers.csv","protocol","provenance","manifests","runs","archive/WORKSPACE_PLAN.md",
-         "docs/LAYOUT.md","docs/KV_SELECTION_AUDIT.md","docs/REPRODUCTION.md","paper/panel-numbers.csv","README.md")
+         "exhibits/numbers.csv","docs/design","provenance","archive/WORKSPACE_PLAN.md",
+         "docs/LAYOUT.md","docs/REPRODUCTION.md","paper/panel-numbers.csv","README.md")
 
 
 def package(revision, output):

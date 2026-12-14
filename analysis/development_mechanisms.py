@@ -95,7 +95,7 @@ def native_comparison(cfg, rows, scores, method, official_native, metric):
 
 
 def main(table, output, native_output):
-    with (ROOT / "runs/registry.tsv").open() as f:
+    with (ROOT / "provenance/runs/registry.tsv").open() as f:
         registry = {r["run_id"]:r for r in csv.DictReader(f, delimiter="\t")}
     result = dict(e1={}, e2={}, cost_and_budget=[])
     e2_runs, e5_runs = {}, {}

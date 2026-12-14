@@ -20,14 +20,14 @@ PARENTS = ([f"dev-matched-20261209a-{MK}-{a}" for a in ARM]
 BATCH = ROOT / "artifacts/e5-correction-20261211"
 GEOMETRY = ROOT / "results/posthoc/x2-geometry.json"
 HISTORICAL = ROOT / "results/gold_evidence/eviction-audit/historical-items.csv"
-SEALED = ROOT / "manifests/fixed150-128k/manifest.json"
+SEALED = ROOT / "provenance/splits/fixed150-128k/manifest.json"
 INPUT = ROOT / "artifacts/inputs/fixed150-128k"
 POLICY = "lowest_eligible_pooled_vote"
 
 
 def resolve(i, revision):
     prior = ROOT / "artifacts" / PARENTS[i]
-    with (ROOT / "runs/registry.tsv").open() as f:
+    with (ROOT / "provenance/runs/registry.tsv").open() as f:
         entry, = [r for r in csv.DictReader(f, delimiter="\t") if r["run_id"] == prior.name]
     parent_sha = sha(prior / "config.json")
     assert entry["status"] == "official_scored" and parent_sha == entry["config_sha256"]
@@ -61,7 +61,7 @@ def resolve(i, revision):
     assert cfg["length"] == 131072 and cfg["n"] == 50 and cfg["seed"] == 42
     assert (cfg["prompt_limit"], cfg["snap_voted"], cfg["snap_protected"], cfg["budget"]) == (1920, 1888, 32, 2048)
     assert cfg["model_root"] == cfg["tokenizer_root"] and cfg["prompt_mode"] == "chat_with_answer_prefix"
-    assert cfg["protocol"] == "unified_replay" and cfg["sparse_backend"] == "mask" and cfg["score"] == "official_per_item"
+    assert cfg["docs/design"] == "unified_replay" and cfg["sparse_backend"] == "mask" and cfg["score"] == "official_per_item"
     assert (cfg["gpu"], cfg["time_limit"], cfg["container_sif"], cfg["container_overlay"]) == (
         "h100:1", "02:00:00", os.environ["SIF_PATH"], os.environ["OVERLAY_PATH"])
     assert cfg["model_files"] == model_files()
@@ -93,7 +93,7 @@ def validate(cfg):
 
 def prepare(data, output):
     assert data.resolve() == INPUT and output.resolve() == BATCH
-    assert not git("status", "--porcelain", "--", "baselines","kv_selection", "experiments", "analysis", "protocol", "results", "archive/WORKSPACE_PLAN.md")
+    assert not git("status", "--porcelain", "--", "baselines","kv_selection", "experiments", "analysis", "docs/design", "results", "archive/WORKSPACE_PLAN.md")
     revision = git("rev-parse", "HEAD")
     configs = [resolve(i, revision) for i in range(len(PARENTS))]
     assert len({c["run_id"] for c in configs}) == 10 and sum(c["n"] for c in configs) == 500
@@ -106,7 +106,7 @@ def prepare(data, output):
             path = Path(cfg["output"]) / "config.json"
             if path.exists():
                 assert json.loads(path.read_bytes()) == cfg
-                with (ROOT / "runs/registry.tsv").open() as registry:
+                with (ROOT / "provenance/runs/registry.tsv").open() as registry:
                     r, = [r for r in csv.DictReader(registry, delimiter="\t") if r["run_id"] == cfg["run_id"]]
                 assert r["status"] == "preflight_verified" and sha(path) == r["config_sha256"]
             else:

@@ -34,7 +34,7 @@ def verified_rows(path, expected):
 
 
 def select(legacy, data_out, manifest_out):
-    if data_out.resolve() != ROOT/"artifacts/inputs"/NAME or manifest_out.resolve() != ROOT/"manifests"/NAME:
+    if data_out.resolve() != ROOT/"artifacts/inputs"/NAME or manifest_out.resolve() != ROOT/"provenance/splits"/NAME:
         raise ValueError("Use the dedicated confirmation destinations")
     roots = json.loads((ROOT/"provenance/upstream.json").read_text())
     assert legacy.resolve() == Path(roots["local_roots_at_audit"]["LEGACY_ROOT"])

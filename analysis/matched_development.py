@@ -156,7 +156,7 @@ def paired(left, right, binary):
 
 
 def main(args):
-    with (ROOT/"runs/registry.tsv").open() as f:
+    with (ROOT/"provenance/runs/registry.tsv").open() as f:
         registry = {r["run_id"]:r for r in csv.DictReader(f,delimiter="\t")}
     records, provenance, omitted = [], [], []
     with args.table.open() as f:
