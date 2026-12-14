@@ -6,7 +6,7 @@ All five prespecified effects reproduced on the fixed-position confirmation spli
 
 ## Runs and analysis release
 
-Slurm accounting at 01:32 EST on December 11, 2026 showed all 31 elements completed with exit code 0:0. All 31 registry records had reached official scoring before outcome analysis. Times are sums of one-H100 allocations. Previously scored Original and oracle anchors contribute no new generations to this table. [Per-element accounting and run IDs](slurm-accounting.csv) · [Run registry](../../runs/registry.tsv)
+Slurm accounting at 01:32 EST on December 11, 2026 showed all 31 elements completed with exit code 0:0. All 31 registry records had reached official scoring before outcome analysis. Times are sums of one-H100 allocations. Previously scored Original and oracle anchors contribute no new generations to this table. [Per-element accounting and run IDs](slurm-accounting.csv) · [Run registry](../../provenance/runs/registry.tsv)
 
 | Array and indices | Protocol and split | Elements × generations | H100-hours |
 |---|---|---:|---:|
@@ -15,7 +15,7 @@ Slurm accounting at 01:32 EST on December 11, 2026 showed all 31 elements comple
 | 26204229, 0–1 | Matched replay, multikey-3 development, Gold repeat and Gold-needle | 2 × 50 = 100 | 1.25 |
 | **Total** | | **31 × 50 = 1,550** | **15.48** |
 
-All new arms used Qwen3-4B-Instruct-2507 at 131,072 context length. The common sparse budget reserved 128 generated positions within a 2,048-position ceiling. Snap used 1,888 voted and 32 protected prompt positions. Confirmation used the same selection, prompt and generation settings as development. Each of three tasks used 150 fresh fixed-position items from the same official pool of 500, with 29 recorded multivalue substitutions and zero missing items. Development used the original RULER_50 positions. [Selection record](../../protocol/decisions.md) · [Confirmation identity manifest](../../manifests/fixed150-128k/manifest.json)
+All new arms used Qwen3-4B-Instruct-2507 at 131,072 context length. The common sparse budget reserved 128 generated positions within a 2,048-position ceiling. Snap used 1,888 voted and 32 protected prompt positions. Confirmation used the same selection, prompt and generation settings as development. Each of three tasks used 150 fresh fixed-position items from the same official pool of 500, with 29 recorded multivalue substitutions and zero missing items. Development used the original RULER_50 positions. [Selection record](../../docs/design/decisions.md) · [Confirmation identity manifest](../../provenance/splits/fixed150-128k/manifest.json)
 
 The analysis freeze was `8f0c947`. The primary script, paired analysis, QA reader and development reference table matched the freeze at analysis time. The frozen primary reader checked the 27 registered config hashes, manifest and source identities, complete disjoint 50-item chunks, output hashes, official item and aggregate scores, and prompt hashes across paired arms. The confirmation and QA inference revision was `48370ca`. The needle audit used `2a3af34`. Each provenance export ties run IDs, revisions and hashes to its split. [Confirmation provenance](provenance.json) · [QA provenance](../gold_evidence/qa1-restoration/provenance.json) · [Needle provenance and summary](../gold_evidence/multikey3-needle/summary.json)
 

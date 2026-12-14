@@ -1,6 +1,6 @@
 # Final exploratory results on RULER_50 at 128K
 
-**Historical RQ3 results.** The report now uses corrected Snap + Gold for both RQ3 tasks. [Updated four-arm table](../../report/tables/T-RQ3.pdf)
+**Historical RQ3 results.** The report now uses corrected Snap + Gold for both RQ3 tasks. [Updated four-arm table](../../exhibits/tables/T-RQ3.pdf)
 
 The four additional X4/X5 cells completed official scoring. Restoring the common prefix with the whole target sentence visible raised multikey-3 G+Snap from 16 to 66. Equal-budget G+Random scored 90. Restoring the prefix on ordinary Snap Correct preserved every official outcome on both retrieval tasks. [X4 and X5 scores, exact tests and affected items](prefix/REPORT.md)
 
@@ -8,7 +8,7 @@ Fixing Quest p8's first selection reduced its scores on all three new retrieval 
 
 ## Completion and protocol
 
-The 05:01 EST accounting snapshot on December 11, 2026 showed nine completed elements, all with exit code 0:0. Each used one H100. These 450 generations used only matched replay on the original 50 development items per task at context length 131,072. X1 reused the E2 Frozen implementation at revision `13ef2f8`. X2 and X3 used `08a3e67`. The CPU reader from that revision checked the recorded configuration, traces, official predictions and item scores, and paired by original source index, input hash and generation-prompt hash. The 23 new and historical run records are identified in the provenance export. [Dispatch record](../../runs/notes/posthoc-20261211.md) · [Registry](../../runs/registry.tsv) · [Analysis provenance](provenance.json)
+The 05:01 EST accounting snapshot on December 11, 2026 showed nine completed elements, all with exit code 0:0. Each used one H100. These 450 generations used only matched replay on the original 50 development items per task at context length 131,072. X1 reused the E2 Frozen implementation at revision `13ef2f8`. X2 and X3 used `08a3e67`. The CPU reader from that revision checked the recorded configuration, traces, official predictions and item scores, and paired by original source index, input hash and generation-prompt hash. The 23 new and historical run records are identified in the provenance export. [Dispatch record](../../provenance/runs/notes/posthoc-20261211.md) · [Registry](../../provenance/runs/registry.tsv) · [Analysis provenance](provenance.json)
 
 | Array elements | Experiment | Items generated | Allocated H100-hours |
 |---|---|---:|---:|

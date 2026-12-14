@@ -2,7 +2,7 @@
 
 All nine X1–X3 elements and all four X4–X5 prefix elements completed official scoring. Freezing Quest reduced scores on each new retrieval cell. Giving Snap full access in layers 0 and 1 rescued one item across the two tested tasks. [Combined score tables](REPORT.md) · [Final prefix results, paired tests and error types](prefix/REPORT.md)
 
-Each new cell uses the same 50 RULER_50 items as its task-specific matched-replay anchors. The nine new cells add 450 generations. They were chosen after reviewing confirmation results and use exploratory, unadjusted exact McNemar p-values on the binary tasks. [Dated approval and scope](../../protocol/decisions.md) · [Per-item X2 geometry](x2-geometry.json) · [CPU mask checks](x2-audit.json)
+Each new cell uses the same 50 RULER_50 items as its task-specific matched-replay anchors. The nine new cells add 450 generations. They were chosen after reviewing confirmation results and use exploratory, unadjusted exact McNemar p-values on the binary tasks. [Dated approval and scope](../../docs/design/decisions.md) · [Per-item X2 geometry](x2-geometry.json) · [CPU mask checks](x2-audit.json)
 
 | Experiment | Tasks | Intervention | Reused controls |
 |---|---|---|---|
@@ -36,7 +36,7 @@ export PROJECT_DIR="$PWD/src/native"
 
 ## Final prefix comparisons
 
-X4 and X5 use the original 50 development items at 128K. The runner checks each original Snap Correct selection hash and, for X4, the corresponding historical G+Snap hash. On X4 the original gold document or needle sentence stays fully visible. On X5 the selection is label-blind. The audit counts target evictions after constructing the mask. The final 32 positions stay visible throughout. [Intervention definitions](../../protocol/decisions.md) · [Array mapping and cost](../../WORKSPACE_PLAN.md)
+X4 and X5 use the original 50 development items at 128K. The runner checks each original Snap Correct selection hash and, for X4, the corresponding historical G+Snap hash. On X4 the original gold document or needle sentence stays fully visible. On X5 the selection is label-blind. The audit counts target evictions after constructing the mask. The final 32 positions stay visible throughout. [Intervention definitions](../../docs/design/decisions.md) · [Array mapping and cost](../../archive/WORKSPACE_PLAN.md)
 
 Once all four elements have completed official scoring, the CPU reader verifies hashes, pairs official item scores and writes the four-arm RQ3 table, five-task selection table, unadjusted paired tests, error breakdown, and first-step and across-step target visibility. Across-step visibility is averaged within item and then across items. For Quest the sparse-head rates cover the 34 sparse layers. Each of the two dense layers sees the complete target. Independent repetition counts examine the full decoded text of every official miss with the E5 repetition rule. X5 reports both distinct original target positions per item and the number of times those positions were removed across heads. The per-item table links every affected item to its own score and both reference scores.
 

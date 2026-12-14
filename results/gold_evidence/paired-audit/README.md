@@ -11,7 +11,7 @@ The source audit matched 300 development item identities across QA-1, QA-2 and C
 | CWE | 64K | 1,953 | 2,135 | 35 |
 | CWE | 128K | 2,082 | 2,258 | 50 |
 
-The in-place mask shares one annotation-selected prompt set across heads and layers. Its 128K CWE masks exceed 1,920 by 72–338 tokens (median excess 162). All CWE oracle comparisons use FullKV as the unrestricted reference. QA-1 and QA-2 fit at 128K. Reuse the in-place mask as a diagnostic. [Item-level budget and reference scores](mask-items.csv) · [Decision](../../../protocol/decisions.md)
+The in-place mask shares one annotation-selected prompt set across heads and layers. Its 128K CWE masks exceed 1,920 by 72–338 tokens (median excess 162). All CWE oracle comparisons use FullKV as the unrestricted reference. QA-1 and QA-2 fit at 128K. Reuse the in-place mask as a diagnostic. [Item-level budget and reference scores](mask-items.csv) · [Decision](../../../docs/design/decisions.md)
 
 ## Results by task, length and reference protocol
 
