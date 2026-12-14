@@ -11,7 +11,7 @@ TOKEN=re.compile(r"(?<![\w.])\d+(?:\.\d+)?(?![\w.])")
 def entries(repo):
     for sheet,columns in (("A-split",("Desired offsets","Fallback order")),
                           ("T1-resources",("Visible / head / step","Prompt KV GiB"))):
-        file=f"report/data/{sheet}.csv"
+        file=f"exhibits/data/{sheet}.csv"
         rev=subprocess.check_output(["git","-C",str(repo),"log","-1","--format=%H","--",file],text=True).strip()
         with (repo/file).open() as f:
             for i,row in enumerate(csv.DictReader(f),1):

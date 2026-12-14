@@ -45,8 +45,8 @@ def line(*cells):
 class Tables:
     def __init__(self,root,out):
         self.root,self.out=root,out
-        self.data=root/"report/data"
-        self.ledger={r["id"]:r for r in read(root/"report/numbers.csv")}
+        self.data=root/"exhibits/data"
+        self.ledger={r["id"]:r for r in read(root/"exhibits/numbers.csv")}
         self.bind={(r["asset"],int(r["row"]),r["column"]):r["id"] for r in read(self.data/"table-bindings.csv")}
         self.means={r["meaning"]:k for k,r in self.ledger.items() if r["asset"]=="Reference"}
         self.composition_ids={r["meaning"]:k for k,r in self.ledger.items() if r["asset"]=="A1 composition"}

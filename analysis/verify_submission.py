@@ -53,7 +53,7 @@ def check_exploratory(groups):
     labels = {"Original":"snap_correct","Quest frozen":"quest_frozen","Quest dynamic":"quest8",
               "Gold + Random":"snap_g_random","Gold only":"snap_g_only","Snap + Gold + prefix":"snap_gold_corrected_prefix"}
     names = {"single-3":"niah_single_3","multikey-2":"niah_multikey_2","multikey-3":"niah_multikey_3","qa_1":"qa_1"}
-    rows = csvread(ROOT/"report/data/T-exploratory.csv")
+    rows = csvread(ROOT/"exhibits/data/T-exploratory.csv")
     for r in rows:
         task = names[r["Task"]]
         labels["Snap + Gold (corrected)"] = "snap_gold" if task=="qa_1" else "snap_gold_needle"
@@ -66,7 +66,7 @@ def check_exploratory(groups):
 
 
 def verify():
-    report = ROOT/"report"
+    report = ROOT/"exhibits"
     n_configs = verify_configs(ROOT)
     print(f"Verified {n_configs} redacted run configurations against the registry and digest table.")
     verify_native()
@@ -77,7 +77,7 @@ def verify():
     book.tables = csvread(book.data/"tables.csv")
     book.verify()
     assert csvread(report/"claims.csv")==claims(report)
-    with (ROOT/"report/data/source-digests.csv").open() as f:
+    with (ROOT/"exhibits/data/source-digests.csv").open() as f:
         for r in csv.DictReader(f):
             if r["source_file"].startswith("artifacts/"):
                 continue

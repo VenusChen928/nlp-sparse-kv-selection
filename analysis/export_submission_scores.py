@@ -13,7 +13,7 @@ PRIMARY_DIR = ROOT/"results/gold_evidence/correction/primary"
 
 
 def export(runs, output):
-    sources = {r["source_file"]:r["sha256"] for r in csvread(ROOT/"report/data/source-digests.csv")}
+    sources = {r["source_file"]:r["sha256"] for r in csvread(ROOT/"exhibits/data/source-digests.csv")}
     for r in json.loads((ROOT/"results/gold_evidence/final-prefix/run-sources.json").read_bytes()):
         for filename, sha in r["retained_files"].items():
             path = f"artifacts/{r['run_id']}/{filename}"
@@ -41,7 +41,7 @@ def export(runs, output):
                 assert source not in sources or sources[source] == r[field]
                 sources[source] = r[field]
     tasks = ("qa_1","niah_single_3","niah_multikey_2","niah_multikey_3")
-    for r in csvread(ROOT/"report/data/T-exploratory.csv"):
+    for r in csvread(ROOT/"exhibits/data/T-exploratory.csv"):
         t, = [t for t in tasks if display_task(t)==r["Task"]]
         for label in (r["Left"],r["Right"]):
             arm, = [k for k,v in LABELS.items() if v==label]

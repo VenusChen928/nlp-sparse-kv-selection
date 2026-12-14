@@ -44,7 +44,7 @@ def revision(repo, path):
 
 
 def prepare(repo):
-    ledger = {r["id"]: r for r in read(repo / "report/numbers.csv")}
+    ledger = {r["id"]: r for r in read(repo / "exhibits/numbers.csv")}
     by_meaning = {(r["asset"], r["meaning"]): r for r in ledger.values()}
     archived = read(repo / "results/paper/figure-values.csv")
     archived += read(repo / "results/posthoc/report-v16/bindings/figure-values.csv")

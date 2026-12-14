@@ -62,7 +62,7 @@ if __name__ == "__main__":
     from report_inputs import ROOT, csvread
     from report_book import Book
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--report",type=Path,default=ROOT/"report")
+    p.add_argument("--report",type=Path,default=ROOT/"exhibits")
     report=p.parse_args().report.resolve()
     numbers=csvread(report/"numbers.csv")
     check(SimpleNamespace(plots=csvread(report/"data/figure-data.csv"),numbers=[

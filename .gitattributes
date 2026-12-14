@@ -3,5 +3,5 @@ results/ruler_baselines/predictions/*.csv -text -whitespace
 # Native configuration snapshots are verified by byte-level SHA-256.
 provenance/native_configs/*.jsonl -text
 # Case sheets retain decoded model whitespace inside quoted CSV fields.
-report/data/case-?.csv -text -whitespace
-report/data/cases-verbatim.csv -text -whitespace
+exhibits/data/case-?.csv -text -whitespace
+exhibits/data/cases-verbatim.csv -text -whitespace

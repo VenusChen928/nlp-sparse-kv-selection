@@ -59,8 +59,8 @@ class Data:
     def __init__(self,repo,runs):
         self.repo=repo
         self.inputs=Inputs(runs)
-        self.data=repo/"report/data"
-        self.ledger={r["id"]:r for r in read(repo/"report/numbers.csv") if r["id"].startswith("M")}
+        self.data=repo/"exhibits/data"
+        self.ledger={r["id"]:r for r in read(repo/"exhibits/numbers.csv") if r["id"].startswith("M")}
         self.fig={(r["asset"],r["panel"],r["category"],r["series"]):r["id"] for r in read(self.data/"figure-data.csv")}
         self.bind={(r["asset"],int(r["row"]),r["column"]):r["id"] for r in read(self.data/"table-bindings.csv")}
         self.extra={}
@@ -240,7 +240,7 @@ def rq3(d):
         forms=[r for r in counts if r["row"]==arm]
         total=sum(int(r["value"]) for r in forms)
         split=CONF if arm=="Gold value (conf.)" else DEV
-        source=src if split==CONF else "report/data/figure-data.csv"
+        source=src if split==CONF else "exhibits/data/figure-data.csv"
         d.emit(fig,"error shares",arm,"wrong answers","n",total,source,n=total,split=split,unit="items")
         for r in forms:
             d.point(fig,"error shares",arm,r["series"],100*r["value"]/total,source,

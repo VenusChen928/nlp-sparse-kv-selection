@@ -14,7 +14,7 @@ MATCHED = "results/matched_development/mechanisms.json"
 COUNTS = "results/failure_analysis/counts.csv"
 DERIVED = "results/posthoc/report-v16/"
 HISTORICAL = "results/paper/figure-values.csv"
-F1 = "report/data/figure-data.csv"
+F1 = "exhibits/data/figure-data.csv"
 LENGTH = BASE+"scores_by_length.csv"
 TASK = BASE+"scores_by_task_length.csv"
 STREAM = "StreamingLLM postprefill"
@@ -36,7 +36,7 @@ def revision(repo, path):
 class Bindings:
     def __init__(self, repo):
         self.repo = repo
-        self.original = {r["id"]:r for r in csvread(repo/"report/numbers.csv")}
+        self.original = {r["id"]:r for r in csvread(repo/"exhibits/numbers.csv")}
         self.audit, self.new = [], []
         self.files = set()
 

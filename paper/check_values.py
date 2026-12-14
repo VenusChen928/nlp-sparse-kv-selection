@@ -13,7 +13,7 @@ def read(path):
 
 
 def check(repo,build):
-    ledger=read(repo/"report/numbers.csv")
+    ledger=read(repo/"exhibits/numbers.csv")
     values={r["id"]:float(r["value"]) for r in ledger}
     assert len(values)==len(ledger)
     expected, new = prepare(repo)

@@ -7,6 +7,7 @@ import csv
 import io
 from numbers import Real
 
+from layout import translate
 from report_inputs import ROOT, BASE, dumpcsv, csvread, digest
 
 
@@ -21,7 +22,7 @@ class Book:
         self.last_id = 0
         if inputs is not None:
             # The four-arm release is already used as a citation index in the writing packet.
-            baseline = subprocess.check_output(["git","-C",str(ROOT),"show","52b957a:report/numbers.csv"],text=True)
+            baseline = subprocess.check_output(["git","-C",str(ROOT),"show","52b957a:" + translate("exhibits/numbers.csv", reverse=True)],text=True)
             for row in csv.DictReader(io.StringIO(baseline)):
                 ident = tuple(row[k] for k in ("asset","meaning","n","dataset","protocol","unit"))
                 self.published_ids[ident].append(row["id"])
@@ -87,7 +88,8 @@ class Book:
                 if isinstance(val,Real):
                     cell_n,cell_split,cell_src=n,split,src
                     if asset=="T-primary":
-                        from report_inputs import DEV, CONF
+                        from layout import translate
+from report_inputs import DEV, CONF
                         development=col.startswith("D ")
                         cell_n,cell_split=(50,DEV) if development else (150,CONF)
                         cell_src=src.split("|")[0 if development else 1]
