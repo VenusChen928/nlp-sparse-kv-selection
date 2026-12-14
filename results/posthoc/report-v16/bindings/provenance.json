@@ -1,0 +1,95 @@
+{
+  "commit": "db739d8f24690c6e23e0667b1253c6474d3d3c9b",
+  "seed": null,
+  "outputs": {
+    "figure-values.csv": {
+      "sources": [
+        "report/data/figure-data.csv",
+        "results/paper/figure-values.csv",
+        "results/ruler_baselines/scores_by_task_length.csv"
+      ],
+      "sha256": "f744b8e20e81de57b01b7e4fcfda466d01171bc5a4092b57e0ab67db8b030a6c",
+      "seed": null
+    },
+    "figure-sources.csv": {
+      "sources": [
+        "report/data/figure-data.csv",
+        "results/paper/figure-values.csv",
+        "results/ruler_baselines/scores_by_task_length.csv",
+        "results/ruler_baselines/scores_by_length.csv"
+      ],
+      "sha256": "bde7ff267a3f74eeb6bea4f9b7e2172b5661a1aa6cf3b0c84a7c396bc3467723",
+      "seed": null
+    },
+    "observations.csv": {
+      "sources": [
+        "report/data/figure-data.csv",
+        "results/failure_analysis/counts.csv",
+        "results/matched_development/mechanisms.json",
+        "results/paper/figure-values.csv",
+        "results/posthoc/report-v16/baseline-inventory.json",
+        "results/posthoc/report-v16/confirmation-budget.csv",
+        "results/posthoc/report-v16/paired.csv",
+        "results/ruler_baselines/scores_by_length.csv",
+        "results/ruler_baselines/scores_by_task_length.csv"
+      ],
+      "sha256": "f68a6d1d6a43b0ef4994ff0d60a308b79290eeb985accbadd6d37ac341946323",
+      "seed": null
+    },
+    "numbers.csv": {
+      "sources": [
+        "report/data/figure-data.csv",
+        "results/failure_analysis/counts.csv",
+        "results/matched_development/mechanisms.json",
+        "results/paper/figure-values.csv",
+        "results/posthoc/report-v16/baseline-inventory.json",
+        "results/posthoc/report-v16/confirmation-budget.csv",
+        "results/posthoc/report-v16/paired.csv",
+        "results/ruler_baselines/scores_by_length.csv",
+        "results/ruler_baselines/scores_by_task_length.csv"
+      ],
+      "sha256": "f8c9fe3900201b8497bf4daf8858d07464e455b619580e324f3b72b12b216fae",
+      "seed": null
+    }
+  },
+  "source_files": {
+    "report/data/figure-data.csv": {
+      "sha256": "ac708527261adef912845f74fc226b31889ef7799351e70845a3af7c95f7dad3",
+      "commit": "fec23a79e645239148910e84c966f99273e2b79a"
+    },
+    "results/failure_analysis/counts.csv": {
+      "sha256": "89479a1b4fc471d392bc0bae8bfdb157b5f9239ee6b40e20631a305865a79597",
+      "commit": "650760265178aab4b4ecd80d94469aa7d8a1606f"
+    },
+    "results/matched_development/mechanisms.json": {
+      "sha256": "a4aceb0215375323591a0aa5b7d661356ecd0b9875dce7dabf6e949bba257f57",
+      "commit": "5e534b5839f9d12d88d13cdaa1c4ed075ca6f83f"
+    },
+    "results/paper/figure-values.csv": {
+      "sha256": "35d9703435aad66c64df1abdad64594e3f2e48430aadb6b4301c82fda614133a",
+      "commit": "c37078423c95c7c66333bfab4af64257d1015d8a"
+    },
+    "results/posthoc/report-v16/baseline-inventory.json": {
+      "sha256": "a2431af990342b93fc1beb06fca4dc6db1fae1bcfa86ed98ed78b710930e8307",
+      "commit": "db739d8f24690c6e23e0667b1253c6474d3d3c9b"
+    },
+    "results/posthoc/report-v16/confirmation-budget.csv": {
+      "sha256": "6e0f697b60f5167905665978d183e4bd0a1094f8abd942497a1ee13fb3e24e79",
+      "commit": "db739d8f24690c6e23e0667b1253c6474d3d3c9b"
+    },
+    "results/posthoc/report-v16/paired.csv": {
+      "sha256": "da1c086a5d3bbff20c4d4eb512040add0cb4ed38edcd270514ea6eeeea7300fc",
+      "commit": "db739d8f24690c6e23e0667b1253c6474d3d3c9b"
+    },
+    "results/ruler_baselines/scores_by_length.csv": {
+      "sha256": "d492939b9ff6c8fc8ae5319b5c9a78bd3d357b9478140d851890f0b0f7bb1fb8",
+      "commit": "609465545248356e115c17149e62c5927336b2c1"
+    },
+    "results/ruler_baselines/scores_by_task_length.csv": {
+      "sha256": "c9b6a351e6f15823254e03907df7e2a7aba0aae75f85c1c25a4c844f57b31ef3",
+      "commit": "609465545248356e115c17149e62c5927336b2c1"
+    }
+  },
+  "rows": "CSV lines count the header as line 1. JSON arrays use zero-based indices.",
+  "paired_analysis": "../provenance.json"
+}

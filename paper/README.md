@@ -9,6 +9,8 @@ Run `make -C paper check` to build the manuscript preview and the eight-page fig
 
 ## Reproducing the values
 
+Figure 1 uses six baseline configurations, including Quest-8 and Quest-16. The report-v16 supplement supplies the cells missing from the archived paper registry using their existing F1 ledger IDs. The source map identifies the score CSV and line for all 36 macro-averages and 78 heatmap cells. [Figure 1 source map](../results/posthoc/report-v16/bindings/figure-sources.csv)
+
 `prepare_values.py --repo <checkout> --out <directory>` builds the print registry from the archived `results/paper/figure-values.csv`, its ledger and additional source cells in the native scores, development mechanisms, development arms and emission events. The Makefile writes this derived registry under ignored `artifacts/paper/panel-registry/`. The nine supplemental IDs, inputs, units, denominators and source revisions are in `panel-numbers.csv` and `report/numbers.csv`. Adding `--runs <retained run root>` to the preparation command rebuilds the historical registry from scored predictions and retained replay runs.
 
 `check_values.py` regenerates the source mapping and compares the IDs and unrounded values of every panel to the ledger. `check_pdfs.py` checks the full PDF pages, embedded Liberation Sans font and actual TeX inclusion dimensions. Scores use the existing Wilson or item-bootstrap intervals. Registered differences use the archived paired item bootstrap. Native macro-averages have no interval. Heatmap cells and observed error counts and shares are descriptive. The visibility plots use existing item intervals where available. Appendix B contains all 468 native scores and the 36 macro-averages.

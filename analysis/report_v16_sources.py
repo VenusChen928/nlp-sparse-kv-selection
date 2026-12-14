@@ -1,11 +1,9 @@
 """Summarize retained 128K replay outcomes and inventory the original baseline logs."""
 import argparse
-import csv
 import hashlib
 import json
 import re
 import subprocess
-from collections import Counter
 from pathlib import Path
 
 import numpy as np

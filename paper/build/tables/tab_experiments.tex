@@ -1,13 +1,13 @@
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.65in}>{\raggedright\arraybackslash}p{0.89in}>{\raggedright\arraybackslash}p{0.47in}>{\raggedright\arraybackslash}p{0.79in}>{\raggedright\arraybackslash}p{0.61in}>{\raggedright\arraybackslash}p{0.67in}>{\raggedright\arraybackslash}p{0.58in}>{\raggedright\arraybackslash}p{0.43in}@{}}
 \toprule
-Element & Comparison & Host & Conditions & Tasks & Split & Status & Exhibit \\
-\midrule
+Design choice & Comparison & Host & Conditions & Tasks & Split & Status & Exhibit \\
+\midrule \multicolumn{8}{@{}l}{\textit{The selection process}} \\
 Scoring signal & \QuestionComparison & SnapKV & true / blind question & multikey-2 & development set ($n = 50$); confirmation set ($n = 150$) & registered test & Fig.~\ref{fig:rq1} \\
 Scoring signal & \QuestionComparison & SnapKV & true / mismatched question & multikey-2 & development set ($n = 50$); confirmation set ($n = 150$) & registered test & Fig.~\ref{fig:rq1} \\
 Scoring signal & \QuestionComparison & SnapKV & true / blind question & CWE, QA-1 & development set ($n = 50$) & exploratory & Sec.~\ref{sec:signal} \\
-Timing & \RefreshComparison & Quest & per-step / frozen selection & multivalue & development set ($n = 50$); confirmation set ($n = 150$) & registered test & Fig.~\ref{fig:rq2-timing} \\
-Timing & \RefreshComparison & Quest & per-step / frozen selection & QA-1 & development set ($n = 50$) & exploratory & Fig.~\ref{fig:rq2-timing} \\
-Timing & \RefreshComparison & Quest, SnapKV & per-step / frozen selection / SnapKV & single-3, multikey-2, multikey-3, multivalue & development set ($n = 50$) & exploratory & Fig.~\ref{fig:rq2-timing} \\
+Selection timing & \RefreshComparison & Quest & per-step / frozen selection & multivalue & development set ($n = 50$); confirmation set ($n = 150$) & registered test & Fig.~\ref{fig:rq2-timing} \\
+Selection timing & \RefreshComparison & Quest & per-step / frozen selection & QA-1 & development set ($n = 50$) & exploratory & Fig.~\ref{fig:rq2-timing} \\
+Selection timing & \RefreshComparison & Quest, SnapKV & per-step / frozen selection / SnapKV & single-3, multikey-2, multikey-3, multivalue & development set ($n = 50$) & exploratory & Fig.~\ref{fig:rq2-timing} \\
 Control & \DenseEarlyControl & SnapKV & SnapKV with / without dense layers 0--1 & single-3, multikey-2 & development set ($n = 50$) & exploratory & Fig.~\ref{fig:rq2-timing} \\
 \bottomrule
 \end{tabular}

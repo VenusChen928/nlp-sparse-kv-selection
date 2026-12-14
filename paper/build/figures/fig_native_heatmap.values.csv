@@ -1,66 +1,79 @@
 figure,row,series,role,value,id
-native_heatmap,single-1,FullKV,value,100.0,M02028
-native_heatmap,single-2,FullKV,value,100.0,M02034
-native_heatmap,single-3,FullKV,value,100.0,M02040
-native_heatmap,multikey-1,FullKV,value,98.0,M02046
-native_heatmap,multikey-2,FullKV,value,96.0,M02052
-native_heatmap,multikey-3,FullKV,value,100.0,M02058
-native_heatmap,multivalue,FullKV,value,100.0,M02064
-native_heatmap,multiquery,FullKV,value,98.0,M02070
-native_heatmap,VT,FullKV,value,93.2,M02076
-native_heatmap,CWE,FullKV,value,31.0,M02082
-native_heatmap,FWE,FullKV,value,83.33,M02088
-native_heatmap,QA-1,FullKV,value,52.0,M02094
-native_heatmap,QA-2,FullKV,value,46.0,M02100
-native_heatmap,single-1,Random KV Drop,value,0.0,M02106
-native_heatmap,single-2,Random KV Drop,value,0.0,M02112
-native_heatmap,single-3,Random KV Drop,value,4.0,M02118
-native_heatmap,multikey-1,Random KV Drop,value,0.0,M02124
-native_heatmap,multikey-2,Random KV Drop,value,0.0,M02130
-native_heatmap,multikey-3,Random KV Drop,value,2.0,M02136
-native_heatmap,multivalue,Random KV Drop,value,1.5,M02142
-native_heatmap,multiquery,Random KV Drop,value,1.0,M02148
-native_heatmap,VT,Random KV Drop,value,2.0,M02154
-native_heatmap,CWE,Random KV Drop,value,5.4,M02160
-native_heatmap,FWE,Random KV Drop,value,74.67,M02166
-native_heatmap,QA-1,Random KV Drop,value,26.0,M02172
-native_heatmap,QA-2,Random KV Drop,value,20.0,M02178
-native_heatmap,single-1,StreamingLLM postprefill,value,2.0,M02184
-native_heatmap,single-2,StreamingLLM postprefill,value,4.0,M02190
-native_heatmap,single-3,StreamingLLM postprefill,value,0.0,M02196
-native_heatmap,multikey-1,StreamingLLM postprefill,value,2.0,M02202
-native_heatmap,multikey-2,StreamingLLM postprefill,value,0.0,M02208
-native_heatmap,multikey-3,StreamingLLM postprefill,value,0.0,M02214
-native_heatmap,multivalue,StreamingLLM postprefill,value,1.5,M02220
-native_heatmap,multiquery,StreamingLLM postprefill,value,2.5,M02226
-native_heatmap,VT,StreamingLLM postprefill,value,2.4,M02232
-native_heatmap,CWE,StreamingLLM postprefill,value,4.6,M02238
-native_heatmap,FWE,StreamingLLM postprefill,value,76.0,M02244
-native_heatmap,QA-1,StreamingLLM postprefill,value,22.0,M02250
-native_heatmap,QA-2,StreamingLLM postprefill,value,30.0,M02256
-native_heatmap,single-1,SnapKV,value,100.0,M02262
-native_heatmap,single-2,SnapKV,value,98.0,M02268
-native_heatmap,single-3,SnapKV,value,4.0,M02274
-native_heatmap,multikey-1,SnapKV,value,98.0,M02280
-native_heatmap,multikey-2,SnapKV,value,30.0,M02286
-native_heatmap,multikey-3,SnapKV,value,4.0,M02292
-native_heatmap,multivalue,SnapKV,value,77.0,M02298
-native_heatmap,multiquery,SnapKV,value,96.0,M02304
-native_heatmap,VT,SnapKV,value,95.2,M02310
-native_heatmap,CWE,SnapKV,value,10.4,M02316
-native_heatmap,FWE,SnapKV,value,62.67,M02322
-native_heatmap,QA-1,SnapKV,value,48.0,M02328
-native_heatmap,QA-2,SnapKV,value,48.0,M02334
-native_heatmap,single-1,Quest p16,value,100.0,M02418
-native_heatmap,single-2,Quest p16,value,100.0,M02424
-native_heatmap,single-3,Quest p16,value,100.0,M02430
-native_heatmap,multikey-1,Quest p16,value,98.0,M02436
-native_heatmap,multikey-2,Quest p16,value,92.0,M02442
-native_heatmap,multikey-3,Quest p16,value,8.0,M02448
-native_heatmap,multivalue,Quest p16,value,97.0,M02454
-native_heatmap,multiquery,Quest p16,value,96.5,M02460
-native_heatmap,VT,Quest p16,value,93.2,M02466
-native_heatmap,CWE,Quest p16,value,21.0,M02472
-native_heatmap,FWE,Quest p16,value,78.67,M02478
-native_heatmap,QA-1,Quest p16,value,52.0,M02484
-native_heatmap,QA-2,Quest p16,value,40.0,M02490
+native_heatmap,single-1,FullKV,value,100.0,M00037
+native_heatmap,single-2,FullKV,value,100.0,M00038
+native_heatmap,single-3,FullKV,value,100.0,M00039
+native_heatmap,multikey-1,FullKV,value,98.0,M00040
+native_heatmap,multikey-2,FullKV,value,96.0,M00041
+native_heatmap,multikey-3,FullKV,value,100.0,M00042
+native_heatmap,multivalue,FullKV,value,100.0,M00043
+native_heatmap,multiquery,FullKV,value,98.0,M00044
+native_heatmap,VT,FullKV,value,93.2,M00045
+native_heatmap,CWE,FullKV,value,31.0,M00046
+native_heatmap,FWE,FullKV,value,83.33,M00047
+native_heatmap,QA-1,FullKV,value,52.0,M00048
+native_heatmap,QA-2,FullKV,value,46.0,M00049
+native_heatmap,single-1,Random KV Drop,value,0.0,M00050
+native_heatmap,single-2,Random KV Drop,value,0.0,M00051
+native_heatmap,single-3,Random KV Drop,value,4.0,M00052
+native_heatmap,multikey-1,Random KV Drop,value,0.0,M00053
+native_heatmap,multikey-2,Random KV Drop,value,0.0,M00054
+native_heatmap,multikey-3,Random KV Drop,value,2.0,M00055
+native_heatmap,multivalue,Random KV Drop,value,1.5,M00056
+native_heatmap,multiquery,Random KV Drop,value,1.0,M00057
+native_heatmap,VT,Random KV Drop,value,2.0,M00058
+native_heatmap,CWE,Random KV Drop,value,5.4,M00059
+native_heatmap,FWE,Random KV Drop,value,74.67,M00060
+native_heatmap,QA-1,Random KV Drop,value,26.0,M00061
+native_heatmap,QA-2,Random KV Drop,value,20.0,M00062
+native_heatmap,single-1,StreamingLLM postprefill,value,2.0,M00063
+native_heatmap,single-2,StreamingLLM postprefill,value,4.0,M00064
+native_heatmap,single-3,StreamingLLM postprefill,value,0.0,M00065
+native_heatmap,multikey-1,StreamingLLM postprefill,value,2.0,M00066
+native_heatmap,multikey-2,StreamingLLM postprefill,value,0.0,M00067
+native_heatmap,multikey-3,StreamingLLM postprefill,value,0.0,M00068
+native_heatmap,multivalue,StreamingLLM postprefill,value,1.5,M00069
+native_heatmap,multiquery,StreamingLLM postprefill,value,2.5,M00070
+native_heatmap,VT,StreamingLLM postprefill,value,2.4,M00071
+native_heatmap,CWE,StreamingLLM postprefill,value,4.6,M00072
+native_heatmap,FWE,StreamingLLM postprefill,value,76.0,M00073
+native_heatmap,QA-1,StreamingLLM postprefill,value,22.0,M00074
+native_heatmap,QA-2,StreamingLLM postprefill,value,30.0,M00075
+native_heatmap,single-1,SnapKV,value,100.0,M00076
+native_heatmap,single-2,SnapKV,value,98.0,M00077
+native_heatmap,single-3,SnapKV,value,4.0,M00078
+native_heatmap,multikey-1,SnapKV,value,98.0,M00079
+native_heatmap,multikey-2,SnapKV,value,30.0,M00080
+native_heatmap,multikey-3,SnapKV,value,4.0,M00081
+native_heatmap,multivalue,SnapKV,value,77.0,M00082
+native_heatmap,multiquery,SnapKV,value,96.0,M00083
+native_heatmap,VT,SnapKV,value,95.2,M00084
+native_heatmap,CWE,SnapKV,value,10.4,M00085
+native_heatmap,FWE,SnapKV,value,62.67,M00086
+native_heatmap,QA-1,SnapKV,value,48.0,M00087
+native_heatmap,QA-2,SnapKV,value,48.0,M00088
+native_heatmap,single-1,Quest p8,value,100.0,M00089
+native_heatmap,single-2,Quest p8,value,100.0,M00090
+native_heatmap,single-3,Quest p8,value,100.0,M00091
+native_heatmap,multikey-1,Quest p8,value,98.0,M00092
+native_heatmap,multikey-2,Quest p8,value,94.0,M00093
+native_heatmap,multikey-3,Quest p8,value,48.0,M00094
+native_heatmap,multivalue,Quest p8,value,100.0,M00095
+native_heatmap,multiquery,Quest p8,value,98.5,M00096
+native_heatmap,VT,Quest p8,value,94.0,M00097
+native_heatmap,CWE,Quest p8,value,32.8,M00098
+native_heatmap,FWE,Quest p8,value,74.0,M00099
+native_heatmap,QA-1,Quest p8,value,50.0,M00100
+native_heatmap,QA-2,Quest p8,value,50.0,M00101
+native_heatmap,single-1,Quest p16,value,100.0,M00102
+native_heatmap,single-2,Quest p16,value,100.0,M00103
+native_heatmap,single-3,Quest p16,value,100.0,M00104
+native_heatmap,multikey-1,Quest p16,value,98.0,M00105
+native_heatmap,multikey-2,Quest p16,value,92.0,M00106
+native_heatmap,multikey-3,Quest p16,value,8.0,M00107
+native_heatmap,multivalue,Quest p16,value,97.0,M00108
+native_heatmap,multiquery,Quest p16,value,96.5,M00109
+native_heatmap,VT,Quest p16,value,93.2,M00110
+native_heatmap,CWE,Quest p16,value,21.0,M00111
+native_heatmap,FWE,Quest p16,value,78.67,M00112
+native_heatmap,QA-1,Quest p16,value,52.0,M00113
+native_heatmap,QA-2,Quest p16,value,40.0,M00114

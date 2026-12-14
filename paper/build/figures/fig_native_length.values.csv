@@ -23,6 +23,12 @@ native_length,16K,SnapKV,value,83.0977,M00021
 native_length,32K,SnapKV,value,77.2923,M00022
 native_length,64K,SnapKV,value,68.9254,M00023
 native_length,128K,SnapKV,value,59.3285,M00024
+native_length,4K,Quest p8,value,92.8177,M00025
+native_length,8K,Quest p8,value,92.1254,M00026
+native_length,16K,Quest p8,value,92.8254,M00027
+native_length,32K,Quest p8,value,90.2485,M00028
+native_length,64K,Quest p8,value,89.3331,M00029
+native_length,128K,Quest p8,value,79.9462,M00030
 native_length,4K,Quest p16,value,92.7823,M00031
 native_length,8K,Quest p16,value,91.9562,M00032
 native_length,16K,Quest p16,value,92.5923,M00033

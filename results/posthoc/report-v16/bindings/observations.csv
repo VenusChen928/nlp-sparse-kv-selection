@@ -1,0 +1,91 @@
+part,meaning,value,n,split,protocol,source_file,source_row,ledger_id,expected,check
+3,"FullKV, 4K macro-average",92.9208,650,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_length.csv,"line 2, macro_mean_ruler_score",M00001,92.9208,matches
+3,"FullKV, 128K macro-average",84.4254,650,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_length.csv,"line 7, macro_mean_ruler_score",M00006,84.4254,matches
+3,"Random KV Drop, 4K macro-average",60.6308,650,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_length.csv,"line 8, macro_mean_ruler_score",M00007,,—
+3,"Random KV Drop, 128K macro-average",10.5054,650,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_length.csv,"line 13, macro_mean_ruler_score",M00012,,—
+3,"StreamingLLM, 4K macro-average",64.8208,650,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_length.csv,"line 14, macro_mean_ruler_score",M00013,,—
+3,"StreamingLLM, 128K macro-average",11.3077,650,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_length.csv,"line 19, macro_mean_ruler_score",M00018,,—
+3,"SnapKV, 4K macro-average",92.6462,650,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_length.csv,"line 20, macro_mean_ruler_score",M00019,92.6462,matches
+3,"SnapKV, 128K macro-average",59.3285,650,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_length.csv,"line 25, macro_mean_ruler_score",M00024,59.3285,matches
+3,"Quest-8, 4K macro-average",92.8177,650,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_length.csv,"line 26, macro_mean_ruler_score",M00025,92.8177,matches
+3,"Quest-8, 128K macro-average",79.9462,650,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_length.csv,"line 31, macro_mean_ruler_score",M00030,79.9462,matches
+3,"Quest-16, 4K macro-average",92.7823,650,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_length.csv,"line 32, macro_mean_ruler_score",M00031,92.7823,matches
+3,"Quest-16, 128K macro-average",75.1054,650,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_length.csv,"line 37, macro_mean_ruler_score",M00036,75.1054,matches
+3,Maximum StreamingLLM minus Random KV Drop,4.1900,6,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_length.csv,"lines 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, macro_mean_ruler_score, paired by context_length",V16-max-stream-minus-random,4.2,DIFFERS
+3,Context length at maximum difference,4096,6,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_length.csv,"lines 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, macro_mean_ruler_score, paired by context_length",V16-max-stream-minus-random-length,,—
+3,"FullKV, single-3, 128K",100.0,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 19, ruler_score",M00039,100,matches
+3,"FullKV, multikey-2, 128K",96.0,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 31, ruler_score",M00041,96,matches
+3,"FullKV, multikey-3, 128K",100.0,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 37, ruler_score",M00042,100,matches
+3,"FullKV, multivalue, 128K",100.0,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 43, ruler_score",M00043,100,matches
+3,"FullKV, fwe, 128K",83.33,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 67, ruler_score",M00047,,—
+3,"Random KV Drop, fwe, 128K",74.67,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 145, ruler_score",M00060,,—
+3,"StreamingLLM, fwe, 128K",76.0,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 223, ruler_score",M00073,,—
+3,"SnapKV, single-3, 128K",4.0,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 253, ruler_score",M00078,4,matches
+3,"SnapKV, multikey-2, 128K",30.0,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 265, ruler_score",M00080,30,matches
+3,"SnapKV, multikey-3, 128K",4.0,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 271, ruler_score",M00081,4,matches
+3,"SnapKV, multivalue, 128K",77.0,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 277, ruler_score",M00082,77,matches
+3,"SnapKV, fwe, 128K",62.67,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 301, ruler_score",M00086,,—
+3,"Quest-8, single-3, 128K",100.0,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 331, ruler_score",M00091,100,matches
+3,"Quest-8, multikey-2, 128K",94.0,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 343, ruler_score",M00093,94,matches
+3,"Quest-8, multikey-3, 128K",48.0,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 349, ruler_score",M00094,48,matches
+3,"Quest-8, multivalue, 128K",100.0,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 355, ruler_score",M00095,100,matches
+3,"Quest-16, single-3, 128K",100.0,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 409, ruler_score",M00104,100,matches
+3,"Quest-16, multikey-2, 128K",92.0,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 421, ruler_score",M00106,92,matches
+3,"Quest-16, multikey-3, 128K",8.0,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 427, ruler_score",M00107,8,matches
+3,"Quest-16, multivalue, 128K",97.0,50,RULER_50 development,baseline protocol,results/ruler_baselines/scores_by_task_length.csv,"line 433, ruler_score",M00108,97,matches
+3,"Random KV Drop, niah_multikey_2, errors",50,50,RULER_50 development,baseline protocol,results/failure_analysis/counts.csv,"line 3, errors",N-random-errors,50,matches
+3,"Random KV Drop, niah_multikey_2, distractor_key_value",47,50,RULER_50 development,baseline protocol,results/failure_analysis/counts.csv,"line 3, distractor_key_value",N-random-distractor_key_value,47,matches
+3,"StreamingLLM, niah_multikey_2, errors",50,50,RULER_50 development,baseline protocol,results/failure_analysis/counts.csv,"line 4, errors",N-streaming-errors,50,matches
+3,"StreamingLLM, niah_multikey_2, distractor_key_value",46,50,RULER_50 development,baseline protocol,results/failure_analysis/counts.csv,"line 4, distractor_key_value",N-streaming-distractor_key_value,46,matches
+3,"SnapKV, niah_multikey_2, errors",35,50,RULER_50 development,baseline protocol,results/failure_analysis/counts.csv,"line 5, errors",N-snapkv-mk2-errors,35,matches
+3,"SnapKV, niah_multikey_2, distractor_key_value",0,50,RULER_50 development,baseline protocol,results/failure_analysis/counts.csv,"line 5, distractor_key_value",N-snapkv-mk2-distractor_key_value,0,matches
+3,"SnapKV, niah_multikey_2, value_absent_from_context",29,50,RULER_50 development,baseline protocol,results/failure_analysis/counts.csv,"line 5, value_absent_from_context",N-snapkv-mk2-value_absent,29,matches
+3,"SnapKV, niah_multikey_3, errors",48,50,RULER_50 development,baseline protocol,results/failure_analysis/counts.csv,"line 11, errors",N-snapkv-mk3-errors,,—
+3,"SnapKV, niah_multikey_3, value_absent_from_context",48,50,RULER_50 development,baseline protocol,results/failure_analysis/counts.csv,"line 11, value_absent_from_context",N-snapkv-mk3-value_absent,48,matches
+3,"Quest-8, niah_multikey_3, errors",26,50,RULER_50 development,baseline protocol,results/failure_analysis/counts.csv,"line 12, errors",N-questp8-mk3-errors,,—
+3,"Quest-8, niah_multikey_3, value_absent_from_context",26,50,RULER_50 development,baseline protocol,results/failure_analysis/counts.csv,"line 12, value_absent_from_context",N-questp8-mk3-value_absent,26,matches
+3,"Quest-16, niah_multikey_3, errors",46,50,RULER_50 development,baseline protocol,results/failure_analysis/counts.csv,"line 13, errors",N-questp16-mk3-errors,,—
+3,"Quest-16, niah_multikey_3, value_absent_from_context",46,50,RULER_50 development,baseline protocol,results/failure_analysis/counts.csv,"line 13, value_absent_from_context",N-questp16-mk3-value_absent,46,matches
+3,"multikey-3, quest8, min_prompt",1905,50,RULER_50 development,matched replay,results/matched_development/mechanisms.json,cost_and_budget[8].sparse_prompt_range[0],V16-dev-quest8-min_prompt,1905,matches
+3,"multikey-3, quest8, max_prompt",1920,50,RULER_50 development,matched replay,results/matched_development/mechanisms.json,cost_and_budget[8].sparse_prompt_range[1],V16-dev-quest8-max_prompt,1920,matches
+3,"multikey-3, quest8, max_underfill",15,50,RULER_50 development,matched replay,results/matched_development/mechanisms.json,cost_and_budget[8].max_underfill,V16-dev-quest8-max_underfill,15,matches
+3,"multikey-3, quest16, min_prompt",1905,50,RULER_50 development,matched replay,results/matched_development/mechanisms.json,cost_and_budget[21].sparse_prompt_range[0],V16-dev-quest16-min_prompt,1905,matches
+3,"multikey-3, quest16, max_prompt",1920,50,RULER_50 development,matched replay,results/matched_development/mechanisms.json,cost_and_budget[21].sparse_prompt_range[1],V16-dev-quest16-max_prompt,1920,matches
+3,"multikey-3, quest16, max_underfill",15,50,RULER_50 development,matched replay,results/matched_development/mechanisms.json,cost_and_budget[21].max_underfill,V16-dev-quest16-max_underfill,15,matches
+3,"multikey-3, quest8, min_prompt",1905,150,fixed150 confirmation,matched replay,results/posthoc/report-v16/confirmation-budget.csv,"line 2, min_prompt",V16-conf-quest8-min_prompt,,—
+3,"multikey-3, quest8, max_prompt",1920,150,fixed150 confirmation,matched replay,results/posthoc/report-v16/confirmation-budget.csv,"line 2, max_prompt",V16-conf-quest8-max_prompt,,—
+3,"multikey-3, quest8, max_underfill",15,150,fixed150 confirmation,matched replay,results/posthoc/report-v16/confirmation-budget.csv,"line 2, max_underfill",V16-conf-quest8-max_underfill,,—
+3,"multikey-3, quest16, min_prompt",1905,150,fixed150 confirmation,matched replay,results/posthoc/report-v16/confirmation-budget.csv,"line 3, min_prompt",V16-conf-quest16-min_prompt,,—
+3,"multikey-3, quest16, max_prompt",1920,150,fixed150 confirmation,matched replay,results/posthoc/report-v16/confirmation-budget.csv,"line 3, max_prompt",V16-conf-quest16-max_prompt,,—
+3,"multikey-3, quest16, max_underfill",15,150,fixed150 confirmation,matched replay,results/posthoc/report-v16/confirmation-budget.csv,"line 3, max_underfill",V16-conf-quest16-max_underfill,,—
+4a,"qa_1, snap_g_random minus all_visible, n",50,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 2, n",V16-snap_g_random-n,,—
+4a,"qa_1, snap_g_random minus all_visible, left_mean",72.0,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 2, left_mean",V16-snap_g_random-left_mean,,—
+4a,"qa_1, snap_g_random minus all_visible, right_mean",50.0,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 2, right_mean",V16-snap_g_random-right_mean,,—
+4a,"qa_1, snap_g_random minus all_visible, wins",11,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 2, wins",V16-snap_g_random-wins,,—
+4a,"qa_1, snap_g_random minus all_visible, losses",0,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 2, losses",V16-snap_g_random-losses,,—
+4a,"qa_1, snap_g_random minus all_visible, ties",39,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 2, ties",V16-snap_g_random-ties,,—
+4a,"qa_1, snap_g_random minus all_visible, delta_points",22.0,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 2, delta_points",V16-snap_g_random-delta_points,,—
+4a,"qa_1, snap_g_random minus all_visible, ci95_low",12.0,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 2, ci95_low",V16-snap_g_random-ci95_low,,—
+4a,"qa_1, snap_g_random minus all_visible, ci95_high",34.0,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 2, ci95_high",V16-snap_g_random-ci95_high,,—
+4a,"qa_1, snap_g_random minus all_visible, raw_p",0.0009765625,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 2, raw_p",V16-snap_g_random-raw_p,,—
+4a,"qa_1, snap_g_only minus all_visible, n",50,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 3, n",V16-snap_g_only-n,,—
+4a,"qa_1, snap_g_only minus all_visible, left_mean",72.0,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 3, left_mean",V16-snap_g_only-left_mean,,—
+4a,"qa_1, snap_g_only minus all_visible, right_mean",50.0,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 3, right_mean",V16-snap_g_only-right_mean,,—
+4a,"qa_1, snap_g_only minus all_visible, wins",11,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 3, wins",V16-snap_g_only-wins,,—
+4a,"qa_1, snap_g_only minus all_visible, losses",0,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 3, losses",V16-snap_g_only-losses,,—
+4a,"qa_1, snap_g_only minus all_visible, ties",39,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 3, ties",V16-snap_g_only-ties,,—
+4a,"qa_1, snap_g_only minus all_visible, delta_points",22.0,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 3, delta_points",V16-snap_g_only-delta_points,,—
+4a,"qa_1, snap_g_only minus all_visible, ci95_low",10.0,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 3, ci95_low",V16-snap_g_only-ci95_low,,—
+4a,"qa_1, snap_g_only minus all_visible, ci95_high",34.0,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 3, ci95_high",V16-snap_g_only-ci95_high,,—
+4a,"qa_1, snap_g_only minus all_visible, raw_p",0.0009765625,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 3, raw_p",V16-snap_g_only-raw_p,,—
+4b,"niah_multivalue, quest_frozen minus snap_correct, n",50,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 4, n",V16-quest_frozen-n,,—
+4b,"niah_multivalue, quest_frozen minus snap_correct, left_mean",37.0,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 4, left_mean",V16-quest_frozen-left_mean,37,matches
+4b,"niah_multivalue, quest_frozen minus snap_correct, right_mean",77.5,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 4, right_mean",V16-quest_frozen-right_mean,77.5,matches
+4b,"niah_multivalue, quest_frozen minus snap_correct, wins",3,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 4, wins",V16-quest_frozen-wins,,—
+4b,"niah_multivalue, quest_frozen minus snap_correct, losses",38,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 4, losses",V16-quest_frozen-losses,,—
+4b,"niah_multivalue, quest_frozen minus snap_correct, ties",9,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 4, ties",V16-quest_frozen-ties,,—
+4b,"niah_multivalue, quest_frozen minus snap_correct, delta_points",-40.5,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 4, delta_points",V16-quest_frozen-delta_points,,—
+4b,"niah_multivalue, quest_frozen minus snap_correct, ci95_low",-50.0,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 4, ci95_low",V16-quest_frozen-ci95_low,,—
+4b,"niah_multivalue, quest_frozen minus snap_correct, ci95_high",-30.5,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 4, ci95_high",V16-quest_frozen-ci95_high,,—
+4b,"niah_multivalue, quest_frozen minus snap_correct, raw_p",9.999000099990002e-05,50,RULER_50 development,matched replay,results/posthoc/report-v16/paired.csv,"line 4, raw_p",V16-quest_frozen-raw_p,,—
+4c,Baseline runs with retained per-head or per-step evidence visibility,0,6,RULER_50 development,baseline protocol,results/posthoc/report-v16/baseline-inventory.json,[0..5].evidence_visibility_fields and other_sidecars,V16-baseline-visibility-runs,,—

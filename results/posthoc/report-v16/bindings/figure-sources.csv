@@ -1,0 +1,115 @@
+panel,category,method,value,id,source_file,source_row
+native_length,4K,FullKV,92.9208,M00001,results/ruler_baselines/scores_by_length.csv,2
+native_length,8K,FullKV,92.49,M00002,results/ruler_baselines/scores_by_length.csv,3
+native_length,16K,FullKV,93.0308,M00003,results/ruler_baselines/scores_by_length.csv,4
+native_length,32K,FullKV,91.3715,M00004,results/ruler_baselines/scores_by_length.csv,5
+native_length,64K,FullKV,90.3231,M00005,results/ruler_baselines/scores_by_length.csv,6
+native_length,128K,FullKV,84.4254,M00006,results/ruler_baselines/scores_by_length.csv,7
+native_length,4K,Random KV Drop,60.6308,M00007,results/ruler_baselines/scores_by_length.csv,8
+native_length,8K,Random KV Drop,37.4177,M00008,results/ruler_baselines/scores_by_length.csv,9
+native_length,16K,Random KV Drop,26.7485,M00009,results/ruler_baselines/scores_by_length.csv,10
+native_length,32K,Random KV Drop,17.2438,M00010,results/ruler_baselines/scores_by_length.csv,11
+native_length,64K,Random KV Drop,15.39,M00011,results/ruler_baselines/scores_by_length.csv,12
+native_length,128K,Random KV Drop,10.5054,M00012,results/ruler_baselines/scores_by_length.csv,13
+native_length,4K,StreamingLLM postprefill,64.8208,M00013,results/ruler_baselines/scores_by_length.csv,14
+native_length,8K,StreamingLLM postprefill,39.2792,M00014,results/ruler_baselines/scores_by_length.csv,15
+native_length,16K,StreamingLLM postprefill,27.2869,M00015,results/ruler_baselines/scores_by_length.csv,16
+native_length,32K,StreamingLLM postprefill,21.1,M00016,results/ruler_baselines/scores_by_length.csv,17
+native_length,64K,StreamingLLM postprefill,15.6977,M00017,results/ruler_baselines/scores_by_length.csv,18
+native_length,128K,StreamingLLM postprefill,11.3077,M00018,results/ruler_baselines/scores_by_length.csv,19
+native_length,4K,SnapKV,92.6462,M00019,results/ruler_baselines/scores_by_length.csv,20
+native_length,8K,SnapKV,87.9792,M00020,results/ruler_baselines/scores_by_length.csv,21
+native_length,16K,SnapKV,83.0977,M00021,results/ruler_baselines/scores_by_length.csv,22
+native_length,32K,SnapKV,77.2923,M00022,results/ruler_baselines/scores_by_length.csv,23
+native_length,64K,SnapKV,68.9254,M00023,results/ruler_baselines/scores_by_length.csv,24
+native_length,128K,SnapKV,59.3285,M00024,results/ruler_baselines/scores_by_length.csv,25
+native_length,4K,Quest p8,92.8177,M00025,results/ruler_baselines/scores_by_length.csv,26
+native_length,8K,Quest p8,92.1254,M00026,results/ruler_baselines/scores_by_length.csv,27
+native_length,16K,Quest p8,92.8254,M00027,results/ruler_baselines/scores_by_length.csv,28
+native_length,32K,Quest p8,90.2485,M00028,results/ruler_baselines/scores_by_length.csv,29
+native_length,64K,Quest p8,89.3331,M00029,results/ruler_baselines/scores_by_length.csv,30
+native_length,128K,Quest p8,79.9462,M00030,results/ruler_baselines/scores_by_length.csv,31
+native_length,4K,Quest p16,92.7823,M00031,results/ruler_baselines/scores_by_length.csv,32
+native_length,8K,Quest p16,91.9562,M00032,results/ruler_baselines/scores_by_length.csv,33
+native_length,16K,Quest p16,92.5923,M00033,results/ruler_baselines/scores_by_length.csv,34
+native_length,32K,Quest p16,89.9562,M00034,results/ruler_baselines/scores_by_length.csv,35
+native_length,64K,Quest p16,85.4823,M00035,results/ruler_baselines/scores_by_length.csv,36
+native_length,128K,Quest p16,75.1054,M00036,results/ruler_baselines/scores_by_length.csv,37
+native_heatmap,single-1,FullKV,100.0,M00037,results/ruler_baselines/scores_by_task_length.csv,7
+native_heatmap,single-2,FullKV,100.0,M00038,results/ruler_baselines/scores_by_task_length.csv,13
+native_heatmap,single-3,FullKV,100.0,M00039,results/ruler_baselines/scores_by_task_length.csv,19
+native_heatmap,multikey-1,FullKV,98.0,M00040,results/ruler_baselines/scores_by_task_length.csv,25
+native_heatmap,multikey-2,FullKV,96.0,M00041,results/ruler_baselines/scores_by_task_length.csv,31
+native_heatmap,multikey-3,FullKV,100.0,M00042,results/ruler_baselines/scores_by_task_length.csv,37
+native_heatmap,multivalue,FullKV,100.0,M00043,results/ruler_baselines/scores_by_task_length.csv,43
+native_heatmap,multiquery,FullKV,98.0,M00044,results/ruler_baselines/scores_by_task_length.csv,49
+native_heatmap,vt,FullKV,93.2,M00045,results/ruler_baselines/scores_by_task_length.csv,55
+native_heatmap,cwe,FullKV,31.0,M00046,results/ruler_baselines/scores_by_task_length.csv,61
+native_heatmap,fwe,FullKV,83.33,M00047,results/ruler_baselines/scores_by_task_length.csv,67
+native_heatmap,qa_1,FullKV,52.0,M00048,results/ruler_baselines/scores_by_task_length.csv,73
+native_heatmap,qa_2,FullKV,46.0,M00049,results/ruler_baselines/scores_by_task_length.csv,79
+native_heatmap,single-1,Random KV Drop,0.0,M00050,results/ruler_baselines/scores_by_task_length.csv,85
+native_heatmap,single-2,Random KV Drop,0.0,M00051,results/ruler_baselines/scores_by_task_length.csv,91
+native_heatmap,single-3,Random KV Drop,4.0,M00052,results/ruler_baselines/scores_by_task_length.csv,97
+native_heatmap,multikey-1,Random KV Drop,0.0,M00053,results/ruler_baselines/scores_by_task_length.csv,103
+native_heatmap,multikey-2,Random KV Drop,0.0,M00054,results/ruler_baselines/scores_by_task_length.csv,109
+native_heatmap,multikey-3,Random KV Drop,2.0,M00055,results/ruler_baselines/scores_by_task_length.csv,115
+native_heatmap,multivalue,Random KV Drop,1.5,M00056,results/ruler_baselines/scores_by_task_length.csv,121
+native_heatmap,multiquery,Random KV Drop,1.0,M00057,results/ruler_baselines/scores_by_task_length.csv,127
+native_heatmap,vt,Random KV Drop,2.0,M00058,results/ruler_baselines/scores_by_task_length.csv,133
+native_heatmap,cwe,Random KV Drop,5.4,M00059,results/ruler_baselines/scores_by_task_length.csv,139
+native_heatmap,fwe,Random KV Drop,74.67,M00060,results/ruler_baselines/scores_by_task_length.csv,145
+native_heatmap,qa_1,Random KV Drop,26.0,M00061,results/ruler_baselines/scores_by_task_length.csv,151
+native_heatmap,qa_2,Random KV Drop,20.0,M00062,results/ruler_baselines/scores_by_task_length.csv,157
+native_heatmap,single-1,StreamingLLM postprefill,2.0,M00063,results/ruler_baselines/scores_by_task_length.csv,163
+native_heatmap,single-2,StreamingLLM postprefill,4.0,M00064,results/ruler_baselines/scores_by_task_length.csv,169
+native_heatmap,single-3,StreamingLLM postprefill,0.0,M00065,results/ruler_baselines/scores_by_task_length.csv,175
+native_heatmap,multikey-1,StreamingLLM postprefill,2.0,M00066,results/ruler_baselines/scores_by_task_length.csv,181
+native_heatmap,multikey-2,StreamingLLM postprefill,0.0,M00067,results/ruler_baselines/scores_by_task_length.csv,187
+native_heatmap,multikey-3,StreamingLLM postprefill,0.0,M00068,results/ruler_baselines/scores_by_task_length.csv,193
+native_heatmap,multivalue,StreamingLLM postprefill,1.5,M00069,results/ruler_baselines/scores_by_task_length.csv,199
+native_heatmap,multiquery,StreamingLLM postprefill,2.5,M00070,results/ruler_baselines/scores_by_task_length.csv,205
+native_heatmap,vt,StreamingLLM postprefill,2.4,M00071,results/ruler_baselines/scores_by_task_length.csv,211
+native_heatmap,cwe,StreamingLLM postprefill,4.6,M00072,results/ruler_baselines/scores_by_task_length.csv,217
+native_heatmap,fwe,StreamingLLM postprefill,76.0,M00073,results/ruler_baselines/scores_by_task_length.csv,223
+native_heatmap,qa_1,StreamingLLM postprefill,22.0,M00074,results/ruler_baselines/scores_by_task_length.csv,229
+native_heatmap,qa_2,StreamingLLM postprefill,30.0,M00075,results/ruler_baselines/scores_by_task_length.csv,235
+native_heatmap,single-1,SnapKV,100.0,M00076,results/ruler_baselines/scores_by_task_length.csv,241
+native_heatmap,single-2,SnapKV,98.0,M00077,results/ruler_baselines/scores_by_task_length.csv,247
+native_heatmap,single-3,SnapKV,4.0,M00078,results/ruler_baselines/scores_by_task_length.csv,253
+native_heatmap,multikey-1,SnapKV,98.0,M00079,results/ruler_baselines/scores_by_task_length.csv,259
+native_heatmap,multikey-2,SnapKV,30.0,M00080,results/ruler_baselines/scores_by_task_length.csv,265
+native_heatmap,multikey-3,SnapKV,4.0,M00081,results/ruler_baselines/scores_by_task_length.csv,271
+native_heatmap,multivalue,SnapKV,77.0,M00082,results/ruler_baselines/scores_by_task_length.csv,277
+native_heatmap,multiquery,SnapKV,96.0,M00083,results/ruler_baselines/scores_by_task_length.csv,283
+native_heatmap,vt,SnapKV,95.2,M00084,results/ruler_baselines/scores_by_task_length.csv,289
+native_heatmap,cwe,SnapKV,10.4,M00085,results/ruler_baselines/scores_by_task_length.csv,295
+native_heatmap,fwe,SnapKV,62.67,M00086,results/ruler_baselines/scores_by_task_length.csv,301
+native_heatmap,qa_1,SnapKV,48.0,M00087,results/ruler_baselines/scores_by_task_length.csv,307
+native_heatmap,qa_2,SnapKV,48.0,M00088,results/ruler_baselines/scores_by_task_length.csv,313
+native_heatmap,single-1,Quest p8,100.0,M00089,results/ruler_baselines/scores_by_task_length.csv,319
+native_heatmap,single-2,Quest p8,100.0,M00090,results/ruler_baselines/scores_by_task_length.csv,325
+native_heatmap,single-3,Quest p8,100.0,M00091,results/ruler_baselines/scores_by_task_length.csv,331
+native_heatmap,multikey-1,Quest p8,98.0,M00092,results/ruler_baselines/scores_by_task_length.csv,337
+native_heatmap,multikey-2,Quest p8,94.0,M00093,results/ruler_baselines/scores_by_task_length.csv,343
+native_heatmap,multikey-3,Quest p8,48.0,M00094,results/ruler_baselines/scores_by_task_length.csv,349
+native_heatmap,multivalue,Quest p8,100.0,M00095,results/ruler_baselines/scores_by_task_length.csv,355
+native_heatmap,multiquery,Quest p8,98.5,M00096,results/ruler_baselines/scores_by_task_length.csv,361
+native_heatmap,vt,Quest p8,94.0,M00097,results/ruler_baselines/scores_by_task_length.csv,367
+native_heatmap,cwe,Quest p8,32.8,M00098,results/ruler_baselines/scores_by_task_length.csv,373
+native_heatmap,fwe,Quest p8,74.0,M00099,results/ruler_baselines/scores_by_task_length.csv,379
+native_heatmap,qa_1,Quest p8,50.0,M00100,results/ruler_baselines/scores_by_task_length.csv,385
+native_heatmap,qa_2,Quest p8,50.0,M00101,results/ruler_baselines/scores_by_task_length.csv,391
+native_heatmap,single-1,Quest p16,100.0,M00102,results/ruler_baselines/scores_by_task_length.csv,397
+native_heatmap,single-2,Quest p16,100.0,M00103,results/ruler_baselines/scores_by_task_length.csv,403
+native_heatmap,single-3,Quest p16,100.0,M00104,results/ruler_baselines/scores_by_task_length.csv,409
+native_heatmap,multikey-1,Quest p16,98.0,M00105,results/ruler_baselines/scores_by_task_length.csv,415
+native_heatmap,multikey-2,Quest p16,92.0,M00106,results/ruler_baselines/scores_by_task_length.csv,421
+native_heatmap,multikey-3,Quest p16,8.0,M00107,results/ruler_baselines/scores_by_task_length.csv,427
+native_heatmap,multivalue,Quest p16,97.0,M00108,results/ruler_baselines/scores_by_task_length.csv,433
+native_heatmap,multiquery,Quest p16,96.5,M00109,results/ruler_baselines/scores_by_task_length.csv,439
+native_heatmap,vt,Quest p16,93.2,M00110,results/ruler_baselines/scores_by_task_length.csv,445
+native_heatmap,cwe,Quest p16,21.0,M00111,results/ruler_baselines/scores_by_task_length.csv,451
+native_heatmap,fwe,Quest p16,78.67,M00112,results/ruler_baselines/scores_by_task_length.csv,457
+native_heatmap,qa_1,Quest p16,52.0,M00113,results/ruler_baselines/scores_by_task_length.csv,463
+native_heatmap,qa_2,Quest p16,40.0,M00114,results/ruler_baselines/scores_by_task_length.csv,469

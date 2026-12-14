@@ -13,6 +13,8 @@ def supplement():
             rows.extend(csv.DictReader(stream))
     with (ROOT/"paper/panel-numbers.csv").open(newline="") as stream:
         rows.extend(csv.DictReader(stream))
+    with (ROOT/"results/posthoc/report-v16/bindings/numbers.csv").open(newline="") as stream:
+        rows.extend(csv.DictReader(stream))
     return rows
 
 

@@ -6,8 +6,8 @@
 | Random KV Drop | Seeded random-window dropping after dense prefill |
 | StreamingLLM | Post-prefill sink and recent window |
 | SnapKV | Original Snap Correct in matched replay |
-| Quest | Native extrema-based selection with the default 16-token pages in the main figure |
-| Quest p8 / Quest p16 | The two page sizes in controlled comparisons and the native appendix table |
+| Quest-8 / Quest-16 | Baseline protocol with 8- and 16-token pages |
+| Quest p8 / Quest p16 | The same page sizes in matched replay |
 | true / blind / mismatched question | Snap Correct / Blind / Mismatched scoring suffix |
 | per-step / frozen selection | Quest Dynamic / Frozen |
 | 8- / 16-token pages | Quest p8 / p16 |

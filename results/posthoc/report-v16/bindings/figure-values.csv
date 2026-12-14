@@ -1,0 +1,55 @@
+figure,panel,row,series,role,value,id
+native,tasks,single-1,FullKV,value,100.0,M00037
+native,tasks,single-2,FullKV,value,100.0,M00038
+native,tasks,multikey-1,FullKV,value,98.0,M00040
+native,tasks,multiquery,FullKV,value,98.0,M00044
+native,tasks,vt,FullKV,value,93.2,M00045
+native,tasks,fwe,FullKV,value,83.33,M00047
+native,tasks,qa_2,FullKV,value,46.0,M00049
+native,tasks,single-1,Random KV Drop,value,0.0,M00050
+native,tasks,single-2,Random KV Drop,value,0.0,M00051
+native,tasks,single-3,Random KV Drop,value,4.0,M00052
+native,tasks,multikey-1,Random KV Drop,value,0.0,M00053
+native,tasks,multikey-2,Random KV Drop,value,0.0,M00054
+native,tasks,multikey-3,Random KV Drop,value,2.0,M00055
+native,tasks,multivalue,Random KV Drop,value,1.5,M00056
+native,tasks,multiquery,Random KV Drop,value,1.0,M00057
+native,tasks,vt,Random KV Drop,value,2.0,M00058
+native,tasks,cwe,Random KV Drop,value,5.4,M00059
+native,tasks,fwe,Random KV Drop,value,74.67,M00060
+native,tasks,qa_1,Random KV Drop,value,26.0,M00061
+native,tasks,qa_2,Random KV Drop,value,20.0,M00062
+native,tasks,single-1,StreamingLLM postprefill,value,2.0,M00063
+native,tasks,single-2,StreamingLLM postprefill,value,4.0,M00064
+native,tasks,single-3,StreamingLLM postprefill,value,0.0,M00065
+native,tasks,multikey-1,StreamingLLM postprefill,value,2.0,M00066
+native,tasks,multikey-2,StreamingLLM postprefill,value,0.0,M00067
+native,tasks,multikey-3,StreamingLLM postprefill,value,0.0,M00068
+native,tasks,multivalue,StreamingLLM postprefill,value,1.5,M00069
+native,tasks,multiquery,StreamingLLM postprefill,value,2.5,M00070
+native,tasks,vt,StreamingLLM postprefill,value,2.4,M00071
+native,tasks,cwe,StreamingLLM postprefill,value,4.6,M00072
+native,tasks,fwe,StreamingLLM postprefill,value,76.0,M00073
+native,tasks,qa_1,StreamingLLM postprefill,value,22.0,M00074
+native,tasks,qa_2,StreamingLLM postprefill,value,30.0,M00075
+native,tasks,single-1,SnapKV,value,100.0,M00076
+native,tasks,single-2,SnapKV,value,98.0,M00077
+native,tasks,multikey-1,SnapKV,value,98.0,M00079
+native,tasks,multiquery,SnapKV,value,96.0,M00083
+native,tasks,vt,SnapKV,value,95.2,M00084
+native,tasks,fwe,SnapKV,value,62.67,M00086
+native,tasks,qa_2,SnapKV,value,48.0,M00088
+native,tasks,single-1,Quest p8,value,100.0,M00089
+native,tasks,single-2,Quest p8,value,100.0,M00090
+native,tasks,multikey-1,Quest p8,value,98.0,M00092
+native,tasks,multiquery,Quest p8,value,98.5,M00096
+native,tasks,vt,Quest p8,value,94.0,M00097
+native,tasks,fwe,Quest p8,value,74.0,M00099
+native,tasks,qa_2,Quest p8,value,50.0,M00101
+native,tasks,single-1,Quest p16,value,100.0,M00102
+native,tasks,single-2,Quest p16,value,100.0,M00103
+native,tasks,multikey-1,Quest p16,value,98.0,M00105
+native,tasks,multiquery,Quest p16,value,96.5,M00109
+native,tasks,vt,Quest p16,value,93.2,M00110
+native,tasks,fwe,Quest p16,value,78.67,M00112
+native,tasks,qa_2,Quest p16,value,40.0,M00114

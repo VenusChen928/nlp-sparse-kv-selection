@@ -14,8 +14,9 @@ from style import C, ERR
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from panel_values import CONTROLLED, FIELDS, GROUPS, LENGTHS, NATIVE, prepare, read, write
 
-METHODS = list(zip(NATIVE, ("FullKV", "Random KV Drop", "StreamingLLM", "SnapKV", "Quest"),
-                   ("fullkv", "random", "stream", "snap", "quest_alt"), ("o", "s", "^", "D", "v")))
+METHODS = list(zip(NATIVE, ("FullKV", "Random KV Drop", "StreamingLLM", "SnapKV", "Quest-8", "Quest-16"),
+                   ("fullkv", "random", "stream", "snap", "quest", "quest_alt"),
+                   ("o", "s", "^", "D", "P", "v"), strict=True))
 TIMING = [("Snap Correct", "SnapKV", "snap"), ("Quest frozen", "Frozen Quest p8", "quest_alt"),
           ("Quest dynamic", "Per-step Quest p8", "quest"), ("Snap dense", "SnapKV + dense layers 0–1", "snap")]
 PAGES = [("p8", "8-token pages", "quest", "o"), ("p16", "16-token pages", "quest_alt", "s")]
@@ -81,7 +82,7 @@ def native_heatmap(p):
     rows = [t for group in GROUPS.values() for t in group]
     vals = np.array([[p.value(t, m) for m in NATIVE] for t in rows])
     image = ax.imshow(vals, vmin=0, vmax=100, cmap="viridis", aspect="auto", interpolation="nearest")
-    ax.set_xticks(range(5), [m[1] for m in METHODS], rotation=55, ha="right", rotation_mode="anchor")
+    ax.set_xticks(range(len(METHODS)), [m[1] for m in METHODS], rotation=55, ha="right", rotation_mode="anchor")
     ax.set_yticks(range(len(rows)), rows)
     for tick in ax.get_yticklabels():
         if tick.get_text() in CONTROLLED:

@@ -13,12 +13,12 @@
 \newcommand{\tablebody}[1]{%
   \small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.03}%
   \input{\AssetRoot/tables/#1.tex}}
-\newcommand{\papertable}[2]{%
+\newcommand{\papertable}[3][]{%
   \begin{table}[htbp]\centering
-    \caption{}% caption written by the authors
-    \label{#2}\tablebody{#1}
+    \caption{#1}% caption written by the authors
+    \label{#3}\tablebody{#2}
   \end{table}%
-  \tablecontinuation{#1}{2}}
+  \tablecontinuation{#2}{2}}
 \newcommand{\tablecontinuation}[2]{%
   \IfFileExists{\AssetRoot/tables/#1_cont#2.tex}{%
     \begin{table}[htbp]\ContinuedFloat\centering
@@ -49,9 +49,7 @@
 \FloatBarrier
 \section{Matched replay and intervention design}
 % TODO authors
-% Caption facts: evidence, scope and author-supplied design implications.
-% Filler measures are medians of item means in the development set.
-\papertable{tab_design}{tab:design}
+\papertable[Experimental conditions under matched replay, grouped by stage. Registered tests use the development and confirmation sets, and the other comparisons are exploratory and use only the development set.]{tab_experiments}{tab:experiments}
 \FloatBarrier
 \section{Controlled comparisons}
 \subsection{Scoring signal}\label{sec:signal}
@@ -76,6 +74,10 @@
 \FloatBarrier
 \section{Discussion and limitations}
 % TODO authors
+% Caption facts: evidence, scope and author-supplied design implications.
+% Filler measures are medians of item means in the development set.
+\papertable{tab_design}{tab:design}
+\FloatBarrier
 \section{Conclusion}\label{sec:conclusion}
 % TODO authors
 % \bibliographystyle{plainnat}
@@ -85,17 +87,15 @@
 \appendix
 \section{Setup and comparisons}
 % TODO authors
-% Caption facts: matched replay and annotation diagnostics, tasks, split and registration.
-\papertable{tab_experiments}{tab:experiments}
 % Caption facts: systematic offsets, deterministic fallback and multivalue replacements.
 \papertable{tab_confirmation_sampling}{app:confirmation-sampling}
 \FloatBarrier
-\section{Native scores}
+\section{Baseline scores}
 % TODO authors
-% Caption facts: native access, six lengths and configurations, equally weighted task means.
-\papertable{tab_native_full}{app:native}
-% Caption facts: paired development items, increases/decreases/ties relative to native access.
-\papertable{tab_anchors}{app:anchors}
+% Caption facts: six lengths and configurations, equally weighted task means.
+\papertable[Baseline protocol scores by task and context length.]{tab_native_full}{app:native}
+% Caption facts: paired development items, increases/decreases/ties relative to the baseline protocol.
+\papertable[Baseline protocol and matched replay scores on paired development items.]{tab_anchors}{app:anchors}
 \FloatBarrier
 \section{Registered effects}\label{app:registered-effects}
 % TODO authors

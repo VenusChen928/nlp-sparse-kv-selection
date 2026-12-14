@@ -7,7 +7,7 @@ from functools import lru_cache
 from pathlib import Path
 from statistics import median
 
-NATIVE = ("FullKV", "Random KV Drop", "StreamingLLM postprefill", "SnapKV", "Quest p16")
+NATIVE = ("FullKV", "Random KV Drop", "StreamingLLM postprefill", "SnapKV", "Quest p8", "Quest p16")
 GROUPS = {
     "Retrieval": ("single-1", "single-2", "single-3", "multikey-1", "multikey-2",
                   "multikey-3", "multivalue", "multiquery"),
@@ -47,6 +47,7 @@ def prepare(repo):
     ledger = {r["id"]: r for r in read(repo / "report/numbers.csv")}
     by_meaning = {(r["asset"], r["meaning"]): r for r in ledger.values()}
     archived = read(repo / "results/paper/figure-values.csv")
+    archived += read(repo / "results/posthoc/report-v16/bindings/figure-values.csv")
     lookup = {(r["figure"], r["panel"], r["row"], r["series"], r["role"]): r for r in archived}
     points, new = [], []
 
@@ -71,8 +72,9 @@ def prepare(repo):
             bind("native_length", length, r["method"], entry, expected=float(r["macro_mean_ruler_score"]))
     for r in read(repo / "results/ruler_baselines/scores_by_task_length.csv"):
         if r["context_length"] == "131072" and r["method"] in NATIVE:
-            key = f"{r['task']} / 131072 / {r['method']} / official score"
-            bind("native_heatmap", task_name(r["task"]), r["method"], by_meaning["Reference", key],
+            row = r["task"].removeprefix("niah_").replace("_", "-") if r["task"].startswith("niah_") else r["task"]
+            entry = lookup["native", "tasks", row, r["method"], "value"]
+            bind("native_heatmap", task_name(r["task"]), r["method"], entry,
                  expected=float(r["ruler_score"]))
 
     transfers = {("primary_effects", "effect"): "primary_effects", ("rq1_signal", "errors"): "rq1_errors",

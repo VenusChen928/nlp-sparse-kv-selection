@@ -1,26 +1,26 @@
 \begin{tabular}{@{}llrrrr@{}}
 \toprule
-Task & Method & Native & Replay & $\Delta$ & H/L/T \\
+Task & Method & Baseline & Replay & $\Delta$ & H/L/T \\
 \midrule
 multikey-2 & FullKV & 96.0 & 96.0 & 0.0 & 0/0/50 \\
 multikey-2 & SnapKV & 30.0 & 28.0 & -2.0 & 3/4/43 \\
-multikey-2 & Quest p8 & 94.0 & 94.0 & 0.0 & 0/0/50 \\
+multikey-2 & Quest-8 & 94.0 & 94.0 & 0.0 & 0/0/50 \\
 multivalue & FullKV & 100.0 & 100.0 & 0.0 & 0/0/50 \\
 multivalue & SnapKV & 77.0 & 77.5 & 0.5 & 5/7/38 \\
-multivalue & Quest p8 & 100.0 & 100.0 & 0.0 & 0/0/50 \\
+multivalue & Quest-8 & 100.0 & 100.0 & 0.0 & 0/0/50 \\
 multikey-3 & FullKV & 100.0 & 100.0 & 0.0 & 0/0/50 \\
 multikey-3 & SnapKV & 4.0 & 2.0 & -2.0 & 0/1/49 \\
-multikey-3 & Quest p8 & 48.0 & 46.0 & -2.0 & 1/2/47 \\
+multikey-3 & Quest-8 & 48.0 & 46.0 & -2.0 & 1/2/47 \\
 single-3 & FullKV & 100.0 & 100.0 & 0.0 & 0/0/50 \\
 single-3 & SnapKV & 4.0 & 2.0 & -2.0 & 0/1/49 \\
-single-3 & Quest p8 & 100.0 & 100.0 & 0.0 & 0/0/50 \\
+single-3 & Quest-8 & 100.0 & 100.0 & 0.0 & 0/0/50 \\
 CWE & FullKV & 31.0 & 31.0 & 0.0 & 2/2/46 \\
 CWE & SnapKV & 10.4 & 10.0 & -0.4 & 4/6/40 \\
-CWE & Quest p8 & 32.8 & 30.6 & -2.2 & 5/11/34 \\
+CWE & Quest-8 & 32.8 & 30.6 & -2.2 & 5/11/34 \\
 QA-1 & FullKV & 52.0 & 50.0 & -2.0 & 0/1/49 \\
 QA-1 & SnapKV & 48.0 & 44.0 & -4.0 & 0/2/48 \\
-QA-1 & Quest p8 & 50.0 & 48.0 & -2.0 & 0/1/49 \\
-multikey-3 & Quest p16 & 8.0 & 10.0 & 2.0 & 1/0/49 \\
-single-3 & Quest p16 & 100.0 & 100.0 & 0.0 & 0/0/50 \\
+QA-1 & Quest-8 & 50.0 & 48.0 & -2.0 & 0/1/49 \\
+multikey-3 & Quest-16 & 8.0 & 10.0 & 2.0 & 1/0/49 \\
+single-3 & Quest-16 & 100.0 & 100.0 & 0.0 & 0/0/50 \\
 \bottomrule
 \end{tabular}

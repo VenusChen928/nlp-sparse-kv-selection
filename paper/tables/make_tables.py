@@ -133,12 +133,12 @@ def experiments(t):
         ("Scoring signal",question,"SnapKV","true / blind question","multikey-2",both,"registered test","fig:rq1"),
         ("Scoring signal",question,"SnapKV","true / mismatched question","multikey-2",both,"registered test","fig:rq1"),
         ("Scoring signal",question,"SnapKV","true / blind question","CWE, QA-1",dev,"exploratory","sec:signal"),
-        ("Timing",refresh,"Quest","per-step / frozen selection","multivalue",both,"registered test","fig:rq2-timing"),
-        ("Timing",refresh,"Quest","per-step / frozen selection","QA-1",dev,"exploratory","fig:rq2-timing"),
-        ("Timing",refresh,"Quest, SnapKV","per-step / frozen selection / SnapKV","single-3, multikey-2, multikey-3, multivalue",dev,"exploratory","fig:rq2-timing"),
+        ("Selection timing",refresh,"Quest","per-step / frozen selection","multivalue",both,"registered test","fig:rq2-timing"),
+        ("Selection timing",refresh,"Quest","per-step / frozen selection","QA-1",dev,"exploratory","fig:rq2-timing"),
+        ("Selection timing",refresh,"Quest, SnapKV","per-step / frozen selection / SnapKV","single-3, multikey-2, multikey-3, multivalue",dev,"exploratory","fig:rq2-timing"),
         ("Control",r"\DenseEarlyControl","SnapKV","SnapKV with / without dense layers 0--1","single-3, multikey-2",dev,"exploratory","fig:rq2-timing"),
-        ("Unit",pages,"Quest","8- / 16-token pages","multikey-3",both,"registered test","fig:rq2-unit"),
-        ("Unit",pages,"Quest","8- / 16-token pages","single-3",dev,"exploratory","sec:unit"),
+        ("Page size",pages,"Quest","8- / 16-token pages","multikey-3",both,"registered test","fig:rq2-unit"),
+        ("Page size",pages,"Quest","8- / 16-token pages","single-3",dev,"exploratory","sec:unit"),
         ("Evidence",r"\EvidenceRestoration","SnapKV","gold vs. random replacement","multikey-3",both,"registered test","fig:rq3"),
         ("Surrounding context",context,"SnapKV","SnapKV; gold inside SnapKV's selection with / without full prefix; gold only; gold + random context","multikey-3, QA-1",dev,"exploratory","tab:rq3"),
         ("Surrounding context",context,"SnapKV","gold inside SnapKV's selection with full prefix / gold + random context","multikey-3, QA-1",dev,"exploratory","app:composition"),
@@ -148,12 +148,16 @@ def experiments(t):
     for i, (element,comparison,host,conditions,tasks,split,status,exhibit) in enumerate(table):
         if i == 7:
             body.append(None)
+        if i == 0:
+            body.append(group("The selection process", 8))
+        if element == "Evidence":
+            body.append(group("The selected content", 8))
         kind="Fig." if exhibit.startswith("fig:") else "Sec." if exhibit.startswith("sec:") else "Table"
         body.append(line(element,comparison,host,conditions,tasks,split,status,kind+r"~\ref{"+exhibit+"}"))
     widths=(.65,.89,.47,.79,.61,.67,.58,.43)
     spec="".join(r">{\raggedright\arraybackslash}p{"+str(w)+"in}" for w in widths)
     t.save("tab_experiments",
-           ["Element","Comparison","Host","Conditions","Tasks","Split","Status","Exhibit"], spec, body)
+           ["Design choice","Comparison","Host","Conditions","Tasks","Split","Status","Exhibit"], spec, body)
 
 
 def primary(t):
@@ -175,7 +179,7 @@ def primary(t):
     pairs=[("snap_correct","snap_blind"),("snap_correct","snap_mismatched"),("quest8","quest_frozen"),
            ("quest8","quest16"),("snap_gold","snap_random")]
     for i,r in list(t.data_rows(sheet))[:5]:
-        if i in (1,3,5): body.append(group({1:"RQ1 — scoring signal (SnapKV)",3:"RQ2 — timing and unit (Quest)",5:"RQ3 — evidence (SnapKV)"}[i],7))
+        if i in (1,3,5): body.append(group({1:"Scoring signal (SnapKV)",3:"Selection timing and page size (Quest)",5:"Restoring the missing evidence (SnapKV)"}[i],7))
         cells=[names[i-1],r["Task"]]
         for s,fmt in (("D",".1f"),("C",".1f")):
             vals=[t.cell(sheet,i,s+" "+c,fmt) for c in ("Δ","Low","High")]
@@ -293,7 +297,7 @@ def native(t):
     for i, method in enumerate(methods):
         if i and not i % 2:
             body.append(None)
-        body.append(group(method.removesuffix(" postprefill"), 7))
+        body.append(group(method.removesuffix(" postprefill").replace("Quest p", "Quest-"), 7))
         if i == 0:
             body.append("% Source: results/ruler_baselines/scores_by_task_length.csv (468 task cells).")
         for raw in tasks:
@@ -312,10 +316,10 @@ def appendices(t):
     sheet="T-anchors"; body=[]
     for i,r in t.data_rows(sheet):
         fmt=".1f"
-        body.append(line(task(r["Task"]),r["Native method"],*[t.cell(sheet,i,c,fmt) for c in ("Native","Replay","Δ")],
+        body.append(line(task(r["Task"]),r["Native method"].replace("Quest p","Quest-"),*[t.cell(sheet,i,c,fmt) for c in ("Native","Replay","Δ")],
                          "/".join(t.cell(sheet,i,c) for c in ("Higher","Lower","Tied"))))
     t.save("tab_anchors",
-           ["Task","Method","Native","Replay",r"$\Delta$","H/L/T"], "llrrrr", body)
+           ["Task","Method","Baseline","Replay",r"$\Delta$","H/L/T"], "llrrrr", body)
     sheet="A-E5-versions";body=[group("Original vs. corrected eviction order",6)]
     for i,r in t.data_rows(sheet):
         fmt=".1f"
