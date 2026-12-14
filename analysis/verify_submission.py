@@ -19,7 +19,7 @@ from verify_run_configs import ALIGNMENT, ALIGNMENT_ORIGINAL, verify as verify_c
 
 # The ledger pins the original audit. Verify its relocated public edition separately.
 AUDIT_ORIGINAL = "2a92ae35c6cde2b01b9e3b7e144c4d30b6f61ebb85dab453a38a5010e132f008"
-AUDIT_CURRENT = "667c3a992d911d1cf117addc903c87748166c8f503b03bb2653f73d9c70fb2cf"
+AUDIT_CURRENT = "66a8b831da306a9dc9bfab708fe2658d59c4d85bb05583330ab3b24d50825681"
 
 
 def group_items():

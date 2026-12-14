@@ -8,3 +8,5 @@ __pycache__/
 slurm-*.out
 
 /provenance/runs/registry.lock
+
+/docs/course/
