@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "experiments/e0_replay"))
+sys.path.insert(0, str(ROOT / "experiments/matched_replay"))
 from preflight import sha
 from qualification import AMENDED_RULE, OLD_RULE, verdict
 

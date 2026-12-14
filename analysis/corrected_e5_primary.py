@@ -37,7 +37,7 @@ def run(input_root, output):
         for directory in ("analysis", "results/matched_development", "export"):
             (stage / directory).mkdir(parents=True)
         # The frozen scripts import their peers using the original directory tree.
-        for folder in ("baselines", "kv_selection", "experiments/e0_replay",
+        for folder in ("baselines", "kv_selection", "experiments/matched_replay",
                        "manifests", "provenance", "runs"):
             link = stage / translate(folder, reverse=True)
             link.parent.mkdir(parents=True, exist_ok=True)

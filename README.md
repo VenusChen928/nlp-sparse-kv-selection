@@ -18,4 +18,4 @@ DS-GA 1011 · Qwen3-4B-Instruct-2507 · RULER official scores (0–100)
 
 Build the compact package with `python analysis/package_submission.py --revision HEAD --output artifacts/submission/code_bundle.zip`. Extract it into an empty directory and run `python analysis/verify_submission.py` from that directory to check the packaged measurements and run configurations.
 
-The confirmation split uses disjoint fixed positions from the same official pool. Corrected E5 reuses the confirmation identities evaluated under the original rank-direction defect. Both elements of the final full-prefix development control completed official scoring in array 26369564. [Sampling](report/tables/A-split.pdf) · [Final control](experiments/gold_evidence/README.md)
+The confirmation split uses disjoint fixed positions from the same official pool. Corrected E5 reuses the confirmation identities evaluated under the original rank-direction defect. Both elements of the final full-prefix development control completed official scoring in array 26369564. [Sampling](report/tables/A-split.pdf) · [Final control](experiments/evidence_edits/README.md)

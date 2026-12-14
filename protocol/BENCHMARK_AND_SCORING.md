@@ -35,7 +35,7 @@ The [source protocol snapshot](../provenance/source_docs/RULER_50_BASELINE_PROTO
 | Model | Qwen3-4B-Instruct-2507, BF16, greedy decoding, SDPA where applicable. The [model manifest](../provenance/model.sha256) pins checkpoint shards, index, generation configuration and tokenizer files as observed at handoff. The native run configurations record the model path used for each run. |
 | Prompt and output caps | Use `RULER/pred_pipeline/inference.py::build_ruler_prompt` with `chat_with_answer_prefix`. Keep the Qwen scaffold and true answer prefix. Score the generated continuation. The caps in `official_settings.py` are 128 by default, 30 for VT, 120 for CWE, 50 for FWE and 32 for QA. |
 | Evaluation | Use `RULER/evaluation/export_predictions.py`, `RULER/evaluation/run_eval.sh` and the pinned NVIDIA evaluator. Specify the data, results and output roots for the split. Check 50 or 150 rows per cell as appropriate. |
-| Environment | Use the pinned `kvrouter` container. The [native launcher](../experiments/ruler_baselines/run.sh) sets its working directory to the bundled source. Pass absolute paths for the dataset and model. [Source manifest](../provenance/upstream.json) |
+| Environment | Use the pinned `kvrouter` container. The [native launcher](../experiments/baselines/run.sh) sets its working directory to the bundled source. Pass absolute paths for the dataset and model. [Source manifest](../provenance/upstream.json) |
 
 ## Matched replay protocol
 

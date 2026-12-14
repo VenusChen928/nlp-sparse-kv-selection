@@ -9,7 +9,7 @@ from pathlib import Path
 from transformers import AutoTokenizer
 
 ROOT=Path(__file__).resolve().parents[1]
-sys.path[:0]=[str(ROOT),str(ROOT/"baselines"),str(ROOT/"experiments/e0_replay")]
+sys.path[:0]=[str(ROOT),str(ROOT/"baselines"),str(ROOT/"experiments/matched_replay")]
 from kv_selection.evidence import prepare_item
 from preflight import sha
 

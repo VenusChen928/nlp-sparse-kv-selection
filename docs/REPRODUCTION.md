@@ -29,11 +29,11 @@ Examples for one task and length, from the repository root, with the project con
 ```bash
 export DATA_ROOT=/absolute/path/to/RULER_50
 export MODEL_PATH=/absolute/path/to/Qwen3-4B-Instruct-2507
-experiments/ruler_baselines/run.sh predict quest8 niah_multikey_3 131072 quest8-multikey3-check
-experiments/ruler_baselines/run.sh score   quest8 niah_multikey_3 131072 quest8-multikey3-check
+experiments/baselines/run.sh predict quest8 niah_multikey_3 131072 quest8-multikey3-check
+experiments/baselines/run.sh score   quest8 niah_multikey_3 131072 quest8-multikey3-check
 ```
 
-`run.sh` accepts `fullkv`, `random`, `streaming`, `snapkv`, `quest8` and `quest16`. It sets the recorded per-task generation limits and method-specific flags, and writes predictions and official evaluations under `artifacts/ruler_baselines/<method>/<run-id>/`. Use the same task list, length list and run ID for prediction and evaluation. Use a distinct ID for a different run. The packaged Python entry points and the official evaluator can also be called directly from `baselines/` in an equivalent environment with explicit input and output paths. [Launcher and flags](../experiments/ruler_baselines/run.sh) · [Entrypoints by method](../protocol/BENCHMARK_AND_SCORING.md#native-implementations-and-shared-settings)
+`run.sh` accepts `fullkv`, `random`, `streaming`, `snapkv`, `quest8` and `quest16`. It sets the recorded per-task generation limits and method-specific flags, and writes predictions and official evaluations under `artifacts/ruler_baselines/<method>/<run-id>/`. Use the same task list, length list and run ID for prediction and evaluation. Use a distinct ID for a different run. The packaged Python entry points and the official evaluator can also be called directly from `baselines/` in an equivalent environment with explicit input and output paths. [Launcher and flags](../experiments/baselines/run.sh) · [Entrypoints by method](../protocol/BENCHMARK_AND_SCORING.md#native-implementations-and-shared-settings)
 
 The cluster launcher uses the external Singularity image and read-only `kvrouter` overlay. For a different installation set `SIF_PATH` and `OVERLAY_PATH` to their absolute paths and make the data and model visible inside the container. The environment used for the packaging checks reported Python 3.11.15, PyTorch 2.5.1+cu121, Transformers 4.57.6, Accelerate 1.14.0, NumPy 2.4.6, pandas 3.0.3 and PyYAML 6.0.3. [Runtime settings](../baselines/infra/hpc/config.sh)
 

@@ -2,7 +2,7 @@ import sys
 import unittest
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/e0_replay"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/matched_replay"))
 from qualification import inspect_pair
 
 

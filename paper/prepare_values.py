@@ -16,7 +16,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT),str(ROOT/"analysis")]
 from report_inputs import DEV, CONF, Inputs, name
-from experiments.gold_evidence.composition.ledger import measurements
+from experiments.evidence_edits.composition.ledger import measurements
 
 TASKS = ["single-3","multikey-2","multikey-3","multivalue","qa_1","cwe"]
 METHODS = ["FullKV","Random KV Drop","StreamingLLM postprefill","SnapKV","Quest p8","Quest p16"]

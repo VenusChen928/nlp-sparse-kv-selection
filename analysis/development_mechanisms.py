@@ -12,7 +12,7 @@ from statistics import mean, median
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "experiments/e0_replay"))
+sys.path.insert(0, str(ROOT / "experiments/matched_replay"))
 from matrix import CELLS, DEV
 from preflight import sha
 from qualification import check_budget

@@ -16,7 +16,7 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path[:0] = [str(ROOT/"experiments/e0_replay"), str(ROOT), str(ROOT/"baselines")]
+sys.path[:0] = [str(ROOT/"experiments/matched_replay"), str(ROOT), str(ROOT/"baselines")]
 from matrix import CELLS, DEV
 from preflight import sha
 
