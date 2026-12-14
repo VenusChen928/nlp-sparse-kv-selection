@@ -1,0 +1,702 @@
+{
+  "commit": "03cbbc9c1573df41175e2daee50cb696991e13a7",
+  "base": "b658b1212bc3b9e697ae81d2ab78c6fe45978885",
+  "seed": null,
+  "operation": "Deterministic rendering from archived scores and previously bound intervals",
+  "outputs": {
+    "paper/build/figures/fig_native_heatmap.pdf": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_native_heatmap.values.csv",
+        "report/numbers.csv",
+        "results/posthoc/report-v16/bindings/figure-sources.csv",
+        "paper/panel_values.py",
+        "paper/prepare_values.py"
+      ],
+      "sha256": "7d8a94b5d18ab45ac46622b72f8db2bf2581809a926f1eb6cd39faa511dc85d7"
+    },
+    "paper/build/figures/fig_native_heatmap.png": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_native_heatmap.values.csv",
+        "report/numbers.csv",
+        "results/posthoc/report-v16/bindings/figure-sources.csv",
+        "paper/panel_values.py",
+        "paper/prepare_values.py"
+      ],
+      "sha256": "d15d17049e81650a12b3a02df460731fc82139dc732aa5e86dc0051006ea636a"
+    },
+    "paper/build/figures/fig_native_legend.pdf": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py"
+      ],
+      "sha256": "c701dee70db3fc3ad593b64f1cad04d33f9078c8022809809ec08ce1d3dd60aa"
+    },
+    "paper/build/figures/fig_native_legend.png": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py"
+      ],
+      "sha256": "92d001895891b9dda785aef785f55ac9f764e6330cab05cb4d61389afed375dc"
+    },
+    "paper/build/figures/fig_native_length.pdf": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_native_length.values.csv",
+        "report/numbers.csv",
+        "results/posthoc/report-v16/bindings/figure-sources.csv",
+        "paper/panel_values.py",
+        "paper/prepare_values.py"
+      ],
+      "sha256": "ac5ae1b51ef3198c52b5befb13be1acc3deb850e8efe955d14ce05f70595c43a"
+    },
+    "paper/build/figures/fig_native_length.png": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_native_length.values.csv",
+        "report/numbers.csv",
+        "results/posthoc/report-v16/bindings/figure-sources.csv",
+        "paper/panel_values.py",
+        "paper/prepare_values.py"
+      ],
+      "sha256": "01c9364e7e94d1e95704cd41f1553238a99dc47ae2e9b0e3fc5ca0bbbd30e3b2"
+    },
+    "paper/build/figures/fig_primary_effects.pdf": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_primary_effects.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "1a27d98b907cea1b17bbed497b45fba9b851c6719dcec4594793412cd04d19f0"
+    },
+    "paper/build/figures/fig_primary_effects.png": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_primary_effects.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "e914a56ba927e5d603e7f7a1de2c872ee5677bbe2bb5b84ef0f906fb37414054"
+    },
+    "paper/build/figures/fig_rq1_access.pdf": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq1_access.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "1c79e8284764dc46702c8a95ac8aa61ddcc9b0c41429106eb4db9e03c5ee6a10"
+    },
+    "paper/build/figures/fig_rq1_access.png": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq1_access.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "eddb7cf0eff5bdce18967a313097e433ddae5266e24070d5ba15586b8a3e2bb4"
+    },
+    "paper/build/figures/fig_rq1_errors.pdf": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq1_errors.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "3c690116f18df7765cf73a42639e01e0a536b2fe066a27ffda084a84ed207be2"
+    },
+    "paper/build/figures/fig_rq1_errors.png": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq1_errors.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "03dbe3da3503c1380e56dded4721b096066b1db3e02095e1377b2b3b93f5e2c7"
+    },
+    "paper/build/figures/fig_rq2a_emission.pdf": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq2a_emission.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "351bbea700936c9692d72380c7b4a5a6b95a60e1b6957169538e3ea7b0df5376"
+    },
+    "paper/build/figures/fig_rq2a_emission.png": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq2a_emission.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "2e2d94ec07c0deb113a14d997ff24d421063ec26c10295e1873d148a669c405d"
+    },
+    "paper/build/figures/fig_rq2a_legend.pdf": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py"
+      ],
+      "sha256": "84f5188e5420e71d2f0ca61d69787aa53352707b701624cd1ba1fa6529820a5e"
+    },
+    "paper/build/figures/fig_rq2a_legend.png": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py"
+      ],
+      "sha256": "b8be6e87d786ccda3ae0488f894230d02322744e4cb4742bf43f493ee9c44f6e"
+    },
+    "paper/build/figures/fig_rq2a_scores.pdf": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq2a_scores.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "1265ca93167346c4275113b41003906cafe3b3507b69ba9a4a7cb7f00c9cf5e2"
+    },
+    "paper/build/figures/fig_rq2a_scores.png": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq2a_scores.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "3ae972fcc219d6dce749e2b66d30ca2a7e75715c92467aa9ed7c3425bd2e9b8c"
+    },
+    "paper/build/figures/fig_rq2a_single3.pdf": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq2a_single3.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "1d8713a7f7e06b611c12ad5615efb3d8930a9b3f2f37f65c457e14b32f7b67bb"
+    },
+    "paper/build/figures/fig_rq2a_single3.png": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq2a_single3.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "cacde27804f766a615a0b7b8b339da95a71e51dab74dc363143f14b4c863685f"
+    },
+    "paper/build/figures/fig_rq2b_complete.pdf": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq2b_complete.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "e2772e0f229a28c9e638e450addc2558bdafccccb16de8f06370d18bca4f27a0"
+    },
+    "paper/build/figures/fig_rq2b_complete.png": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq2b_complete.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "c2efeb58c28d8a8ad030ff293e9e149958e6587535d1c3587be0252ccae43f18"
+    },
+    "paper/build/figures/fig_rq2b_coverage.pdf": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq2b_coverage.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "df98daa8dd7672647d22eae46274aebf015dad91fadaa30dcaaa4788d7bbfce3"
+    },
+    "paper/build/figures/fig_rq2b_coverage.png": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq2b_coverage.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "c5a367cd1a56bb6e474bb3e597af3a4b36e895e61192ad864300272a95fd5bab"
+    },
+    "paper/build/figures/fig_rq2b_distractor.pdf": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq2b_distractor.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "f99c4365a19ad49358c7bb0f23a97dee7114d6627fa9c267730b6000882a953e"
+    },
+    "paper/build/figures/fig_rq2b_distractor.png": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq2b_distractor.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "e4bba61dea8aa05a06d832c32ba7eaf224f437b8e00dbbe8879a83d76ca399cb"
+    },
+    "paper/build/figures/fig_rq2b_legend.pdf": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py"
+      ],
+      "sha256": "3a0da2741450a5624e16132d24eff7fc43ade05918f98efe9c016e966ab8c6db"
+    },
+    "paper/build/figures/fig_rq2b_legend.png": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py"
+      ],
+      "sha256": "ae7cb3c9a8d4e768267643f52029f5170a36d9303d97416e0e9686a48213b39c"
+    },
+    "paper/build/figures/fig_rq3_errors.pdf": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq3_errors.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "36dc21f32cca9c8073d7c8be55ffa21f4e1ab32617c51e384c02c54143e16da8"
+    },
+    "paper/build/figures/fig_rq3_errors.png": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq3_errors.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "ccee70f416b298414eddaa46295d9793c771c529c1eeb2bcec7d757df20152bd"
+    },
+    "paper/build/figures/fig_rq3_legend.pdf": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py"
+      ],
+      "sha256": "2ef8e2dfb9ff1115ef4a09d6694f1ed5c937e471cae42bcbca72d3f6a4f5fa07"
+    },
+    "paper/build/figures/fig_rq3_legend.png": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py"
+      ],
+      "sha256": "5c80263846d7fbaff874eff7442c8ca49d5a6382af7727f0511732c17e62d4c1"
+    },
+    "paper/build/figures/fig_rq3_multikey3.pdf": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq3_multikey3.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "b23fe8d339aa0eb32784036912858b2b90984456c366ff06cffc245540288232"
+    },
+    "paper/build/figures/fig_rq3_multikey3.png": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq3_multikey3.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "005e6d7f2ea6df1a0706bc0575ad51e2f6f8ca4b4f0dab28bcbebd163a19f9df"
+    },
+    "paper/build/figures/fig_rq3_qa1.pdf": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq3_qa1.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "40d6c55f1b9a21e0d1f5a290d92ae7807f3995ecd92dbe652a8b6bf3f95faf08"
+    },
+    "paper/build/figures/fig_rq3_qa1.png": {
+      "sources": [
+        "paper/figures/make_figs.py",
+        "paper/figures/style.py",
+        "paper/build/figures/fig_rq3_qa1.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "1b6b0404896f57b912d926dccaf337812ea979c1f314a91af59263af8d949ebc"
+    },
+    "paper/build/tables/tab_anchors.tex": {
+      "sources": [
+        "paper/tables/make_tables.py",
+        "paper/build/tables/tab_anchors.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "b68cb34553e32a402b57983e16b41c02aac370eb051dc4a175a33616685e960b"
+    },
+    "paper/build/tables/tab_anchors.png": {
+      "sources": [
+        "paper/render_table_pngs.py",
+        "paper/overleaf/main.tex",
+        "paper/build/tables/tab_anchors.tex"
+      ],
+      "sha256": "f20296919168e85da7d8aa0aa9b42ce8679199934c6931342b3a8ffe6de8c4fa"
+    },
+    "paper/build/tables/tab_composition.tex": {
+      "sources": [
+        "paper/tables/make_tables.py",
+        "paper/build/tables/tab_composition.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "e368baf68c72ddfdafe8b602a18f3e0b05ffd7783d1efd12e8950017517afa2c"
+    },
+    "paper/build/tables/tab_composition.png": {
+      "sources": [
+        "paper/render_table_pngs.py",
+        "paper/overleaf/main.tex",
+        "paper/build/tables/tab_composition.tex",
+        "paper/build/tables/tab_composition_cont2.tex"
+      ],
+      "sha256": "44674a307de7a6f10f6d1a49f002e37d5fae147b55ab2e8e51d4fe8ed585d027"
+    },
+    "paper/build/tables/tab_composition_cont2.tex": {
+      "sources": [
+        "paper/tables/make_tables.py",
+        "paper/build/tables/tab_composition.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "68ece1482cd194c714aa3ee2d8cda52d851f153808baa2bd9d894f9288adc9c0"
+    },
+    "paper/build/tables/tab_confirmation_sampling.tex": {
+      "sources": [
+        "paper/tables/make_tables.py",
+        "paper/build/tables/tab_confirmation_sampling.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "b888f96da68f272410924a1da0bdc3c5a8b51bda7d2f95408cd2aea7f14ffb10"
+    },
+    "paper/build/tables/tab_confirmation_sampling.png": {
+      "sources": [
+        "paper/render_table_pngs.py",
+        "paper/overleaf/main.tex",
+        "paper/build/tables/tab_confirmation_sampling.tex"
+      ],
+      "sha256": "f35d610dde066e99eefc6a55ab1624f8a27f574435d7b978f5e8308dc6ad0127"
+    },
+    "paper/build/tables/tab_design.tex": {
+      "sources": [
+        "paper/tables/make_tables.py",
+        "paper/build/tables/tab_design.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "eade9157d033451243483c87394c541bd99ef997bade9bd4f6f1300a63b2b12c"
+    },
+    "paper/build/tables/tab_design.png": {
+      "sources": [
+        "paper/render_table_pngs.py",
+        "paper/overleaf/main.tex",
+        "paper/build/tables/tab_design.tex"
+      ],
+      "sha256": "aa4fbe2fe7cabd438f1ec9f2eac1a6c0836f9eeb573f31743ca84f6e408f46fb"
+    },
+    "paper/build/tables/tab_e5_versions.tex": {
+      "sources": [
+        "paper/tables/make_tables.py",
+        "paper/build/tables/tab_e5_versions.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "f95d1e7a8fb659ca5f06e949c66581a1dd35c455bb65c8f2b2fabe9481c9b167"
+    },
+    "paper/build/tables/tab_e5_versions.png": {
+      "sources": [
+        "paper/render_table_pngs.py",
+        "paper/overleaf/main.tex",
+        "paper/build/tables/tab_e5_versions.tex"
+      ],
+      "sha256": "1ea92a18f1ad70d35c7c7a0754ffa14577539e67d303614d75640ea16514a726"
+    },
+    "paper/build/tables/tab_elements.tex": {
+      "sources": [
+        "paper/tables/make_tables.py",
+        "paper/build/tables/tab_elements.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "d767585503df3124236b5ae2980e88660716c5e82ec8eb05f80c977e6c501161"
+    },
+    "paper/build/tables/tab_elements.png": {
+      "sources": [
+        "paper/render_table_pngs.py",
+        "paper/overleaf/main.tex",
+        "paper/build/tables/tab_elements.tex"
+      ],
+      "sha256": "25599a0d1caf78035381f2c9580708bceae4d37beef68163bd0ea12086eb0e49"
+    },
+    "paper/build/tables/tab_experiments.tex": {
+      "sources": [
+        "paper/tables/make_tables.py",
+        "paper/build/tables/tab_experiments.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "43ce7652a978e374fa465e410eed967f004f3a5b204ac6d7ba0acd6bc497f79e"
+    },
+    "paper/build/tables/tab_experiments.png": {
+      "sources": [
+        "paper/render_table_pngs.py",
+        "paper/overleaf/main.tex",
+        "paper/build/tables/tab_experiments.tex",
+        "paper/build/tables/tab_experiments_cont2.tex"
+      ],
+      "sha256": "8adadecd4e7ee6703af6e144aab4214b86fc1c3774eab6d93ac911e4c7a85aec"
+    },
+    "paper/build/tables/tab_experiments_cont2.tex": {
+      "sources": [
+        "paper/tables/make_tables.py",
+        "paper/build/tables/tab_experiments.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "df756f582693ae713e029d992515ee406a8eb9bad8964a3fe700872bf99607e7"
+    },
+    "paper/build/tables/tab_native_full.tex": {
+      "sources": [
+        "paper/tables/make_tables.py",
+        "paper/build/tables/tab_native_full.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "452f684e9289a8f5836ee4c43577bbeeb64489879b2942676721c77234dcc287"
+    },
+    "paper/build/tables/tab_native_full.png": {
+      "sources": [
+        "paper/render_table_pngs.py",
+        "paper/overleaf/main.tex",
+        "paper/build/tables/tab_native_full.tex",
+        "paper/build/tables/tab_native_full_cont2.tex",
+        "paper/build/tables/tab_native_full_cont3.tex"
+      ],
+      "sha256": "f3c441bde27b6b2e4732fad4046adf4695b51da920b33dfff825d910377a99f9"
+    },
+    "paper/build/tables/tab_native_full_cont2.tex": {
+      "sources": [
+        "paper/tables/make_tables.py",
+        "paper/build/tables/tab_native_full.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "4742ceaf81823248622916c7116e60808443090e1f93391b372901b0d8ba6da0"
+    },
+    "paper/build/tables/tab_native_full_cont3.tex": {
+      "sources": [
+        "paper/tables/make_tables.py",
+        "paper/build/tables/tab_native_full.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "212c4cd881121c65455ce1221535e342df065f6a104c00bc5b6bb2042df7424d"
+    },
+    "paper/build/tables/tab_oracle_budget.tex": {
+      "sources": [
+        "paper/tables/make_tables.py",
+        "paper/build/tables/tab_oracle_budget.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "1359814384a4e702fac5c2984f877c712e4cf4f9c1d52ef21a3476c1406f35c4"
+    },
+    "paper/build/tables/tab_oracle_budget.png": {
+      "sources": [
+        "paper/render_table_pngs.py",
+        "paper/overleaf/main.tex",
+        "paper/build/tables/tab_oracle_budget.tex"
+      ],
+      "sha256": "1e630f2bc06a9d666e7152694e2187b8dea356a1bf0b53fecfd4f6216f419f73"
+    },
+    "paper/build/tables/tab_primary.tex": {
+      "sources": [
+        "paper/tables/make_tables.py",
+        "paper/build/tables/tab_primary.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "ab45e072d8eb07d10eec077bd12ed5e56f15fae91fc188b994567ae79f728f56"
+    },
+    "paper/build/tables/tab_primary.png": {
+      "sources": [
+        "paper/render_table_pngs.py",
+        "paper/overleaf/main.tex",
+        "paper/build/tables/tab_primary.tex"
+      ],
+      "sha256": "ef73c43da90c77f005c4a2085ef1c3cfef5c1403bf9d3f830c0b378597d97b09"
+    },
+    "paper/build/tables/tab_resources.tex": {
+      "sources": [
+        "paper/tables/make_tables.py",
+        "paper/build/tables/tab_resources.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "35bf6543ead40f105021a3cdceff74a81356aa847e7f0a71bf539ee2c7f5426c"
+    },
+    "paper/build/tables/tab_resources.png": {
+      "sources": [
+        "paper/render_table_pngs.py",
+        "paper/overleaf/main.tex",
+        "paper/build/tables/tab_resources.tex",
+        "paper/build/tables/tab_resources_cont2.tex",
+        "paper/build/tables/tab_resources_cont3.tex"
+      ],
+      "sha256": "24da170a3b3b8279300c215c6ffa6f0be11934db74575b8a1bb3023782da06bc"
+    },
+    "paper/build/tables/tab_resources_cont2.tex": {
+      "sources": [
+        "paper/tables/make_tables.py",
+        "paper/build/tables/tab_resources.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "716c87d7a276c87c9f57e8128b29cf72c747f42cbe2381fc9f98ba8807e8ff42"
+    },
+    "paper/build/tables/tab_resources_cont3.tex": {
+      "sources": [
+        "paper/tables/make_tables.py",
+        "paper/build/tables/tab_resources.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "d0e8d07a25e7db8d08f47e048487a627125550b81c30f13c191f24f691e6e3f7"
+    },
+    "paper/build/tables/tab_rq3.tex": {
+      "sources": [
+        "paper/tables/make_tables.py",
+        "paper/build/tables/tab_rq3.values.csv",
+        "report/numbers.csv"
+      ],
+      "sha256": "399a64e4671281f9f3151cd28c3f14b8d52454caa97667cf1b09518a3f5a908f"
+    },
+    "paper/build/tables/tab_rq3.png": {
+      "sources": [
+        "paper/render_table_pngs.py",
+        "paper/overleaf/main.tex",
+        "paper/build/tables/tab_rq3.tex"
+      ],
+      "sha256": "27f9feba7d566dd306ce16be19e9493530aed00d49ee106aaf661f0604858ee6"
+    },
+    "paper/build/previews/fig_native.png": {
+      "sources": [
+        "paper/figure_blocks.tex",
+        "paper/preview_v2.tex",
+        "paper/build/figures/fig_native_length.pdf",
+        "paper/build/figures/fig_native_heatmap.pdf",
+        "paper/build/figures/fig_native_legend.pdf"
+      ],
+      "sha256": "99e3a236f91fa7eca466a039926217a77bec79f1ce1e4eca6bd5d71b6e1ded89"
+    },
+    "paper/preview_v2.pdf": {
+      "sources": [
+        "paper/preview_v2.tex",
+        "paper/figure_blocks.tex",
+        "paper/build/figures/fig_native_heatmap.pdf",
+        "paper/build/figures/fig_native_legend.pdf",
+        "paper/build/figures/fig_native_length.pdf",
+        "paper/build/figures/fig_primary_effects.pdf",
+        "paper/build/figures/fig_rq1_access.pdf",
+        "paper/build/figures/fig_rq1_errors.pdf",
+        "paper/build/figures/fig_rq2a_emission.pdf",
+        "paper/build/figures/fig_rq2a_legend.pdf",
+        "paper/build/figures/fig_rq2a_scores.pdf",
+        "paper/build/figures/fig_rq2a_single3.pdf",
+        "paper/build/figures/fig_rq2b_complete.pdf",
+        "paper/build/figures/fig_rq2b_coverage.pdf",
+        "paper/build/figures/fig_rq2b_distractor.pdf",
+        "paper/build/figures/fig_rq2b_legend.pdf",
+        "paper/build/figures/fig_rq3_errors.pdf",
+        "paper/build/figures/fig_rq3_legend.pdf",
+        "paper/build/figures/fig_rq3_multikey3.pdf",
+        "paper/build/figures/fig_rq3_qa1.pdf",
+        "paper/overleaf/neurips_2026.sty"
+      ],
+      "sha256": "3f5bdbbbd074dc1ca4b8c7d9460f2fabfc2fe8766a806122ec75928ecd80603e"
+    },
+    "paper/preview.pdf": {
+      "sources": [
+        "paper/preview.tex",
+        "paper/overleaf/main.tex",
+        "paper/figure_blocks.tex",
+        "paper/build/figures/fig_native_heatmap.pdf",
+        "paper/build/figures/fig_native_legend.pdf",
+        "paper/build/figures/fig_native_length.pdf",
+        "paper/build/figures/fig_primary_effects.pdf",
+        "paper/build/figures/fig_rq1_access.pdf",
+        "paper/build/figures/fig_rq1_errors.pdf",
+        "paper/build/figures/fig_rq2a_emission.pdf",
+        "paper/build/figures/fig_rq2a_legend.pdf",
+        "paper/build/figures/fig_rq2a_scores.pdf",
+        "paper/build/figures/fig_rq2a_single3.pdf",
+        "paper/build/figures/fig_rq2b_complete.pdf",
+        "paper/build/figures/fig_rq2b_coverage.pdf",
+        "paper/build/figures/fig_rq2b_distractor.pdf",
+        "paper/build/figures/fig_rq2b_legend.pdf",
+        "paper/build/figures/fig_rq3_errors.pdf",
+        "paper/build/figures/fig_rq3_legend.pdf",
+        "paper/build/figures/fig_rq3_multikey3.pdf",
+        "paper/build/figures/fig_rq3_qa1.pdf",
+        "paper/build/tables/tab_anchors.tex",
+        "paper/build/tables/tab_composition.tex",
+        "paper/build/tables/tab_composition_cont2.tex",
+        "paper/build/tables/tab_confirmation_sampling.tex",
+        "paper/build/tables/tab_design.tex",
+        "paper/build/tables/tab_e5_versions.tex",
+        "paper/build/tables/tab_elements.tex",
+        "paper/build/tables/tab_experiments.tex",
+        "paper/build/tables/tab_experiments_cont2.tex",
+        "paper/build/tables/tab_native_full.tex",
+        "paper/build/tables/tab_native_full_cont2.tex",
+        "paper/build/tables/tab_native_full_cont3.tex",
+        "paper/build/tables/tab_oracle_budget.tex",
+        "paper/build/tables/tab_primary.tex",
+        "paper/build/tables/tab_resources.tex",
+        "paper/build/tables/tab_resources_cont2.tex",
+        "paper/build/tables/tab_resources_cont3.tex",
+        "paper/build/tables/tab_rq3.tex",
+        "paper/overleaf/neurips_2026.sty"
+      ],
+      "sha256": "2fdb71bdad92b286f637d3c55bc0b0b81bdba19bf2a5bd2e178f705b8a7e9b92"
+    },
+    "paper/overleaf.zip": {
+      "sha256": "e09f4880a1c7a88be1c4264d1da08e83fdf1e6c71db0a36bd585548fc833f65a",
+      "sources": [
+        "paper/build/figures/fig_native_heatmap.pdf",
+        "paper/build/figures/fig_native_legend.pdf",
+        "paper/build/figures/fig_native_length.pdf",
+        "paper/build/figures/fig_primary_effects.pdf",
+        "paper/build/figures/fig_rq1_access.pdf",
+        "paper/build/figures/fig_rq1_errors.pdf",
+        "paper/build/figures/fig_rq2a_emission.pdf",
+        "paper/build/figures/fig_rq2a_legend.pdf",
+        "paper/build/figures/fig_rq2a_scores.pdf",
+        "paper/build/figures/fig_rq2a_single3.pdf",
+        "paper/build/figures/fig_rq2b_complete.pdf",
+        "paper/build/figures/fig_rq2b_coverage.pdf",
+        "paper/build/figures/fig_rq2b_distractor.pdf",
+        "paper/build/figures/fig_rq2b_legend.pdf",
+        "paper/build/figures/fig_rq3_errors.pdf",
+        "paper/build/figures/fig_rq3_legend.pdf",
+        "paper/build/figures/fig_rq3_multikey3.pdf",
+        "paper/build/figures/fig_rq3_qa1.pdf",
+        "paper/build/tables/tab_anchors.tex",
+        "paper/build/tables/tab_composition.tex",
+        "paper/build/tables/tab_composition_cont2.tex",
+        "paper/build/tables/tab_confirmation_sampling.tex",
+        "paper/build/tables/tab_design.tex",
+        "paper/build/tables/tab_e5_versions.tex",
+        "paper/build/tables/tab_elements.tex",
+        "paper/build/tables/tab_experiments.tex",
+        "paper/build/tables/tab_experiments_cont2.tex",
+        "paper/build/tables/tab_native_full.tex",
+        "paper/build/tables/tab_native_full_cont2.tex",
+        "paper/build/tables/tab_native_full_cont3.tex",
+        "paper/build/tables/tab_oracle_budget.tex",
+        "paper/build/tables/tab_primary.tex",
+        "paper/build/tables/tab_resources.tex",
+        "paper/build/tables/tab_resources_cont2.tex",
+        "paper/build/tables/tab_resources_cont3.tex",
+        "paper/build/tables/tab_rq3.tex",
+        "paper/figure_blocks.tex",
+        "paper/overleaf/main.tex",
+        "paper/overleaf/macros.tex",
+        "paper/overleaf/references.bib",
+        "paper/overleaf/neurips_2026.sty",
+        "paper/overleaf/README.md"
+      ]
+    }
+  }
+}
